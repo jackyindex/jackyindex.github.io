@@ -135,6 +135,7 @@ section.method ul{padding-left:1.2em;margin:0}
     <p class="note">Records come from official websites, official X accounts and news reports. A daily pipeline collects new reports, and a person reviews each one before it counts. Every record, excerpt and source is kept in data/jacky-liang.json.</p>
     <a class="suggest" id="suggest-any" target="_blank" rel="noopener" hidden>Suggest a source for review</a>
     <p class="note" id="stamp"></p>
+    <p class="note">Visits are counted with GoatCounter, which sets no cookies and keeps no personal data.</p>
   </div>
   <div id="detail"></div>
 </main>
@@ -246,6 +247,15 @@ $('#board').addEventListener('keydown',e=>{if(e.target.closest('button'))return;
 $('#party').addEventListener('change',e=>{party=e.target.checked;render()});
 const get=f=>fetch(f).then(r=>{if(!r.ok)throw new Error(f+': '+r.status);return r.json()});
 Promise.all([get('data/jacky-liang.json'),get('data/scores.json')]).then(([d,s])=>{D=d;S=s;renderCase();render();renderStamp();const a=$('#suggest-any');if(SUGGEST){a.href=suggestUrl();a.hidden=false}}).catch(err=>{$('#boardTitle').textContent='Could not load data';$('#silent').innerHTML='<p class="note">The record file did not load ('+esc(err.message)+'). Open this page through a web server, not as a local file.</p>'});
+}
+</script>
+<script>
+// Visitor count (GoatCounter: no cookies, no personal data). Only on the public site, so previews and local copies are not counted.
+if (location.hostname === 'qhenryq.github.io') {
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = 'https://jackyindex.goatcounter.com/count';
+  document.body.appendChild(s);
 }
 </script>
 </body>

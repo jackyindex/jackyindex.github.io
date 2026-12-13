@@ -7,6 +7,7 @@ It is built only from public, sourced records, scored 0 to 100 per incident, reg
 
 **See the scorecard: <https://qhenryq.github.io/jk-index/>**
 It is served by GitHub Pages from the `main` branch, so every merged change to the data goes live.
+Visits are counted with [GoatCounter](https://www.goatcounter.com), which sets no cookies and keeps no personal data; the count runs only on that address.
 
 ## Credit
 
