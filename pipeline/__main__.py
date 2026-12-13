@@ -32,6 +32,15 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--override", help="why you are promoting a draft the checks flagged")
     p.add_argument("--powers", help="comma-separated office powers this action used, e.g. police,convene")
 
+    p = sub.add_parser(
+        "confirm-search",
+        help="record that you searched an official's website, X and news and found no action",
+    )
+    p.add_argument("official")
+    p.add_argument("--by", required=True)
+    p.add_argument("--date", help="day of the search, YYYY-MM-DD (default: today, New York time)")
+    p.add_argument("--note")
+
     p = sub.add_parser("reject")
     p.add_argument("candidate")
     p.add_argument("--by", required=True)
@@ -103,6 +112,10 @@ def main(argv: list[str] | None = None) -> int:
         )
         score.write()
         print(f"added {rec['id']} ({rec['status']}); scores updated")
+    elif a.cmd == "confirm-search":
+        review.confirm_search(a.official, a.by, date, a.note)
+        score.write()
+        print(f"search recorded for {a.official} on {date}; scores updated")
     elif a.cmd == "reject":
         review.reject(a.candidate, a.by, a.reason)
         print("rejected")

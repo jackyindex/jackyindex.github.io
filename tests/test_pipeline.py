@@ -14,7 +14,7 @@ CASE = store.load(store.CASE)
 # v0.2 adds +10 for the first official to raise the case: Zhuang, Dec 1 (47 -> 57).
 # Sony Hall letter (Dec 11, day 11): lead Wilson formal step 15 x 0.5 = 8; co-signers words 10 x 0.5 = 5.
 # v0.4 applies the office multiplier to words and showing up too (executives x0.5, prosecutors x0.75).
-# Silence penalties start on day 14, so these as-of-day-12 totals do not include them.
+# No-action deductions start on day 14 and need a confirmed search, so these totals do not include them.
 GOLDEN = {
     "zhuang": 57,
     "mamdani": 28,
@@ -199,22 +199,81 @@ def test_office_multiplier_applies_to_words_and_showing_up():
     assert (s["words"], s["pres"]) == (8, 8)
 
 
-def test_silence_penalty_scales_with_office_and_starts_on_day_14():
-    words_only = [{"kind": "w", "date": "2026-12-01"}]
-    # day 13: not yet applied, but shown as pending
-    s = _expected(words_only, tier="executive", office="mayor", checked_through="2026-12-13")
-    assert (s["silence"], s["silence_pending"]) == (0, -20)
-    # day 14: applied; words do not clear it
-    s = _expected(words_only, tier="executive", office="mayor", checked_through="2026-12-14")
-    assert (s["silence"], s["total"]) == (-20, 5 + 10 - 20)  # words 10 x 0.5, raised first 10
-    assert _expected([], checked_through="2026-12-14")["total"] == -10
-    assert (
-        _expected([], tier="prosecutor", office="district_attorney", checked_through="2026-12-14")["total"]
-        == -15
+def _checked(c, official="x", date="2026-12-14"):
+    c.setdefault("silence_checks", []).append(
+        {"official": official, "date": date, "by": "t", "searched": ["news", "website", "x"]}
     )
-    # an action clears it; a promise alone does not
-    assert _expected([{"kind": "f", "date": "2026-12-10"}], checked_through="2026-12-20")["silence"] == 0
-    assert _expected([{"kind": "c", "date": "2026-12-10"}], checked_through="2026-12-20")["silence"] == -10
+
+
+def _expected_checked(records, tier="legislator", office="council_member", checked_through=None, check=True):
+    c = copy.deepcopy(CASE)
+    c["officials"] = [c["officials"][0] | {"id": "x", "tier": tier, "office": office, "expected": True}]
+    c["records"] = [
+        {
+            "id": f"x-{i}",
+            "official": "x",
+            "status": "verified",
+            "source": "https://x.com/a",
+            "source_name": "a",
+            "retrieved": "2026-12-01",
+        }
+        | r
+        for i, r in enumerate(records)
+    ]
+    if check:
+        _checked(c)
+    return score.compute(c, checked_through)["officials"]["x"]
+
+
+def test_no_action_waits_for_day_14_and_a_confirmed_search():
+    words_only = [{"kind": "w", "date": "2026-12-01"}]
+    kw = {"tier": "executive", "office": "mayor"}
+    s = _expected_checked(words_only, checked_through="2026-12-13", **kw)
+    assert (s["silence"], s["silence_pending"], s["silence_status"]) == (0, -15, "pending")
+    # day 14 but nobody has confirmed the search: not applied
+    s = _expected_checked(words_only, checked_through="2026-12-14", check=False, **kw)
+    assert (s["silence"], s["silence_status"]) == (0, "awaiting_check")
+    # a search recorded before the deadline does not count
+    c = copy.deepcopy(CASE)
+    _checked(c, "gillibrand", "2026-12-13")
+    assert score.compute(c, "2026-12-20")["officials"]["gillibrand"]["silence"] == 0
+    # day 14 and confirmed: words 10 x 1 x 0.5 = 5, raised first 10, no action -15
+    s = _expected_checked(words_only, checked_through="2026-12-14", **kw)
+    assert (s["silence"], s["total"]) == (-15, 5 + 10 - 15)
+
+
+def test_no_action_scales_with_office():
+    for tier, office, pts in [
+        ("executive", "mayor", -15),
+        ("prosecutor", "district_attorney", -10),
+        ("legislator", "council_member", -5),
+    ]:
+        assert _expected_checked([], tier, office, "2026-12-14")["total"] == pts
+
+
+def test_late_action_lifts_only_half_and_promises_lift_nothing():
+    on_time = _expected_checked([{"kind": "f", "date": "2026-12-14"}], checked_through="2026-12-20")
+    assert on_time["silence"] == 0
+    late = _expected_checked([{"kind": "f", "date": "2026-12-15"}], "executive", "mayor", "2026-12-20")
+    assert (late["silence"], late["silence_status"]) == (-8, "late_applied")  # half of 15, rounded half up
+    promise = _expected_checked([{"kind": "c", "date": "2026-12-10"}], checked_through="2026-12-20")
+    assert promise["silence"] == -5
+
+
+def test_hand_computed_totals():
+    # Worked by hand from the records, not copied from the code's output.
+    out = score.compute(CASE)["officials"]
+    # Mamdani, executive x0.5. Words day 2: 10 x 1 x .5 = 5. Showed up: visit day 4 10 x .75 x .5 = 3.75,
+    # roundtable day 9 10 x .5 x .5 = 2.5 -> 6.25 -> 6. Actions: visas day 6 15 x .75 x .5 = 5.625,
+    # NYPD day 8 25 x .5 x .5 = 6.25, roundtable 15 x .5 x .5 = 3.75, promise 5 x .5 x .5 = 1.25
+    # -> 16.875 -> 17.
+    assert out["mamdani"]["total"] == 5 + 6 + 17 == 28
+    # Gonzalez, prosecutor x0.75. Words day 4: 10 x .75 x .75 = 5.625 -> 6. Charges day 4 and day 7:
+    # 2 x 25 x .75 x .75 = 28.125 -> 28.
+    assert out["gonzalez"]["total"] == 6 + 28 == 34
+    # Zhuang, legislator x1, raised first (day 0). Words 10. March day 5: action 15 x .75 = 11.25,
+    # showed up 7.5; town hall day 9: action 7.5, showed up 5; NAN event day 12 showed up 5 -> 17.5 -> 18.
+    assert out["zhuang"]["total"] == 10 + 18 + 19 + 10 == 57
 
 
 def test_officials_not_expected_are_never_penalized_for_silence():

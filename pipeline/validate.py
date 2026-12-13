@@ -126,6 +126,22 @@ def check() -> list[str]:
             elif owner and not policy.own_account(u, [h for h in [owner.x, *owner.x_also] if h]):
                 errs.append(f"{where}: X post is not from {owner.name}'s accounts ({owner.x}): {u}")
 
+    for i, chk in enumerate(case.get("silence_checks", [])):
+        where = f"silence check {i + 1}"
+        o = officials.get(chk.get("official"))
+        if not o:
+            errs.append(f"{where}: unknown official {chk.get('official')}")
+        elif not o.expected:
+            errs.append(f"{where}: {o.id} is not expected to respond, so is never deducted")
+        if not chk.get("by"):
+            errs.append(f"{where}: needs the reviewer's name")
+        if sorted(chk.get("searched", [])) != ["news", "website", "x"]:
+            errs.append(f"{where}: must record that website, x and news were all searched")
+        try:
+            _iso(chk.get("date"))
+        except (ValueError, TypeError):
+            errs.append(f"{where}: bad date {chk.get('date')}")
+
     for p in sorted(store.CANDIDATES.glob("*.json")):
         for c in store.load(p)["candidates"]:
             if c["official"] not in officials:

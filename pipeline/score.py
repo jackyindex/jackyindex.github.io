@@ -5,7 +5,7 @@ Constants live in the case file's `scoring` block, so the rules are data, versio
 
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, timedelta
 from math import floor
 
 from . import store
@@ -48,6 +48,42 @@ def powers_used(o: dict, ev: list[dict], case: dict) -> list[str]:
     actions = case["scoring"]["silence"]["cleared_by"]
     used = {p for r in ev if r["kind"] in actions for p in r.get("powers", [])}
     return [p for p in listed if p in used]
+
+
+def deadline(case: dict) -> str:
+    d = date.fromisoformat(case["incident"]["public"]) + timedelta(
+        days=case["scoring"]["silence"]["after_days"]
+    )
+    return d.isoformat()
+
+
+def no_action(o: dict, ev: list[dict], case: dict, day_now: int | None) -> tuple[int, int, str]:
+    """The no-action deduction for one official: (applied, owed, status).
+
+    Expected officials only. Owed when no verified action is dated on or before the deadline (day N);
+    a later action lifts only part of it. Applied only after day N and only once a reviewer has
+    recorded a search of the official's website, X account and news on or after the deadline, so a
+    gap in our own collection is never scored as the official's silence.
+    """
+    sil = case["scoring"]["silence"]
+    if not o["expected"]:
+        return 0, 0, "not_expected"
+    due = deadline(case)
+    actions = [r for r in ev if r["kind"] in sil["cleared_by"]]
+    if any(r["date"] <= due for r in actions):
+        return 0, 0, "acted"
+    owed = sil["points"].get(o.get("tier"), 0)
+    if actions:
+        owed = -round_half_up(abs(owed) * sil["late_share"])
+        late = "late_"
+    else:
+        late = ""
+    if day_now is None or day_now < sil["after_days"]:
+        return 0, owed, "pending"
+    checked = any(c["official"] == o["id"] and c["date"] >= due for c in case.get("silence_checks", []))
+    if not checked:
+        return 0, owed, "awaiting_check"
+    return owed, owed, late + "applied"
 
 
 def compute(case: dict, checked_through: str | None = None) -> dict:
@@ -107,18 +143,14 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
         first = min((r["date"] for r in ev if responded(r)), default=None)
         first_bonus = sc["first_points"] if first is not None and first == earliest else 0
 
-        # Silence: an expected official who has used no power of their office by day N loses points,
-        # more for bigger offices. Words and appearances do not clear it; only actions do.
-        sil = sc["silence"]
-        acted = any(r["kind"] in sil["cleared_by"] for r in ev)
-        owed = sil["points"].get(o.get("tier"), 0) if o["expected"] and not acted else 0
-        silence = owed if owed and day_now is not None and day_now >= sil["after_days"] else 0
+        silence, owed, status = no_action(o, ev, case, day_now)
         listed = case.get("powers", {}).get(o.get("office"), {}).get("powers", [])
         raw = words + pres + act + harm + first_bonus + silence
         officials_out[o["id"]] = {
             "total": max(sc["caps"]["floor"], min(sc["caps"]["total"], raw)),
             "silence": silence,
             "silence_pending": owed if owed and not silence else 0,
+            "silence_status": status,
             "powers_used": powers_used(o, ev, case),
             "powers_total": len(listed),
             "act": act,
