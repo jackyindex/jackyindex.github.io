@@ -20,7 +20,7 @@ GOLDEN = {
     "mamdani": 18,
     "gonzalez": 23,
     "meng": 21,
-    "malliotakis": 19,
+    "malliotakis": 24,
     "james": 9,
     "menin": 24,
     "hochul": 7,

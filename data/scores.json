@@ -8,7 +8,7 @@
   -45,
   100
  ],
- "inputs_sha256": "ed8fc1d95525ba3465eb46871824ce29bb2f4a8f3c1e2a2bb97da1991b97e9e0",
+ "inputs_sha256": "16d1c09542f3cdd0cd9bd8a7866a61fa4b92aae6bb5a086d890a58bf4eb80014",
  "officials": {
   "mamdani": {
    "total": 18,
@@ -76,7 +76,7 @@
    "other": false
   },
   "malliotakis": {
-   "total": 19,
+   "total": 24,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
@@ -86,7 +86,7 @@
    ],
    "powers_total": 4,
    "act": 11,
-   "pres": 0,
+   "pres": 5,
    "words": 8,
    "harm": 0,
    "first_bonus": 0,
@@ -1153,6 +1153,12 @@
    "day": 9,
    "speed": 0.5,
    "words": 0,
+   "office": 1
+  },
+  "malliotakis-4": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
    "office": 1
   },
   "trump-1": {
