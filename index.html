@@ -252,6 +252,8 @@ Promise.all([get('data/jacky-liang.json'),get('data/scores.json')]).then(([d,s])
 <script>
 // Visitor count (GoatCounter: no cookies, no personal data). Only on the public site, so previews and local copies are not counted.
 if (location.hostname === 'qhenryq.github.io') {
+  // Count the page by its path alone, so links with ?query endings are not split into separate pages.
+  window.goatcounter = { path: () => location.pathname };
   const s = document.createElement('script');
   s.async = true; s.src = 'https://gc.zgo.at/count.js';
   s.dataset.goatcounter = 'https://jackyindex.goatcounter.com/count';
