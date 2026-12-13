@@ -2070,6 +2070,19 @@
    "source_name": "Fox News live coverage",
    "review_note": "Fox reported the vigil as upcoming on the morning of Dec 12. Unverified until an accepted source reports it took place; other officials' X posts say it did.",
    "retrieved": "2026-12-12"
+  },
+  {
+   "id": "malliotakis-4",
+   "official": "malliotakis",
+   "kind": "p",
+   "date": "2026-12-12",
+   "status": "verified",
+   "summary": "Attended the candlelight vigil beneath the Fort Hamilton Parkway station and called on the state to change its juvenile justice law.",
+   "excerpt": "A 12-year-old who commits murder should not just go to 18 months in detention.",
+   "source": "https://www.amny.com/police-fire/family-of-slain-chef-jacky-liang-break-down-into-tears-as-they-visit-site-of-fatal-beating/",
+   "source_name": "amNY",
+   "retrieved": "2026-12-13",
+   "review_note": "amNY reports about 1,000 people at the Dec 12 vigil and quotes her there. Approved by the project owner on Dec 13; the AI checks did not run (no API key)."
   }
  ],
  "searches": [
