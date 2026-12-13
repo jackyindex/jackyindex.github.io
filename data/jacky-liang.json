@@ -264,7 +264,10 @@
     "from": "official site",
     "license": "Official government website"
    },
-   "expected_why": "Brooklyn-wide office: covers both the station and his home."
+   "expected_why": "Brooklyn-wide office: covers both the station and his home.",
+   "x_also": [
+    "AntonioReynoso"
+   ]
   },
   {
    "id": "schumer",
@@ -508,7 +511,11 @@
     "from": "official site",
     "license": "Official government website"
    },
-   "expected_why": "The Fort Hamilton Pkwy D station is in her Council district (NYC Open Data)."
+   "expected_why": "The Fort Hamilton Pkwy D station (MTA stop location 40.640914, -73.994304, and the platform along New Utrecht Ave from 44th to 46th St) is in her Council district (NYC Open Data).",
+   "x": "CMAlexaAviles",
+   "x_also": [
+    "alexaforcouncil"
+   ]
   },
   {
    "id": "hanif",
@@ -770,7 +777,8 @@
     "from": "Wikimedia Commons",
     "license": "CC BY 2.0",
     "author": "NY Senate Photo"
-   }
+   },
+   "x": "senstevechan"
   },
   {
    "id": "goldman",
@@ -778,7 +786,7 @@
    "role": "U.S. Representative, NY-10",
    "party": "Democrat",
    "x": "RepDanGoldman",
-   "expected_why": "The station is in NY-10 (U.S. Census geocoder). He leaves office Jan 3, 2027.",
+   "expected_why": "The Fort Hamilton Pkwy D station (MTA stop location 40.640914, -73.994304, and the platform along New Utrecht Ave from 44th to 46th St) is in NY-10 (U.S. Census geocoder). He leaves office Jan 3, 2027.",
    "expected": true,
    "tier": "legislator",
    "photo": {
@@ -794,7 +802,7 @@
    "name": "Sam Sutton",
    "role": "NY State Senator, District 22",
    "party": "Democrat",
-   "expected_why": "The station is in Senate District 22 (U.S. Census geocoder).",
+   "expected_why": "The Fort Hamilton Pkwy D station (MTA stop location 40.640914, -73.994304, and the platform along New Utrecht Ave from 44th to 46th St) is in Senate District 22 (U.S. Census geocoder).",
    "expected": true,
    "tier": "legislator",
    "photo": {
@@ -803,14 +811,15 @@
     "from": "Wikimedia Commons",
     "license": "CC BY 2.0",
     "author": "NY Senate Photo"
-   }
+   },
+   "x": "SenatorSutton"
   },
   {
    "id": "mitaynes",
    "name": "Marcela Mitaynes",
    "role": "NY Assembly Member, District 51",
    "party": "Democrat",
-   "expected_why": "The station is in Assembly District 51 (U.S. Census geocoder).",
+   "expected_why": "The north end of the Fort Hamilton Pkwy D station (MTA stop location 40.640914, -73.994304, and the platform along New Utrecht Ave from 44th to 46th St), including the MTA stop location, is in Assembly District 51 (U.S. Census geocoder).",
    "expected": true,
    "tier": "legislator",
    "photo": {
@@ -819,7 +828,28 @@
     "from": "Wikimedia Commons",
     "license": "CC BY 4.0",
     "author": "Metropolitan Transportation Authority"
-   }
+   },
+   "x": "marcelaforny"
+  },
+  {
+   "id": "eichenstein",
+   "name": "Simcha Eichenstein",
+   "role": "NY Assembly Member, District 48",
+   "party": "Democrat",
+   "expected": true,
+   "expected_why": "The south end of the Fort Hamilton Pkwy D station (MTA stop location 40.640914, -73.994304, and the platform along New Utrecht Ave from 44th to 46th St), from about 45th St, is in Assembly District 48 (U.S. Census geocoder). Where on the platform the attack happened is not known, so both Assembly members are expected.",
+   "x": "SEichenstein",
+   "tier": "legislator"
+  },
+  {
+   "id": "chang",
+   "name": "Lester Chang",
+   "role": "NY Assembly Member, District 49",
+   "party": "Republican",
+   "expected": false,
+   "x": "LesterforNY",
+   "tier": "legislator",
+   "note": "Not marked expected: no accepted source yet says Liang lived in his district."
   }
  ],
  "kinds": {
@@ -1242,7 +1272,7 @@
    "source_name": "@NydiaVelazquez on X",
    "status": "verified",
    "retrieved": "2026-12-12",
-   "review_note": "Corrected Dec 12 from Dec 9: the post is dated 9:09 PM Dec 8, the night of the House moment of silence."
+   "review_note": "Dated Dec 8, the evening of the House moment of silence her post describes (\"Tonight, I joined...\"). The post itself is timestamped 12:09 AM Dec 9, New York time."
   },
   {
    "id": "sairitupac-1",
@@ -1933,6 +1963,70 @@
    "review_note": "The page is dated Nov 26 but marked 'Edited December 03, 2026', and its text mentions Dec 2 arrests. The earliest archived copy is Dec 5. Dated Dec 3, the last date the page confirms. If the original Nov 26 text is confirmed, Chan raised the case first.",
    "status": "verified",
    "retrieved": "2026-12-12"
+  },
+  {
+   "id": "zhuang-0",
+   "official": "zhuang",
+   "kind": "w",
+   "date": "2026-11-30",
+   "summary": "Called for a hate crime investigation and criticized the lack of translation help for Liang's family.",
+   "excerpt": "Council Member Susan Zhuang criticized what she described as a lack of services available to immigrants in her district and called for a hate crime investigation.",
+   "source": "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/",
+   "source_name": "ABC7 New York",
+   "review_note": "In ABC7's first story naming Liang, published 5:36 PM Nov 30. The Internet Archive copy from 5:57 PM that day already contains this passage.",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "sutton-1",
+   "official": "sutton",
+   "kind": "w",
+   "date": "2026-12-01",
+   "summary": "Posted that his district stands with Liang and called for full justice.",
+   "excerpt": "Our entire district stands with Liang Jie Chai in the fight for his recovery and for full justice for this heinous act",
+   "source": "https://x.com/SenatorSutton/status/2127911935194841400",
+   "source_name": "Sutton on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "eichenstein-1",
+   "official": "eichenstein",
+   "kind": "w",
+   "date": "2026-12-05",
+   "summary": "Posted solidarity with the Asian American community and demanded justice.",
+   "excerpt": "We stand in solidarity with the Asian American community after the horrific murder of Jacky Liang",
+   "source": "https://x.com/SEichenstein/status/2129388689067298818",
+   "source_name": "Eichenstein on X",
+   "review_note": "Posted 8:33 PM Dec 5, New York time.",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "chan-2",
+   "official": "chan",
+   "kind": "m",
+   "date": "2026-12-12",
+   "status": "unverified",
+   "summary": "Co-hosted, with Liang's family, the candlelight vigil beneath the Fort Hamilton Parkway station.",
+   "excerpt": "co-hosted by the offices of State Sen. Stephen T. Chan and Assemblymember Lester Chang",
+   "source": "https://www.foxnews.com/live-news/national-jacky-liang-day-new-york-subway-beating-12-12-26",
+   "source_name": "Fox News live coverage",
+   "review_note": "Fox reported the vigil as upcoming on the morning of Dec 12. Unverified until an accepted source reports it took place; other officials' X posts say it did.",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "chang-1",
+   "official": "chang",
+   "kind": "m",
+   "date": "2026-12-12",
+   "status": "unverified",
+   "summary": "Co-hosted, with Liang's family, the candlelight vigil beneath the Fort Hamilton Parkway station.",
+   "excerpt": "co-hosted by the offices of State Sen. Stephen T. Chan and Assemblymember Lester Chang",
+   "source": "https://www.foxnews.com/live-news/national-jacky-liang-day-new-york-subway-beating-12-12-26",
+   "source_name": "Fox News live coverage",
+   "review_note": "Fox reported the vigil as upcoming on the morning of Dec 12. Unverified until an accepted source reports it took place; other officials' X posts say it did.",
+   "retrieved": "2026-12-12"
   }
  ],
  "searches": [
@@ -2025,6 +2119,31 @@
    "date": "2026-12-12",
    "where": "Open data",
    "query": "Districts of the Fort Hamilton Pkwy D station (40.640914, -73.994304): MTA stations (data.ny.gov), U.S. Census geocoder, NYC Council districts (data.cityofnewyork.us)"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "Internet Archive",
+   "query": "abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/, captures from 2026-11-30 22:57 UTC"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "(from:marcelaforny OR from:SenatorSutton OR from:LesterforNY) (Jacky OR Liang OR 梁) since:2026-11-25"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "(from:CMAlexaAviles OR from:alexaforcouncil) (Jacky OR Liang OR 梁 OR \"Fort Hamilton\") since:2026-11-25"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "from:SEichenstein (Jacky OR Liang OR subway OR \"Fort Hamilton\") since:2026-11-25"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "Open data",
+   "query": "U.S. Census geocoder for 4402, 4502, 4523, 4602, 4624 New Utrecht Ave: AD 51 at 44th St, AD 48 from 45th St south"
   }
  ],
  "tiers": {

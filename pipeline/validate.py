@@ -29,6 +29,7 @@ class Official(Strict):
     expected: bool
     expected_why: str | None = None
     x: str | None = None
+    x_also: list[str] = []
     tier: str
     photo: Photo | None = None
     note: str | None = None
@@ -108,8 +109,8 @@ def check() -> list[str]:
                 errs.append(f"{where}: source outside policy: {u}")
             elif policy.is_opinion(u):
                 errs.append(f"{where}: opinion piece is not evidence: {u}")
-            elif owner and not policy.own_account(u, owner.x):
-                errs.append(f"{where}: X post is not from {owner.name}'s account ({owner.x}): {u}")
+            elif owner and not policy.own_account(u, [h for h in [owner.x, *owner.x_also] if h]):
+                errs.append(f"{where}: X post is not from {owner.name}'s accounts ({owner.x}): {u}")
 
     for p in sorted(store.CANDIDATES.glob("*.json")):
         for c in store.load(p)["candidates"]:

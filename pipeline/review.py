@@ -5,6 +5,7 @@ Both decisions are written to the candidate file, so the review trail lives in g
 
 from __future__ import annotations
 
+from datetime import date as Date
 from pathlib import Path
 
 from . import store
@@ -47,13 +48,25 @@ def promote(
         )
     checks = "Checks passed." if v and v["result"] == "pass" else f"Checks overridden: {override}"
     case = store.load(store.CASE)
+    # Check overrides before anything is written, so a typo never leaves a broken record file.
+    final_kind = kind or c["kind"]
+    if final_kind not in case["kinds"]:
+        raise ValueError(f"unknown kind {final_kind!r}; use one of {', '.join(case['kinds'])}")
+    try:
+        day = Date.fromisoformat(final_date)
+    except ValueError:
+        raise ValueError(f"bad date {final_date!r}; use YYYY-MM-DD") from None
+    if not (Date.fromisoformat(case["incident"]["attack"]) <= day <= Date.fromisoformat(c["found"])):
+        raise ValueError(
+            f"date {final_date} is outside the attack date to the day it was found ({c['found']})"
+        )
     rid = record_id or _next_id(case, c["official"])
     if any(r["id"] == rid for r in case["records"]):
         raise ValueError(f"record id {rid} exists")
     record = {
         "id": rid,
         "official": c["official"],
-        "kind": kind or c["kind"],
+        "kind": final_kind,
         "date": final_date,
         "summary": summary or c["summary"],
         "excerpt": c["excerpt"],

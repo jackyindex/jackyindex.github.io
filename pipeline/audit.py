@@ -17,7 +17,7 @@ from datetime import date as Date
 from datetime import timedelta
 
 from . import collect, policy, store, verify
-from .score import counted
+from .score import counted, responded
 
 WEEK = 7
 
@@ -31,6 +31,7 @@ def recheck_records(
     case: dict, watch: dict, cfg: dict, date: str, fetcher, client=None, offline=False
 ) -> list:
     officials = {o["id"]: o for o in case["officials"]}
+    fetched: dict[str, dict] = {}  # one fetch per URL: 31 letter signers share one PDF
     out = []
     for r in sorted((r for r in case["records"] if counted(r)), key=lambda r: r["id"]):
         o = officials[r["official"]]
@@ -40,25 +41,26 @@ def recheck_records(
                 row | {"result": "manual", "problems": ["X posts cannot be fetched automatically; open it"]}
             )
             continue
-        e = fetcher.get(r["source"], keep=True)
-        e.pop("_body", None)
+        if r["source"] not in fetched:
+            e = fetcher.get(r["source"], keep=True)
+            e.pop("_body", None)
+            fetched[r["source"]] = e
+        e = fetched[r["source"]]
         if e.get("status") != 200:
             out.append(row | {"result": "check", "problems": [f"source did not load: {e.get('status')}"]})
             continue
         doc = verify.doc_from_raw(e.get("final_url") or r["source"], e["sha256"])
-        flags = verify.auto_checks(r, o, doc, case, r.get("retrieved") or date)
-        check = verify.model_check(case, cfg, r, o, doc, client, offline)
-        result, problems = verify.verdict(flags, check)
-        out.append(row | {"sha256": e["sha256"], "result": result, "problems": problems, "model": check})
+        a = verify.assess(case, watch, cfg, r, o, doc, r.get("retrieved") or date, client, offline)
+        out.append(row | {"sha256": e["sha256"]} | a)
     return out
 
 
 def silent_officials(case: dict, watch: dict, date: str) -> list:
-    responded = {r["official"] for r in case["records"] if counted(r)}
+    answered = {r["official"] for r in case["records"] if responded(r)}  # harm is not a response
     manifests = [store.load(p) for d in _week(date) if (p := store.RUNS / d / "manifest.json").exists()]
     out = []
     for o in case["officials"]:
-        if not o["expected"] or o["id"] in responded:
+        if not o["expected"] or o["id"] in answered:
             continue
         press = watch["press"].get(o["id"], [])
         read_ok = sorted(

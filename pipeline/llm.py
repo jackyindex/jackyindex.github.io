@@ -35,10 +35,13 @@ def call(req: dict, client=None) -> dict:
         "stop_reason": resp.stop_reason,
         "usage": {"input_tokens": resp.usage.input_tokens, "output_tokens": resp.usage.output_tokens},
     }
-    if resp.stop_reason in ("refusal", "max_tokens"):
-        return out | {"output": None, "error": resp.stop_reason}
+    if resp.stop_reason != "end_turn":
+        return out | {"output": None, "error": resp.stop_reason or "no stop reason"}
     text = next((b.text for b in resp.content if b.type == "text"), "")
-    return out | {"output": json.loads(text)}
+    try:
+        return out | {"output": json.loads(text)}
+    except json.JSONDecodeError as e:
+        return out | {"output": None, "error": f"unreadable output: {e}"}
 
 
 def cached_call(req: dict, prompt_version: str, client=None, offline: bool = False) -> tuple[str, dict]:

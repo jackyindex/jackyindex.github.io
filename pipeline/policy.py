@@ -50,9 +50,14 @@ def is_opinion(url: str) -> bool:
 X_HOSTS = {"x.com", "twitter.com", "mobile.twitter.com"}
 
 
-def own_account(url: str, handle: str | None) -> bool:
-    """An X post counts only from the official's own account. Other URLs are not X posts: True."""
+def handles(official: dict) -> list[str]:
+    """Every X account of an official: the main one and any others on record."""
+    return [h for h in [official.get("x"), *(official.get("x_also") or [])] if h]
+
+
+def own_account(url: str, accounts: list[str]) -> bool:
+    """An X post counts only from one of the official's own accounts. Other URLs are not X posts: True."""
     if host(url) not in X_HOSTS:
         return True
     parts = [p for p in urlsplit(url).path.split("/") if p]
-    return bool(handle) and bool(parts) and parts[0].casefold() == handle.casefold()
+    return bool(parts) and parts[0].casefold() in {a.casefold() for a in accounts}

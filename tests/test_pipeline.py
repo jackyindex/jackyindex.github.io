@@ -12,7 +12,7 @@ CASE = store.load(store.CASE)
 
 # v0.1 totals were locked from the page's JavaScript implementation, which the Python port replaced.
 # v0.2 adds +10 for the first official to raise the case: Zhuang, Dec 1 (47 -> 57).
-# Sony Hall letter (Dec 11, day 10): lead Wilson formal step 15 x 0.5 = 8; co-signers words 10 x 0.5 = 5.
+# Sony Hall letter (Dec 11, day 11): lead Wilson formal step 15 x 0.5 = 8; co-signers words 10 x 0.5 = 5.
 GOLDEN = {
     "zhuang": 57,
     "mamdani": 40,
@@ -35,7 +35,9 @@ GOLDEN = {
     "schumer": 8,
     "gillibrand": 0,
     "goldman": 0,
-    "sutton": 0,
+    "sutton": 10,
+    "eichenstein": 8,
+    "chang": 0,
     "mitaynes": 0,
     "wilson": 8,
     "chan": 10,
@@ -125,7 +127,7 @@ def test_action_speed_office_and_caps():
     assert s["act"] == 50
     s = _one([{"kind": "o", "date": "2026-12-01"}] * 4)  # 100, capped at 70
     assert s["act"] == 70
-    s = _one([{"kind": "m", "date": "2026-12-05"}])  # day 4: 15 x .75 action, 10 x .75 presence
+    s = _one([{"kind": "m", "date": "2026-12-05"}])  # day 5: 15 x .75 action, 10 x .75 presence
     assert (s["act"], s["pres"], s["words"]) == (11, 8, 0)
 
 
@@ -145,7 +147,8 @@ def test_first_to_raise_credit_and_ties():
     out = score.compute(c)["officials"]
     assert [k for k, v in out.items() if v["first_bonus"]] == ["zhuang"]
     # a second official on the same earliest day shares the credit
-    c["records"].append(c["records"][0] | {"id": "tie-1", "official": "schumer", "date": "2026-12-01"})
+    earliest = min(r["date"] for r in c["records"] if score.responded(r))
+    c["records"].append(c["records"][0] | {"id": "tie-1", "official": "schumer", "date": earliest})
     out = score.compute(c)["officials"]
     assert out["zhuang"]["first_bonus"] == out["schumer"]["first_bonus"] == 10
     # an unverified earlier report does not take it away
@@ -414,8 +417,8 @@ def test_promote_and_reject_flow(data):
         review.promote(cands["w"], "Reviewer A")
     rec = review.promote(cands["m"], "Reviewer A")
     assert "Checks passed." in rec["review_note"]
-    n = sum(r["official"] == "zhuang" for r in CASE["records"])
-    assert rec["status"] == "verified" and rec["id"] == f"zhuang-{n + 1}"
+    top = max(int(r["id"].rsplit("-", 1)[1]) for r in CASE["records"] if r["official"] == "zhuang")
+    assert rec["status"] == "verified" and rec["id"] == f"zhuang-{top + 1}"
     review.reject(cands["w"], "Reviewer A", "quote not in article")
     assert review.pending() == []
     assert any("stale" in e for e in validate.check())  # promotion without rescoring is caught
@@ -446,8 +449,9 @@ def test_validate_checks_opinion_x_accounts_and_official_ids(data):
         and "not from" in errs
         and f"official {case['officials'][0]['id']}: duplicate id" in errs
     )
-    assert policy.own_account("https://x.com/BKBPReynoso/status/1", "bkbpreynoso")
-    assert policy.own_account("https://council.nyc.gov/press/", None)
+    assert policy.own_account("https://x.com/BKBPReynoso/status/1", ["AntonioReynoso", "bkbpreynoso"])
+    assert not policy.own_account("https://x.com/someone/status/1", [])
+    assert policy.own_account("https://council.nyc.gov/press/", [])
 
 
 def test_missing_or_altered_evidence_fails_clearly(data):
@@ -528,6 +532,7 @@ class FakeFetcher:
 def test_weekly_audit_rechecks_records_and_lists_silent_officials(data):
     case = store.load(store.CASE)
     case["records"] = [r for r in case["records"] if r["official"] == "gonzalez"]
+    next(o for o in case["officials"] if o["id"] == "mitaynes")["x"] = None
     store.save(store.CASE, case)
     body = store.get_raw(store.load(store.RUNS / "2026-12-15" / "manifest.json")["entries"][0]["sha256"])
     fetcher = FakeFetcher(body)
@@ -542,3 +547,68 @@ def test_weekly_audit_rechecks_records_and_lists_silent_officials(data):
     assert "the watched press page was not read successfully this week" in silent["gillibrand"]["problems"]
     assert "no X account on record; search X by hand" in silent["mitaynes"]["problems"]
     assert (store.AUDITS / "2026-12-15.json").exists()
+
+
+def test_surnames_match_whole_words_only():
+    doc = {"url": "https://nypost.com/a/", "title": "", "text": "Everyone won't sleep; the change is young."}
+    for name in ["Julie Won", "Linda Lee", "Sandra Ung", "Stephen T. Chan"]:
+        flags = verify.auto_checks({"date": "2026-12-05"}, {"name": name}, doc, CASE, None)
+        assert any("does not appear" in f for f in flags), name
+    said = doc | {"text": "Council Member Won’s statement, and Lee said so."}
+    for name in ["Julie Won", "Linda Lee"]:
+        assert verify.auto_checks({"date": "2026-12-05"}, {"name": name}, said, CASE, None) == [], name
+
+
+def test_overall_verdict_counts_even_without_issues():
+    check = _check() | {"overall": "unsupported"}
+    for part in ("person", "action", "date"):
+        check[part] = check[part] | {"evidence_verified": True}
+    result, problems = verify.verdict([], check)
+    assert result == "check" and "overall verdict is unsupported" in problems[0]
+
+
+def test_unexpected_model_stops_are_recorded_not_fatal():
+    def resp(stop, text):
+        return SimpleNamespace(
+            model="m",
+            stop_reason=stop,
+            usage=SimpleNamespace(input_tokens=1, output_tokens=1),
+            content=[SimpleNamespace(type="text", text=text)],
+        )
+
+    for stop, text, err in [
+        ("pause_turn", "{}", "pause_turn"),
+        ("end_turn", "not json", "unreadable output"),
+    ]:
+        client = SimpleNamespace(
+            beta=SimpleNamespace(
+                messages=SimpleNamespace(create=lambda stop=stop, text=text, **r: resp(stop, text))
+            )
+        )
+        out = __import__("pipeline.llm", fromlist=["call"]).call({"model": "m"}, client)
+        assert out["output"] is None and out["error"].startswith(err)
+
+
+def test_promote_rejects_bad_overrides_before_writing(data):
+    client = FakeClient(ITEMS)
+    extract.run("2026-12-15", client=client)
+    verify.run("2026-12-15", client=client)
+    m = next(c for c in review.pending() if c["kind"] == "m")
+    before = store.CASE.read_bytes()
+    for kw, msg in [
+        ({"kind": "zz"}, "unknown kind"),
+        ({"date": "12/14/2026"}, "bad date"),
+        ({"date": "2026-12-30"}, "outside"),
+    ]:
+        with pytest.raises(ValueError, match=msg):
+            review.promote(m["id"], "Reviewer A", **kw)
+    assert store.CASE.read_bytes() == before
+
+
+def test_audit_fetches_each_source_once(data):
+    case = store.load(store.CASE)
+    case["records"] = [r for r in case["records"] if r["source"].endswith("lettertosonyhall.docx.pdf")]
+    store.save(store.CASE, case)
+    fetcher = FakeFetcher(ARTICLE)
+    audit.run("2026-12-15", client=FakeClient([]), fetcher=fetcher)
+    assert len(case["records"]) == 31 and len(fetcher.urls) == 1

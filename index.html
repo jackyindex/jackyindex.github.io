@@ -23,10 +23,12 @@ header{background:var(--mourn);color:#f4f2ef;border-bottom:1px solid var(--line)
 header .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1.2fr);gap:16px 28px;align-items:center;padding-top:28px;padding-bottom:28px}
 header figure{margin:0;width:clamp(110px,14vw,170px)}
 header figure img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
-@media(max-width:760px){header .wrap{grid-template-columns:auto minmax(0,1fr)}header .wrap>p{grid-column:1/-1}}
+@media(max-width:760px){header .wrap{grid-template-columns:auto minmax(0,1fr)}header .wrap>.about{grid-column:1/-1}}
 header h1{font-size:clamp(36px,6vw,52px);font-weight:900;letter-spacing:-.01em}
 header p{margin:0;max-width:60ch}
 header .note{color:#fff;opacity:.85;margin-top:8px}
+header a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+header .about .note{margin-top:12px}
 .case{border-bottom:1px solid var(--line)}
 .case .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;padding-top:14px;padding-bottom:14px;font-size:14px}
 .case b{font-weight:700}
@@ -60,6 +62,7 @@ th[aria-sort=ascending],th[aria-sort=descending]{color:var(--ink)}
 .sub{font-size:13px;color:var(--mute);display:block}
 .stk{display:flex;height:12px;border-radius:3px;background:var(--na);overflow:hidden;min-width:90px}
 .stk i{display:block;height:100%}
+.stk.harmed{box-shadow:inset 0 0 0 2px var(--bad)}.stk.harmed i{opacity:.3}
 .ih{background:var(--bad)}.ia{background:var(--act)}.ip{background:var(--pres)}.iw{background:var(--word)}.if{background:var(--first)}
 .sc{font-weight:900;font-size:22px;text-align:end;white-space:nowrap}
 .n{color:var(--mute)}.x{color:var(--bad);font-weight:700}
@@ -114,7 +117,8 @@ section.method ul{padding-left:1.2em;margin:0}
     <h1>The Jacky Index</h1>
     <p class="note">In memory of Jacky Liang (梁杰财)</p>
   </div>
-  <p>The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve. It is built only from public, sourced records, scored 0 to 100 per incident, regardless of party.</p>
+  <div class="about"><p>The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve. It is built only from public, sourced records, scored 0 to 100 per incident, regardless of party.</p>
+  <p class="note">The Jacky Index is open source, and we welcome collaborators. Questions, corrections, or want to help? Email <a href="mailto:jackyliangindex@gmail.com">jackyliangindex@gmail.com</a>.</p></div>
 </div></header>
 
 <div class="case"><div class="wrap" id="case"></div></div>
@@ -131,7 +135,6 @@ section.method ul{padding-left:1.2em;margin:0}
     <p class="note">Records come from official websites, official X accounts and news reports. A daily pipeline collects new reports, and a person reviews each one before it counts. Every record, excerpt and source is kept in data/jacky-liang.json.</p>
     <a class="suggest" id="suggest-any" target="_blank" rel="noopener" hidden>Suggest a source for review</a>
     <p class="note" id="stamp"></p>
-    <p class="note">The Jacky Index is open source, and we welcome collaborators. Questions, corrections, or want to help? Email <a href="mailto:jackyliangindex@gmail.com">jackyliangindex@gmail.com</a>.</p>
   </div>
   <div id="detail"></div>
 </main>
@@ -140,7 +143,7 @@ section.method ul{padding-left:1.2em;margin:0}
   <div><h3>The score</h3>
     <p>Action + Showed up + Words + Raised first − Harm, from 0 to 100 for each incident. 70 points can only be earned by doing something.</p>
     <div class="wt" id="wt"></div>
-    <p>Every part is multiplied by speed: within 3 days of the victim being first named publicly ×1, within a week ×0.75, within two weeks ×0.5, later ×0.25.</p>
+    <p>Action, showing up and words are multiplied by speed (Raised first and Harm are not): within 3 days of the victim being first named publicly ×1, within a week ×0.75, within two weeks ×0.5, later ×0.25.</p>
     <p>Actions are also multiplied by office power: mayor, governor or president ×0.5, district attorney or attorney general ×0.75, everyone else ×1. Bigger levers must do more for the same points.</p></div>
   <div><h3>What counts as action</h3>
     <p>An action uses a lever the official holds (their office's power, a formal process, or their ability to mobilize people) and leaves something others can check. Posting a statement or attending someone else's event is not an action.</p>
@@ -201,13 +204,13 @@ function renderBoard(){
   if(!sel||!D.officials.some(p=>p.id===sel))sel=shown[0]?.p.id||'';
   $('#board tbody').innerHTML=shown.map(({p,s})=>`<tr data-id="${esc(p.id)}" aria-selected="${p.id===sel}" tabindex="0">
     <td><div class="who">${av(p)}<div><span class="nm">${esc(p.name)}</span><span class="sub">${esc(p.role)}${party?' · '+esc(p.party):''}</span></div></div></td>
-    <td><div class="stk" aria-label="Action ${s.act}, showed up ${s.pres}, words ${s.words}${s.first_bonus?', raised first '+s.first_bonus:''}"><i class="ia" style="width:${s.act}%"></i><i class="ip" style="width:${s.pres}%"></i><i class="iw" style="width:${s.words}%"></i><i class="if" style="width:${s.first_bonus}%"></i></div></td>
+    <td><div class="stk${s.harm?' harmed':''}" aria-label="Action ${s.act}, showed up ${s.pres}, words ${s.words}${s.first_bonus?', raised first '+s.first_bonus:''}${s.harm?`, harm ${s.harm}, total ${s.total}`:''}"${s.harm?` title="Harm ${s.harm}: total ${s.total}"`:''}><i class="ia" style="width:${s.act}%"></i><i class="ip" style="width:${s.pres}%"></i><i class="iw" style="width:${s.words}%"></i><i class="if" style="width:${s.first_bonus}%"></i></div></td>
     <td class="c">${s.acts?s.acts:'<span class="n">None</span>'}</td>
     <td class="c">${s.first==null?'':'Day '+s.first}</td>
     <td class="sc">${s.total}</td></tr>`).join('');
   const quiet=rs.filter(r=>!r.s.any&&r.p.expected);
   $('#silent').innerHTML=`<h3>No public response found</h3><p class="note" style="margin:0">Officials whose office covers this case, as of ${S.as_of?fmt(S.as_of):'-'} (day ${S.as_of?days(D.incident.public,S.as_of):'-'} after he was first named). Unverified entries are not scored until confirmed by an accepted source.</p>
-  <ul>${quiet.map(({p,s})=>`<li><button data-id="${esc(p.id)}" style="all:unset;cursor:pointer"><b>${esc(p.name)}</b> · ${esc(p.role)}</button><span class="${s.other?'n':'d'}">${s.other?'Unverified report only':'Nothing found'}</span></li>`).join('')}</ul>`;
+  <ul>${quiet.map(({p,s})=>`<li><button data-id="${esc(p.id)}" style="all:unset;cursor:pointer"><b>${esc(p.name)}</b> · ${esc(p.role)}</button><span class="${s.other?'n':'d'}">${s.other?(recs(p.id).some(r=>r.status==='claim')?'Own claim only, not scored':'Unverified report only'):'Nothing found'}</span></li>`).join('')}</ul>`;
 }
 function renderDetail(){
   const p=D.officials.find(x=>x.id===sel);

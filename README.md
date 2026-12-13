@@ -5,6 +5,14 @@ In memory of Jacky Liang (梁杰财), a 42-year-old chef attacked on a Brooklyn 
 The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve.
 It is built only from public, sourced records, scored 0 to 100 per incident, regardless of party.
 
+## Credit
+
+The idea comes from Michael Anti ([@mranti](https://x.com/mranti)).
+In a [post on December 12, 2026](https://x.com/mranti/status/2131955467656261870), after Jacky Liang's death, he proposed that every politician should have a "Jacky index" measuring their attitude toward Chinese Americans and respect for their values: whether, under that politician's policies, Chinese American children can grow up safe, healthy and equal.
+He argued that voters should judge politicians by this rather than only by party, and that the index should be built by Chinese Americans living in the US.
+This project is an independent attempt at part of that idea: it scores how officials respond when an Asian American is attacked.
+Michael Anti is not responsible for its data or methods.
+
 ## The score
 
 Score = Action + Showed up + Words + Raised first − Harm, from 0 to 100.

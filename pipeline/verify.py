@@ -13,6 +13,7 @@ Results are cached like extraction, so a past day's verification is reproducible
 
 from __future__ import annotations
 
+import re
 import unicodedata
 
 from . import llm, policy, store
@@ -126,7 +127,8 @@ def auto_checks(claim: dict, official: dict, doc: dict, case: dict, latest: str 
     if claim.get("excerpt") and not contains_verbatim(f"{doc['title']}\n{doc['text']}", claim["excerpt"]):
         flags.append("quote not found word for word in the source")
     surname = official["name"].split()[-1]
-    if _fold(surname) not in haystack:
+    # Whole words only: "Won" must not match "won't", nor "Lee" match "sleep"; "Won's" still counts.
+    if not re.search(rf"(?<![\w'’]){re.escape(_fold(surname))}(?:['’]s)?(?![\w'’])", haystack):
         flags.append(f"the name {surname} does not appear in the source")
     d = claim.get("date")
     if not d:
@@ -136,7 +138,7 @@ def auto_checks(claim: dict, official: dict, doc: dict, case: dict, latest: str 
             flags.append(f"dated {d}, before the attack")
         if latest and d > latest:
             flags.append(f"dated {d}, after the source was fetched ({latest})")
-    if not policy.own_account(doc["url"], official.get("x")):
+    if not policy.own_account(doc["url"], policy.handles(official)):
         flags.append("X post is not from the official's own account")
     return flags
 
@@ -168,10 +170,23 @@ def verdict(flags: list[str], check: dict) -> tuple[str, list[str]]:
             problems.append(f"{part}: {check[part]['verdict'].replace('_', ' ')}")
         elif not check[part]["evidence_verified"]:
             problems.append(f"{part}: the checker's evidence is not in the source word for word")
+    if check["overall"] != "supported" and not check["issues"]:
+        problems.append(f"the checker's overall verdict is {check['overall']}")
     if not check["kind"]["agree"]:
         problems.append(f"kind: checker suggests {check['kind']['suggested']} ({check['kind']['reason']})")
     problems += [i for i in check["issues"] if i not in problems]
     return ("pass" if not problems else "check"), problems
+
+
+def assess(case, watch, cfg, claim, official, doc, latest, client=None, offline=False) -> dict:
+    """Both layers on one claim. Shared by the daily check and the weekly audit."""
+    flags = auto_checks(claim, official, doc, case, latest)
+    check = model_check(case, cfg, claim, official, doc, client, offline)
+    result, problems = verdict(flags, check)
+    if check.get("served_model") == watch["extract"]["model"]:
+        problems.append("the fallback served the check with the drafting model; not independent")
+        result = "check"
+    return {"result": result, "problems": problems, "auto": flags, "model": check}
 
 
 def doc_from_raw(url: str, sha: str) -> dict:
@@ -192,13 +207,7 @@ def run(date: str, client=None, offline: bool = False) -> dict:
             continue
         doc = doc_from_raw(c["source"], c["raw_sha256"])
         o = officials[c["official"]]
-        flags = auto_checks(c, o, doc, case, date)
-        check = model_check(case, cfg, c, o, doc, client, offline)
-        result, problems = verdict(flags, check)
-        if check.get("served_model") == watch["extract"]["model"]:
-            problems.append("the fallback served the check with the drafting model; not independent")
-            result = "check"
-        c["verification"] = {"result": result, "problems": problems, "auto": flags, "model": check}
+        c["verification"] = assess(case, watch, cfg, c, o, doc, date, client, offline)
         done += 1
     store.save(path, data)
     return {"date": date, "verified": done}

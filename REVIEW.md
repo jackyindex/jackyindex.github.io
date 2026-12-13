@@ -1,15 +1,15 @@
 # Jacky Index - review
 
-State as of December 12, 2026, methodology version 0.2.
+State as of December 12, 2026, methodology version 0.3.
 This file is for reviewers: what changed, what is decided, what is still open, and how to check it.
 
 ## At a glance
 
-- 52 officials, 79 records: 78 verified and scored, 1 claim (not scored).
+- 54 officials, 84 records: 81 verified and scored, 2 unverified and 1 claim (not scored).
 - Top scores: Zhuang 57, Mamdani 40, Gonzalez 36, Menin 24, Meng 21, Malliotakis 19, James 18, Trump 17, Hochul 16.
-- Expected to respond but nothing found: Gillibrand, Goldman, Sutton, Mitaynes.
+- Expected to respond but nothing found: Gillibrand, Goldman, Mitaynes.
 - All records are in `data/jacky-liang.json`; scores are generated into `data/scores.json`.
-- Tests (27) pass, lint is clean, and `python -m pipeline validate` reports no problems.
+- Tests (33) pass, lint is clean, and `python -m pipeline validate` reports no problems.
 
 ## Decisions made (Dec 12, methodology 0.3)
 
@@ -27,11 +27,12 @@ This file is for reviewers: what changed, what is decided, what is still open, a
    - Most likely the page was published Dec 1-3 and dated to the day after the attack.
    It would take his office's original Nov 26 text, or a news report from Nov 26-30 quoting it, to change this.
 3. **"Expected" covers both the place of the attack and the victim's home.**
-   The Fort Hamilton Pkwy D station is in Council District 38 (Avilés), Senate District 22 (Sutton), Assembly District 51 (Mitaynes) and NY-10 (Goldman), from the U.S. Census geocoder and NYC Open Data.
-   The outside review said Assembly District 48; that was wrong.
+   The Fort Hamilton Pkwy D station is in Council District 38 (Avilés), Senate District 22 (Sutton) and NY-10 (Goldman), from the U.S. Census geocoder and NYC Open Data.
+   The platform runs along New Utrecht Ave from 44th to 46th St and straddles two Assembly districts: the north end, where MTA places the stop, is in District 51 (Mitaynes), and from about 45th St south it is in District 48 (Eichenstein).
+   Where on the platform the attack happened is not public, so both Assembly members are expected.
    For his home: Zhuang (he lived in her Council district, in her words) and Malliotakis (her release calls him her constituent).
    His home's state senator and Assembly member are not known from any accepted source; Chan's statement does not say Liang lived in his district.
-   Goldman, Sutton and Mitaynes are new and have no response found so far; Goldman leaves office Jan 3.
+   Goldman, Sutton, Mitaynes and Eichenstein were added; Goldman leaves office Jan 3.
    Each expected official now records why they are expected (`expected_why`), and validation requires it.
 
 ## How to review
@@ -90,11 +91,13 @@ Record anything you change in the record's `review_note`.
 
 Each claim below was checked against its source before the data changed.
 
-- Schumer: X post on Dec 4 condemning the attack and saying his office was securing visas; Gothamist confirms the visa work. 0 to 10.
-- Reynoso: X post on Dec 4 from @BKBPReynoso, an account earlier searches missed. 0 to 10.
-- Hochul: an earlier X post on Dec 2 ("Horrified that a Chinese immigrant and father was brutally beaten..."). 17 to 19.
-- Menin: Gothamist places her at the Dec 5 Cadman Plaza rally. 18 to 26.
-- Velázquez: her post is from the night of Dec 8, not Dec 9. 5 to 8.
+Score changes below are the net effect under methodology 0.3, including the clock moving to Nov 30.
+
+- Schumer: X post on Dec 4 condemning the attack and saying his office was securing visas; Gothamist confirms the visa work. 0 to 8.
+- Reynoso: X post on Dec 4 from @BKBPReynoso, an account earlier searches missed. 0 to 8.
+- Hochul: an earlier X post on Dec 2 ("Horrified that a Chinese immigrant and father was brutally beaten..."). 17 to 16 (the earlier post helps, the earlier clock costs more).
+- Menin: Gothamist places her at the Dec 5 Cadman Plaza rally. 18 to 24.
+- Velázquez: dated Dec 8, the evening of the House moment of silence her post describes; the post itself is timestamped 12:09 AM Dec 9, New York time. Stays at 5.
 - Linda Lee, Sandra Ung, Phil Wong: statements in the Council's Dec 9 release, earlier than the letter. Scores unchanged (same speed bracket).
 - Chan (new, Republican, Senate District 17): official statement demanding a hate crime investigation. 10. See decision 2.
 - `gonzalez-2`: the 13-year-old's Family Court petition was filed by the NYC Law Department, not the DA; the record now credits only the 17-year-old's murder charge. Score unchanged.
@@ -111,6 +114,26 @@ Code fixes from the same review:
 - The daily job now reads PDF press releases and letters, and picks the right link in Atom feeds that list several.
 - METHODOLOGY.md now states the joint-letter rule and that harm never counts as a response.
 
+### Second outside review (Dec 12)
+
+Each claim was checked before anything changed.
+
+- Zhuang: ABC7's first story naming Liang (Nov 30) already reports her call for a hate crime investigation; the Internet Archive copy from 5:57 PM that day has it. Added as `zhuang-0`; her score stays 57 (her Dec 1 post was already in the first bracket), and she keeps Raised first alone.
+- Sutton: X post on Dec 1, "Our entire district stands with Liang Jie Chai". He had been listed as silent. 0 to 10.
+- Eichenstein (new, Assembly District 48): X post on Dec 5 about the attack "in our neighborhood". 8. See decision 3.
+- Lester Chang (new, Republican, Assembly District 49) and Chan: Fox News reported on the morning of Dec 12 that their offices co-hosted the station vigil with the family. Recorded as unverified until a report confirms it took place.
+- X accounts: Mitaynes (@marcelaforny), Sutton (@SenatorSutton), Avilés (@CMAlexaAviles and @alexaforcouncil), Reynoso (also @AntonioReynoso). Officials can now have more than one account. Avilés posted nothing about the case.
+- Velázquez: the note now cites the Dec 8 event; the earlier "9:09 PM" was the post time in Pacific time.
+
+Code fixes:
+
+- The name check matches whole words, so "Won" no longer matches "won't".
+- A checker's "unsupported" overall verdict now flags the claim even when it lists no specific issue.
+- The weekly audit fetches each source once (the letter PDF was fetched 31 times), applies the same independence check as the daily run, and does not treat harm as a response.
+- An unexpected model stop or unreadable answer is recorded as a failed check instead of stopping the run.
+- `promote` rejects an unknown kind, a malformed date, or a date outside the attack-to-found window before writing anything.
+- The page marks scores reduced by Harm in the bar, says speed does not apply to Raised first, and labels officials whose only record is their own claim.
+
 ### Source policy widened
 
 - News outlets are now accepted regardless of political lean; the list includes Fox News, the New York Post, the Daily Wire and the Washington Examiner alongside MSNBC, HuffPost and The Guardian.
@@ -126,7 +149,8 @@ Code fixes from the same review:
 - Mayor's office news archive for Nov 25 to Dec 7 did not render; re-check nyc.gov for an official statement.
 - Removed Dec 12: a Wikipedia-only report of visa help from Jeffries. Re-add only if an accepted source confirms it. (Schumer and Reynoso are now confirmed and scored.)
 - `jeffries`: Meng's Dec 8 release says he joined the House moment of silence. Not recorded, because joining adds no points beyond his Dec 4 statement; decide whether it should appear in his timeline.
-- Lead: Senator Chan and Assembly Member Lester Chang reportedly co-hosted a Dec 12 vigil at the station. Not yet found in an accepted source.
+- `chan-2`, `chang-1`: confirm the Dec 12 vigil took place with their participation, from a news report after the event. Chang also reportedly plans to rename a public safety bill for Liang ("Jacky's Safety Bill"); find the bill and an accepted source.
+- Liang's home: Chang's remarks (in a Chinese-language X post) describe him as the Assembly member for the district where Liang lived. If an accepted source confirms it, mark Chang expected.
 - New York Post (Dec 12) reports Mamdani rejected Menin's request to hire more NYPD officers. Found by the first collection run; not yet reviewed.
 
 ## Rubric questions
