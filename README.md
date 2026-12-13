@@ -5,6 +5,9 @@ In memory of Jacky Liang (梁杰财), a 42-year-old chef attacked on a Brooklyn 
 The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve.
 It is built only from public, sourced records, scored 0 to 100 per incident, regardless of party.
 
+**See the scorecard: <https://qhenryq.github.io/jk-index/>**
+It is served by GitHub Pages from the `main` branch, so every merged change to the data goes live.
+
 ## Credit
 
 The idea comes from Michael Anti ([@mranti](https://x.com/mranti)).
