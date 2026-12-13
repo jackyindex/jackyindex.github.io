@@ -31,6 +31,7 @@ class Official(Strict):
     x: str | None = None
     x_also: list[str] = []
     tier: str
+    office: str | None = None
     photo: Photo | None = None
     note: str | None = None
 
@@ -48,6 +49,7 @@ class Record(Strict):
     status: str
     retrieved: str
     review_note: str | None = None
+    powers: list[str] = []
 
 
 def _iso(s: str | None) -> date | None:
@@ -74,6 +76,10 @@ def check() -> list[str]:
             errs.append(f"official {o.id}: expected, but expected_why does not say whose district it is")
         if o.tier not in case["tiers"]:
             errs.append(f"official {o.id}: unknown tier {o.tier}")
+        if o.expected and o.office not in case.get("powers", {}):
+            errs.append(f"official {o.id}: expected, so needs an office with a powers checklist ({o.office})")
+        elif o.office and o.office not in case.get("powers", {}):
+            errs.append(f"official {o.id}: unknown office {o.office}")
         if o.photo and not (store.ROOT / o.photo.file).exists():
             errs.append(f"official {o.id}: missing photo {o.photo.file}")
 
@@ -92,6 +98,14 @@ def check() -> list[str]:
             errs.append(f"{where}: unknown official {rec.official}")
         if rec.kind not in case["kinds"]:
             errs.append(f"{where}: unknown kind {rec.kind}")
+        if rec.powers:
+            owner_office = officials[rec.official].office if rec.official in officials else None
+            listed = {p["id"] for p in case.get("powers", {}).get(owner_office, {}).get("powers", [])}
+            if rec.kind not in case["scoring"]["silence"]["cleared_by"]:
+                errs.append(f"{where}: only actions (outcome, formal step, organized) can use a power")
+            for pw in rec.powers:
+                if pw not in listed:
+                    errs.append(f"{where}: power {pw} is not on the {owner_office} checklist")
         if rec.status not in case["status"]:
             errs.append(f"{where}: unknown status {rec.status}")
         try:

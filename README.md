@@ -3,7 +3,7 @@
 In memory of Jacky Liang (梁杰财), a 42-year-old chef attacked on a Brooklyn subway train on November 25, 2026, who died on December 4.
 
 The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve.
-It is built only from public, sourced records, scored 0 to 100 per incident, regardless of party.
+It is built only from public, sourced records, scored up to 100 per incident, regardless of party.
 
 **See the scorecard: <https://jackyindex.github.io>**
 It is served by GitHub Pages from the `main` branch, so every merged change to the data goes live.
@@ -19,7 +19,7 @@ Michael Anti is not responsible for its data or methods.
 
 ## The score
 
-Score = Action + Showed up + Words + Raised first − Harm, from 0 to 100.
+Score = Action + Showed up + Words + Raised first − Harm − No action, from −50 to 100.
 
 | Part | Up to | Earned by |
 |---|---|---|
@@ -28,10 +28,12 @@ Score = Action + Showed up + Words + Raised first − Harm, from 0 to 100.
 | Words | 10 | The first public statement |
 | Raised first | 10 | The earliest verified public response to the case, by any official |
 | Harm | −30 | Blaming the victim, downplaying the attack, scapegoating the community |
+| No action | −10 to −20 | Expected to respond, but no verified action by day 14; more for bigger offices |
 
 Talk is cheap: 70 of 100 points can only be earned by doing something.
 Every part except Raised first is multiplied by speed, counted from the day the victim was first publicly named.
-Actions are also scaled by office power, so a mayor or governor must do more for the same points.
+Everything except Raised first and Harm is also scaled by office power, so a mayor or governor must do more for the same points.
+Each expected official's page lists the powers of their office and which ones they used.
 The full definition is in [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Sources
@@ -96,6 +98,7 @@ poetry run python -m pipeline daily            # collect, extract, verify, score
 poetry run python -m pipeline pending          # candidates waiting for review, flagged ones first
 poetry run python -m pipeline promote <id> --by "Your Name"
 poetry run python -m pipeline promote <id> --by "Your Name" --override "why the flag is wrong"
+poetry run python -m pipeline promote <id> --by "Your Name" --powers police,convene   # an action, tagged with the office powers it used
 poetry run python -m pipeline reject <id> --by "Your Name" --reason "why"
 poetry run python -m pipeline score            # recompute data/scores.json
 poetry run python -m pipeline validate         # check data, sources and scores

@@ -35,7 +35,22 @@ def responded(r: dict) -> bool:
     return counted(r) and r.get("kind") != "h"
 
 
-def compute(case: dict) -> dict:
+def last_run() -> str | None:
+    """The latest daily run date: the day the pipeline last looked for responses."""
+    if not store.RUNS.exists():
+        return None
+    return max((p.name for p in store.RUNS.glob("*") if (p / "manifest.json").exists()), default=None)
+
+
+def powers_used(o: dict, ev: list[dict], case: dict) -> list[str]:
+    """Which of the official's office powers their verified actions used, in checklist order."""
+    listed = [p["id"] for p in case.get("powers", {}).get(o.get("office"), {}).get("powers", [])]
+    actions = case["scoring"]["silence"]["cleared_by"]
+    used = {p for r in ev if r["kind"] in actions for p in r.get("powers", [])}
+    return [p for p in listed if p in used]
+
+
+def compute(case: dict, checked_through: str | None = None) -> dict:
     sc = case["scoring"]
     pub = case["incident"]["public"]
     tiers = case.get("tiers", {})
@@ -45,6 +60,10 @@ def compute(case: dict) -> dict:
 
     # First to raise it: the earliest verified public record about the incident, by anyone.
     earliest = min((r["date"] for r in case["records"] if responded(r)), default=None)
+
+    retrieved = [r["retrieved"] for r in case["records"] if counted(r) and r.get("retrieved")]
+    as_of = max([d for d in [*retrieved, checked_through] if d], default=None)
+    day_now = max(0, days(pub, as_of)) if as_of else None
 
     records_out: dict[str, dict] = {}
     officials_out: dict[str, dict] = {}
@@ -66,19 +85,19 @@ def compute(case: dict) -> dict:
                 acts += 1
                 row |= {"action_base": base, "office": office, "action": pts}
             if r["kind"] in sc["presence_kinds"]:
-                pres = sc["presence_points"] * f
+                pres = sc["presence_points"] * f * office
                 pres_sum += pres
-                row["presence"] = pres
+                row |= {"presence": pres, "office": office}
             records_out[r["id"]] = row
 
         # Words: only the first public statement earns points; later ones are recorded at 0.
         statements = sorted((r for r in ev if r["kind"] == "w"), key=lambda r: r["date"])
         words = 0
         if statements:
-            words = round_half_up(sc["words_points"] * records_out[statements[0]["id"]]["speed"])
+            words = round_half_up(sc["words_points"] * records_out[statements[0]["id"]]["speed"] * office)
             words = min(words, sc["caps"]["words"])
             for i, r in enumerate(statements):
-                records_out[r["id"]]["words"] = words if i == 0 else 0
+                records_out[r["id"]] |= {"words": words if i == 0 else 0, "office": office}
         pres = round_half_up(min(sc["caps"]["presence"], pres_sum))
         act = round_half_up(min(sc["caps"]["action"], act_sum))
         harm = sc["harm_points"] if any(r["kind"] == "h" for r in ev) else 0
@@ -87,8 +106,21 @@ def compute(case: dict) -> dict:
                 records_out[r["id"]]["harm"] = sc["harm_points"]
         first = min((r["date"] for r in ev if responded(r)), default=None)
         first_bonus = sc["first_points"] if first is not None and first == earliest else 0
+
+        # Silence: an expected official who has used no power of their office by day N loses points,
+        # more for bigger offices. Words and appearances do not clear it; only actions do.
+        sil = sc["silence"]
+        acted = any(r["kind"] in sil["cleared_by"] for r in ev)
+        owed = sil["points"].get(o.get("tier"), 0) if o["expected"] and not acted else 0
+        silence = owed if owed and day_now is not None and day_now >= sil["after_days"] else 0
+        listed = case.get("powers", {}).get(o.get("office"), {}).get("powers", [])
+        raw = words + pres + act + harm + first_bonus + silence
         officials_out[o["id"]] = {
-            "total": max(0, min(sc["caps"]["total"], words + pres + act + harm + first_bonus)),
+            "total": max(sc["caps"]["floor"], min(sc["caps"]["total"], raw)),
+            "silence": silence,
+            "silence_pending": owed if owed and not silence else 0,
+            "powers_used": powers_used(o, ev, case),
+            "powers_total": len(listed),
             "act": act,
             "pres": pres,
             "words": words,
@@ -101,11 +133,11 @@ def compute(case: dict) -> dict:
             "other": len(all_recs) > len(ev),
         }
 
-    retrieved = [r["retrieved"] for r in case["records"] if counted(r) and r.get("retrieved")]
     return {
         "methodology_version": case["methodology_version"],
         "incident": case["incident"]["id"],
-        "as_of": max(retrieved, default=None),
+        "as_of": as_of,
+        "day": day_now,
         "inputs_sha256": store.sha256(store.dumps(case)),
         "officials": officials_out,
         "records": records_out,
@@ -113,7 +145,7 @@ def compute(case: dict) -> dict:
 
 
 def write() -> dict:
-    out = compute(store.load(store.CASE))
+    out = compute(store.load(store.CASE), last_run())
     store.save(store.SCORES, out)
     return out
 
@@ -121,4 +153,4 @@ def write() -> dict:
 def is_current() -> bool:
     if not store.SCORES.exists():
         return False
-    return store.load(store.SCORES) == compute(store.load(store.CASE))
+    return store.load(store.SCORES) == compute(store.load(store.CASE), last_run())
