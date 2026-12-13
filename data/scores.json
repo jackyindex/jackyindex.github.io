@@ -1,14 +1,23 @@
 {
- "methodology_version": "0.3",
+ "methodology_version": "0.4",
  "incident": "jacky-liang",
  "as_of": "2026-12-12",
- "inputs_sha256": "ae53fd5de436624696fc89beb6fbb8ef678aefecb5bdd780427204692e9a528a",
+ "day": 12,
+ "inputs_sha256": "9a4c07120555f0ae9a85f78889d1b274d0ab53a2b6a2aea88af00077aa084718",
  "officials": {
   "mamdani": {
-   "total": 40,
+   "total": 28,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [
+    "police",
+    "convene",
+    "request"
+   ],
+   "powers_total": 6,
    "act": 17,
-   "pres": 13,
-   "words": 10,
+   "pres": 6,
+   "words": 5,
    "harm": 0,
    "first_bonus": 0,
    "acts": 4,
@@ -18,10 +27,16 @@
    "other": false
   },
   "gonzalez": {
-   "total": 36,
+   "total": 34,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [
+    "charges"
+   ],
+   "powers_total": 4,
    "act": 28,
    "pres": 0,
-   "words": 8,
+   "words": 6,
    "harm": 0,
    "first_bonus": 0,
    "acts": 2,
@@ -31,10 +46,16 @@
    "other": false
   },
   "hochul": {
-   "total": 16,
+   "total": 11,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [
+    "deploy"
+   ],
+   "powers_total": 5,
    "act": 6,
    "pres": 0,
-   "words": 10,
+   "words": 5,
    "harm": 0,
    "first_bonus": 0,
    "acts": 1,
@@ -45,6 +66,12 @@
   },
   "malliotakis": {
    "total": 19,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [
+    "federal_request"
+   ],
+   "powers_total": 4,
    "act": 11,
    "pres": 0,
    "words": 8,
@@ -57,10 +84,14 @@
    "other": false
   },
   "trump": {
-   "total": 17,
+   "total": 13,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 9,
    "pres": 0,
-   "words": 8,
+   "words": 4,
    "harm": 0,
    "first_bonus": 0,
    "acts": 1,
@@ -71,6 +102,12 @@
   },
   "zhuang": {
    "total": 57,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [
+    "organize"
+   ],
+   "powers_total": 5,
    "act": 19,
    "pres": 18,
    "words": 10,
@@ -84,6 +121,10 @@
   },
   "meng": {
    "total": 21,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 13,
    "words": 8,
@@ -96,10 +137,14 @@
    "other": false
   },
   "james": {
-   "total": 18,
+   "total": 14,
+   "silence": 0,
+   "silence_pending": -15,
+   "powers_used": [],
+   "powers_total": 3,
    "act": 0,
-   "pres": 8,
-   "words": 10,
+   "pres": 6,
+   "words": 8,
    "harm": 0,
    "first_bonus": 0,
    "acts": 0,
@@ -110,6 +155,10 @@
   },
   "marte": {
    "total": 10,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 5,
    "words": 5,
@@ -122,9 +171,13 @@
    "other": false
   },
   "wu": {
-   "total": 5,
+   "total": 3,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
-   "pres": 5,
+   "pres": 3,
    "words": 0,
    "harm": 0,
    "first_bonus": 0,
@@ -136,6 +189,10 @@
   },
   "jeffries": {
    "total": 8,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 8,
@@ -149,6 +206,10 @@
   },
   "levine": {
    "total": 8,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 3,
    "act": 0,
    "pres": 0,
    "words": 8,
@@ -162,6 +223,10 @@
   },
   "velazquez": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -175,6 +240,10 @@
   },
   "sairitupac": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -188,6 +257,10 @@
   },
   "williams": {
    "total": 8,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 4,
    "act": 0,
    "pres": 0,
    "words": 8,
@@ -201,6 +274,10 @@
   },
   "reynoso": {
    "total": 8,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 3,
    "act": 0,
    "pres": 0,
    "words": 8,
@@ -214,6 +291,10 @@
   },
   "schumer": {
    "total": 8,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 4,
    "act": 0,
    "pres": 0,
    "words": 8,
@@ -227,6 +308,10 @@
   },
   "gillibrand": {
    "total": 0,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 4,
    "act": 0,
    "pres": 0,
    "words": 0,
@@ -240,6 +325,10 @@
   },
   "aoc": {
    "total": 8,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 8,
@@ -253,6 +342,10 @@
   },
   "menin": {
    "total": 24,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 3,
    "pres": 13,
    "words": 8,
@@ -266,6 +359,10 @@
   },
   "wilson": {
    "total": 8,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 8,
    "pres": 0,
    "words": 0,
@@ -279,6 +376,10 @@
   },
   "osse": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -292,6 +393,10 @@
   },
   "abreu": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -305,6 +410,10 @@
   },
   "nantasha-williams": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -318,6 +427,10 @@
   },
   "ung": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -331,6 +444,10 @@
   },
   "linda-lee": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -344,6 +461,10 @@
   },
   "wong": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -357,6 +478,10 @@
   },
   "won": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -370,6 +495,10 @@
   },
   "louis": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -383,6 +512,10 @@
   },
   "epstein": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -396,6 +529,10 @@
   },
   "maloney": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -409,6 +546,10 @@
   },
   "aviles": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 5,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -422,6 +563,10 @@
   },
   "hanif": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -435,6 +580,10 @@
   },
   "hankerson": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -448,6 +597,10 @@
   },
   "gutierrez": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -461,6 +614,10 @@
   },
   "chris-banks": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -474,6 +631,10 @@
   },
   "krishnan": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -487,6 +648,10 @@
   },
   "gennaro": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -500,6 +665,10 @@
   },
   "brewer": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -513,6 +682,10 @@
   },
   "restler": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -526,6 +699,10 @@
   },
   "brooks-powers": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -539,6 +716,10 @@
   },
   "nadler": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -552,6 +733,10 @@
   },
   "hoylman-sigal": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -565,6 +750,10 @@
   },
   "kristen-gonzalez": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -578,6 +767,10 @@
   },
   "bottcher": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -591,6 +784,10 @@
   },
   "liu": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -604,6 +801,10 @@
   },
   "grace-lee": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -617,6 +818,10 @@
   },
   "simone": {
    "total": 5,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 5,
@@ -630,6 +835,10 @@
   },
   "chan": {
    "total": 10,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 10,
@@ -643,6 +852,10 @@
   },
   "goldman": {
    "total": 0,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 4,
    "act": 0,
    "pres": 0,
    "words": 0,
@@ -656,6 +869,10 @@
   },
   "sutton": {
    "total": 10,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 4,
    "act": 0,
    "pres": 0,
    "words": 10,
@@ -669,6 +886,10 @@
   },
   "mitaynes": {
    "total": 0,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 4,
    "act": 0,
    "pres": 0,
    "words": 0,
@@ -682,6 +903,10 @@
   },
   "eichenstein": {
    "total": 8,
+   "silence": 0,
+   "silence_pending": -10,
+   "powers_used": [],
+   "powers_total": 4,
    "act": 0,
    "pres": 0,
    "words": 8,
@@ -695,6 +920,10 @@
   },
   "chang": {
    "total": 0,
+   "silence": 0,
+   "silence_pending": 0,
+   "powers_used": [],
+   "powers_total": 0,
    "act": 0,
    "pres": 0,
    "words": 0,
@@ -711,12 +940,14 @@
   "mamdani-1": {
    "day": 2,
    "speed": 1,
-   "words": 10
+   "words": 5,
+   "office": 0.5
   },
   "mamdani-2": {
    "day": 4,
    "speed": 0.75,
-   "presence": 7.5
+   "presence": 3.75,
+   "office": 0.5
   },
   "mamdani-3": {
    "day": 6,
@@ -738,7 +969,7 @@
    "action_base": 15,
    "office": 0.5,
    "action": 3.75,
-   "presence": 5.0
+   "presence": 2.5
   },
   "mamdani-6": {
    "day": 9,
@@ -750,7 +981,8 @@
   "gonzalez-1": {
    "day": 4,
    "speed": 0.75,
-   "words": 8
+   "words": 6,
+   "office": 0.75
   },
   "gonzalez-2": {
    "day": 7,
@@ -762,7 +994,8 @@
   "gonzalez-3": {
    "day": 12,
    "speed": 0.5,
-   "words": 0
+   "words": 0,
+   "office": 0.75
   },
   "gonzalez-4": {
    "day": 4,
@@ -774,7 +1007,8 @@
   "hochul-1": {
    "day": 5,
    "speed": 0.75,
-   "words": 0
+   "words": 0,
+   "office": 0.5
   },
   "hochul-2": {
    "day": 8,
@@ -786,12 +1020,14 @@
   "hochul-0": {
    "day": 2,
    "speed": 1,
-   "words": 10
+   "words": 5,
+   "office": 0.5
   },
   "malliotakis-1": {
    "day": 7,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   },
   "malliotakis-2": {
    "day": 7,
@@ -803,7 +1039,8 @@
   "malliotakis-3": {
    "day": 9,
    "speed": 0.5,
-   "words": 0
+   "words": 0,
+   "office": 1
   },
   "trump-1": {
    "day": 6,
@@ -815,12 +1052,14 @@
   "trump-2": {
    "day": 7,
    "speed": 0.75,
-   "words": 8
+   "words": 4,
+   "office": 0.5
   },
   "zhuang-1": {
    "day": 1,
    "speed": 1,
-   "words": 0
+   "words": 0,
+   "office": 1
   },
   "zhuang-2": {
    "day": 5,
@@ -833,7 +1072,8 @@
   "zhuang-3": {
    "day": 6,
    "speed": 0.75,
-   "words": 0
+   "words": 0,
+   "office": 1
   },
   "zhuang-4": {
    "day": 9,
@@ -846,112 +1086,134 @@
   "zhuang-6": {
    "day": 12,
    "speed": 0.5,
-   "presence": 5.0
+   "presence": 5.0,
+   "office": 1
   },
   "zhuang-7": {
    "day": 11,
    "speed": 0.5,
-   "words": 0
+   "words": 0,
+   "office": 1
   },
   "zhuang-0": {
    "day": 0,
    "speed": 1,
-   "words": 10
+   "words": 10,
+   "office": 1
   },
   "meng-1": {
    "day": 4,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   },
   "meng-2": {
    "day": 5,
    "speed": 0.75,
-   "presence": 7.5
+   "presence": 7.5,
+   "office": 1
   },
   "meng-3": {
    "day": 8,
    "speed": 0.5,
-   "words": 0
+   "words": 0,
+   "office": 1
   },
   "meng-4": {
    "day": 12,
    "speed": 0.5,
-   "presence": 5.0
+   "presence": 5.0,
+   "office": 1
   },
   "james-1": {
    "day": 2,
    "speed": 1,
-   "words": 10
+   "words": 8,
+   "office": 0.75
   },
   "james-2": {
    "day": 5,
    "speed": 0.75,
-   "presence": 7.5
+   "presence": 5.625,
+   "office": 0.75
   },
   "marte-1": {
    "day": 12,
    "speed": 0.5,
-   "presence": 5.0
+   "presence": 5.0,
+   "office": 1
   },
   "marte-2": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "wu-1": {
    "day": 12,
    "speed": 0.5,
-   "presence": 5.0
+   "presence": 2.5,
+   "office": 0.5
   },
   "jeffries-1": {
    "day": 4,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   },
   "levine-1": {
    "day": 4,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   },
   "velazquez-1": {
    "day": 8,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "sairitupac-1": {
    "day": 10,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "williams-1": {
    "day": 4,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   },
   "reynoso-1": {
    "day": 4,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   },
   "schumer-1": {
    "day": 4,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   },
   "aoc-1": {
    "day": 7,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   },
   "menin-1": {
    "day": 4,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   },
   "menin-2": {
    "day": 9,
    "speed": 0.5,
-   "presence": 5.0
+   "presence": 5.0,
+   "office": 1
   },
   "menin-3": {
    "day": 9,
@@ -963,12 +1225,14 @@
   "menin-4": {
    "day": 11,
    "speed": 0.5,
-   "words": 0
+   "words": 0,
+   "office": 1
   },
   "menin-5": {
    "day": 5,
    "speed": 0.75,
-   "presence": 7.5
+   "presence": 7.5,
+   "office": 1
   },
   "wilson-1": {
    "day": 11,
@@ -980,167 +1244,200 @@
   "osse-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "abreu-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "nantasha-williams-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "ung-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 0
+   "words": 0,
+   "office": 1
   },
   "ung-0": {
    "day": 9,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "linda-lee-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 0
+   "words": 0,
+   "office": 1
   },
   "linda-lee-0": {
    "day": 9,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "wong-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 0
+   "words": 0,
+   "office": 1
   },
   "wong-0": {
    "day": 9,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "won-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "louis-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "epstein-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "maloney-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "aviles-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "hanif-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "hankerson-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "gutierrez-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "chris-banks-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "krishnan-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "gennaro-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "brewer-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "restler-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "brooks-powers-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "nadler-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "hoylman-sigal-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "kristen-gonzalez-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "bottcher-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "liu-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "grace-lee-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "simone-1": {
    "day": 11,
    "speed": 0.5,
-   "words": 5
+   "words": 5,
+   "office": 1
   },
   "chan-1": {
    "day": 3,
    "speed": 1,
-   "words": 10
+   "words": 10,
+   "office": 1
   },
   "sutton-1": {
    "day": 1,
    "speed": 1,
-   "words": 10
+   "words": 10,
+   "office": 1
   },
   "eichenstein-1": {
    "day": 5,
    "speed": 0.75,
-   "words": 8
+   "words": 8,
+   "office": 1
   }
  }
 }

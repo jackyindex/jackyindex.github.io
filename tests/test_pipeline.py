@@ -13,22 +13,24 @@ CASE = store.load(store.CASE)
 # v0.1 totals were locked from the page's JavaScript implementation, which the Python port replaced.
 # v0.2 adds +10 for the first official to raise the case: Zhuang, Dec 1 (47 -> 57).
 # Sony Hall letter (Dec 11, day 11): lead Wilson formal step 15 x 0.5 = 8; co-signers words 10 x 0.5 = 5.
+# v0.4 applies the office multiplier to words and showing up too (executives x0.5, prosecutors x0.75).
+# Silence penalties start on day 14, so these as-of-day-12 totals do not include them.
 GOLDEN = {
     "zhuang": 57,
-    "mamdani": 40,
-    "gonzalez": 36,
+    "mamdani": 28,
+    "gonzalez": 34,
     "meng": 21,
     "malliotakis": 19,
-    "james": 18,
+    "james": 14,
     "menin": 24,
-    "hochul": 16,
-    "trump": 17,
+    "hochul": 11,
+    "trump": 13,
     "jeffries": 8,
     "levine": 8,
     "williams": 8,
     "aoc": 8,
     "marte": 10,
-    "wu": 5,
+    "wu": 3,
     "velazquez": 5,
     "sairitupac": 5,
     "reynoso": 8,
@@ -167,8 +169,79 @@ def test_total_is_capped_at_100():
     assert (s["act"], s["pres"], s["words"], s["first_bonus"], s["total"]) == (70, 20, 10, 10, 100)
 
 
-def test_harm_floors_at_zero():
-    assert _one([{"kind": "w", "date": "2026-12-01"}, {"kind": "h", "date": "2026-12-02"}])["total"] == 0
+def test_harm_can_take_the_total_below_zero():
+    s = _one([{"kind": "w", "date": "2026-12-01"}, {"kind": "h", "date": "2026-12-02"}])
+    assert s["total"] == 10 + 10 - 30  # words, raised first, harm
+
+
+def _expected(records, tier="legislator", office="council_member", checked_through=None):
+    c = copy.deepcopy(CASE)
+    c["officials"] = [c["officials"][0] | {"id": "x", "tier": tier, "office": office, "expected": True}]
+    c["records"] = [
+        {
+            "id": f"x-{i}",
+            "official": "x",
+            "status": "verified",
+            "source": "https://x.com/a",
+            "source_name": "a",
+            "retrieved": "2026-12-01",
+        }
+        | r
+        for i, r in enumerate(records)
+    ]
+    return score.compute(c, checked_through)["officials"]["x"]
+
+
+def test_office_multiplier_applies_to_words_and_showing_up():
+    s = _one([{"kind": "w", "date": "2026-12-01"}, {"kind": "p", "date": "2026-12-01"}], tier="executive")
+    assert (s["words"], s["pres"]) == (5, 5)
+    s = _one([{"kind": "w", "date": "2026-12-01"}, {"kind": "p", "date": "2026-12-01"}], tier="prosecutor")
+    assert (s["words"], s["pres"]) == (8, 8)
+
+
+def test_silence_penalty_scales_with_office_and_starts_on_day_14():
+    words_only = [{"kind": "w", "date": "2026-12-01"}]
+    # day 13: not yet applied, but shown as pending
+    s = _expected(words_only, tier="executive", office="mayor", checked_through="2026-12-13")
+    assert (s["silence"], s["silence_pending"]) == (0, -20)
+    # day 14: applied; words do not clear it
+    s = _expected(words_only, tier="executive", office="mayor", checked_through="2026-12-14")
+    assert (s["silence"], s["total"]) == (-20, 5 + 10 - 20)  # words 10 x 0.5, raised first 10
+    assert _expected([], checked_through="2026-12-14")["total"] == -10
+    assert (
+        _expected([], tier="prosecutor", office="district_attorney", checked_through="2026-12-14")["total"]
+        == -15
+    )
+    # an action clears it; a promise alone does not
+    assert _expected([{"kind": "f", "date": "2026-12-10"}], checked_through="2026-12-20")["silence"] == 0
+    assert _expected([{"kind": "c", "date": "2026-12-10"}], checked_through="2026-12-20")["silence"] == -10
+
+
+def test_officials_not_expected_are_never_penalized_for_silence():
+    c = copy.deepcopy(CASE)
+    out = score.compute(c, "2026-12-30")["officials"]
+    for o in c["officials"]:
+        if not o["expected"]:
+            assert out[o["id"]]["silence"] == 0 and out[o["id"]]["silence_pending"] == 0
+
+
+def test_powers_checklist():
+    s = _expected(
+        [
+            {"kind": "o", "date": "2026-12-01", "powers": ["police"]},
+            {"kind": "m", "date": "2026-12-02", "powers": ["convene", "police"]},
+            {"kind": "w", "date": "2026-12-02", "powers": ["funding"]},  # words never use a power
+        ],
+        tier="executive",
+        office="mayor",
+    )
+    assert s["powers_used"] == ["police", "convene"] and s["powers_total"] == 6
+
+
+def test_every_expected_official_has_a_powers_checklist():
+    for o in CASE["officials"]:
+        if o["expected"]:
+            assert CASE["powers"][o["office"]]["powers"], o["id"]
 
 
 def test_harm_never_earns_raised_first():
@@ -184,7 +257,7 @@ def test_harm_never_earns_raised_first():
 
 def test_only_the_first_statement_earns_words():
     c = copy.deepcopy(CASE)
-    c["officials"] = [c["officials"][0] | {"id": "x"}]
+    c["officials"] = [c["officials"][0] | {"id": "x", "tier": "legislator"}]
     base = {
         "official": "x",
         "kind": "w",

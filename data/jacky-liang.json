@@ -33,6 +33,7 @@
    "x": "NYCMayor",
    "note": "Criticized as slow to respond and for not attending the Dec 5 march (ABC7 New York, NBC New York).",
    "tier": "executive",
+   "office": "mayor",
    "photo": {
     "file": "img/mamdani.jpg",
     "source": "https://www.nyc.gov/mayors-office",
@@ -49,6 +50,7 @@
    "expected": true,
    "x": "BrooklynDA",
    "tier": "prosecutor",
+   "office": "district_attorney",
    "photo": {
     "file": "img/gonzalez.jpg",
     "source": "https://www.brooklynda.org/eric-gonzalez/",
@@ -65,6 +67,7 @@
    "expected": true,
    "x": "GovKathyHochul",
    "tier": "executive",
+   "office": "governor",
    "photo": {
     "file": "img/hochul.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul_2026.jpg",
@@ -81,6 +84,7 @@
    "expected": true,
    "x": "NMalliotakis",
    "tier": "legislator",
+   "office": "us_representative",
    "photo": {
     "file": "img/malliotakis.jpg",
     "source": "https://malliotakis.house.gov/about/meetnicole",
@@ -111,6 +115,7 @@
    "expected": true,
    "x": "CMSusanZhuang",
    "tier": "legislator",
+   "office": "council_member",
    "photo": {
     "file": "img/zhuang.jpg",
     "source": "https://council.nyc.gov/susan-zhuang/",
@@ -143,6 +148,7 @@
    "expected": true,
    "x": "NewYorkStateAG",
    "tier": "prosecutor",
+   "office": "attorney_general",
    "photo": {
     "file": "img/james.jpg",
     "source": "https://ag.ny.gov/about/meet-letitia-james",
@@ -203,6 +209,7 @@
    "expected": true,
    "x": "MarkLevineNYC",
    "tier": "legislator",
+   "office": "comptroller",
    "photo": {
     "file": "img/levine.jpg",
     "source": "https://comptroller.nyc.gov/about/about-mark-levine/",
@@ -242,6 +249,7 @@
    "expected": true,
    "x": "JumaaneWilliams",
    "tier": "legislator",
+   "office": "public_advocate",
    "photo": {
     "file": "img/williams.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Jumaane_Williams.jpg",
@@ -258,6 +266,7 @@
    "expected": true,
    "x": "BKBPReynoso",
    "tier": "legislator",
+   "office": "borough_president",
    "photo": {
     "file": "img/reynoso.jpg",
     "source": "https://www.brooklynbp.nyc.gov/about-bkbpreynoso/",
@@ -277,6 +286,7 @@
    "expected": true,
    "x": "SenSchumer",
    "tier": "legislator",
+   "office": "us_senator",
    "photo": {
     "file": "img/schumer.jpg",
     "source": "https://www.schumer.senate.gov/about/biography",
@@ -293,6 +303,7 @@
    "expected": true,
    "x": "SenGillibrand",
    "tier": "legislator",
+   "office": "us_senator",
    "photo": {
     "file": "img/gillibrand.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Kirsten_Gillibrand,_official_photo,_116th_Congress.jpg",
@@ -504,6 +515,7 @@
    "party": "Democrat",
    "expected": true,
    "tier": "legislator",
+   "office": "council_member",
    "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
    "photo": {
     "file": "img/aviles.jpg",
@@ -789,6 +801,7 @@
    "expected_why": "The Fort Hamilton Pkwy D station (MTA stop location 40.640914, -73.994304, and the platform along New Utrecht Ave from 44th to 46th St) is in NY-10 (U.S. Census geocoder). He leaves office Jan 3, 2027.",
    "expected": true,
    "tier": "legislator",
+   "office": "us_representative",
    "photo": {
     "file": "img/goldman.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Dan_Goldman,_official_portrait_(119th_Congress)_(1).jpg",
@@ -805,6 +818,7 @@
    "expected_why": "The Fort Hamilton Pkwy D station (MTA stop location 40.640914, -73.994304, and the platform along New Utrecht Ave from 44th to 46th St) is in Senate District 22 (U.S. Census geocoder).",
    "expected": true,
    "tier": "legislator",
+   "office": "state_senator",
    "photo": {
     "file": "img/sutton.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:(05-27-25)_NYS_Senator_Sam_Sutton_(cropped).jpg",
@@ -822,6 +836,7 @@
    "expected_why": "The north end of the Fort Hamilton Pkwy D station (MTA stop location 40.640914, -73.994304, and the platform along New Utrecht Ave from 44th to 46th St), including the MTA stop location, is in Assembly District 51 (U.S. Census geocoder).",
    "expected": true,
    "tier": "legislator",
+   "office": "assembly_member",
    "photo": {
     "file": "img/mitaynes.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Railcar_Acceptance_%26_Testing_Facility_Marcela_Mitaynes_(cropped).jpg",
@@ -839,7 +854,8 @@
    "expected": true,
    "expected_why": "The south end of the Fort Hamilton Pkwy D station (MTA stop location 40.640914, -73.994304, and the platform along New Utrecht Ave from 44th to 46th St), from about 45th St, is in Assembly District 48 (U.S. Census geocoder). Where on the platform the attack happened is not known, so both Assembly members are expected.",
    "x": "SEichenstein",
-   "tier": "legislator"
+   "tier": "legislator",
+   "office": "assembly_member"
   },
   {
    "id": "chang",
@@ -901,7 +917,10 @@
    "source": "https://x.com/NYCMayor/status/2129774219688812555",
    "source_name": "@NYCMayor on X",
    "status": "verified",
-   "retrieved": "2026-12-12"
+   "retrieved": "2026-12-12",
+   "powers": [
+    "request"
+   ]
   },
   {
    "id": "mamdani-4",
@@ -913,7 +932,10 @@
    "source": "https://x.com/NYCMayor/status/2130343247734243351",
    "source_name": "@NYCMayor on X",
    "status": "verified",
-   "retrieved": "2026-12-12"
+   "retrieved": "2026-12-12",
+   "powers": [
+    "police"
+   ]
   },
   {
    "id": "mamdani-5",
@@ -925,7 +947,10 @@
    "source": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
    "source_name": "ABC7 New York",
    "status": "verified",
-   "retrieved": "2026-12-12"
+   "retrieved": "2026-12-12",
+   "powers": [
+    "convene"
+   ]
   },
   {
    "id": "mamdani-6",
@@ -968,7 +993,10 @@
    "also": [
     "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
    ],
-   "excerpt": "The Brooklyn District Attorney's Office on Monday said it also upgraded the charge against the 17-year-old to murder"
+   "excerpt": "The Brooklyn District Attorney's Office on Monday said it also upgraded the charge against the 17-year-old to murder",
+   "powers": [
+    "charges"
+   ]
   },
   {
    "id": "gonzalez-3",
@@ -1007,6 +1035,9 @@
    "retrieved": "2026-12-12",
    "also": [
     "https://x.com/GovKathyHochul/status/2130364482832810235"
+   ],
+   "powers": [
+    "deploy"
    ]
   },
   {
@@ -1033,6 +1064,9 @@
    "retrieved": "2026-12-12",
    "also": [
     "https://x.com/NMalliotakis/status/2129980073671368764"
+   ],
+   "powers": [
+    "federal_request"
    ]
   },
   {
@@ -1087,7 +1121,10 @@
    ],
    "status": "verified",
    "retrieved": "2026-12-12",
-   "review_note": "Crowd size: Fox News reports an NYPD estimate of roughly 10,000, matching World Journal's 10,000+."
+   "review_note": "Crowd size: Fox News reports an NYPD estimate of roughly 10,000, matching World Journal's 10,000+.",
+   "powers": [
+    "organize"
+   ]
   },
   {
    "id": "zhuang-3",
@@ -1114,7 +1151,10 @@
     "https://council.nyc.gov/press/2026/12/09/3419/"
    ],
    "status": "verified",
-   "retrieved": "2026-12-12"
+   "retrieved": "2026-12-12",
+   "powers": [
+    "organize"
+   ]
   },
   {
    "id": "zhuang-5",
@@ -1306,7 +1346,10 @@
    "source": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
    "source_name": "Brooklyn DA press release",
    "status": "verified",
-   "retrieved": "2026-12-12"
+   "retrieved": "2026-12-12",
+   "powers": [
+    "charges"
+   ]
   },
   {
    "id": "malliotakis-3",
@@ -2149,11 +2192,11 @@
  "tiers": {
   "executive": {
    "factor": 0.5,
-   "note": "Mayor, governor, president: large levers, so the same action counts less."
+   "note": "Mayor, governor, president: large levers, so the same action, appearance or statement counts less."
   },
   "prosecutor": {
    "factor": 0.75,
-   "note": "District attorney, attorney general: charging decisions are core duty."
+   "note": "District attorney, attorney general: charging and investigating are core duties, so everything counts somewhat less."
   },
   "legislator": {
    "factor": 1,
@@ -2218,7 +2261,7 @@
    "wsj.com"
   ]
  },
- "methodology_version": "0.3",
+ "methodology_version": "0.4",
  "scoring": {
   "action_points": {
    "o": 25,
@@ -2236,7 +2279,8 @@
    "action": 70,
    "presence": 20,
    "words": 10,
-   "total": 100
+   "total": 100,
+   "floor": -50
   },
   "harm_points": -30,
   "speed": [
@@ -2257,6 +2301,277 @@
     "factor": 0.25
    }
   ],
-  "first_points": 10
+  "first_points": 10,
+  "silence": {
+   "after_days": 14,
+   "cleared_by": [
+    "o",
+    "f",
+    "m"
+   ],
+   "points": {
+    "executive": -20,
+    "prosecutor": -15,
+    "legislator": -10
+   }
+  }
+ },
+ "powers": {
+  "mayor": {
+   "name": "Mayor of New York City",
+   "powers": [
+    {
+     "id": "police",
+     "label": "Deploy or redirect NYPD resources"
+    },
+    {
+     "id": "investigation",
+     "label": "Direct the NYPD to brief the public on the investigation, including any hate-crime review"
+    },
+    {
+     "id": "family",
+     "label": "Provide city help to the family: victim services, interpreters, funeral or travel costs"
+    },
+    {
+     "id": "convene",
+     "label": "Convene city agencies and community leaders"
+    },
+    {
+     "id": "funding",
+     "label": "Fund community safety or anti-violence programs"
+    },
+    {
+     "id": "request",
+     "label": "Formally ask the state or federal government to act"
+    }
+   ]
+  },
+  "governor": {
+   "name": "Governor of New York",
+   "powers": [
+    {
+     "id": "deploy",
+     "label": "Deploy state security: National Guard, State Police, MTA police"
+    },
+    {
+     "id": "funding",
+     "label": "Release state funding for safety or anti-violence programs"
+    },
+    {
+     "id": "law",
+     "label": "Propose or sign legislation"
+    },
+    {
+     "id": "agency",
+     "label": "Direct a state agency to act, such as the Division of Human Rights"
+    },
+    {
+     "id": "convene",
+     "label": "Convene state agencies and community leaders"
+    }
+   ]
+  },
+  "district_attorney": {
+   "name": "District attorney",
+   "powers": [
+    {
+     "id": "charges",
+     "label": "File, upgrade or indict on charges"
+    },
+    {
+     "id": "hate_crime_review",
+     "label": "Publicly review the case for hate-crime charges"
+    },
+    {
+     "id": "victim_services",
+     "label": "Connect the family to the office's victim services and interpreters"
+    },
+    {
+     "id": "convene",
+     "label": "Hold a public meeting with the affected community"
+    }
+   ]
+  },
+  "attorney_general": {
+   "name": "State attorney general",
+   "powers": [
+    {
+     "id": "investigate",
+     "label": "Open an investigation within the office's authority"
+    },
+    {
+     "id": "law",
+     "label": "Propose legislation"
+    },
+    {
+     "id": "convene",
+     "label": "Hold a public meeting with the affected community"
+    }
+   ]
+  },
+  "us_senator": {
+   "name": "U.S. senator",
+   "powers": [
+    {
+     "id": "federal_request",
+     "label": "Formally ask a federal agency to act: an investigation, visas, grants"
+    },
+    {
+     "id": "legislation",
+     "label": "Introduce or lead legislation"
+    },
+    {
+     "id": "funding",
+     "label": "Secure federal funding"
+    },
+    {
+     "id": "convene",
+     "label": "Organize or convene a public meeting"
+    }
+   ]
+  },
+  "us_representative": {
+   "name": "U.S. representative",
+   "powers": [
+    {
+     "id": "federal_request",
+     "label": "Formally ask a federal agency to act: an investigation, visas, grants"
+    },
+    {
+     "id": "legislation",
+     "label": "Introduce or lead legislation"
+    },
+    {
+     "id": "funding",
+     "label": "Secure federal funding"
+    },
+    {
+     "id": "convene",
+     "label": "Organize or convene a public meeting"
+    }
+   ]
+  },
+  "council_member": {
+   "name": "NYC Council member",
+   "powers": [
+    {
+     "id": "legislation",
+     "label": "Introduce legislation or a resolution"
+    },
+    {
+     "id": "hearing",
+     "label": "Call or chair an oversight hearing"
+    },
+    {
+     "id": "funding",
+     "label": "Direct discretionary funding"
+    },
+    {
+     "id": "request",
+     "label": "Send a formal letter or request to an agency"
+    },
+    {
+     "id": "organize",
+     "label": "Organize a march or convene a public meeting"
+    }
+   ]
+  },
+  "state_senator": {
+   "name": "NY State senator",
+   "powers": [
+    {
+     "id": "legislation",
+     "label": "Introduce legislation"
+    },
+    {
+     "id": "funding",
+     "label": "Secure state funding"
+    },
+    {
+     "id": "request",
+     "label": "Send a formal letter or request to an agency"
+    },
+    {
+     "id": "organize",
+     "label": "Organize a march or convene a public meeting"
+    }
+   ]
+  },
+  "assembly_member": {
+   "name": "NY Assembly member",
+   "powers": [
+    {
+     "id": "legislation",
+     "label": "Introduce legislation"
+    },
+    {
+     "id": "funding",
+     "label": "Secure state funding"
+    },
+    {
+     "id": "request",
+     "label": "Send a formal letter or request to an agency"
+    },
+    {
+     "id": "organize",
+     "label": "Organize a march or convene a public meeting"
+    }
+   ]
+  },
+  "comptroller": {
+   "name": "NYC Comptroller",
+   "powers": [
+    {
+     "id": "audit",
+     "label": "Audit or investigate a city agency's safety spending or performance"
+    },
+    {
+     "id": "request",
+     "label": "Send a formal letter or request to an agency"
+    },
+    {
+     "id": "convene",
+     "label": "Convene a public meeting"
+    }
+   ]
+  },
+  "public_advocate": {
+   "name": "NYC Public Advocate",
+   "powers": [
+    {
+     "id": "legislation",
+     "label": "Introduce legislation"
+    },
+    {
+     "id": "investigate",
+     "label": "Investigate complaints about city services"
+    },
+    {
+     "id": "request",
+     "label": "Send a formal letter or request to an agency"
+    },
+    {
+     "id": "convene",
+     "label": "Convene a public meeting"
+    }
+   ]
+  },
+  "borough_president": {
+   "name": "Borough president",
+   "powers": [
+    {
+     "id": "funding",
+     "label": "Allocate capital or discretionary funding"
+    },
+    {
+     "id": "request",
+     "label": "Send a formal letter or request to an agency"
+    },
+    {
+     "id": "convene",
+     "label": "Convene a public meeting"
+    }
+   ]
+  }
  }
 }

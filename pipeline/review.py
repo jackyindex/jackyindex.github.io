@@ -30,6 +30,7 @@ def promote(
     record_id: str | None = None,
     note: str | None = None,
     override: str | None = None,
+    powers: list[str] | None = None,
 ) -> dict:
     """Checks are advisory, but a flagged or unchecked draft needs the reviewer's written reason."""
     path, data, c = _find(cand_id)
@@ -60,6 +61,16 @@ def promote(
         raise ValueError(
             f"date {final_date} is outside the attack date to the day it was found ({c['found']})"
         )
+    if powers:
+        office = next((o.get("office") for o in case["officials"] if o["id"] == c["official"]), None)
+        listed = {p["id"] for p in case.get("powers", {}).get(office, {}).get("powers", [])}
+        if final_kind not in case["scoring"]["silence"]["cleared_by"]:
+            raise ValueError("only actions (outcome, formal step, organized) can use a power")
+        bad = [p for p in powers if p not in listed]
+        if bad:
+            raise ValueError(
+                f"not on the {office} checklist: {', '.join(bad)}; use one of {', '.join(sorted(listed))}"
+            )
     rid = record_id or _next_id(case, c["official"])
     if any(r["id"] == rid for r in case["records"]):
         raise ValueError(f"record id {rid} exists")
@@ -77,7 +88,7 @@ def promote(
         "review_note": " ".join(
             filter(None, [f"From pipeline candidate {cand_id}, reviewed by {reviewer}.", checks, note])
         ),
-    }
+    } | ({"powers": powers} if powers else {})
     case["records"].append(record)
     store.save(store.CASE, case)
     c["status"] = "accepted"
