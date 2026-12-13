@@ -5,7 +5,7 @@ In memory of Jacky Liang (梁杰财), a 42-year-old chef attacked on a Brooklyn 
 The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve.
 It is built only from public, sourced records, scored 0 to 100 per incident, regardless of party.
 
-**See the scorecard: <https://qhenryq.github.io/jk-index/>**
+**See the scorecard: <https://jackyindex.github.io>**
 It is served by GitHub Pages from the `main` branch, so every merged change to the data goes live.
 Visits are counted with [GoatCounter](https://www.goatcounter.com), which sets no cookies and keeps no personal data; the count runs only on that address.
 
@@ -125,7 +125,7 @@ Anyone given a copy can confirm it is the exact page that was read: the pipeline
 To work with the copies locally, clone the private repository into `data/raw/`:
 
 ```sh
-git clone git@github.com:<owner>/jk-index-evidence.git data/raw
+git clone git@github.com:jackyindex/jk-index-evidence.git data/raw
 ```
 
 Without it, scoring, validation and tests still work; re-extracting or re-verifying a past day does not, and says so.
