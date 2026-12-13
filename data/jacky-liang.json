@@ -2191,12 +2191,12 @@
  ],
  "tiers": {
   "executive": {
-   "factor": 0.5,
-   "note": "Mayor, governor, president: large levers, so the same action, appearance or statement counts less."
+   "factor": 0.33,
+   "note": "Mayor, governor, president: the largest levers, so the same action, appearance or statement counts a third as much."
   },
   "prosecutor": {
-   "factor": 0.75,
-   "note": "District attorney, attorney general: charging and investigating are core duties, so everything counts somewhat less."
+   "factor": 0.5,
+   "note": "District attorney, attorney general: charging and investigating are core duties, so everything counts half as much."
   },
   "legislator": {
    "factor": 1,
@@ -2279,8 +2279,7 @@
    "action": 70,
    "presence": 20,
    "words": 10,
-   "total": 100,
-   "floor": -50
+   "total": 100
   },
   "harm_points": -30,
   "speed": [
@@ -2315,6 +2314,13 @@
     "legislator": -5
    },
    "late_share": 0.5
+  },
+  "bands": {
+   "adequate": {
+    "day": 7,
+    "action": "f",
+    "note": "A statement, an appearance and one formal step, each by day 7, by an office with factor 1."
+   }
   }
  },
  "powers": {

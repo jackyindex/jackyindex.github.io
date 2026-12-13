@@ -7,7 +7,7 @@ Draft for review before public launch.
 
 The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve.
 It is built only from public, sourced records of what the official did.
-It is scored per official, per incident, from −50 to 100.
+It is scored per official, per incident, from −45 to 100.
 
 The index is named for Jacky Liang (梁杰财), a chef killed on a Brooklyn subway in November 2026.
 
@@ -55,7 +55,8 @@ For Jacky Liang, day 0 is November 30, 2026, when ABC7 New York first named him.
 
 ## The score
 
-Score = Action + Showed up + Words + Raised first − Harm − No action, floored at −50 and capped at 100.
+Score = Action + Showed up + Words + Raised first − Harm − No action, floored at −45 and capped at 100.
+The floor is the lowest score the rules can produce, harm (−30) plus the largest no-action deduction (−15), not a chosen number.
 
 | Part | Maximum | How it is earned |
 |---|---|---|
@@ -101,8 +102,8 @@ A visit or a post costs a mayor no more than it costs a council member, so it sh
 
 | Office | Multiplier |
 |---|---|
-| Executive: mayor, governor, president | 0.5 |
-| Prosecutor: district attorney, attorney general | 0.75 |
+| Executive: mayor, governor, president | 0.33 |
+| Prosecutor: district attorney, attorney general | 0.5 |
 | Everyone else | 1 |
 
 ### No action
@@ -144,6 +145,24 @@ Harmful conduct never counts as a response.
 Unverified reports and the official's own claims do not count toward it.
 It is not multiplied by speed or office: being first is the point.
 If an earlier verified response is found later, the credit moves to that official.
+
+### Bands
+
+Each score is labeled with a band.
+The bar for "Adequate" is defined in words first and then computed by the same rules as every score, so it cannot be set by looking at where officials land.
+
+The minimum adequate response: within the first week, a public statement, one appearance (a vigil, rally or meeting with the family), and one formal step (a letter, hearing, bill or official request).
+Scored on day 7 for an office with factor 1, that is 8 + 8 + 11 = 27 points.
+A mayor or governor needs to use real powers to reach it, because the same package earns them about a third as much.
+
+| Band | Score |
+|---|---|
+| Adequate | 27 or more |
+| Minimal | 1 to 26 |
+| No response | 0 or below: nothing verified, or harm |
+| Not yet checked | An expected official with no verified response, before a reviewer has confirmed the search |
+
+If the scoring rules change, the bar is recomputed from the same definition; the definition itself changes only with a new methodology version.
 
 ### Harm
 
@@ -212,8 +231,9 @@ Questions about the methodology, corrections, and offers to help: jackylianginde
 ## Version history
 
 - 0.4, December 13, 2026:
-  - The office multiplier applies to showing up and words as well as actions.
-  - Expected officials with no verified action by day 14 lose 5 to 15 points, scaled by office, once a reviewer has confirmed the search; a later action lifts half. Scores can go below 0, down to −50.
+  - The office multiplier applies to showing up and words as well as actions, and is stronger: mayor, governor and president ×0.33 (was 0.5), district attorney and attorney general ×0.5 (was 0.75).
+  - Expected officials with no verified action by day 14 lose 5 to 15 points, scaled by office, once a reviewer has confirmed the search; a later action lifts half. Scores can go below 0, down to −45, the lowest the rules allow.
+  - Bands: Adequate, Minimal, No response and Not yet checked, with the Adequate bar computed from a written minimum response.
   - Draft checklists of each office's powers, shown once reviewed against the office's legal authority.
 
 - 0.3, December 12, 2026:

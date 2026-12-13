@@ -1,15 +1,29 @@
 # Jacky Index - review
 
-State as of December 12, 2026, methodology version 0.3.
+State as of December 13, 2026, methodology version 0.4.
 This file is for reviewers: what changed, what is decided, what is still open, and how to check it.
 
 ## At a glance
 
 - 54 officials, 84 records: 81 verified and scored, 2 unverified and 1 claim (not scored).
-- Top scores: Zhuang 57, Mamdani 40, Gonzalez 36, Menin 24, Meng 21, Malliotakis 19, James 18, Trump 17, Hochul 16.
+- Top scores: Zhuang 57 (the only Adequate), Menin 24, Gonzalez 23, Meng 21, Malliotakis 19, Mamdani 18, James 9, Trump 8, Hochul 7.
 - Expected to respond but nothing found: Gillibrand, Goldman, Mitaynes.
 - All records are in `data/jacky-liang.json`; scores are generated into `data/scores.json`.
-- Tests (33) pass, lint is clean, and `python -m pipeline validate` reports no problems.
+- Tests (44) pass, lint is clean, and `python -m pipeline validate` reports no problems.
+
+## Decisions made (Dec 13, methodology 0.4)
+
+The complaint behind this version: powerful officials earned most of their points from easy gestures, and their unused powers cost nothing.
+
+1. **The office multiplier covers words and showing up, and is stronger.** Mayor, governor, president ×0.33 (was 0.5 on actions only); district attorney, attorney general ×0.5 (was 0.75).
+2. **No-action deduction**: an expected official with no verified action by day 14 loses 15 (executive), 10 (prosecutor) or 5 (others). It applies only after a reviewer records a search of their website, X and news on or after day 14 (`confirm-search`), so a gap in our collection is never scored as silence. An action after day 14 lifts half.
+3. **Floor −45**, the lowest the rules can produce (harm −30 plus −15), not a chosen number.
+4. **Bands.** "Adequate" is defined in words (statement, appearance and formal step within the first week) and computed by the same rules: 27. Chosen before looking at names; faster speed decay was rejected because it mostly hurt the official who responded first.
+5. **Powers checklists** per office are drafts, hidden on the page until each list is checked against what the office legally controls. Display only; they never change a score.
+
+Score changes from 0.3: Mamdani 40 → 18, Gonzalez 36 → 23, James 18 → 9, Trump 17 → 8, Hochul 16 → 7, Wu 3 → 2. Legislators are unchanged.
+
+To review: the powers checklists and the power tags on existing actions in `data/jacky-liang.json`; and, from Dec 14, run `confirm-search` for each expected official with no verified action.
 
 ## Decisions made (Dec 12, methodology 0.3)
 
