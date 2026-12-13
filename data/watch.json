@@ -1,0 +1,154 @@
+{
+ "user_agent": "JackyIndexBot/0.1 (public-interest index of officials' responses; daily, low volume)",
+ "request_delay_seconds": 1.0,
+ "extract": {
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "max_chars": 400000
+ },
+ "verify": {
+  "model": "claude-sonnet-5-5",
+  "effort": "high"
+ },
+ "press": {
+  "mamdani": [
+   "https://www.nyc.gov/mayors-office/news"
+  ],
+  "gonzalez": [
+   "https://www.brooklynda.org/press-releases/"
+  ],
+  "hochul": [
+   "https://www.governor.ny.gov/news"
+  ],
+  "james": [
+   "https://ag.ny.gov/press-releases"
+  ],
+  "malliotakis": [
+   "https://malliotakis.house.gov/media/press-releases"
+  ],
+  "trump": [
+   "https://www.whitehouse.gov/news/"
+  ],
+  "zhuang": [
+   "https://council.nyc.gov/press/"
+  ],
+  "meng": [
+   "https://meng.house.gov/media-center/press-releases"
+  ],
+  "wu": [
+   "https://www.boston.gov/news"
+  ],
+  "jeffries": [
+   "https://jeffries.house.gov/category/press-release/"
+  ],
+  "levine": [
+   "https://comptroller.nyc.gov/newsroom/"
+  ],
+  "velazquez": [
+   "https://velazquez.house.gov/media-center/press-releases"
+  ],
+  "williams": [
+   "https://advocate.nyc.gov/press/"
+  ],
+  "reynoso": [
+   "https://www.brooklynbp.nyc.gov/news/"
+  ],
+  "schumer": [
+   "https://www.schumer.senate.gov/newsroom/press-releases"
+  ],
+  "aoc": [
+   "https://ocasio-cortez.house.gov/media/press-releases"
+  ],
+  "gillibrand": [
+   "https://www.gillibrand.senate.gov/press-releases/"
+  ],
+  "chan": [
+   "https://www.nysenate.gov/senators/stephen-t-chan/newsroom"
+  ],
+  "goldman": [
+   "https://goldman.house.gov/media/press-releases"
+  ],
+  "sutton": [
+   "https://www.nysenate.gov/senators/sam-sutton/newsroom"
+  ]
+ },
+ "press_notes": {
+  "zhuang": "council.nyc.gov/press also covers Menin and Marte.",
+  "sairitupac": "Member-elect, no official site yet.",
+  "chan": "nysenate.gov may refuse automated requests; check by hand if the run logs an error.",
+  "mitaynes": "No reachable press page on nyassembly.gov; check her X account by hand."
+ },
+ "feeds": [
+  {
+   "name": "New York Post",
+   "lean": "right",
+   "url": "https://nypost.com/feed/"
+  },
+  {
+   "name": "New York Post Metro",
+   "lean": "right",
+   "url": "https://nypost.com/metro/feed/"
+  },
+  {
+   "name": "Fox News US",
+   "lean": "right",
+   "url": "https://moxie.foxnews.com/google-publisher/us.xml"
+  },
+  {
+   "name": "Daily Wire",
+   "lean": "right",
+   "url": "https://www.dailywire.com/feeds/rss.xml"
+  },
+  {
+   "name": "Washington Examiner",
+   "lean": "right",
+   "url": "https://www.washingtonexaminer.com/feed/"
+  },
+  {
+   "name": "New York Times N.Y. Region",
+   "lean": "center-left",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+  },
+  {
+   "name": "Gothamist",
+   "lean": "center-left",
+   "url": "https://gothamist.com/feed"
+  },
+  {
+   "name": "THE CITY",
+   "lean": "center-left",
+   "url": "https://www.thecity.nyc/feed/"
+  },
+  {
+   "name": "NPR",
+   "lean": "center-left",
+   "url": "https://feeds.npr.org/1001/rss.xml"
+  },
+  {
+   "name": "NBC New York",
+   "lean": "center",
+   "url": "https://www.nbcnewyork.com/news/local/feed/"
+  },
+  {
+   "name": "ABC7 New York",
+   "lean": "center",
+   "url": "https://abc7ny.com/feed/"
+  },
+  {
+   "name": "CBS New York",
+   "lean": "center",
+   "url": "https://www.cbsnews.com/latest/rss/newyork"
+  },
+  {
+   "name": "amNY",
+   "lean": "center",
+   "url": "https://www.amny.com/feed/"
+  },
+  {
+   "name": "Sing Tao USA",
+   "lean": "center",
+   "url": "https://www.singtaousa.com/feed/"
+  }
+ ],
+ "feed_notes": "Each outlet's own RSS feed. Google News RSS is not used: its terms allow personal use only. Daily News and The Guardian block automated feed reads (403); World Journal has no public feed. Those still come in through review."
+}

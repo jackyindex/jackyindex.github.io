@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.DS_Store
+
+# Copies of source pages belong to their publishers. They live in the private evidence
+# repository (see README, "Evidence copies"), checked out here by the workflows.
+data/raw/

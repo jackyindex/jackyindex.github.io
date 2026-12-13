@@ -1,0 +1,102 @@
+"""Review: a named reviewer promotes a candidate into the record file, or rejects it with a reason.
+
+Both decisions are written to the candidate file, so the review trail lives in git with the data.
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+from . import store
+
+
+def _find(cand_id: str) -> tuple[str, dict, dict]:
+    for p in sorted(store.CANDIDATES.glob("*.json")):
+        data = store.load(p)
+        for c in data["candidates"]:
+            if c["id"] == cand_id:
+                return str(p), data, c
+    raise KeyError(f"no candidate {cand_id}")
+
+
+def promote(
+    cand_id: str,
+    reviewer: str,
+    *,
+    date: str | None = None,
+    kind: str | None = None,
+    summary: str | None = None,
+    record_id: str | None = None,
+    note: str | None = None,
+    override: str | None = None,
+) -> dict:
+    """Checks are advisory, but a flagged or unchecked draft needs the reviewer's written reason."""
+    path, data, c = _find(cand_id)
+    if c["status"] != "new":
+        raise ValueError(f"{cand_id} is already {c['status']}")
+    final_date = date or c["date"]
+    if not final_date:
+        raise ValueError(f"{cand_id} has no date; pass --date after checking the source")
+    if not c["excerpt_verified"]:
+        raise ValueError(f"{cand_id} excerpt was not found in the source text; fix it in review first")
+    v = c.get("verification")
+    if (not v or v["result"] != "pass") and not override:
+        problems = "; ".join(v["problems"]) if v else "not verified yet"
+        raise ValueError(
+            f"{cand_id} was flagged ({problems}); check the source, then pass --override with why"
+        )
+    checks = "Checks passed." if v and v["result"] == "pass" else f"Checks overridden: {override}"
+    case = store.load(store.CASE)
+    rid = record_id or _next_id(case, c["official"])
+    if any(r["id"] == rid for r in case["records"]):
+        raise ValueError(f"record id {rid} exists")
+    record = {
+        "id": rid,
+        "official": c["official"],
+        "kind": kind or c["kind"],
+        "date": final_date,
+        "summary": summary or c["summary"],
+        "excerpt": c["excerpt"],
+        "source": c["source"],
+        "source_name": c["source_name"],
+        "status": "claim" if c["claimed_credit"] else "verified",
+        "retrieved": c["found"],
+        "review_note": " ".join(
+            filter(None, [f"From pipeline candidate {cand_id}, reviewed by {reviewer}.", checks, note])
+        ),
+    }
+    case["records"].append(record)
+    store.save(store.CASE, case)
+    c["status"] = "accepted"
+    c["review"] = (
+        {"by": reviewer, "record": rid}
+        | ({"note": note} if note else {})
+        | ({"override": override} if override else {})
+    )
+    store.save(Path(path), data)
+    return record
+
+
+def reject(cand_id: str, reviewer: str, reason: str) -> None:
+    path, data, c = _find(cand_id)
+    if c["status"] != "new":
+        raise ValueError(f"{cand_id} is already {c['status']}")
+    c["status"] = "rejected"
+    c["review"] = {"by": reviewer, "reason": reason}
+    store.save(Path(path), data)
+
+
+def pending() -> list[dict]:
+    out = []
+    for p in sorted(store.CANDIDATES.glob("*.json")):
+        out += [c for c in store.load(p)["candidates"] if c["status"] == "new"]
+    order = {"check": 0, "unverified": 1, "pass": 2}
+    return sorted(out, key=lambda c: order[(c.get("verification") or {}).get("result", "unverified")])
+
+
+def _next_id(case: dict, official: str) -> str:
+    n = 1
+    ids = {r["id"] for r in case["records"]}
+    while f"{official}-{n}" in ids:
+        n += 1
+    return f"{official}-{n}"

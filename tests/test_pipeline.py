@@ -1,0 +1,544 @@
+import copy
+import json
+import shutil
+from types import SimpleNamespace
+
+import pytest
+
+from pipeline import audit, collect, extract, policy, review, score, store, validate, verify
+from pipeline.text import contains_verbatim, document_to_text, html_to_text, mentions
+
+CASE = store.load(store.CASE)
+
+# v0.1 totals were locked from the page's JavaScript implementation, which the Python port replaced.
+# v0.2 adds +10 for the first official to raise the case: Zhuang, Dec 1 (47 -> 57).
+# Sony Hall letter (Dec 11, day 10): lead Wilson formal step 15 x 0.5 = 8; co-signers words 10 x 0.5 = 5.
+GOLDEN = {
+    "zhuang": 57,
+    "mamdani": 40,
+    "gonzalez": 36,
+    "meng": 21,
+    "malliotakis": 19,
+    "james": 18,
+    "menin": 24,
+    "hochul": 16,
+    "trump": 17,
+    "jeffries": 8,
+    "levine": 8,
+    "williams": 8,
+    "aoc": 8,
+    "marte": 10,
+    "wu": 5,
+    "velazquez": 5,
+    "sairitupac": 5,
+    "reynoso": 8,
+    "schumer": 8,
+    "gillibrand": 0,
+    "goldman": 0,
+    "sutton": 0,
+    "mitaynes": 0,
+    "wilson": 8,
+    "chan": 10,
+    **dict.fromkeys(
+        [
+            "osse",
+            "abreu",
+            "nantasha-williams",
+            "ung",
+            "linda-lee",
+            "wong",
+            "won",
+            "louis",
+            "epstein",
+            "maloney",
+            "aviles",
+            "hanif",
+            "hankerson",
+            "gutierrez",
+            "chris-banks",
+            "krishnan",
+            "gennaro",
+            "brewer",
+            "restler",
+            "brooks-powers",
+            "nadler",
+            "hoylman-sigal",
+            "kristen-gonzalez",
+            "bottcher",
+            "liu",
+            "grace-lee",
+            "simone",
+        ],
+        5,
+    ),
+}
+
+
+def test_scores_match_golden():
+    totals = {k: v["total"] for k, v in score.compute(CASE)["officials"].items()}
+    assert totals == GOLDEN
+
+
+def test_scores_are_deterministic_and_current():
+    assert store.dumps(score.compute(CASE)) == store.dumps(score.compute(copy.deepcopy(CASE)))
+    assert score.is_current(), "run `python -m pipeline score`"
+
+
+def test_rounding_is_half_up_like_the_methodology():
+    assert score.round_half_up(7.5) == 8 and score.round_half_up(2.5) == 3 and score.round_half_up(2.49) == 2
+
+
+def test_speed_table():
+    t = CASE["scoring"]["speed"]
+    assert [score.speed(d, t) for d in (0, 3, 4, 7, 8, 14, 15, 99)] == [
+        1,
+        1,
+        0.75,
+        0.75,
+        0.5,
+        0.5,
+        0.25,
+        0.25,
+    ]
+
+
+def _one(records, tier="legislator"):
+    c = copy.deepcopy(CASE)
+    c["officials"] = [c["officials"][0] | {"id": "x", "tier": tier}]
+    c["records"] = [
+        {
+            "id": f"x-{i}",
+            "official": "x",
+            "status": "verified",
+            "source": "https://x.com/a",
+            "source_name": "a",
+            "retrieved": "2026-12-12",
+        }
+        | r
+        for i, r in enumerate(records)
+    ]
+    return score.compute(c)["officials"]["x"]
+
+
+def test_action_speed_office_and_caps():
+    s = _one([{"kind": "o", "date": "2026-12-01"}] * 4, tier="executive")  # 4 x 25 x 1 x 0.5 = 50
+    assert s["act"] == 50
+    s = _one([{"kind": "o", "date": "2026-12-01"}] * 4)  # 100, capped at 70
+    assert s["act"] == 70
+    s = _one([{"kind": "m", "date": "2026-12-05"}])  # day 4: 15 x .75 action, 10 x .75 presence
+    assert (s["act"], s["pres"], s["words"]) == (11, 8, 0)
+
+
+def test_claims_unverified_and_undated_are_not_scored():
+    s = _one(
+        [
+            {"kind": "o", "date": "2026-12-01", "status": "claim"},
+            {"kind": "o", "date": None},
+            {"kind": "w", "date": "2026-12-01", "status": "unverified"},
+        ]
+    )
+    assert s["total"] == 0 and s["other"] and not s["any"]
+
+
+def test_first_to_raise_credit_and_ties():
+    c = copy.deepcopy(CASE)
+    out = score.compute(c)["officials"]
+    assert [k for k, v in out.items() if v["first_bonus"]] == ["zhuang"]
+    # a second official on the same earliest day shares the credit
+    c["records"].append(c["records"][0] | {"id": "tie-1", "official": "schumer", "date": "2026-12-01"})
+    out = score.compute(c)["officials"]
+    assert out["zhuang"]["first_bonus"] == out["schumer"]["first_bonus"] == 10
+    # an unverified earlier report does not take it away
+    c["records"].append(
+        c["records"][0] | {"id": "early-1", "official": "aoc", "date": "2026-11-26", "status": "unverified"}
+    )
+    assert score.compute(c)["officials"]["zhuang"]["first_bonus"] == 10
+
+
+def test_total_is_capped_at_100():
+    s = _one(
+        [{"kind": "o", "date": "2026-12-01"}] * 3
+        + [{"kind": "p", "date": "2026-12-01"}] * 2
+        + [{"kind": "w", "date": "2026-12-01"}]
+    )
+    assert (s["act"], s["pres"], s["words"], s["first_bonus"], s["total"]) == (70, 20, 10, 10, 100)
+
+
+def test_harm_floors_at_zero():
+    assert _one([{"kind": "w", "date": "2026-12-01"}, {"kind": "h", "date": "2026-12-02"}])["total"] == 0
+
+
+def test_harm_never_earns_raised_first():
+    c = copy.deepcopy(CASE)
+    c["records"].append(
+        c["records"][0] | {"id": "harm-1", "official": "aoc", "kind": "h", "date": "2026-11-26"}
+    )
+    out = score.compute(c)
+    assert out["officials"]["aoc"]["first_bonus"] == 0
+    assert out["officials"]["zhuang"]["first_bonus"] == 10
+    assert out["records"]["harm-1"]["harm"] == -30
+
+
+def test_only_the_first_statement_earns_words():
+    c = copy.deepcopy(CASE)
+    c["officials"] = [c["officials"][0] | {"id": "x"}]
+    base = {
+        "official": "x",
+        "kind": "w",
+        "status": "verified",
+        "source": "https://x.com/a",
+        "source_name": "a",
+    }
+    c["records"] = [base | {"id": "x-2", "date": "2026-12-09"}, base | {"id": "x-1", "date": "2026-12-02"}]
+    out = score.compute(c)
+    assert out["officials"]["x"]["words"] == 10
+    assert (out["records"]["x-1"]["words"], out["records"]["x-2"]["words"]) == (10, 0)
+
+
+def test_source_policy():
+    pol = CASE["source_policy"]
+    assert policy.allowed("https://www.foxnews.com/us/x", pol)
+    assert policy.allowed("https://www.nytimes.com/2026/12/01/nyregion/x.html", pol)
+    assert policy.allowed("https://council.nyc.gov/press/2026/12/09/3419/", pol)
+    assert policy.allowed("https://www.governor.ny.gov/news/x", pol)  # .gov suffix
+    assert not policy.allowed("https://en.wikipedia.org/wiki/X", pol)
+    assert not policy.allowed("https://notfoxnews.com/x", pol)
+    assert not policy.allowed("javascript:alert(1)", pol)
+    assert policy.is_opinion("https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities/")
+    assert not policy.is_opinion("https://nypost.com/2026/12/12/us-news/opinionated-crowd/")
+
+
+def test_text_helpers():
+    title, text = html_to_text(
+        b"<html><title>T</title><nav>menu</nav><article><p>Jie Cai \xe2\x80\x9cJacky\xe2\x80\x9d "
+        b"Liang</p><script>x</script></article></html>"
+    )
+    assert title == "T" and text == 'Jie Cai "Jacky" Liang'
+    assert mentions("Rally for 梁杰财 in Sunset Park", CASE["incident"]["keywords"])
+    assert mentions("LIANG JIE CAI", CASE["incident"]["keywords"])
+    assert not mentions("Jacky Chan", CASE["incident"]["keywords"])
+    assert contains_verbatim("He said “justice  for\nJacky” today", '"justice for Jacky"')
+
+
+def test_pdf_text_is_extracted():
+    from pypdf import PdfWriter
+    from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
+
+    w = PdfWriter()
+    page = w.add_blank_page(612, 792)
+    font = DictionaryObject(
+        {
+            NameObject("/Type"): NameObject("/Font"),
+            NameObject("/Subtype"): NameObject("/Type1"),
+            NameObject("/BaseFont"): NameObject("/Helvetica"),
+        }
+    )
+    page[NameObject("/Resources")] = DictionaryObject(
+        {NameObject("/Font"): DictionaryObject({NameObject("/F1"): w._add_object(font)})}
+    )
+    content = DecodedStreamObject()
+    content.set_data(b"BT /F1 12 Tf 72 720 Td (Letter about Jacky Liang) Tj ET")
+    page[NameObject("/Contents")] = w._add_object(content)
+    w.add_metadata({"/Title": "Letter to Sony Hall"})
+    buf = __import__("io").BytesIO()
+    w.write(buf)
+    title, text = document_to_text(buf.getvalue())
+    assert title == "Letter to Sony Hall" and "Jacky Liang" in text
+    assert document_to_text(b"<html><title>T</title><body><p>x</p></body></html>") == ("T", "x")
+
+
+def test_feed_parsing_rss_and_atom():
+    rss = (
+        b"<rss><channel><item><title>Vigil for Jacky Liang</title><link>https://nypost.com/a/</link>"
+        b"<description>d</description><pubDate>Tue, 01 Dec 2026</pubDate></item></channel></rss>"
+    )
+    atom = (
+        b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>t</title>'
+        b'<link href="https://abc7ny.com/b"/><summary>s</summary></entry></feed>'
+    )
+    assert collect.feed_items(rss)[0]["link"] == "https://nypost.com/a/"
+    many = (
+        b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>t</title>'
+        b'<link rel="replies" href="https://abc7ny.com/b#comments"/><link href="https://abc7ny.com/b"/>'
+        b'<link rel="enclosure" href="https://abc7ny.com/b.jpg"/></entry></feed>'
+    )
+    assert collect.feed_items(many)[0]["link"] == "https://abc7ny.com/b"
+    assert collect.feed_items(atom)[0] == {
+        "title": "t",
+        "link": "https://abc7ny.com/b",
+        "summary": "s",
+        "published": "",
+    }
+
+
+def test_matching_links_same_site_only():
+    html = (
+        b'<a href="/press/2026/statement-on-jacky-liang">Statement</a>'
+        b'<a href="https://other.com/jacky-liang">Elsewhere</a><a href="/press/budget">Budget</a>'
+    )
+    links = collect.matching_links(html, "https://council.nyc.gov/press/", CASE["incident"]["keywords"])
+    assert links == ["https://council.nyc.gov/press/2026/statement-on-jacky-liang"]
+
+
+# ---- extraction, review and validation against an isolated copy of data/ ----
+
+ARTICLE = (
+    b"<html><title>Rally</title><article><p>Council Member Susan Zhuang led a vigil for Jacky Liang "
+    b"on Dec. 14.</p><p>\xe2\x80\x9cWe will not be silent,\xe2\x80\x9d Zhuang said.</p></article></html>"
+)
+
+
+@pytest.fixture
+def data(tmp_path, monkeypatch):
+    d = tmp_path / "data"
+    shutil.copytree(
+        store.DATA, d, ignore=shutil.ignore_patterns("raw", "runs", "candidates", "llm-cache", "audits")
+    )
+    for name, sub in [
+        ("DATA", ""),
+        ("CASE", "jacky-liang.json"),
+        ("WATCH", "watch.json"),
+        ("SCORES", "scores.json"),
+        ("RAW", "raw"),
+        ("RUNS", "runs"),
+        ("CANDIDATES", "candidates"),
+        ("LLM_CACHE", "llm-cache"),
+        ("AUDITS", "audits"),
+    ]:
+        monkeypatch.setattr(store, name, d / sub if sub else d)
+    monkeypatch.setattr(store, "ROOT", tmp_path)
+    shutil.copytree(store.__file__.rsplit("/pipeline/", 1)[0] + "/img", tmp_path / "img")
+    sha = store.put_raw(ARTICLE)
+    entry = {
+        "url": "https://nypost.com/2026/12/15/vigil/",
+        "kind": "article",
+        "status": 200,
+        "sha256": sha,
+        "outlet": "New York Post",
+        "lean": "right",
+        "fetched_at": "2026-12-15T13:00:00+00:00",
+    }
+    manifest = {"date": "2026-12-15", "keywords": [], "entries": [entry]}
+    store.save(store.RUNS / "2026-12-15" / "manifest.json", manifest)
+    return d
+
+
+def _check(verdict="supported", evidence="led a vigil for Jacky Liang", agree=True):
+    part = {"verdict": verdict, "evidence": evidence}
+    return {
+        "person": part,
+        "action": part,
+        "date": part,
+        "date_in_document": "2026-12-14",
+        "kind": {"agree": agree, "suggested": "m", "reason": "led it"},
+        "overall": "supported" if verdict == "supported" and agree else "problems",
+        "issues": [],
+    }
+
+
+class FakeClient:
+    """Drafter (Opus) returns items; checker (Sonnet) returns the given verdict."""
+
+    def __init__(self, items, check=None, served=None):
+        self.calls = 0
+        self.items = items
+        self.check = check or _check()
+        self.served = served
+        self.models = []
+        self.beta = SimpleNamespace(messages=SimpleNamespace(create=self.create))
+
+    def create(self, **req):
+        self.calls += 1
+        self.models.append(req["model"])
+        assert req["fallbacks"] == "default"
+        if req["model"] == "claude-opus-5-5":
+            body = {"document_date": "2026-12-15", "items": self.items, "other_officials": []}
+        else:
+            assert req["model"] == "claude-sonnet-5-5"
+            assert "items" not in req["messages"][0]["content"]  # the checker never sees the drafter's output
+            body = self.check
+        return SimpleNamespace(
+            model=self.served or req["model"],
+            stop_reason="end_turn",
+            usage=SimpleNamespace(input_tokens=1, output_tokens=1),
+            content=[SimpleNamespace(type="text", text=json.dumps(body))],
+        )
+
+
+ITEMS = [
+    {
+        "official": "zhuang",
+        "kind": "m",
+        "date": "2026-12-14",
+        "date_basis": "stated",
+        "summary": "Led a vigil for Jacky Liang.",
+        "excerpt": "led a vigil for Jacky Liang on Dec. 14",
+        "claimed_credit": False,
+    },
+    {
+        "official": "zhuang",
+        "kind": "w",
+        "date": "2026-12-14",
+        "date_basis": "relative",
+        "summary": "Said the community would not be silent.",
+        "excerpt": "We will never be silent",
+        "claimed_credit": False,
+    },
+]
+
+
+def test_extract_is_cached_and_reproducible(data):
+    client = FakeClient(ITEMS)
+    first = extract.run("2026-12-15", client=client)
+    assert client.calls == 1
+    again = extract.run("2026-12-15", offline=True)  # no client, no network: served from the cache
+    assert store.dumps(first) == store.dumps(again)
+    by_kind = {c["kind"]: c for c in first["candidates"]}
+    assert by_kind["m"]["excerpt_verified"] is True
+    assert by_kind["w"]["excerpt_verified"] is False  # paraphrase is caught
+
+
+def test_offline_without_cache_fails_loudly(data):
+    with pytest.raises(LookupError):
+        extract.run("2026-12-15", offline=True)
+
+
+def test_promote_and_reject_flow(data):
+    client = FakeClient(ITEMS)
+    extract.run("2026-12-15", client=client)
+    cands = {c["kind"]: c["id"] for c in review.pending()}
+    with pytest.raises(ValueError, match="not verified yet"):
+        review.promote(cands["m"], "Reviewer A")
+    verify.run("2026-12-15", client=client)
+    with pytest.raises(ValueError, match="excerpt"):
+        review.promote(cands["w"], "Reviewer A")
+    rec = review.promote(cands["m"], "Reviewer A")
+    assert "Checks passed." in rec["review_note"]
+    n = sum(r["official"] == "zhuang" for r in CASE["records"])
+    assert rec["status"] == "verified" and rec["id"] == f"zhuang-{n + 1}"
+    review.reject(cands["w"], "Reviewer A", "quote not in article")
+    assert review.pending() == []
+    assert any("stale" in e for e in validate.check())  # promotion without rescoring is caught
+    score.write()
+    assert validate.check() == []
+    assert score.compute(store.load(store.CASE))["officials"]["zhuang"]["total"] > GOLDEN["zhuang"] - 1
+
+
+def test_validate_catches_bad_records(data):
+    case = store.load(store.CASE)
+    case["records"].append(case["records"][0] | {"source": "https://en.wikipedia.org/wiki/X"})
+    case["records"].append(case["records"][1] | {"id": "zz-1", "date": "2026-11-01"})
+    store.save(store.CASE, case)
+    errs = " | ".join(validate.check())
+    assert "duplicate id" in errs and "outside policy" in errs and "before the attack" in errs
+
+
+def test_validate_checks_opinion_x_accounts_and_official_ids(data):
+    case = store.load(store.CASE)
+    r = case["records"][0]
+    case["records"].append(r | {"id": "zz-2", "source": "https://nypost.com/2026/12/05/opinion/a/"})
+    case["records"].append(r | {"id": "zz-3", "source": "https://x.com/someone_else/status/1"})
+    case["officials"].append(case["officials"][0])
+    store.save(store.CASE, case)
+    errs = " | ".join(validate.check())
+    assert (
+        "opinion piece" in errs
+        and "not from" in errs
+        and f"official {case['officials'][0]['id']}: duplicate id" in errs
+    )
+    assert policy.own_account("https://x.com/BKBPReynoso/status/1", "bkbpreynoso")
+    assert policy.own_account("https://council.nyc.gov/press/", None)
+
+
+def test_missing_or_altered_evidence_fails_clearly(data):
+    with pytest.raises(store.MissingEvidence, match="private evidence repository"):
+        store.get_raw("0" * 64)
+    digest = store.put_raw(b"page")
+    path = store.RAW / digest[:2] / f"{digest}.gz"
+    path.write_bytes(__import__("gzip").compress(b"edited page"))
+    with pytest.raises(ValueError, match="does not match"):
+        store.get_raw(digest)
+
+
+def test_verifier_must_be_a_different_model(data):
+    w = store.load(store.WATCH)
+    w["verify"]["model"] = w["extract"]["model"]
+    with pytest.raises(ValueError, match="differ"):
+        verify.config(w)
+
+
+def test_auto_checks_catch_wrong_name_quote_and_date():
+    o = {"name": "Susan Zhuang", "x": "CMSusanZhuang"}
+    doc = {
+        "url": "https://nypost.com/a/",
+        "title": "Rally",
+        "text": "Council Member Susan Zhuang led a vigil.",
+    }
+    ok = {"excerpt": "led a vigil", "date": "2026-12-05"}
+    assert verify.auto_checks(ok, o, doc, CASE, "2026-12-12") == []
+    flags = verify.auto_checks(
+        {"excerpt": "led a march", "date": "2026-12-20"}, {"name": "Grace Meng"}, doc, CASE, "2026-12-12"
+    )
+    assert len(flags) == 3  # quote, name, date after fetch
+    assert verify.auto_checks(
+        ok, {"name": "Nydia Velázquez"}, doc | {"text": "Rep. Velazquez spoke"}, CASE, None
+    ) == ["quote not found word for word in the source"]  # accents are folded when matching names
+
+
+def test_flagged_drafts_need_a_written_override(data):
+    client = FakeClient(ITEMS, check=_check(verdict="not_stated", evidence=""))
+    extract.run("2026-12-15", client=client)
+    verify.run("2026-12-15", client=client)
+    m = next(c for c in review.pending() if c["kind"] == "m")
+    v = m["verification"]
+    assert v["result"] == "check" and any(p.startswith("person: not stated") for p in v["problems"])
+    assert review.pending()[0]["verification"]["result"] == "check"  # flagged drafts are listed first
+    with pytest.raises(ValueError, match="flagged"):
+        review.promote(m["id"], "Reviewer A")
+    rec = review.promote(m["id"], "Reviewer A", override="Read the article; the vigil is in paragraph 1.")
+    assert "Checks overridden: Read the article" in rec["review_note"]
+
+
+def test_checker_evidence_must_be_verbatim_and_fallback_to_drafter_is_flagged(data):
+    client = FakeClient(ITEMS, check=_check(evidence="a sentence the article never says"))
+    extract.run("2026-12-15", client=client)
+    verify.run("2026-12-15", client=client)
+    m = next(c for c in review.pending() if c["kind"] == "m")
+    assert any("not in the source word for word" in p for p in m["verification"]["problems"])
+    assert client.models.count("claude-sonnet-5-5") == 2 and client.models.count("claude-opus-5-5") == 1
+
+
+def test_fallback_to_the_drafting_model_is_not_independent(data):
+    extract.run("2026-12-15", client=FakeClient(ITEMS))
+    verify.run("2026-12-15", client=FakeClient(ITEMS, served="claude-opus-5-5"))
+    m = next(c for c in review.pending() if c["kind"] == "m")
+    assert m["verification"]["result"] == "check"
+    assert any("not independent" in p for p in m["verification"]["problems"])
+
+
+class FakeFetcher:
+    def __init__(self, body):
+        self.body, self.urls = body, []
+
+    def get(self, url, keep=False):
+        self.urls.append(url)
+        return {"url": url, "status": 200, "sha256": store.put_raw(self.body), "_body": self.body}
+
+
+def test_weekly_audit_rechecks_records_and_lists_silent_officials(data):
+    case = store.load(store.CASE)
+    case["records"] = [r for r in case["records"] if r["official"] == "gonzalez"]
+    store.save(store.CASE, case)
+    body = store.get_raw(store.load(store.RUNS / "2026-12-15" / "manifest.json")["entries"][0]["sha256"])
+    fetcher = FakeFetcher(body)
+    rep = audit.run("2026-12-15", client=FakeClient([]), fetcher=fetcher)
+    by_id = {r["record"]: r for r in rep["records"]}
+    assert by_id["gonzalez-3"]["result"] == "manual"  # an X post: a person opens it
+    web = [r for r in rep["records"] if r["result"] != "manual"]
+    assert web and all(r["result"] == "check" for r in web)  # the article is about Zhuang, not Gonzalez
+    assert all(any("Gonzalez does not appear" in p for p in r["problems"]) for r in web)
+    silent = {s["official"]: s for s in rep["silent_officials"]}
+    assert "gillibrand" in silent and "gonzalez" not in silent
+    assert "the watched press page was not read successfully this week" in silent["gillibrand"]["problems"]
+    assert "no X account on record; search X by hand" in silent["mitaynes"]["problems"]
+    assert (store.AUDITS / "2026-12-15.json").exists()

@@ -1,0 +1,191 @@
+# The Jacky Index - definition and methodology
+
+Version 0.3, December 12, 2026.
+Draft for review before public launch.
+
+## Definition
+
+The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve.
+It is built only from public, sourced records of what the official did.
+It is scored per official, per incident, from 0 to 100.
+
+The index is named for Jacky Liang (梁杰财), a chef killed on a Brooklyn subway in November 2026.
+
+## What it measures
+
+Response to specific incidents: did the official act, show up, and speak, and how quickly.
+
+## What it does not measure
+
+- General policy positions, voting records, or ideology outside a tracked incident.
+- Party affiliation. Party is hidden by default and never affects the score.
+- Whether an attack was legally a hate crime. Incidents qualify on the victim and the harm, not on a prosecutor's charging decision.
+- Private conduct, intentions, or anything not on the public record.
+
+## Which incidents are tracked
+
+An incident is tracked when all of these hold:
+
+1. The victim is Asian American or an Asian immigrant.
+2. The attack caused death or serious injury.
+3. It happened in a tracked jurisdiction (New York City for now).
+4. It was reported by at least one accepted news outlet.
+
+Reviewers decide inclusion and record the reason.
+
+## Which officials are scored
+
+**Expected to respond**: officials whose office covers where the incident happened or where the victim lived.
+For New York City: the mayor, public advocate, comptroller, borough president, district attorney, the governor, attorney general, both U.S. senators, and the council member, state senator, assembly member and U.S. representative for the place of the attack and for the victim's home.
+Districts for the place come from official maps.
+The victim's home is usually private, so an official counts as representing it only when an accepted source says so, such as the official calling the victim a constituent.
+Each expected official's record states why they are expected.
+An expected official with no verified response scores 0 and is listed under "No public response found."
+
+**Others who respond** are scored for what they did but are never penalized for silence.
+
+## The clock
+
+Response time is counted in days from the date the incident became public: the date an accepted news outlet first named the victim.
+That date is day 0.
+An earlier report without the victim's name rarely reaches the community or officials, so the clock starts at the name.
+Officials cannot respond to what has not been reported.
+For Jacky Liang, day 0 is November 30, 2026, when ABC7 New York first named him.
+
+## The score
+
+Score = Action + Showed up + Words + Raised first − Harm, floored at 0 and capped at 100.
+
+| Part | Maximum | How it is earned |
+|---|---|---|
+| Action | 70 | Sum of each action's base points × speed × office |
+| Showed up | 20 | 10 per appearance × speed |
+| Words | 10 | 10 × speed of the first public statement; later statements add nothing |
+| Raised first | 10 | The earliest verified public response to the case, by any official |
+| Harm | −30 | Applied once if any harmful conduct is verified |
+
+### Action
+
+An action uses a lever the official holds - the power of their office, a formal process, or their ability to mobilize people and institutions - and leaves something others can check.
+
+| Kind | Base points | Examples |
+|---|---|---|
+| Outcome | 25 | Charges filed, officers deployed, funding released, a law signed, visas granted |
+| Formal step | 15 | A bill introduced, a hearing called, a letter to prosecutors or federal authorities, an official request |
+| Organized | 15 | Led a march or rally, or convened agencies and leaders in a public meeting (also counts as showing up) |
+| Commitment | 5 | A specific public promise; upgraded to a step or outcome when delivered |
+
+Posting a statement is not an action.
+Attending an event someone else organized is not an action; it counts as showing up.
+A joint letter is a formal step for its lead author; co-signing someone else's letter counts as words.
+
+### Speed
+
+Action, showing up and words are multiplied by how soon they happened after the victim was first named.
+Raised first and harm are not.
+
+| Days after first named | Multiplier |
+|---|---|
+| 0 to 3 | 1 |
+| 4 to 7 | 0.75 |
+| 8 to 14 | 0.5 |
+| 15 or more | 0.25 |
+
+### Office power
+
+Officials with bigger levers must do more for the same points.
+This multiplier applies to actions only.
+
+| Office | Multiplier |
+|---|---|
+| Executive: mayor, governor, president | 0.5 |
+| Prosecutor: district attorney, attorney general | 0.75 |
+| Everyone else | 1 |
+
+### Raised first
+
+The official whose verified public response to the case came first, before any other official's, earns 10 points.
+Officials whose first responses fall on the same earliest day share the credit; times of day are not compared.
+Any kind of verified record counts: a statement, an appearance or an action.
+Harmful conduct never counts as a response.
+Unverified reports and the official's own claims do not count toward it.
+It is not multiplied by speed or office: being first is the point.
+If an earlier verified response is found later, the credit moves to that official.
+
+### Harm
+
+Blaming the victim, downplaying the attack, or scapegoating the Asian American community.
+Harsh words about a suspect are not harm toward the community.
+Criticizing another official's or government's policy is not harm either.
+
+## Evidence
+
+### Accepted sources
+
+1. The official's own government website.
+2. The official's own X account.
+   A post from any other account, including the official's staff or party, does not count.
+3. Major news outlets with their own newsrooms, from across the political spectrum: left-leaning, right-leaning and center alike, including major Chinese-language papers.
+
+Outlets are included regardless of political lean, so that no side's coverage is filtered out.
+Only news reporting of what an official did counts as evidence; opinion columns and editorials do not.
+A fact is scored on what happened (who did what, when), never on an outlet's framing of it.
+Wikipedia and blogs are not accepted.
+The accepted list is kept in `source_policy` in the data file.
+
+### Record status
+
+- **Verified**: confirmed in an accepted source. Scored.
+- **Unverified**: not yet confirmed. Not scored.
+- **Claim**: the official's own claim of credit for an outcome. Not scored unless an independent accepted source agrees.
+
+A record without a date is not scored.
+
+## Review
+
+- A daily pipeline reads official press pages and the feeds of news outlets from across the political spectrum.
+- It drafts candidate records with an AI model; a draft is never scored.
+- Each draft is then checked by plain code (quote, name, date) and by a second, different AI model that sees only the source and the claim.
+- A named reviewer checks each candidate against its source, then promotes it to a record or rejects it with a reason.
+- Promoting a draft the checks flagged requires the reviewer's written reason, which is kept with the record.
+- Every week, every scored record is checked again against its source, and expected officials with no response are reviewed to confirm someone was actually watching them.
+- A second reviewer approves the change before it is published, so every scored record has two reviewers.
+- Rejected candidates are kept with the reason.
+- Anyone can suggest a source through the form linked on the page; a reviewer checks every suggestion the same way.
+- Records found by hand go through the same checks: an accepted source, a date, and a quote copied word for word.
+- Any official may submit a response, shown beside the records about them, by emailing jackyliangindex@gmail.com.
+- Every change to a record or score is logged publicly with a date and reason.
+
+## Overall index
+
+An official's overall index is the average of their scores across all tracked incidents where they were expected to respond or did respond.
+
+## Known limitations
+
+- The "became public" date is set by reviewers from the earliest accepted report naming the victim, and may be off by a day.
+- Searches cover official websites, official X accounts and major news; a response made only in person or in a community outlet can be missed until someone submits it.
+- The daily pipeline does not read X yet; X posts come in through reviewers.
+- The victim's home address is usually private, so officials for the victim's home are known only when a source says so; some may be missing.
+- The automatic checker is an AI model from the same family as the drafter and can share its blind spots.
+  Its checks are advisory; a person decides every record.
+- The pipeline reads each outlet's feed once a day, so a story that appears and leaves a feed within a day can be missed.
+- The multipliers and point values are judgment calls, published here so they can be debated and changed.
+- Version changes to this methodology will be logged, and past scores recalculated under the current version.
+
+## Contact
+
+Questions about the methodology, corrections, and offers to help: jackyliangindex@gmail.com.
+
+## Version history
+
+- 0.3, December 12, 2026:
+  - The clock starts when the victim is first publicly named (was: the first report of any kind).
+  - "Expected to respond" covers both the place of the attack and the victim's home.
+  - A joint letter is a formal step for its lead author and words for co-signers.
+  - Harmful conduct never earns "Raised first".
+  - Drafts are checked automatically and by a second AI model before review, and every scored record is re-checked weekly.
+- 0.2, December 12, 2026:
+  - Added 10 points for the first official to raise the case.
+  - Score totals are capped at 100.
+  - Scores are computed by the pipeline and published in data/scores.json.
+- 0.1, December 12, 2026: first version.

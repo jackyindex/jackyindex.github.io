@@ -1,0 +1,150 @@
+# The Jacky Index
+
+In memory of Jacky Liang (梁杰财), a 42-year-old chef attacked on a Brooklyn subway train on November 25, 2026, who died on December 4.
+
+The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve.
+It is built only from public, sourced records, scored 0 to 100 per incident, regardless of party.
+
+## The score
+
+Score = Action + Showed up + Words + Raised first − Harm, from 0 to 100.
+
+| Part | Up to | Earned by |
+|---|---|---|
+| Action | 70 | Outcomes (25), formal steps (15), organizing (15), commitments (5) |
+| Showed up | 20 | Vigils, rallies, meetings, visiting the family (10 each) |
+| Words | 10 | The first public statement |
+| Raised first | 10 | The earliest verified public response to the case, by any official |
+| Harm | −30 | Blaming the victim, downplaying the attack, scapegoating the community |
+
+Talk is cheap: 70 of 100 points can only be earned by doing something.
+Every part except Raised first is multiplied by speed, counted from the day the victim was first publicly named.
+Actions are also scaled by office power, so a mayor or governor must do more for the same points.
+The full definition is in [METHODOLOGY.md](METHODOLOGY.md).
+
+## Sources
+
+A record counts only if it cites one of these:
+
+- the official's own government website,
+- the official's own X account,
+- a news outlet with its own newsroom, left-leaning, right-leaning or center, including major Chinese-language papers.
+
+Opinion pieces, Wikipedia and blogs are not evidence.
+The allowed outlets are listed in `source_policy` in the data file.
+
+## How records are made
+
+1. **Collect.** A daily job reads officials' press pages and the RSS feeds of news outlets across the political spectrum, and keeps a copy of every page that mentions the case.
+2. **Extract.** Claude Opus drafts candidate records from those pages.
+3. **Verify.** Plain-code checks confirm the quote is in the source word for word, the official's name appears in it, and the date is possible.
+   A second model, Claude Sonnet, then checks each draft on its own: it reads only the source and the claim, never the first model's reasoning, and answers separately whether it is the right person, whether it happened as described, on that date, and of that kind.
+   Its evidence must also appear in the source word for word.
+4. **Review.** A named reviewer checks each candidate against its source, then promotes it or rejects it with a reason.
+   Flagged drafts are listed first, and promoting one requires a written reason.
+   A second reviewer approves the change before it is published.
+5. **Score.** Scores are computed from reviewed records only and written to `data/scores.json`, which the page displays.
+
+Every week, an audit re-checks every scored record against its source with the same checks, lists expected officials with no response along with whether anything was actually watching them, and lists officials the model saw acting who are not tracked yet.
+The audit changes nothing by itself; it opens a pull request for a person to act on.
+
+The checks are advisory.
+Two models from the same family can share blind spots, so a pass is not proof, and every record is still a person's decision.
+
+Nothing a visitor does changes the data.
+Anyone can suggest a source with the "Suggest a source" button on the page, which opens a short form; a reviewer checks every suggestion.
+
+## Repository layout
+
+| Path | What it is |
+|---|---|
+| `index.html` | The page. It reads the two data files below. |
+| `data/jacky-liang.json` | The evidence: incident, officials, records, scoring rules, source policy. Edited only through review. |
+| `data/scores.json` | Generated scores. Never edit by hand. |
+| `data/watch.json` | What the daily job reads: press pages, outlet feeds, model settings. |
+| `data/runs/<date>/manifest.json` | What each daily run fetched. |
+| `data/raw/` | Copies of source pages, by content hash. Not in this repository: see "Evidence copies". |
+| `data/candidates/<date>.json` | Drafts from each run, with review decisions. |
+| `data/audits/<date>.json` | Weekly audit reports. |
+| `data/llm-cache/` | Every model response, keyed by a hash of its request. |
+| `img/` | Official photos and the memorial portrait. Credits are in the data file. |
+| `pipeline/` | The Python pipeline. |
+| `tests/` | Tests, including locked expected scores. |
+| `LICENSE`, `LICENSE-DATA.md` | Licenses for the code, and for the data and documentation. |
+| `METHODOLOGY.md` | The definition of the index. |
+| `REVIEW.md` | Open review items and rubric questions. |
+
+## Running it
+
+Requires Python 3.12 or later and [Poetry](https://python-poetry.org/).
+
+```sh
+poetry install --no-root
+poetry run python -m pipeline daily            # collect, extract, verify, score, validate (today, New York time)
+poetry run python -m pipeline pending          # candidates waiting for review, flagged ones first
+poetry run python -m pipeline promote <id> --by "Your Name"
+poetry run python -m pipeline promote <id> --by "Your Name" --override "why the flag is wrong"
+poetry run python -m pipeline reject <id> --by "Your Name" --reason "why"
+poetry run python -m pipeline score            # recompute data/scores.json
+poetry run python -m pipeline validate         # check data, sources and scores
+poetry run python -m pipeline audit            # weekly re-check of every scored record
+```
+
+Extraction calls the Claude API.
+Locally, sign in with `ant auth login` or set `ANTHROPIC_API_KEY`; in GitHub Actions, add `ANTHROPIC_API_KEY` as a repository secret.
+
+To view the page locally, serve the folder, for example with `python3 -m http.server`, and open `http://localhost:8000`.
+Opening `index.html` as a file does not work, because the page loads its data with `fetch`.
+
+## Reproducibility
+
+- Every page the pipeline read is stored by its content hash (a fingerprint), so any day can be re-extracted from exactly what was fetched.
+- Model responses are cached by request hash; `python -m pipeline extract --date <day> --offline` reproduces a past day without calling the API.
+- Scores depend only on the reviewed records and the scoring rules in the data file, never on the clock.
+- The model, prompt version and effort are recorded with every candidate file.
+- `poetry.lock` pins every dependency.
+
+## Evidence copies
+
+The pages the pipeline reads belong to their publishers, so the copies are not published here.
+This repository keeps each page's fingerprint (SHA-256) in `data/runs/<date>/manifest.json`; the copies themselves live in a private repository, `jk-index-evidence`.
+Anyone given a copy can confirm it is the exact page that was read: the pipeline refuses a copy whose fingerprint does not match.
+
+To work with the copies locally, clone the private repository into `data/raw/`:
+
+```sh
+git clone git@github.com:<owner>/jk-index-evidence.git data/raw
+```
+
+Without it, scoring, validation and tests still work; re-extracting or re-verifying a past day does not, and says so.
+The workflows check the private repository out into `data/raw/` and push new copies to it after each run.
+They need a repository secret, `EVIDENCE_TOKEN`: a fine-grained token with read and write access to the contents of `jk-index-evidence` only.
+Reviewers who need to see a source as it was read can be given read access to it.
+
+## Development
+
+```sh
+poetry run pytest -q
+poetry run ruff check . && poetry run ruff format --check .
+```
+
+`.github/workflows/ci.yml` runs these on every change, and `.github/workflows/daily.yml` runs the daily job and opens a pull request for review.
+
+## Photos
+
+Official photos come from each official's own website where possible.
+Where a site blocks automated requests or has no usable portrait, the photo comes from Wikimedia Commons, credited with its author and license on the page.
+The memorial portrait of Jacky Liang is used in his memory; it will be removed at the family's request.
+
+## Contact and contributing
+
+The Jacky Index is an open-source project, and we are happy to collaborate.
+For questions, corrections, or to help, email [jackyliangindex@gmail.com](mailto:jackyliangindex@gmail.com).
+To suggest a source, use the "Suggest a source" button on the page.
+Pull requests are welcome; every change to a record goes through the same review as the daily pipeline.
+
+## License
+
+- Code (`pipeline/`, `tests/`, `index.html`, `.github/`): MIT, in [LICENSE](LICENSE).
+- Data and documentation: CC BY 4.0, in [LICENSE-DATA.md](LICENSE-DATA.md).
+- Not covered: officials' photos (each keeps its own license, listed in the data file), the memorial portrait of Jacky Liang, quoted excerpts, and the copies of source pages, which belong to their publishers and are kept privately.

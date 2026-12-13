@@ -1,0 +1,59 @@
+name: Suggest a source
+description: Point us to something an official did, with a link. A reviewer checks it before it counts.
+title: "Source: "
+labels: ["source-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Every suggestion is checked against its source by a reviewer before it is scored.
+        Accepted sources: the official's own website or X account, or a news outlet with its own newsroom, left, right or center.
+        Opinion pieces, Wikipedia and blogs are not accepted.
+  - type: input
+    id: official
+    attributes:
+      label: Official
+      description: Name and office, for example "Carl Wilson, NYC Council District 3".
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Source link
+      description: The page that shows what the official did.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date it happened
+      description: YYYY-MM-DD, if you know it.
+      placeholder: "2026-12-11"
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of response
+      options:
+        - "Words: a statement, post or remarks"
+        - "Showed up: vigil, rally, meeting, visited the family"
+        - "Organized: led a march or rally, convened a public meeting"
+        - "Formal step: bill, hearing, letter, official request"
+        - "Outcome: something that happened because of them"
+        - "Commitment: a specific public promise"
+        - "Harmful: blaming the victim, downplaying, scapegoating"
+        - "Not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What they did
+      description: One or two sentences. A short quote from the source helps.
+    validations:
+      required: true
+  - type: input
+    id: incident
+    attributes:
+      label: Incident
+      value: Jacky Liang

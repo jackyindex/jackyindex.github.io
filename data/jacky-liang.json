@@ -1,0 +1,2143 @@
+{
+ "incident": {
+  "id": "jacky-liang",
+  "name": "Jacky Liang",
+  "name_zh": "梁杰财",
+  "attack": "2026-11-25",
+  "public": "2026-11-30",
+  "public_note": "The date Liang was first publicly named: ABC7 New York, Nov 30, 5:36 PM ET (\"Liang Jie Chai\"), confirmed by an archived copy from that evening. CBS New York reported the assault on Nov 28 without naming him. Response times count from this date.",
+  "died": "2026-12-04",
+  "place": "D train to Fort Hamilton Parkway station, Brooklyn",
+  "facts": "42-year-old chef attacked by three minors (a 12-year-old, now 13; a 15-year-old; a 17-year-old) on his way home from work. Died Dec 4. Medical examiner ruled it a homicide.",
+  "sources": [
+   "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+   "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/",
+   "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
+  ],
+  "keywords": [
+   "Jacky Liang",
+   "Jie Cai Liang",
+   "Liang Jie Cai",
+   "Jacky Jie Cai",
+   "梁杰财",
+   "梁傑財"
+  ]
+ },
+ "officials": [
+  {
+   "id": "mamdani",
+   "name": "Zohran Mamdani",
+   "role": "Mayor of New York City",
+   "party": "Democrat",
+   "expected": true,
+   "x": "NYCMayor",
+   "note": "Criticized as slow to respond and for not attending the Dec 5 march (ABC7 New York, NBC New York).",
+   "tier": "executive",
+   "photo": {
+    "file": "img/mamdani.jpg",
+    "source": "https://www.nyc.gov/mayors-office",
+    "from": "official site",
+    "license": "Official government website"
+   },
+   "expected_why": "Citywide office: covers both the station and his home."
+  },
+  {
+   "id": "gonzalez",
+   "name": "Eric Gonzalez",
+   "role": "Brooklyn District Attorney",
+   "party": "Democrat",
+   "expected": true,
+   "x": "BrooklynDA",
+   "tier": "prosecutor",
+   "photo": {
+    "file": "img/gonzalez.jpg",
+    "source": "https://www.brooklynda.org/eric-gonzalez/",
+    "from": "official site",
+    "license": "Official government website"
+   },
+   "expected_why": "Brooklyn-wide office: covers both the station and his home."
+  },
+  {
+   "id": "hochul",
+   "name": "Kathy Hochul",
+   "role": "Governor of New York",
+   "party": "Democrat",
+   "expected": true,
+   "x": "GovKathyHochul",
+   "tier": "executive",
+   "photo": {
+    "file": "img/hochul.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul_2026.jpg",
+    "from": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0"
+   },
+   "expected_why": "Statewide office: covers both the station and his home."
+  },
+  {
+   "id": "malliotakis",
+   "name": "Nicole Malliotakis",
+   "role": "U.S. Representative, NY-11",
+   "party": "Republican",
+   "expected": true,
+   "x": "NMalliotakis",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/malliotakis.jpg",
+    "source": "https://malliotakis.house.gov/about/meetnicole",
+    "from": "official site",
+    "license": "Official government website"
+   },
+   "expected_why": "Her Dec 9 release calls Liang her constituent."
+  },
+  {
+   "id": "trump",
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "party": "Republican",
+   "expected": false,
+   "tier": "executive",
+   "photo": {
+    "file": "img/trump.jpg",
+    "source": "https://www.whitehouse.gov/administration/donald-j-trump/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "zhuang",
+   "name": "Susan Zhuang",
+   "role": "NYC Council member, District 43",
+   "party": "Democrat",
+   "expected": true,
+   "x": "CMSusanZhuang",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/zhuang.jpg",
+    "source": "https://council.nyc.gov/susan-zhuang/",
+    "from": "official site",
+    "license": "Official government website"
+   },
+   "expected_why": "Liang lived in her Council district (her own words, reported by Gothamist)."
+  },
+  {
+   "id": "meng",
+   "name": "Grace Meng",
+   "role": "U.S. Representative, NY-6",
+   "party": "Democrat",
+   "expected": false,
+   "x": "RepGraceMeng",
+   "note": "On Dec 7 and Dec 10 she posted that her Dec 5 rally remarks were taken out of context. The original remarks have not been located; nothing about them is scored.",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/meng.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grace_Meng_Official_Congressional_Photo.jpg",
+    "from": "Wikimedia Commons",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "james",
+   "name": "Letitia James",
+   "role": "New York Attorney General",
+   "party": "Democrat",
+   "expected": true,
+   "x": "NewYorkStateAG",
+   "tier": "prosecutor",
+   "photo": {
+    "file": "img/james.jpg",
+    "source": "https://ag.ny.gov/about/meet-letitia-james",
+    "from": "official site",
+    "license": "Official government website"
+   },
+   "expected_why": "Statewide office: covers both the station and his home."
+  },
+  {
+   "id": "marte",
+   "name": "Christopher Marte",
+   "role": "NYC Council member, District 1",
+   "party": "Democrat",
+   "expected": false,
+   "x": "chrisdmarte",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/marte.jpg",
+    "source": "https://council.nyc.gov/christopher-marte/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "wu",
+   "name": "Michelle Wu",
+   "role": "Mayor of Boston",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "executive",
+   "photo": {
+    "file": "img/wu.jpg",
+    "source": "https://www.boston.gov/departments/mayors-office",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "jeffries",
+   "name": "Hakeem Jeffries",
+   "role": "U.S. Representative, NY-8",
+   "party": "Democrat",
+   "expected": false,
+   "x": "RepJeffries",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/jeffries.jpg",
+    "source": "https://jeffries.house.gov/about/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "levine",
+   "name": "Mark Levine",
+   "role": "NYC Comptroller",
+   "party": "Democrat",
+   "expected": true,
+   "x": "MarkLevineNYC",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/levine.jpg",
+    "source": "https://comptroller.nyc.gov/about/about-mark-levine/",
+    "from": "official site",
+    "license": "Official government website"
+   },
+   "expected_why": "Citywide office: covers both the station and his home."
+  },
+  {
+   "id": "velazquez",
+   "name": "Nydia Velázquez",
+   "role": "U.S. Representative, NY-7",
+   "party": "Democrat",
+   "expected": false,
+   "x": "NydiaVelazquez",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/velazquez.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nydia_Vel%C3%A1zquez_official_portrait.jpg",
+    "from": "Wikimedia Commons",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "sairitupac",
+   "name": "Illapa Sairitupac",
+   "role": "NY Assembly member-elect",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "williams",
+   "name": "Jumaane Williams",
+   "role": "NYC Public Advocate",
+   "party": "Democrat",
+   "expected": true,
+   "x": "JumaaneWilliams",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/williams.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jumaane_Williams.jpg",
+    "from": "Wikimedia Commons",
+    "license": "CC BY 4.0"
+   },
+   "expected_why": "Citywide office: covers both the station and his home."
+  },
+  {
+   "id": "reynoso",
+   "name": "Antonio Reynoso",
+   "role": "Brooklyn Borough President",
+   "party": "Democrat",
+   "expected": true,
+   "x": "BKBPReynoso",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/reynoso.jpg",
+    "source": "https://www.brooklynbp.nyc.gov/about-bkbpreynoso/",
+    "from": "official site",
+    "license": "Official government website"
+   },
+   "expected_why": "Brooklyn-wide office: covers both the station and his home."
+  },
+  {
+   "id": "schumer",
+   "name": "Chuck Schumer",
+   "role": "U.S. Senator, New York",
+   "party": "Democrat",
+   "expected": true,
+   "x": "SenSchumer",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/schumer.jpg",
+    "source": "https://www.schumer.senate.gov/about/biography",
+    "from": "official site",
+    "license": "Official government website"
+   },
+   "expected_why": "Statewide office: covers both the station and his home."
+  },
+  {
+   "id": "gillibrand",
+   "name": "Kirsten Gillibrand",
+   "role": "U.S. Senator, New York",
+   "party": "Democrat",
+   "expected": true,
+   "x": "SenGillibrand",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/gillibrand.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kirsten_Gillibrand,_official_photo,_116th_Congress.jpg",
+    "from": "Wikimedia Commons",
+    "license": "Public domain"
+   },
+   "expected_why": "Statewide office: covers both the station and his home."
+  },
+  {
+   "id": "aoc",
+   "name": "Alexandria Ocasio-Cortez",
+   "role": "U.S. Representative, NY-14",
+   "party": "Democrat",
+   "expected": false,
+   "x": "RepAOC",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/aoc.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
+    "from": "Wikimedia Commons",
+    "license": "Public domain"
+   },
+   "note": "Her first public response came Dec 7, 12 days after the attack and 3 days after Liang died (date from her own post)."
+  },
+  {
+   "id": "menin",
+   "name": "Julie Menin",
+   "role": "NYC Council Speaker",
+   "party": "Democrat",
+   "expected": false,
+   "x": "NYCSpeaker",
+   "tier": "legislator",
+   "photo": {
+    "file": "img/menin.jpg",
+    "source": "https://council.nyc.gov/julie-menin/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "wilson",
+   "name": "Carl Wilson",
+   "role": "NYC Council member, District 3",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show. Led the letter; his district includes Sony Hall.",
+   "photo": {
+    "file": "img/wilson.jpg",
+    "source": "https://council.nyc.gov/carl-wilson/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "osse",
+   "name": "Chi Ossé",
+   "role": "NYC Council member, District 36",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/osse.jpg",
+    "source": "https://council.nyc.gov/chi-osse/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "abreu",
+   "name": "Shaun Abreu",
+   "role": "NYC Council Majority Leader, District 7",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/abreu.jpg",
+    "source": "https://council.nyc.gov/shaun-abreu/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "nantasha-williams",
+   "name": "Nantasha Williams",
+   "role": "NYC Council Deputy Speaker, District 27",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/nantasha-williams.jpg",
+    "source": "https://council.nyc.gov/nantasha-williams/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "ung",
+   "name": "Sandra Ung",
+   "role": "NYC Council Deputy Majority Leader, District 20",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/ung.jpg",
+    "source": "https://council.nyc.gov/sandra-ung/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "linda-lee",
+   "name": "Linda Lee",
+   "role": "NYC Council member, District 23",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/linda-lee.jpg",
+    "source": "https://council.nyc.gov/linda-lee/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "wong",
+   "name": "Phil Wong",
+   "role": "NYC Council member, District 30",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/wong.jpg",
+    "source": "https://council.nyc.gov/phil-wong/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "won",
+   "name": "Julie Won",
+   "role": "NYC Council member, District 26",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/won.jpg",
+    "source": "https://council.nyc.gov/julie-won/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "louis",
+   "name": "Farah N. Louis",
+   "role": "NYC Council member, District 45",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/louis.jpg",
+    "source": "https://council.nyc.gov/farah-louis/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "epstein",
+   "name": "Harvey Epstein",
+   "role": "NYC Council member, District 2",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/epstein.jpg",
+    "source": "https://council.nyc.gov/harvey-epstein/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "maloney",
+   "name": "Virginia Maloney",
+   "role": "NYC Council member, District 4",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/maloney.jpg",
+    "source": "https://council.nyc.gov/virginia-maloney/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "aviles",
+   "name": "Alexa Avilés",
+   "role": "NYC Council member, District 38",
+   "party": "Democrat",
+   "expected": true,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/aviles.jpg",
+    "source": "https://council.nyc.gov/alexa-aviles/",
+    "from": "official site",
+    "license": "Official government website"
+   },
+   "expected_why": "The Fort Hamilton Pkwy D station is in her Council district (NYC Open Data)."
+  },
+  {
+   "id": "hanif",
+   "name": "Shahana Hanif",
+   "role": "NYC Council member, District 39",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/hanif.jpg",
+    "source": "https://council.nyc.gov/shahana-hanif/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "hankerson",
+   "name": "Ty Hankerson",
+   "role": "NYC Council member, District 28",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/hankerson.jpg",
+    "source": "https://council.nyc.gov/ty-hankerson/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "gutierrez",
+   "name": "Jennifer Gutiérrez",
+   "role": "NYC Council member, District 34",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/gutierrez.jpg",
+    "source": "https://council.nyc.gov/jennifer-gutierrez/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "chris-banks",
+   "name": "Chris Banks",
+   "role": "NYC Council member, District 42",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/chris-banks.jpg",
+    "source": "https://council.nyc.gov/chris-banks/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "krishnan",
+   "name": "Shekar Krishnan",
+   "role": "NYC Council member, District 25",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/krishnan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shekar_Krishnan_20260527_(cropped).png",
+    "from": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "author": "Sumanah"
+   }
+  },
+  {
+   "id": "gennaro",
+   "name": "James F. Gennaro",
+   "role": "NYC Council member, District 24",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/gennaro.jpg",
+    "source": "https://council.nyc.gov/james-gennaro/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "brewer",
+   "name": "Gale Brewer",
+   "role": "NYC Council member, District 6",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/brewer.jpg",
+    "source": "https://council.nyc.gov/gale-brewer/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "restler",
+   "name": "Lincoln Restler",
+   "role": "NYC Council member, District 33",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/restler.jpg",
+    "source": "https://council.nyc.gov/lincoln-restler/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "brooks-powers",
+   "name": "Selvena N. Brooks-Powers",
+   "role": "NYC Council member, District 31",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/brooks-powers.jpg",
+    "source": "https://council.nyc.gov/selvena-brooks-powers/",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "nadler",
+   "name": "Jerrold Nadler",
+   "role": "U.S. Representative, NY-12",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/nadler.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jerry_Nadler_116th_Congress_official_portrait_(cropped).jpg",
+    "from": "Wikimedia Commons",
+    "license": "Public domain",
+    "author": "U.S. House Office of Photography"
+   }
+  },
+  {
+   "id": "hoylman-sigal",
+   "name": "Brad Hoylman-Sigal",
+   "role": "Manhattan Borough President",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/hoylman-sigal.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:(06-06-19)_NY_State_Senator_Brad_Hoylman_during_Senate_Session_at_the_NY_State_Capitol,_Albany_NY_(cropped).jpg",
+    "from": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "author": "New York Senate Photo"
+   }
+  },
+  {
+   "id": "kristen-gonzalez",
+   "name": "Kristen Gonzalez",
+   "role": "NY State Senator, District 59",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/kristen-gonzalez.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_State_Senator_Kristen_Gonzalez.jpg",
+    "from": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "author": "Tessa Bury"
+   }
+  },
+  {
+   "id": "bottcher",
+   "name": "Erik Bottcher",
+   "role": "NY State Senator, District 47",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/bottcher.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Erik_Bottcher_MTA_2024_(cropped).jpg",
+    "from": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "author": "Metropolitan Transportation Authority"
+   }
+  },
+  {
+   "id": "liu",
+   "name": "John Liu",
+   "role": "NY State Senator, District 16",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/liu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:(06-14-19)_NY_State_Senator_John_Liu_during_Senate_Session_at_the_NY_State_Capitol,_Albany_NY_(cropped).jpg",
+    "from": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "author": "New York Senate Photo"
+   }
+  },
+  {
+   "id": "grace-lee",
+   "name": "Grace Lee",
+   "role": "NY Assembly member, District 66",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/grace-lee.jpg",
+    "source": "https://nyassembly.gov/mem/Grace-Lee",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "simone",
+   "name": "Tony Simone",
+   "role": "NY Assembly member, District 75",
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Signed the Dec 11 letter urging Sony Hall to cancel Azealia Banks's show.",
+   "photo": {
+    "file": "img/simone.jpg",
+    "source": "https://nyassembly.gov/mem/Tony-Simone",
+    "from": "official site",
+    "license": "Official government website"
+   }
+  },
+  {
+   "id": "chan",
+   "name": "Stephen T. Chan",
+   "role": "NY State Senator, District 17",
+   "party": "Republican",
+   "expected": false,
+   "tier": "legislator",
+   "note": "Issued an official statement on the attack demanding a hate crime investigation. Not marked expected: no accepted source says Liang lived in his district.",
+   "photo": {
+    "file": "img/chan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:(01-08-25)_NYS_Senator_Steve_Chan_-_54256916600_(cropped).jpg",
+    "from": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "author": "NY Senate Photo"
+   }
+  },
+  {
+   "id": "goldman",
+   "name": "Dan Goldman",
+   "role": "U.S. Representative, NY-10",
+   "party": "Democrat",
+   "x": "RepDanGoldman",
+   "expected_why": "The station is in NY-10 (U.S. Census geocoder). He leaves office Jan 3, 2027.",
+   "expected": true,
+   "tier": "legislator",
+   "photo": {
+    "file": "img/goldman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dan_Goldman,_official_portrait_(119th_Congress)_(1).jpg",
+    "from": "Wikimedia Commons",
+    "license": "Public domain",
+    "author": "Brendan O'Hara"
+   }
+  },
+  {
+   "id": "sutton",
+   "name": "Sam Sutton",
+   "role": "NY State Senator, District 22",
+   "party": "Democrat",
+   "expected_why": "The station is in Senate District 22 (U.S. Census geocoder).",
+   "expected": true,
+   "tier": "legislator",
+   "photo": {
+    "file": "img/sutton.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:(05-27-25)_NYS_Senator_Sam_Sutton_(cropped).jpg",
+    "from": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "author": "NY Senate Photo"
+   }
+  },
+  {
+   "id": "mitaynes",
+   "name": "Marcela Mitaynes",
+   "role": "NY Assembly Member, District 51",
+   "party": "Democrat",
+   "expected_why": "The station is in Assembly District 51 (U.S. Census geocoder).",
+   "expected": true,
+   "tier": "legislator",
+   "photo": {
+    "file": "img/mitaynes.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Railcar_Acceptance_%26_Testing_Facility_Marcela_Mitaynes_(cropped).jpg",
+    "from": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "author": "Metropolitan Transportation Authority"
+   }
+  }
+ ],
+ "kinds": {
+  "w": "Words: statement, post, remarks",
+  "p": "Showed up: attended vigil, rally, meeting, or visited family",
+  "m": "Action, organized: led a march or rally, or convened agencies or leaders in a public meeting. Also counts as showing up.",
+  "o": "Action, outcome: something that happened because of them",
+  "f": "Action, formal step: bill, hearing, letter, official request",
+  "c": "Action, commitment: a specific public promise",
+  "h": "Harmful: blaming the victim, downplaying, scapegoating"
+ },
+ "status": {
+  "verified": "Read in the primary source (official account) or a named news outlet. Scored.",
+  "unverified": "Single secondary source, often without a date. Not scored until confirmed.",
+  "claim": "The official's own claim of credit. Recorded for review, not scored."
+ },
+ "records": [
+  {
+   "id": "mamdani-1",
+   "official": "mamdani",
+   "kind": "w",
+   "date": "2026-12-02",
+   "summary": "Posted that the assault was horrific and despicable.",
+   "excerpt": "The brutal assault on Liang Jie Cai, who was just trying to get home after a long day of work, was horrific and despicable.",
+   "source": "https://x.com/NYCMayor/status/2128244404267995444",
+   "source_name": "@NYCMayor on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "mamdani-2",
+   "official": "mamdani",
+   "kind": "p",
+   "date": "2026-12-04",
+   "summary": "Visited the family at home after Liang died.",
+   "excerpt": "Today, he tragically succumbed to his injuries ... I just left Jacky's family's home (from the Chinese version of the same post)",
+   "source": "https://x.com/NYCMayor/status/2129078068656456059",
+   "source_name": "@NYCMayor on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "mamdani-3",
+   "official": "mamdani",
+   "kind": "f",
+   "date": "2026-12-06",
+   "summary": "Asked President Trump to grant visas so the family could come to New York.",
+   "excerpt": "I just got off the phone with President Trump. I requested that he grant visas to the families of the New Yorkers who...",
+   "source": "https://x.com/NYCMayor/status/2129774219688812555",
+   "source_name": "@NYCMayor on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "mamdani-4",
+   "official": "mamdani",
+   "kind": "o",
+   "date": "2026-12-08",
+   "summary": "NYPD deployed 100 additional officers to the subway, citing the killing.",
+   "excerpt": "since the horrific killing of Jacky Liang, the NYPD has deployed 100 additional officers to our subway system.",
+   "source": "https://x.com/NYCMayor/status/2130343247734243351",
+   "source_name": "@NYCMayor on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "mamdani-5",
+   "official": "mamdani",
+   "kind": "m",
+   "date": "2026-12-09",
+   "summary": "Convened a City Hall roundtable with Asian American community leaders.",
+   "excerpt": "Jacky Liang should be alive today.",
+   "source": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
+   "source_name": "ABC7 New York",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "mamdani-6",
+   "official": "mamdani",
+   "kind": "c",
+   "date": "2026-12-09",
+   "summary": "Committed to quarterly standing meetings with Asian American leaders.",
+   "source": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
+   "source_name": "ABC7 New York",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Re-check at 90 days whether the first meeting happened."
+  },
+  {
+   "id": "gonzalez-1",
+   "official": "gonzalez",
+   "kind": "w",
+   "date": "2026-12-04",
+   "summary": "Official statement calling the killing a horrific and senseless act of violence.",
+   "source": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+   "source_name": "Brooklyn DA press release",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "excerpt": "This was a horrific and senseless act of violence.",
+   "also": [
+    "https://x.com/BrooklynDA/status/2128972122584154353"
+   ]
+  },
+  {
+   "id": "gonzalez-2",
+   "official": "gonzalez",
+   "kind": "o",
+   "date": "2026-12-07",
+   "summary": "Upgraded the charge against the 17-year-old, charged as an adult, to murder. (The 13-year-old's Family Court case is prosecuted by the NYC Law Department, not the DA.)",
+   "source": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+   "source_name": "ABC7 New York",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Corrected Dec 12: earlier text credited the DA with the 13-year-old's murder petition, which the NYC Law Department filed. Open question: whether doing the office's core duty (prosecuting) earns full outcome credit.",
+   "also": [
+    "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+   ],
+   "excerpt": "The Brooklyn District Attorney's Office on Monday said it also upgraded the charge against the 17-year-old to murder"
+  },
+  {
+   "id": "gonzalez-3",
+   "official": "gonzalez",
+   "kind": "w",
+   "date": "2026-12-12",
+   "summary": "Reaffirmed his office will vigorously pursue justice.",
+   "excerpt": "reaffirm my office's commitment to vigorously pursue justice on his behalf.",
+   "source": "https://x.com/BrooklynDA/status/2131922404264058896",
+   "source_name": "@BrooklynDA on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "hochul-1",
+   "official": "hochul",
+   "kind": "w",
+   "date": "2026-12-05",
+   "summary": "Posted that Liang should still be here with his family.",
+   "excerpt": "He should still be here with his family.",
+   "source": "https://x.com/GovKathyHochul/status/2129340948458926555",
+   "source_name": "@GovKathyHochul on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "hochul-2",
+   "official": "hochul",
+   "kind": "o",
+   "date": "2026-12-08",
+   "summary": "Announced National Guard expansion to 35 more subway stations, naming Liang's murder.",
+   "excerpt": "the brutal, callous, cold-hearted murder of Jacky Liang.",
+   "source": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+   "source_name": "Governor's office transcript",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "also": [
+    "https://x.com/GovKathyHochul/status/2130364482832810235"
+   ]
+  },
+  {
+   "id": "malliotakis-1",
+   "official": "malliotakis",
+   "kind": "w",
+   "date": "2026-12-07",
+   "summary": "Called for tougher state laws on youth violent crime, citing Raise the Age.",
+   "source": "https://x.com/NMalliotakis/status/2130010419313967319",
+   "source_name": "@NMalliotakis on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "malliotakis-2",
+   "official": "malliotakis",
+   "kind": "f",
+   "date": "2026-12-07",
+   "summary": "Sent a letter to U.S. Attorney Joseph Nocella Jr. requesting a federal investigation.",
+   "excerpt": "requesting a federal investigation into the fatal assault on Jie Cai Liang",
+   "source": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+   "source_name": "Malliotakis press release",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "also": [
+    "https://x.com/NMalliotakis/status/2129980073671368764"
+   ]
+  },
+  {
+   "id": "trump-1",
+   "official": "trump",
+   "kind": "o",
+   "date": "2026-12-06",
+   "summary": "Approved visas for Liang's family at the mayor's request.",
+   "source": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+   "source_name": "NBC New York",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Same result as mamdani-3. Decide how credit is shared."
+  },
+  {
+   "id": "trump-2",
+   "official": "trump",
+   "kind": "w",
+   "date": "2026-12-07",
+   "summary": "Called the attack terrible.",
+   "source": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+   "source_name": "ABC7 New York",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "He also called the 13-year-old suspect an animal. Not marked harmful: it is about a suspect, not the Asian community."
+  },
+  {
+   "id": "zhuang-1",
+   "official": "zhuang",
+   "kind": "w",
+   "date": "2026-12-01",
+   "summary": "Posted about the attack on Liang Jie Cai and other southern Brooklyn residents.",
+   "excerpt": "In light of the awful attacks against Southern Brooklynites like Liang Jie Cai...",
+   "source": "https://x.com/CMSusanZhuang/status/2127879173410554306",
+   "source_name": "@CMSusanZhuang on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "zhuang-2",
+   "official": "zhuang",
+   "kind": "m",
+   "date": "2026-12-05",
+   "summary": "Organized and led the march from Cadman Plaza across the Brooklyn Bridge to City Hall, announced Dec 2 with more than ten fellow officials; reported at over 10,000 marchers.",
+   "source": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+   "source_name": "CBS New York",
+   "also": [
+    "https://x.com/CMSusanZhuang/status/2128240154154529191",
+    "https://www.singtaousa.com/2026/12/03/news/usa/zhuang-wen-yi-protest-parade/",
+    "https://www.worldjournal.com/wj/story/121470/9922750",
+    "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Crowd size: Fox News reports an NYPD estimate of roughly 10,000, matching World Journal's 10,000+."
+  },
+  {
+   "id": "zhuang-3",
+   "official": "zhuang",
+   "kind": "w",
+   "date": "2026-12-06",
+   "summary": "Called for a full hate-crime investigation, more subway patrols, and not being soft on crime.",
+   "source": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+   "source_name": "@CMSusanZhuang on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "zhuang-4",
+   "official": "zhuang",
+   "kind": "m",
+   "date": "2026-12-09",
+   "summary": "Convened a public safety town hall with NYPD, FDNY, MTA, the Mayor's Office of Immigrant Affairs and other agencies, with Council Speaker Julie Menin.",
+   "source": "https://x.com/CMSusanZhuang/status/2130711170206314831",
+   "source_name": "@CMSusanZhuang on X",
+   "also": [
+    "https://x.com/CMSusanZhuang/status/2131062347443925348",
+    "https://www.singtaousa.com/2026/12/11/news/usa/liang-jie-cai-murder-asian-community-concerns/",
+    "https://council.nyc.gov/press/2026/12/09/3419/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "zhuang-5",
+   "official": "zhuang",
+   "kind": "o",
+   "date": "2026-12-10",
+   "summary": "Claims the march forced the response: 100 more NYPD officers in the subway and more National Guard.",
+   "excerpt": "We demanded to be heard. We demanded more patrols. By Tuesday we forced this response.",
+   "source": "https://x.com/CMSusanZhuang/status/2131064407631204820",
+   "source_name": "@CMSusanZhuang on X (graphic)",
+   "status": "claim",
+   "retrieved": "2026-12-12",
+   "review_note": "Her own claim. Score only if independent reporting attributes the deployments to the march."
+  },
+  {
+   "id": "zhuang-6",
+   "official": "zhuang",
+   "kind": "p",
+   "date": "2026-12-12",
+   "summary": "Spoke at the National Action Network event with Rev. Al Sharpton and Rep. Meng.",
+   "source": "https://x.com/CMSusanZhuang/status/2131781940567294171",
+   "source_name": "@CMSusanZhuang on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "meng-1",
+   "official": "meng",
+   "kind": "w",
+   "date": "2026-12-04",
+   "summary": "Posted that she was deeply saddened by Liang's death.",
+   "source": "https://x.com/RepGraceMeng/status/2129007734250975281",
+   "source_name": "@RepGraceMeng on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "meng-2",
+   "official": "meng",
+   "kind": "p",
+   "date": "2026-12-05",
+   "summary": "Joined the Brooklyn rally with Council member Zhuang.",
+   "source": "https://x.com/RepGraceMeng/status/2129326704438980941",
+   "source_name": "@RepGraceMeng on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "meng-3",
+   "official": "meng",
+   "kind": "w",
+   "date": "2026-12-08",
+   "summary": "Spoke on the House floor and led a moment of silence as chair of the Congressional Asian Pacific American Caucus.",
+   "source": "https://x.com/RepGraceMeng/status/2130481365590180344",
+   "source_name": "@RepGraceMeng on X",
+   "also": [
+    "https://meng.house.gov/media-center/press-releases/meng-leads-moment-silence-house-floor-honoring-life-jacky-liang",
+    "https://www.singtaousa.com/2026/12/09/news/china/us-house-mourns-chinese-chef-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Leading a House moment of silence is more than a post. Decide whether it should count as a formal step."
+  },
+  {
+   "id": "meng-4",
+   "official": "meng",
+   "kind": "p",
+   "date": "2026-12-12",
+   "summary": "Joined the Jacky Liang Day rally in Flushing.",
+   "source": "https://x.com/RepGraceMeng/status/2131888486990901258",
+   "source_name": "@RepGraceMeng on X",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "also": [
+    "https://meng.house.gov/media-center/press-releases/meng-joins-rev-al-sharpton-and-national-action-network-memorialize"
+   ]
+  },
+  {
+   "id": "james-1",
+   "official": "james",
+   "kind": "w",
+   "date": "2026-12-02",
+   "summary": "Posted that the attack was disgusting and inhumane.",
+   "excerpt": "What happened to this New Yorker is disgusting and inhumane.",
+   "source": "https://x.com/NewYorkStateAG/status/2128285142883950993",
+   "source_name": "@NewYorkStateAG on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "james-2",
+   "official": "james",
+   "kind": "p",
+   "date": "2026-12-05",
+   "summary": "Marched with New Yorkers calling for justice.",
+   "excerpt": "Yesterday, I marched with New Yorkers to call for justice for Jacky Jie Cai Liang. (posted Dec 6)",
+   "source": "https://x.com/NewYorkStateAG/status/2129676323404513593",
+   "source_name": "@NewYorkStateAG on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "marte-1",
+   "official": "marte",
+   "kind": "p",
+   "date": "2026-12-12",
+   "summary": "Spoke at the New York rally.",
+   "excerpt": "We all know a Jacky in our lives.",
+   "source": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+   "source_name": "NBC News",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "wu-1",
+   "official": "wu",
+   "kind": "p",
+   "date": "2026-12-12",
+   "summary": "Spoke at the Boston rally.",
+   "excerpt": "senseless act of dehumanizing violence",
+   "source": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+   "source_name": "NBC News",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "jeffries-1",
+   "official": "jeffries",
+   "kind": "w",
+   "date": "2026-12-04",
+   "summary": "Posted that he was deeply saddened.",
+   "source": "https://x.com/RepJeffries/status/2129014631012114730",
+   "source_name": "@RepJeffries on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "levine-1",
+   "official": "levine",
+   "kind": "w",
+   "date": "2026-12-04",
+   "summary": "Posted a tribute to Liang as a chef, a father, and an immigrant.",
+   "source": "https://x.com/MarkLevineNYC/status/2129048305552228838",
+   "source_name": "@MarkLevineNYC on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "velazquez-1",
+   "official": "velazquez",
+   "kind": "w",
+   "date": "2026-12-08",
+   "summary": "Joined the House moment of silence.",
+   "source": "https://x.com/NydiaVelazquez/status/2130530172411498937",
+   "source_name": "@NydiaVelazquez on X",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Corrected Dec 12 from Dec 9: the post is dated 9:09 PM Dec 8, the night of the House moment of silence."
+  },
+  {
+   "id": "sairitupac-1",
+   "official": "sairitupac",
+   "kind": "w",
+   "date": "2026-12-10",
+   "summary": "Posted that Liang should be alive and shared the family's fundraiser.",
+   "source": "https://www.worldjournal.com/wj/story/121390/9935716",
+   "source_name": "World Journal",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "williams-1",
+   "official": "williams",
+   "kind": "w",
+   "date": "2026-12-04",
+   "summary": "Official statement mourning Liang and calling for resources for the Asian community.",
+   "source": "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang",
+   "source_name": "Public Advocate press release",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "excerpt": "A family has lost a cherished husband, son, and father."
+  },
+  {
+   "id": "gonzalez-4",
+   "official": "gonzalez",
+   "kind": "o",
+   "date": "2026-12-04",
+   "summary": "Announced a grand jury indictment of the 17-year-old for second-degree attempted murder, with murder charges to follow the medical examiner's ruling.",
+   "source": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+   "source_name": "Brooklyn DA press release",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "malliotakis-3",
+   "official": "malliotakis",
+   "kind": "w",
+   "date": "2026-12-09",
+   "summary": "Spoke on the House floor honoring her constituent and urging reform of state laws.",
+   "source": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
+   "source_name": "Malliotakis press release",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "aoc-1",
+   "official": "aoc",
+   "kind": "w",
+   "date": "2026-12-07",
+   "summary": "Posted that she was horrified by the killing and stands with Asian American communities.",
+   "excerpt": "I am horrified by the brutal killing of Jacky Jie Cai Liang.",
+   "source": "https://x.com/RepAOC/status/2130050665267556750",
+   "source_name": "@RepAOC on X",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "No press release found on ocasio-cortez.house.gov (first page checked Dec 12)."
+  },
+  {
+   "id": "menin-1",
+   "official": "menin",
+   "kind": "w",
+   "date": "2026-12-04",
+   "summary": "Issued a statement on the death of Liang Jie Cai.",
+   "source": "https://council.nyc.gov/press/2026/12/04/3409/",
+   "source_name": "NYC Council press release",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "menin-2",
+   "official": "menin",
+   "kind": "p",
+   "date": "2026-12-09",
+   "summary": "Attended Council member Zhuang's community safety town hall in southern Brooklyn.",
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "source_name": "NYC Council press release",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "menin-3",
+   "official": "menin",
+   "kind": "c",
+   "date": "2026-12-09",
+   "summary": "Announced Council funding for AAPI community services newly dedicated in Liang's name.",
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "source_name": "NYC Council press release",
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Amount of new money not stated; FY2027 already had $7M for AAPI initiatives. Upgrade to outcome once allocation is published."
+  },
+  {
+   "id": "wilson-1",
+   "official": "wilson",
+   "kind": "f",
+   "date": "2026-12-11",
+   "summary": "Led a letter, signed by 31 elected officials, urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "We are writing to urge Sony Hall to cancel Azealia Banks’ scheduled December 14 performance.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "osse-1",
+   "official": "osse",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "abreu-1",
+   "official": "abreu",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "nantasha-williams-1",
+   "official": "nantasha-williams",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "ung-1",
+   "official": "ung",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "linda-lee-1",
+   "official": "linda-lee",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "wong-1",
+   "official": "wong",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "won-1",
+   "official": "won",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "louis-1",
+   "official": "louis",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "epstein-1",
+   "official": "epstein",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "maloney-1",
+   "official": "maloney",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "aviles-1",
+   "official": "aviles",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "hanif-1",
+   "official": "hanif",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "hankerson-1",
+   "official": "hankerson",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "gutierrez-1",
+   "official": "gutierrez",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "chris-banks-1",
+   "official": "chris-banks",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "krishnan-1",
+   "official": "krishnan",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "gennaro-1",
+   "official": "gennaro",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "brewer-1",
+   "official": "brewer",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "restler-1",
+   "official": "restler",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "brooks-powers-1",
+   "official": "brooks-powers",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "nadler-1",
+   "official": "nadler",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words. The letter misspells his name as \"Nalder\"."
+  },
+  {
+   "id": "hoylman-sigal-1",
+   "official": "hoylman-sigal",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "kristen-gonzalez-1",
+   "official": "kristen-gonzalez",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "bottcher-1",
+   "official": "bottcher",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "liu-1",
+   "official": "liu",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "grace-lee-1",
+   "official": "grace-lee",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "simone-1",
+   "official": "simone",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "menin-4",
+   "official": "menin",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "zhuang-7",
+   "official": "zhuang",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "marte-2",
+   "official": "marte",
+   "kind": "w",
+   "date": "2026-12-11",
+   "summary": "Co-signed a letter urging Sony Hall to cancel Azealia Banks's Dec 14 show over her racist remarks about Liang.",
+   "excerpt": "This rhetoric is cruel, dangerous, and completely unacceptable.",
+   "source": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf",
+   "source_name": "Letter to Sony Hall, via amNY",
+   "also": [
+    "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+   ],
+   "status": "verified",
+   "retrieved": "2026-12-12",
+   "review_note": "Letter signed by 31 officials (amNY's text says 29; the letter is the authority). Rule: the lead author's letter is a formal step; co-signing is words."
+  },
+  {
+   "id": "hochul-0",
+   "official": "hochul",
+   "kind": "w",
+   "date": "2026-12-02",
+   "summary": "Posted that she was horrified by the beating and that every New Yorker deserves to feel safe.",
+   "excerpt": "Horrified that a Chinese immigrant and father was brutally beaten on his way home from work in Brooklyn",
+   "source": "https://x.com/GovKathyHochul/status/2128219559706628557",
+   "source_name": "Hochul on X",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "schumer-1",
+   "official": "schumer",
+   "kind": "w",
+   "date": "2026-12-04",
+   "summary": "Condemned the attack and said his office was working to secure visas for Liang's family.",
+   "excerpt": "I am shocked and saddened by the tragic and violent attack on Liang Jie Cai",
+   "source": "https://x.com/SenSchumer/status/2128904153137094901",
+   "source_name": "Schumer on X",
+   "also": [
+    "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack"
+   ],
+   "review_note": "Visa work is scored as words only; the visa outcome is credited to Trump and Mamdani (see the open rubric question on shared credit).",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "reynoso-1",
+   "official": "reynoso",
+   "kind": "w",
+   "date": "2026-12-04",
+   "summary": "Posted that Brooklyn mourns Liang and that the City must pursue justice urgently.",
+   "excerpt": "The City must pursue justice with the urgency this case demands.",
+   "source": "https://x.com/BKBPReynoso/status/2129003064598392914",
+   "source_name": "Reynoso on X",
+   "review_note": "Posted 7:01 PM Dec 4 from @BKBPReynoso; earlier searches checked only @AntonioReynoso.",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "menin-5",
+   "official": "menin",
+   "kind": "p",
+   "date": "2026-12-05",
+   "summary": "Attended the Cadman Plaza rally for Liang.",
+   "excerpt": "Several elected officials were at the rally, including Council Speaker Julie Menin and Councilmember Susan Zhuang",
+   "source": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+   "source_name": "Gothamist",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "linda-lee-0",
+   "official": "linda-lee",
+   "kind": "w",
+   "date": "2026-12-09",
+   "summary": "Issued a statement in the Council's Dec 9 release on support for AAPI communities.",
+   "excerpt": "It is clear in the aftermath of the murder of Jacky Liang that our city must have the tools and presence to prevent crises",
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "source_name": "NYC Council press release",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "ung-0",
+   "official": "ung",
+   "kind": "w",
+   "date": "2026-12-09",
+   "summary": "Issued a statement in the Council's Dec 9 release on support for AAPI communities.",
+   "excerpt": "Preventing another tragedy like this is not about protecting just one community",
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "source_name": "NYC Council press release",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "wong-0",
+   "official": "wong",
+   "kind": "w",
+   "date": "2026-12-09",
+   "summary": "Issued a statement in the Council's Dec 9 release on support for AAPI communities.",
+   "excerpt": "The tragic death of Jacky Liang is a painful reminder that we need more police officers on our streets and in our subways",
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "source_name": "NYC Council press release",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "chan-1",
+   "official": "chan",
+   "kind": "w",
+   "date": "2026-12-03",
+   "summary": "Issued a statement demanding that every attacker answer for the attack and calling for a full hate crime investigation.",
+   "excerpt": "Senator Chan is also demanding a full hate crime investigation into whether Mr. Liang was targeted because he is Asian.",
+   "source": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+   "source_name": "NY Senate press release",
+   "review_note": "The page is dated Nov 26 but marked 'Edited December 03, 2026', and its text mentions Dec 2 arrests. The earliest archived copy is Dec 5. Dated Dec 3, the last date the page confirms. If the original Nov 26 text is confirmed, Chan raised the case first.",
+   "status": "verified",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "searches": [
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "(from:NYCMayor OR from:ZohranKMamdani OR from:GovKathyHochul OR from:BrooklynDA OR from:NewYorkStateAG) (Jacky OR Liang OR 梁)"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "(from:RepGraceMeng OR from:NMalliotakis OR from:RepJeffries OR from:SenSchumer OR from:SenGillibrand OR from:RepDanGoldman OR from:NydiaVelazquez) (Jacky OR Liang)"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "(from:CMSusanZhuang OR from:chrisdmarte OR from:JumaaneWilliams OR from:AntonioReynoso OR from:MarkLevineNYC OR from:NYCSpeaker OR from:VickieforNYC) (Jacky OR Liang OR 梁)"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "from:CMSusanZhuang since:2026-11-25"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "from:GovKathyHochul (subway OR \"National Guard\") since:2026-12-01"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "Web",
+   "query": "Jacky Liang / 梁傑財 officials' responses: NBC News, NBC New York, ABC7, CBS New York, World Journal, Sing Tao"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "Official websites",
+   "query": "Press release pages of the mayor, DA, governor, AG, comptroller, public advocate, Brooklyn BP, Meng, Malliotakis, Jeffries, Velazquez, Schumer, Gillibrand (404), White House, NYC Council, Marte, Boston mayor, NY Assembly"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "(from:AOC OR from:RepAOC) (Jacky OR Liang)"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "Official website",
+   "query": "ocasio-cortez.house.gov/media/press-releases, first page"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "(from:BKBoroHall OR from:AntonioReynoso OR from:BKBPReynoso) (Jacky OR Liang)"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "from:GovKathyHochul Chinese immigrant"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "Official website",
+   "query": "nysenate.gov press release by Sen. Stephen T. Chan; Wayback Machine (earliest capture Dec 5)"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "Web",
+   "query": "External review leads checked against Gothamist, ABC7, Fox News, Meng and NYC Council press releases"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "(Liang OR 梁杰财 OR 梁傑財 OR \"Jie Chai\" OR \"Jie Cai\") until:2026-11-30: earliest naming posts are the evening of Nov 30, after ABC7"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "from:senstevechan since:2026-11-24 until:2026-12-05 (no posts)"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "X",
+   "query": "from:RepDanGoldman since:2026-11-25; (\"Goldman\" OR \"Sutton\" OR \"Mitaynes\" OR \"Avilés\") (Liang OR Jacky)"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "Official websites",
+   "query": "nysenate.gov Sutton newsroom; nyassembly.gov Mitaynes member page; goldman.house.gov"
+  },
+  {
+   "date": "2026-12-12",
+   "where": "Open data",
+   "query": "Districts of the Fort Hamilton Pkwy D station (40.640914, -73.994304): MTA stations (data.ny.gov), U.S. Census geocoder, NYC Council districts (data.cityofnewyork.us)"
+  }
+ ],
+ "tiers": {
+  "executive": {
+   "factor": 0.5,
+   "note": "Mayor, governor, president: large levers, so the same action counts less."
+  },
+  "prosecutor": {
+   "factor": 0.75,
+   "note": "District attorney, attorney general: charging decisions are core duty."
+  },
+  "legislator": {
+   "factor": 1,
+   "note": "Council members, legislators, members of Congress, other citywide officers."
+  }
+ },
+ "source_policy": {
+  "rule": "Every record must cite the official's own website, the official's own X account, or a major news outlet with its own newsroom, from across the political spectrum. Only news reporting of what an official did counts; opinion and editorial pieces do not. Wikipedia and blogs are not accepted.",
+  "official": [
+   ".gov",
+   "x.com",
+   "twitter.com",
+   "brooklynda.org",
+   "council.nyc.gov"
+  ],
+  "news": [
+   "abc7ny.com",
+   "abcnews.go.com",
+   "amny.com",
+   "apnews.com",
+   "axios.com",
+   "bbc.co.uk",
+   "bbc.com",
+   "bloomberg.com",
+   "cbsnews.com",
+   "cnn.com",
+   "dailywire.com",
+   "foxnews.com",
+   "gothamist.com",
+   "huffpost.com",
+   "motherjones.com",
+   "ms.now",
+   "msnbc.com",
+   "nationalreview.com",
+   "nbcnews.com",
+   "nbcnewyork.com",
+   "newsmax.com",
+   "npr.org",
+   "ny1.com",
+   "nydailynews.com",
+   "nypost.com",
+   "nysun.com",
+   "nytimes.com",
+   "pbs.org",
+   "politico.com",
+   "reuters.com",
+   "scmp.com",
+   "singtaousa.com",
+   "slate.com",
+   "spectrumlocalnews.com",
+   "thecity.nyc",
+   "thedailybeast.com",
+   "thefp.com",
+   "theguardian.com",
+   "theintercept.com",
+   "thenation.com",
+   "vox.com",
+   "washingtonexaminer.com",
+   "washingtonpost.com",
+   "washingtontimes.com",
+   "worldjournal.com",
+   "wsj.com"
+  ]
+ },
+ "methodology_version": "0.3",
+ "scoring": {
+  "action_points": {
+   "o": 25,
+   "f": 15,
+   "m": 15,
+   "c": 5
+  },
+  "presence_kinds": [
+   "p",
+   "m"
+  ],
+  "presence_points": 10,
+  "words_points": 10,
+  "caps": {
+   "action": 70,
+   "presence": 20,
+   "words": 10,
+   "total": 100
+  },
+  "harm_points": -30,
+  "speed": [
+   {
+    "max_days": 3,
+    "factor": 1
+   },
+   {
+    "max_days": 7,
+    "factor": 0.75
+   },
+   {
+    "max_days": 14,
+    "factor": 0.5
+   },
+   {
+    "max_days": null,
+    "factor": 0.25
+   }
+  ],
+  "first_points": 10
+ }
+}

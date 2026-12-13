@@ -1,0 +1,1105 @@
+{
+ "methodology_version": "0.3",
+ "incident": "jacky-liang",
+ "as_of": "2026-12-12",
+ "inputs_sha256": "ea477656d8656efc123b03eedbdf0f1c15b99a3dedf1c6b371674f1436e4624f",
+ "officials": {
+  "mamdani": {
+   "total": 40,
+   "act": 17,
+   "pres": 13,
+   "words": 10,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 4,
+   "first": 2,
+   "office": 0.5,
+   "any": true,
+   "other": false
+  },
+  "gonzalez": {
+   "total": 36,
+   "act": 28,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 2,
+   "first": 4,
+   "office": 0.75,
+   "any": true,
+   "other": false
+  },
+  "hochul": {
+   "total": 16,
+   "act": 6,
+   "pres": 0,
+   "words": 10,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 2,
+   "office": 0.5,
+   "any": true,
+   "other": false
+  },
+  "malliotakis": {
+   "total": 19,
+   "act": 11,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "trump": {
+   "total": 17,
+   "act": 9,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 6,
+   "office": 0.5,
+   "any": true,
+   "other": false
+  },
+  "zhuang": {
+   "total": 57,
+   "act": 19,
+   "pres": 18,
+   "words": 10,
+   "harm": 0,
+   "first_bonus": 10,
+   "acts": 2,
+   "first": 1,
+   "office": 1,
+   "any": true,
+   "other": true
+  },
+  "meng": {
+   "total": 21,
+   "act": 0,
+   "pres": 13,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "james": {
+   "total": 18,
+   "act": 0,
+   "pres": 8,
+   "words": 10,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 2,
+   "office": 0.75,
+   "any": true,
+   "other": false
+  },
+  "marte": {
+   "total": 10,
+   "act": 0,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "wu": {
+   "total": 5,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.5,
+   "any": true,
+   "other": false
+  },
+  "jeffries": {
+   "total": 8,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "levine": {
+   "total": 8,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "velazquez": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 8,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "sairitupac": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 10,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "williams": {
+   "total": 8,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "reynoso": {
+   "total": 8,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "schumer": {
+   "total": 8,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "gillibrand": {
+   "total": 0,
+   "act": 0,
+   "pres": 0,
+   "words": 0,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": null,
+   "office": 1,
+   "any": false,
+   "other": false
+  },
+  "aoc": {
+   "total": 8,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "menin": {
+   "total": 24,
+   "act": 3,
+   "pres": 13,
+   "words": 8,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "wilson": {
+   "total": 8,
+   "act": 8,
+   "pres": 0,
+   "words": 0,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "osse": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "abreu": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "nantasha-williams": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "ung": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "linda-lee": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "wong": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "won": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "louis": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "epstein": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "maloney": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "aviles": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "hanif": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "hankerson": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "gutierrez": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "chris-banks": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "krishnan": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "gennaro": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "brewer": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "restler": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "brooks-powers": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "nadler": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "hoylman-sigal": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "kristen-gonzalez": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "bottcher": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "liu": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "grace-lee": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "simone": {
+   "total": 5,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 11,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "chan": {
+   "total": 10,
+   "act": 0,
+   "pres": 0,
+   "words": 10,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 3,
+   "office": 1,
+   "any": true,
+   "other": false
+  },
+  "goldman": {
+   "total": 0,
+   "act": 0,
+   "pres": 0,
+   "words": 0,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": null,
+   "office": 1,
+   "any": false,
+   "other": false
+  },
+  "sutton": {
+   "total": 0,
+   "act": 0,
+   "pres": 0,
+   "words": 0,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": null,
+   "office": 1,
+   "any": false,
+   "other": false
+  },
+  "mitaynes": {
+   "total": 0,
+   "act": 0,
+   "pres": 0,
+   "words": 0,
+   "harm": 0,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": null,
+   "office": 1,
+   "any": false,
+   "other": false
+  }
+ },
+ "records": {
+  "mamdani-1": {
+   "day": 2,
+   "speed": 1,
+   "words": 10
+  },
+  "mamdani-2": {
+   "day": 4,
+   "speed": 0.75,
+   "presence": 7.5
+  },
+  "mamdani-3": {
+   "day": 6,
+   "speed": 0.75,
+   "action_base": 15,
+   "office": 0.5,
+   "action": 5.625
+  },
+  "mamdani-4": {
+   "day": 8,
+   "speed": 0.5,
+   "action_base": 25,
+   "office": 0.5,
+   "action": 6.25
+  },
+  "mamdani-5": {
+   "day": 9,
+   "speed": 0.5,
+   "action_base": 15,
+   "office": 0.5,
+   "action": 3.75,
+   "presence": 5.0
+  },
+  "mamdani-6": {
+   "day": 9,
+   "speed": 0.5,
+   "action_base": 5,
+   "office": 0.5,
+   "action": 1.25
+  },
+  "gonzalez-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8
+  },
+  "gonzalez-2": {
+   "day": 7,
+   "speed": 0.75,
+   "action_base": 25,
+   "office": 0.75,
+   "action": 14.0625
+  },
+  "gonzalez-3": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 0
+  },
+  "gonzalez-4": {
+   "day": 4,
+   "speed": 0.75,
+   "action_base": 25,
+   "office": 0.75,
+   "action": 14.0625
+  },
+  "hochul-1": {
+   "day": 5,
+   "speed": 0.75,
+   "words": 0
+  },
+  "hochul-2": {
+   "day": 8,
+   "speed": 0.5,
+   "action_base": 25,
+   "office": 0.5,
+   "action": 6.25
+  },
+  "hochul-0": {
+   "day": 2,
+   "speed": 1,
+   "words": 10
+  },
+  "malliotakis-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8
+  },
+  "malliotakis-2": {
+   "day": 7,
+   "speed": 0.75,
+   "action_base": 15,
+   "office": 1,
+   "action": 11.25
+  },
+  "malliotakis-3": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 0
+  },
+  "trump-1": {
+   "day": 6,
+   "speed": 0.75,
+   "action_base": 25,
+   "office": 0.5,
+   "action": 9.375
+  },
+  "trump-2": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8
+  },
+  "zhuang-1": {
+   "day": 1,
+   "speed": 1,
+   "words": 10
+  },
+  "zhuang-2": {
+   "day": 5,
+   "speed": 0.75,
+   "action_base": 15,
+   "office": 1,
+   "action": 11.25,
+   "presence": 7.5
+  },
+  "zhuang-3": {
+   "day": 6,
+   "speed": 0.75,
+   "words": 0
+  },
+  "zhuang-4": {
+   "day": 9,
+   "speed": 0.5,
+   "action_base": 15,
+   "office": 1,
+   "action": 7.5,
+   "presence": 5.0
+  },
+  "zhuang-6": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0
+  },
+  "zhuang-7": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 0
+  },
+  "meng-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8
+  },
+  "meng-2": {
+   "day": 5,
+   "speed": 0.75,
+   "presence": 7.5
+  },
+  "meng-3": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 0
+  },
+  "meng-4": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0
+  },
+  "james-1": {
+   "day": 2,
+   "speed": 1,
+   "words": 10
+  },
+  "james-2": {
+   "day": 5,
+   "speed": 0.75,
+   "presence": 7.5
+  },
+  "marte-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0
+  },
+  "marte-2": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "wu-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0
+  },
+  "jeffries-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8
+  },
+  "levine-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8
+  },
+  "velazquez-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 5
+  },
+  "sairitupac-1": {
+   "day": 10,
+   "speed": 0.5,
+   "words": 5
+  },
+  "williams-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8
+  },
+  "reynoso-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8
+  },
+  "schumer-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8
+  },
+  "aoc-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8
+  },
+  "menin-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8
+  },
+  "menin-2": {
+   "day": 9,
+   "speed": 0.5,
+   "presence": 5.0
+  },
+  "menin-3": {
+   "day": 9,
+   "speed": 0.5,
+   "action_base": 5,
+   "office": 1,
+   "action": 2.5
+  },
+  "menin-4": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 0
+  },
+  "menin-5": {
+   "day": 5,
+   "speed": 0.75,
+   "presence": 7.5
+  },
+  "wilson-1": {
+   "day": 11,
+   "speed": 0.5,
+   "action_base": 15,
+   "office": 1,
+   "action": 7.5
+  },
+  "osse-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "abreu-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "nantasha-williams-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "ung-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 0
+  },
+  "ung-0": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5
+  },
+  "linda-lee-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 0
+  },
+  "linda-lee-0": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5
+  },
+  "wong-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 0
+  },
+  "wong-0": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5
+  },
+  "won-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "louis-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "epstein-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "maloney-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "aviles-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "hanif-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "hankerson-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "gutierrez-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "chris-banks-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "krishnan-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "gennaro-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "brewer-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "restler-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "brooks-powers-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "nadler-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "hoylman-sigal-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "kristen-gonzalez-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "bottcher-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "liu-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "grace-lee-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "simone-1": {
+   "day": 11,
+   "speed": 0.5,
+   "words": 5
+  },
+  "chan-1": {
+   "day": 3,
+   "speed": 1,
+   "words": 10
+  }
+ }
+}

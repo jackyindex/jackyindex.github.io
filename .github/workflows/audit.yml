@@ -1,0 +1,69 @@
+name: weekly-audit
+# Re-check every scored record against its source with the independent checker, and list expected
+# officials with no response and whether anything was watching them. Opens a pull request with the
+# report. Nothing in the records changes until a person acts on it.
+on:
+  schedule:
+    - cron: "0 14 * * 1" # Mondays, 9:00 New York (EST); 10:00 during EDT
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Audit date, YYYY-MM-DD (default: today in New York)"
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: audit
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the private evidence store
+        # Copies of source pages belong to their publishers, so they are kept out of this public
+        # repository. EVIDENCE_TOKEN: a fine-grained token with read and write access to contents
+        # of the private <owner>/jk-index-evidence repository only.
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/jk-index-evidence
+          token: ${{ secrets.EVIDENCE_TOKEN }}
+          path: data/raw
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pipx install poetry==2.1.0
+      - run: poetry install --no-root --no-interaction
+      - name: Audit
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: poetry run python -m pipeline audit ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
+      - name: Save new evidence copies to the private store
+        if: ${{ !cancelled() }} # keep what was fetched even if validation failed
+        working-directory: data/raw
+        run: |
+          git config user.name "jacky-index-bot"
+          git config user.email "jacky-index-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -q -m "Evidence: weekly audit $(date -u +%F)"; git push -q; }
+      - name: Open audit pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: audit/weekly
+          delete-branch: true
+          commit-message: "Weekly audit"
+          title: "Weekly audit: records to re-check"
+          body: |
+            Automated weekly audit, in data/audits/.
+
+            - records marked "check": the source no longer supports the record, or the checker disagrees. Open the source and fix or keep the record, with a review_note.
+            - records marked "manual": X posts. Open each one.
+            - silent_officials: expected officials with nothing found. Problems listed there mean nobody was effectively watching them.
+            - untracked_officials: officials the drafting model saw acting who are not tracked yet.
+
+            The checker is advisory. Every change to a record is a person's decision.

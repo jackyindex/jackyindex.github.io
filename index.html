@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="suggest-url" content="https://github.com/QhenryQ/jk-index/issues/new">
+<title>Jacky Index</title>
+<meta name="claude:search" content="Jacky Index: a community scorecard of how elected officials respond when Asian Americans are attacked, starting with the killing of chef Jacky Liang on a Brooklyn subway. Officials are ranked on concrete actions first, then showing up, then statements, with every record linked to its source, and a list of officials with no public response found. White page with a charcoal memorial band, a portrait of Jacky Liang, and ruled tables, like a legislator scorecard or accountability tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131211);--ink:light-dark(#141414,#efece8);--mute:light-dark(#6b6762,#a29d97);--line:light-dark(#e3e0dc,#2c2a28);--panel:light-dark(#f4f2ef,#1d1b19);--mourn:#1b1a19;--accent:light-dark(#141414,#efece8);--good:light-dark(#1f6f4a,#5fd39a);--bad:light-dark(#b3261e,#ff7a70);--na:light-dark(#e6e2dd,#2e2b28);--act:light-dark(#141414,#efece8);--pres:light-dark(#8a847d,#8f8982);--word:light-dark(#cbc5be,#4c4843);--first:light-dark(#9a7b3c,#c9a865)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0}
+a{color:inherit;text-underline-offset:2px}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.note{font-size:13px;color:var(--mute)}
+header{background:var(--mourn);color:#f4f2ef;border-bottom:1px solid var(--line)}
+header .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1.2fr);gap:16px 28px;align-items:center;padding-top:28px;padding-bottom:28px}
+header figure{margin:0;width:clamp(110px,14vw,170px)}
+header figure img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
+@media(max-width:760px){header .wrap{grid-template-columns:auto minmax(0,1fr)}header .wrap>p{grid-column:1/-1}}
+header h1{font-size:clamp(36px,6vw,52px);font-weight:900;letter-spacing:-.01em}
+header p{margin:0;max-width:60ch}
+header .note{color:#fff;opacity:.85;margin-top:8px}
+.case{border-bottom:1px solid var(--line)}
+.case .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;padding-top:14px;padding-bottom:14px;font-size:14px}
+.case b{font-weight:700}
+main.wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;padding-top:22px;padding-bottom:40px}
+@media(max-width:960px){main.wrap{grid-template-columns:minmax(0,1fr)}}
+.head{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:end;margin-bottom:6px}
+.head h2{font-size:clamp(24px,3.4vw,34px)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-bottom:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+label.tg{display:flex;gap:8px;align-items:center;font-size:14px;min-height:44px;cursor:pointer}
+label.tg input{width:20px;height:20px;accent-color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:start;font-weight:500;color:var(--mute);font-size:13px;border-bottom:2px solid var(--ink);padding:6px 8px}
+td{border-bottom:1px solid var(--line);padding:10px 8px;vertical-align:middle}
+th.c,td.c{text-align:center}
+#board tbody tr{cursor:pointer}
+#board tbody tr:hover{background:var(--panel)}
+#board tbody tr[aria-selected=true]{background:var(--panel);box-shadow:inset 4px 0 0 var(--accent)}
+.nm{font-weight:700;display:block}
+button.sort{all:unset;white-space:nowrap;cursor:pointer;min-height:32px;display:inline-flex;align-items:center;gap:4px;color:inherit;font:inherit}
+button.sort:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.sort::after{content:"↕";opacity:.4}
+th[aria-sort=ascending] button.sort::after{content:"↑";opacity:1}
+th[aria-sort=descending] button.sort::after{content:"↓";opacity:1}
+th[aria-sort=ascending],th[aria-sort=descending]{color:var(--ink)}
+.who{display:flex;gap:12px;align-items:center}
+.av{flex:none;width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--na);display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--mute)}
+.dh .av{width:88px;height:88px;font-size:26px}
+.dh>div:first-child{display:flex;gap:16px;align-items:center}
+.credit{font-size:12px;color:var(--mute);margin-top:6px}
+.sub{font-size:13px;color:var(--mute);display:block}
+.stk{display:flex;height:12px;border-radius:3px;background:var(--na);overflow:hidden;min-width:90px}
+.stk i{display:block;height:100%}
+.ih{background:var(--bad)}.ia{background:var(--act)}.ip{background:var(--pres)}.iw{background:var(--word)}.if{background:var(--first)}
+.sc{font-weight:900;font-size:22px;text-align:end;white-space:nowrap}
+.n{color:var(--mute)}.x{color:var(--bad);font-weight:700}
+.silent{margin-top:22px;background:var(--panel);border-radius:10px;padding:16px 18px}
+.silent h3{font-size:20px;margin-bottom:4px}
+.silent ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.silent li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.silent .d{color:var(--accent);font-weight:700}
+#detail{border-top:3px solid var(--ink);padding-top:16px}
+.dh{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.dh h2{font-size:clamp(26px,3.4vw,34px)}
+.big{text-align:end}
+.big b{font-size:60px;line-height:1;font-weight:900;display:block}
+.big span{font-size:13px;color:var(--mute)}
+.parts{display:grid;gap:8px;margin:18px 0}
+.pt{display:grid;grid-template-columns:7em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px}
+.pt .bar{height:10px;background:var(--na);border-radius:5px;overflow:hidden}
+.pt .bar i{display:block;height:100%}
+.pt span:last-child{text-align:end;font-weight:700}
+h4{font-size:15px;margin:20px 0 8px}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 14px 18px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--word)}
+.tl li.k-a::before{background:var(--act);border-color:var(--act)}
+.tl li.k-p::before{background:var(--pres);border-color:var(--pres)}
+.tl li.k-h::before{background:var(--bad);border-color:var(--bad)}
+.tl li.pend::before{background:var(--bg);border-style:dashed}
+.tl .k{font-size:12px;font-weight:700;color:var(--mute)}
+.tag{font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:4px;padding:0 5px;margin-left:6px}
+select,input[type=text],input[type=date],input[type=url]{min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+.btn{min-height:44px;padding:8px 18px;border:0;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer;justify-self:start}
+.suggest{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;margin-top:14px;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-weight:600;text-decoration:none}
+.suggest:hover{background:var(--panel)}
+.suggest:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+section.method{border-top:1px solid var(--line)}
+section.method .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px;padding-top:28px;padding-bottom:48px}
+section.method h3{font-size:20px;margin-bottom:8px}
+section.method p,section.method li{font-size:15px;margin:0 0 6px}
+section.method ul{padding-left:1.2em;margin:0}
+.wt{display:grid;gap:6px;margin:6px 0 10px}
+.wt div{display:grid;grid-template-columns:6.5em minmax(0,1fr) 2.5em;gap:8px;align-items:center;font-size:14px}
+.wt span:last-child{text-align:end;font-weight:700}
+.wt .bar{height:10px;border-radius:5px;background:var(--na);overflow:hidden}
+.wt .bar i{display:block;height:100%}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute)}.stack td.c{text-align:start}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header><div class="wrap">
+  <figure><img src="img/jacky-liang.jpg" alt="Memorial portrait: In Loving Memory, Jacky Jie Cai Liang, age 42"></figure>
+  <div>
+    <h1>The Jacky Index</h1>
+    <p class="note">In memory of Jacky Liang (梁杰财)</p>
+  </div>
+  <p>The Jacky Index measures how fast and how substantively an elected official acts when an Asian American is the victim of a serious violent attack in the community they serve. It is built only from public, sourced records, scored 0 to 100 per incident, regardless of party.</p>
+</div></header>
+
+<div class="case"><div class="wrap" id="case"></div></div>
+
+<main class="wrap">
+  <div>
+    <div class="head">
+      <h2 id="boardTitle"></h2>
+      <label class="tg"><input type="checkbox" id="party"> Show party</label>
+    </div>
+    <div class="legend"><span><i class="ia"></i>Action (up to 70)</span><span><i class="ip"></i>Showed up (up to 20)</span><span><i class="iw"></i>Words (up to 10)</span><span><i class="if"></i>Raised first (10)</span></div>
+    <div class="scroll"><table id="board" class="stack"><thead><tr><th>Official</th><th>Breakdown</th><th class="c" aria-sort="none"><button class="sort" data-k="acts">Actions</button></th><th class="c" aria-sort="none"><button class="sort" data-k="first">First response</button></th><th style="text-align:end" aria-sort="descending"><button class="sort" data-k="total">Score</button></th></tr></thead><tbody></tbody></table></div>
+    <div class="silent" id="silent"></div>
+    <p class="note">Records come from official websites, official X accounts and news reports. A daily pipeline collects new reports, and a person reviews each one before it counts. Every record, excerpt and source is kept in data/jacky-liang.json.</p>
+    <a class="suggest" id="suggest-any" target="_blank" rel="noopener" hidden>Suggest a source for review</a>
+    <p class="note" id="stamp"></p>
+    <p class="note">The Jacky Index is open source, and we welcome collaborators. Questions, corrections, or want to help? Email <a href="mailto:jackyliangindex@gmail.com">jackyliangindex@gmail.com</a>.</p>
+  </div>
+  <div id="detail"></div>
+</main>
+
+<section class="method" id="method"><div class="wrap">
+  <div><h3>The score</h3>
+    <p>Action + Showed up + Words + Raised first − Harm, from 0 to 100 for each incident. 70 points can only be earned by doing something.</p>
+    <div class="wt" id="wt"></div>
+    <p>Every part is multiplied by speed: within 3 days of the victim being first named publicly ×1, within a week ×0.75, within two weeks ×0.5, later ×0.25.</p>
+    <p>Actions are also multiplied by office power: mayor, governor or president ×0.5, district attorney or attorney general ×0.75, everyone else ×1. Bigger levers must do more for the same points.</p></div>
+  <div><h3>What counts as action</h3>
+    <p>An action uses a lever the official holds (their office's power, a formal process, or their ability to mobilize people) and leaves something others can check. Posting a statement or attending someone else's event is not an action.</p>
+    <ul>
+      <li><b>Outcome, 25</b>: charges filed, officers deployed, funding released, a law signed, visas granted.</li>
+      <li><b>Formal step, 15</b>: a bill, a hearing, a letter to prosecutors or federal authorities, an official request.</li>
+      <li><b>Organized, 15</b>: led a march or rally, or convened agencies and leaders. Also counts as showing up.</li>
+      <li><b>Commitment, 5</b>: a specific public promise, upgraded when delivered.</li>
+      <li><b>Showed up, 10 each, up to 20</b>: a vigil, rally, town hall, or meeting the family.</li>
+      <li><b>Words, up to 10</b>: the first public statement.</li>
+      <li><b>Raised first, 10</b>: the official with the earliest verified public response to the case, before anyone else spoke. Officials who first spoke on the same day share it. Not multiplied by speed.</li>
+      <li><b>Harm, minus 30</b>: blaming the victim, downplaying the attack, or scapegoating the community. Harsh words about a suspect do not count.</li>
+    </ul></div>
+  <div><h3>What it does not measure</h3>
+    <p>General policy positions, voting records, party, or private conduct. Whether an attack was legally a hate crime: incidents qualify on the victim and the harm, not on charging decisions.</p>
+    <h3 style="margin-top:20px">Which incidents</h3>
+    <p>An Asian American victim, death or serious injury, in a tracked jurisdiction (New York City for now), reported by an accepted news outlet.</p></div>
+  <div><h3>Who is expected to respond</h3>
+    <p>Officials whose office covers where it happened or where the victim lived: mayor, public advocate, comptroller, borough president, district attorney, governor, attorney general, both U.S. senators, and the council member, state legislators and U.S. representative for both places. Each one's page says why they are expected. Others who respond earn credit but are never penalized for silence.</p>
+    <p>"No public response found" means we searched their official website, official X account and major news. It is corrected as soon as a sourced record is verified.</p></div>
+  <div><h3>Sources and review</h3>
+    <p>Only the official's own government website, their own X account, and major news outlets with their own newsrooms, left-leaning, right-leaning and center alike, including major Chinese-language papers. Only news reporting of what an official did counts, not opinion pieces. No Wikipedia or blogs.</p>
+    <p>Only verified, dated records are scored. An official's own claim of credit is not scored unless an independent source agrees. Two reviewers verify each submission, officials may reply, and every change is logged.</p>
+    <p class="note">Methodology version 0.3, Dec 12, 2026. Version 0.3 starts the clock when the victim is first publicly named, and expects a response from officials for both the place of the attack and the victim's home.</p></div>
+</div></section>
+
+<script>
+{
+const KIND={w:['Words','w'],p:['Showed up','p'],m:['Action: organized','a'],o:['Action: outcome','a'],f:['Action: formal step','a'],c:['Action: commitment','a'],h:['Harmful','h']};
+const WEIGHTS=[['Action',70,'ia'],['Showed up',20,'ip'],['Words',10,'iw'],['Raised first',10,'if']];
+const STATUS={unverified:'Unverified',claim:'Own claim, not scored'};
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const days=(a,b)=>Math.round((pd(b)-pd(a))/864e5);
+const fmt=s=>pd(s).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//.test(u||'')?esc(u):'#';
+const $=s=>document.querySelector(s);
+const SUGGEST=document.querySelector('meta[name=suggest-url]')?.content||'';
+const suggestUrl=p=>SUGGEST+'?'+new URLSearchParams({template:'suggest-source.yml',...(p?{official:`${p.name}, ${p.role}`,title:`Source: ${p.name}`}:{})});
+let D,S,sel=location.hash.slice(1),party=false,sortK='total',sortDir=-1;
+const recs=id=>D.records.filter(r=>r.official===id);
+const counted=r=>r.status==='verified'&&r.date;
+const initials=n=>{const w=n.split(/\s+/).filter(x=>!/^[A-Z]\.$/.test(x));return(w[0][0]+(w.length>1?w[w.length-1][0]:'')).toUpperCase()};
+const av=p=>p.photo?`<img class="av" src="${esc(p.photo.file)}" alt="${esc(p.name)}" loading="lazy">`:`<span class="av" aria-hidden="true">${esc(initials(p.name))}</span>`;
+const num=v=>Number.isInteger(v)?v:v.toFixed(1);
+const score=o=>S.officials[o.id];
+const tier=o=>S.officials[o.id].office;
+function renderCase(){
+  const I=D.incident;
+  $('#case').innerHTML=`<span><b>${esc(I.name)}</b></span><span>Attacked ${fmt(I.attack)}, died ${fmt(I.died)}</span><span>${esc(I.place)}</span><span>First named publicly ${fmt(I.public)}; response times count from then</span><a href="${url(I.sources[0])}" target="_blank" rel="noopener">Case source</a>`;
+}
+function renderBoard(){
+  const val=(x,k)=>k==='first'?(x.first??Infinity):k==='acts'?x.acts*1000+x.act:x[k];
+  const rs=D.officials.map(p=>({p,s:score(p)})).sort((a,b)=>{const va=val(a.s,sortK),vb=val(b.s,sortK);if(va===vb)return b.s.total-a.s.total;if(va===Infinity)return 1;if(vb===Infinity)return -1;return sortDir*(va-vb)});
+  document.querySelectorAll('#board th[aria-sort]').forEach(th=>th.setAttribute('aria-sort',th.querySelector('.sort').dataset.k===sortK?(sortDir>0?'ascending':'descending'):'none'));
+  const shown=rs.filter(r=>r.s.any);
+  $('#boardTitle').textContent='Who acted for '+D.incident.name;
+  if(!sel||!D.officials.some(p=>p.id===sel))sel=shown[0]?.p.id||'';
+  $('#board tbody').innerHTML=shown.map(({p,s})=>`<tr data-id="${esc(p.id)}" aria-selected="${p.id===sel}" tabindex="0">
+    <td><div class="who">${av(p)}<div><span class="nm">${esc(p.name)}</span><span class="sub">${esc(p.role)}${party?' · '+esc(p.party):''}</span></div></div></td>
+    <td><div class="stk" aria-label="Action ${s.act}, showed up ${s.pres}, words ${s.words}${s.first_bonus?', raised first '+s.first_bonus:''}"><i class="ia" style="width:${s.act}%"></i><i class="ip" style="width:${s.pres}%"></i><i class="iw" style="width:${s.words}%"></i><i class="if" style="width:${s.first_bonus}%"></i></div></td>
+    <td class="c">${s.acts?s.acts:'<span class="n">None</span>'}</td>
+    <td class="c">${s.first==null?'':'Day '+s.first}</td>
+    <td class="sc">${s.total}</td></tr>`).join('');
+  const quiet=rs.filter(r=>!r.s.any&&r.p.expected);
+  $('#silent').innerHTML=`<h3>No public response found</h3><p class="note" style="margin:0">Officials whose office covers this case, as of ${S.as_of?fmt(S.as_of):'-'} (day ${S.as_of?days(D.incident.public,S.as_of):'-'} after he was first named). Unverified entries are not scored until confirmed by an accepted source.</p>
+  <ul>${quiet.map(({p,s})=>`<li><button data-id="${esc(p.id)}" style="all:unset;cursor:pointer"><b>${esc(p.name)}</b> · ${esc(p.role)}</button><span class="${s.other?'n':'d'}">${s.other?'Unverified report only':'Nothing found'}</span></li>`).join('')}</ul>`;
+}
+function renderDetail(){
+  const p=D.officials.find(x=>x.id===sel);
+  if(!p){$('#detail').innerHTML='';return}
+  const s=score(p),pub=D.incident.public;
+  const ev=recs(p.id).sort((a,b)=>(a.date||'9').localeCompare(b.date||'9'));
+  const bar=(l,v,max,c)=>`<div class="pt"><span>${l}</span><div class="bar"><i class="${c}" style="width:${v/max*100}%"></i></div><span>${v} / ${max}</span></div>`;
+  $('#detail').innerHTML=`<div class="dh"><div>${av(p)}<div><h2>${esc(p.name)}</h2><span class="sub">${esc(p.role)}${party?' · '+esc(p.party):''}</span></div></div>
+    <div class="big"><b>${s.total}</b><span>out of 100</span></div></div>
+  <div class="parts">${bar('Action',s.act,70,'ia')}${bar('Showed up',s.pres,20,'ip')}${bar('Words',s.words,10,'iw')}${s.first_bonus?bar('Raised first',s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>Harm</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${s.harm}</span></div>`:''}</div>
+  ${tier(p)!==1?`<p class="note">Office multiplier ×${tier(p)} on actions: ${esc(D.tiers[p.tier].note)}</p>`:''}${p.expected_why?`<p class="note">Expected to respond. ${esc(p.expected_why)}</p>`:''}${p.note?`<p class="note">${esc(p.note)}</p>`:''}
+  <h4>Record</h4>
+  ${ev.length?`<ol class="tl">${ev.map(e=>{const k=KIND[e.kind]||['Other','w'],ok=counted(e);return`<li class="k-${k[1]} ${ok?'':'pend'}"><span class="k">${e.date?fmt(e.date)+' · day '+Math.max(0,days(pub,e.date)):'Date not confirmed'} · ${k[0]}${ok?calc(S.records[e.id],p):''}</span>${ok?'':`<span class="tag">${STATUS[e.status]||'Not scored'}</span>`}<br>${esc(e.summary)}${e.excerpt?`<br><span class="note">"${esc(e.excerpt)}"</span>`:''}<br><a class="note" href="${url(e.source)}" target="_blank" rel="noopener">${esc(e.source_name)}</a>${(e.also||[]).map((u,i)=>` · <a class="note" href="${url(u)}" target="_blank" rel="noopener">also ${i+1}</a>`).join('')}${e.review_note?`<br><span class="note">Review: ${esc(e.review_note)}</span>`:''}</li>`}).join('')}</ol>`:'<p class="x">No public response found.</p>'}
+  ${SUGGEST?`<a class="suggest" href="${esc(suggestUrl(p))}" target="_blank" rel="noopener">Suggest a source about ${esc(p.name)}</a>`:''}
+  ${p.photo?`<p class="credit">Photo: <a href="${url(p.photo.source)}" target="_blank" rel="noopener">${esc(p.photo.from)}</a>${p.photo.from==='Wikimedia Commons'?(p.photo.author?' · '+esc(p.photo.author):'')+' · '+esc(p.photo.license):''}</p>`:''}`;
+}
+function calc(r,p){
+  if(!r)return'';
+  let t='';
+  if(r.action!=null)t+=` +${num(r.action)} (${r.action_base} × ${r.speed} speed${r.office!==1?` × ${r.office} office`:''})`;
+  if(r.presence!=null)t+=r.action!=null?` · showed up +${num(r.presence)}`:` +${num(r.presence)} (10 × ${r.speed} speed)`;
+  if(r.words!=null)t+=r.words?` +${r.words} (10 × ${r.speed} speed)`:' · no points: only the first statement counts';
+  if(r.harm!=null)t+=` ${r.harm} harm`;
+  return t;
+}
+function render(){renderBoard();renderDetail()}
+function renderStamp(){const el=$('#stamp');if(el)el.textContent=`Scores computed from reviewed records through ${S.as_of?fmt(S.as_of)+', '+S.as_of.slice(0,4):'-'}. Methodology version ${S.methodology_version}.`}
+$('#wt').innerHTML=WEIGHTS.map(([l,v,c])=>`<div><span>${l}</span><div class="bar"><i class="${c}" style="width:${v}%"></i></div><span>${v}</span></div>`).join('');
+const pick=e=>{const t=e.target.closest('[data-id]');if(!t)return;sel=t.dataset.id;history.replaceState(null,'','#'+sel);render()};
+$('#board').addEventListener('click',e=>{const b=e.target.closest('button.sort');if(b){const k=b.dataset.k;sortDir=k===sortK?-sortDir:(k==='first'?1:-1);sortK=k;renderBoard();return}pick(e)});
+$('#silent').addEventListener('click',pick);
+$('#board').addEventListener('keydown',e=>{if(e.target.closest('button'))return;if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(e)}});
+$('#party').addEventListener('change',e=>{party=e.target.checked;render()});
+const get=f=>fetch(f).then(r=>{if(!r.ok)throw new Error(f+': '+r.status);return r.json()});
+Promise.all([get('data/jacky-liang.json'),get('data/scores.json')]).then(([d,s])=>{D=d;S=s;renderCase();render();renderStamp();const a=$('#suggest-any');if(SUGGEST){a.href=suggestUrl();a.hidden=false}}).catch(err=>{$('#boardTitle').textContent='Could not load data';$('#silent').innerHTML='<p class="note">The record file did not load ('+esc(err.message)+'). Open this page through a web server, not as a local file.</p>'});
+}
+</script>
+</body>
+</html>

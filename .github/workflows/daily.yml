@@ -1,0 +1,69 @@
+name: daily
+# Collect, extract and verify once a day. Opens a pull request with the day's snapshots and candidates.
+# Nothing is scored until a reviewer promotes a candidate in a later commit.
+on:
+  schedule:
+    - cron: "0 13 * * *" # 8:00 New York (EST); 9:00 during EDT
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Run date, YYYY-MM-DD (default: today in New York)"
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the private evidence store
+        # Copies of source pages belong to their publishers, so they are kept out of this public
+        # repository. EVIDENCE_TOKEN: a fine-grained token with read and write access to contents
+        # of the private <owner>/jk-index-evidence repository only.
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/jk-index-evidence
+          token: ${{ secrets.EVIDENCE_TOKEN }}
+          path: data/raw
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pipx install poetry==2.1.0
+      - run: poetry install --no-root --no-interaction
+      - name: Collect, extract, verify, score, validate
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: poetry run python -m pipeline daily ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
+      - name: Save new evidence copies to the private store
+        if: ${{ !cancelled() }} # keep what was fetched even if validation failed
+        working-directory: data/raw
+        run: |
+          git config user.name "jacky-index-bot"
+          git config user.email "jacky-index-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -q -m "Evidence: daily run $(date -u +%F)"; git push -q; }
+      - name: Open review pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: daily/run
+          delete-branch: true
+          commit-message: "Daily collection"
+          title: "Daily collection: candidates for review"
+          body: |
+            Automated daily run. Review each new candidate:
+
+                poetry run python -m pipeline pending
+                poetry run python -m pipeline promote <id> --by "<your name>"
+                poetry run python -m pipeline promote <id> --by "<your name>" --override "<why the flag is wrong>"
+                poetry run python -m pipeline reject <id> --by "<your name>" --reason "<why>"
+
+            Candidates are drafts by one model, checked by a second model and by plain-code checks.
+            Flagged drafts are listed first. A pass is not proof: check every one against its source.
