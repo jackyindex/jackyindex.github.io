@@ -19,7 +19,9 @@ Michael Anti is not responsible for its data or methods.
 
 ## The score
 
-Score = Action + Showed up + Words + Raised first − Harm − No action, from −50 to 100.
+Score = Action + Showed up + Words + Raised first − Harm − No action, from −45 to 100.
+Action, showing up and words are multiplied by speed and by office power (mayor or governor ×0.33, prosecutor ×0.5, others ×1).
+Each score gets a band; "Adequate" (27 or more) is the score of a written minimum response, computed by the same rules.
 
 | Part | Up to | Earned by |
 |---|---|---|

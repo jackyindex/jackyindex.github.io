@@ -86,6 +86,37 @@ def no_action(o: dict, ev: list[dict], case: dict, day_now: int | None) -> tuple
     return owed, owed, late + "applied"
 
 
+def floor_score(sc: dict) -> int:
+    """The lowest reachable score: harm plus the largest no-action deduction. Never a chosen number."""
+    return sc["harm_points"] + min(sc["silence"]["points"].values())
+
+
+def adequate_bar(case: dict) -> int:
+    """The score of the written minimum response, run through the same rules as everyone.
+
+    The reference (METHODOLOGY.md, "Bands") is a statement, an appearance and one formal step, each on
+    the last day of the first week, by an office with factor 1. The bar follows from the scoring rules;
+    it is never set by looking at where officials land.
+    """
+    sc, ref = case["scoring"], case["scoring"]["bands"]["adequate"]
+    f = speed(ref["day"], sc["speed"])
+    words = min(sc["caps"]["words"], round_half_up(sc["words_points"] * f))
+    pres = min(sc["caps"]["presence"], round_half_up(sc["presence_points"] * f))
+    act = min(sc["caps"]["action"], round_half_up(sc["action_points"][ref["action"]] * f))
+    return words + pres + act
+
+
+def band(total: int, bar: int, o: dict, status: str, responded_any: bool) -> str:
+    if total >= bar:
+        return "adequate"
+    if total > 0:
+        return "minimal"
+    # Silence is only a verdict once a reviewer has confirmed the search.
+    if o["expected"] and not responded_any and status in ("pending", "awaiting_check"):
+        return "unchecked"
+    return "none"
+
+
 def compute(case: dict, checked_through: str | None = None) -> dict:
     sc = case["scoring"]
     pub = case["incident"]["public"]
@@ -101,6 +132,8 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
     as_of = max([d for d in [*retrieved, checked_through] if d], default=None)
     day_now = max(0, days(pub, as_of)) if as_of else None
 
+    bar = adequate_bar(case)
+    lowest = floor_score(sc)
     records_out: dict[str, dict] = {}
     officials_out: dict[str, dict] = {}
     for o in case["officials"]:
@@ -146,8 +179,10 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
         silence, owed, status = no_action(o, ev, case, day_now)
         listed = case.get("powers", {}).get(o.get("office"), {}).get("powers", [])
         raw = words + pres + act + harm + first_bonus + silence
+        total = max(lowest, min(sc["caps"]["total"], raw))
         officials_out[o["id"]] = {
-            "total": max(sc["caps"]["floor"], min(sc["caps"]["total"], raw)),
+            "total": total,
+            "band": band(total, bar, o, status, any(responded(r) for r in ev)),
             "silence": silence,
             "silence_pending": owed if owed and not silence else 0,
             "silence_status": status,
@@ -170,6 +205,8 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
         "incident": case["incident"]["id"],
         "as_of": as_of,
         "day": day_now,
+        "adequate_bar": bar,
+        "range": [lowest, sc["caps"]["total"]],
         "inputs_sha256": store.sha256(store.dumps(case)),
         "officials": officials_out,
         "records": records_out,

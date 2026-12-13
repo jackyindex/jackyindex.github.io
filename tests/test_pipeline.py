@@ -17,20 +17,20 @@ CASE = store.load(store.CASE)
 # No-action deductions start on day 14 and need a confirmed search, so these totals do not include them.
 GOLDEN = {
     "zhuang": 57,
-    "mamdani": 28,
-    "gonzalez": 34,
+    "mamdani": 18,
+    "gonzalez": 23,
     "meng": 21,
     "malliotakis": 19,
-    "james": 14,
+    "james": 9,
     "menin": 24,
-    "hochul": 11,
-    "trump": 13,
+    "hochul": 7,
+    "trump": 8,
     "jeffries": 8,
     "levine": 8,
     "williams": 8,
     "aoc": 8,
     "marte": 10,
-    "wu": 3,
+    "wu": 2,
     "velazquez": 5,
     "sairitupac": 5,
     "reynoso": 8,
@@ -125,8 +125,8 @@ def _one(records, tier="legislator"):
 
 
 def test_action_speed_office_and_caps():
-    s = _one([{"kind": "o", "date": "2026-12-01"}] * 4, tier="executive")  # 4 x 25 x 1 x 0.5 = 50
-    assert s["act"] == 50
+    s = _one([{"kind": "o", "date": "2026-12-01"}] * 4, tier="executive")  # 4 x 25 x 1 x 0.33 = 33
+    assert s["act"] == 33
     s = _one([{"kind": "o", "date": "2026-12-01"}] * 4)  # 100, capped at 70
     assert s["act"] == 70
     s = _one([{"kind": "m", "date": "2026-12-05"}])  # day 5: 15 x .75 action, 10 x .75 presence
@@ -194,9 +194,9 @@ def _expected(records, tier="legislator", office="council_member", checked_throu
 
 def test_office_multiplier_applies_to_words_and_showing_up():
     s = _one([{"kind": "w", "date": "2026-12-01"}, {"kind": "p", "date": "2026-12-01"}], tier="executive")
-    assert (s["words"], s["pres"]) == (5, 5)
+    assert (s["words"], s["pres"]) == (3, 3)  # 10 x 0.33 = 3.3
     s = _one([{"kind": "w", "date": "2026-12-01"}, {"kind": "p", "date": "2026-12-01"}], tier="prosecutor")
-    assert (s["words"], s["pres"]) == (8, 8)
+    assert (s["words"], s["pres"]) == (5, 5)
 
 
 def _checked(c, official="x", date="2026-12-14"):
@@ -237,9 +237,9 @@ def test_no_action_waits_for_day_14_and_a_confirmed_search():
     c = copy.deepcopy(CASE)
     _checked(c, "gillibrand", "2026-12-13")
     assert score.compute(c, "2026-12-20")["officials"]["gillibrand"]["silence"] == 0
-    # day 14 and confirmed: words 10 x 1 x 0.5 = 5, raised first 10, no action -15
+    # day 14 and confirmed: words 10 x 1 x 0.33 = 3.3 -> 3, raised first 10, no action -15
     s = _expected_checked(words_only, checked_through="2026-12-14", **kw)
-    assert (s["silence"], s["total"]) == (-15, 5 + 10 - 15)
+    assert (s["silence"], s["total"]) == (-15, 3 + 10 - 15)
 
 
 def test_no_action_scales_with_office():
@@ -263,14 +263,14 @@ def test_late_action_lifts_only_half_and_promises_lift_nothing():
 def test_hand_computed_totals():
     # Worked by hand from the records, not copied from the code's output.
     out = score.compute(CASE)["officials"]
-    # Mamdani, executive x0.5. Words day 2: 10 x 1 x .5 = 5. Showed up: visit day 4 10 x .75 x .5 = 3.75,
-    # roundtable day 9 10 x .5 x .5 = 2.5 -> 6.25 -> 6. Actions: visas day 6 15 x .75 x .5 = 5.625,
-    # NYPD day 8 25 x .5 x .5 = 6.25, roundtable 15 x .5 x .5 = 3.75, promise 5 x .5 x .5 = 1.25
-    # -> 16.875 -> 17.
-    assert out["mamdani"]["total"] == 5 + 6 + 17 == 28
-    # Gonzalez, prosecutor x0.75. Words day 4: 10 x .75 x .75 = 5.625 -> 6. Charges day 4 and day 7:
-    # 2 x 25 x .75 x .75 = 28.125 -> 28.
-    assert out["gonzalez"]["total"] == 6 + 28 == 34
+    # Mamdani, executive x0.33. Words day 2: 10 x 1 x .33 = 3.3 -> 3. Showed up: visit day 4
+    # 10 x .75 x .33 = 2.475, roundtable day 9 10 x .5 x .33 = 1.65 -> 4.125 -> 4. Actions: visas day 6
+    # 15 x .75 x .33 = 3.7125, NYPD day 8 25 x .5 x .33 = 4.125, roundtable 15 x .5 x .33 = 2.475,
+    # promise 5 x .5 x .33 = 0.825 -> 11.1375 -> 11.
+    assert out["mamdani"]["total"] == 3 + 4 + 11 == 18
+    # Gonzalez, prosecutor x0.5. Words day 4: 10 x .75 x .5 = 3.75 -> 4. Charges day 4 and day 7:
+    # 2 x 25 x .75 x .5 = 18.75 -> 19.
+    assert out["gonzalez"]["total"] == 4 + 19 == 23
     # Zhuang, legislator x1, raised first (day 0). Words 10. March day 5: action 15 x .75 = 11.25,
     # showed up 7.5; town hall day 9: action 7.5, showed up 5; NAN event day 12 showed up 5 -> 17.5 -> 18.
     assert out["zhuang"]["total"] == 10 + 18 + 19 + 10 == 57
@@ -744,3 +744,33 @@ def test_audit_fetches_each_source_once(data):
     fetcher = FakeFetcher(ARTICLE)
     audit.run("2026-12-15", client=FakeClient([]), fetcher=fetcher)
     assert len(case["records"]) == 31 and len(fetcher.urls) == 1
+
+
+def test_floor_is_the_lowest_reachable_score():
+    sc = CASE["scoring"]
+    assert score.floor_score(sc) == -30 - 15 == -45
+    harmful_silent = _expected_checked(
+        [{"kind": "h", "date": "2026-12-20"}], "executive", "mayor", "2026-12-20"
+    )
+    assert harmful_silent["total"] == -45
+
+
+def test_adequate_bar_comes_from_the_written_definition():
+    # Statement, appearance and formal step, each on day 7 (x0.75), office factor 1:
+    # words 7.5 -> 8, showed up 7.5 -> 8, formal step 11.25 -> 11.
+    assert score.adequate_bar(CASE) == 8 + 8 + 11 == 27
+    legislator = _one(
+        [
+            {"kind": "w", "date": "2026-12-07"},
+            {"kind": "p", "date": "2026-12-07"},
+            {"kind": "f", "date": "2026-12-07"},
+        ]
+    )
+    assert legislator["total"] - legislator["first_bonus"] == 27 and legislator["band"] == "adequate"
+
+
+def test_silence_is_not_a_band_until_the_search_is_confirmed():
+    unchecked = _expected_checked([], "executive", "mayor", "2026-12-20", check=False)
+    assert (unchecked["total"], unchecked["band"]) == (0, "unchecked")
+    checked = _expected_checked([], "executive", "mayor", "2026-12-20")
+    assert (checked["total"], checked["band"]) == (-15, "none")
