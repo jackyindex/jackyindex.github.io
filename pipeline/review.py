@@ -124,3 +124,21 @@ def _next_id(case: dict, official: str) -> str:
     while f"{official}-{n}" in ids:
         n += 1
     return f"{official}-{n}"
+
+
+def confirm_search(official: str, reviewer: str, date: str, note: str | None = None) -> dict:
+    """Record that a person searched an expected official's website, X account and news and found
+    no action. The no-action deduction applies only after such a check on or after the deadline."""
+    case = store.load(store.CASE)
+    o = next((x for x in case["officials"] if x["id"] == official), None)
+    if not o:
+        raise ValueError(f"unknown official {official}")
+    if not o["expected"]:
+        raise ValueError(f"{official} is not expected to respond, so is never deducted")
+    Date.fromisoformat(date)
+    chk = {"official": official, "date": date, "by": reviewer, "searched": ["news", "website", "x"]}
+    if note:
+        chk["note"] = note
+    case.setdefault("silence_checks", []).append(chk)
+    store.save(store.CASE, case)
+    return chk

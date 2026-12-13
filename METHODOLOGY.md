@@ -41,7 +41,7 @@ Districts for the place come from official maps.
 The victim's home is usually private, so an official counts as representing it only when an accepted source says so, such as the official calling the victim a constituent.
 Each expected official's record states why they are expected.
 An expected official with no verified response is listed under "No public response found."
-From day 14, an expected official with no verified action loses points (see "No action" below).
+From day 14, an expected official with no verified action loses points once a reviewer confirms the search (see "No action" below).
 
 **Others who respond** are scored for what they did but are never penalized for silence.
 
@@ -64,7 +64,7 @@ Score = Action + Showed up + Words + Raised first − Harm − No action, floore
 | Words | 10 | 10 × speed of the first public statement; later statements add nothing |
 | Raised first | 10 | The earliest verified public response to the case, by any official |
 | Harm | −30 | Applied once if any harmful conduct is verified |
-| No action | −10 to −20 | Expected officials with no verified action by day 14, scaled by office |
+| No action | −5 to −15 | Expected officials with no verified action by day 14, scaled by office, once a reviewer confirms the search |
 
 ### Action
 
@@ -108,27 +108,32 @@ A visit or a post costs a mayor no more than it costs a council member, so it sh
 ### No action
 
 Officials with power are expected to use it.
-An official expected to respond who has no verified action (an outcome, a formal step, or an organized event) by day 14 loses points:
+An official expected to respond who has no verified action (an outcome, a formal step, or an organized event) dated on or before day 14 loses points:
 
 | Office | Deduction |
 |---|---|
-| Executive: mayor, governor, president | −20 |
-| Prosecutor: district attorney, attorney general | −15 |
-| Everyone else | −10 |
+| Executive: mayor, governor, president | −15 |
+| Prosecutor: district attorney, attorney general | −10 |
+| Everyone else | −5 |
 
-Statements, appearances and commitments do not lift it; only a verified action does, whenever it happens.
-Until day 14 the deduction is shown as pending.
-Day 14 is when the speed multiplier reaches its lowest step.
-The date is counted from the latest daily run, so the deduction starts on its own even if no new records arrive.
-Officials who are not expected to respond are never deducted.
+- Statements, appearances and commitments do not count as action.
+- An action after day 14 lifts half the deduction, not all of it, so a late token letter does not erase it.
+- It applies only after a reviewer has searched the official's website, official X account and news on or after day 14, found no action, and recorded the search with `python -m pipeline confirm-search <official> --by "Name"`.
+  The daily pipeline does not read X and can miss in-person or community-outlet responses, so a gap in our own collection must never be scored as the official's silence.
+- Until then the deduction is shown as pending.
+- Officials who are not expected to respond are never deducted.
+
+The deductions are deliberately smaller than one statement is worth for most offices, so the deduction marks inaction without swamping everything else.
+Being expected to respond is a higher bar by design: an expected legislator who only posted can score below an unexpected one who posted and showed up.
 
 ### Powers of the office
 
-Each expected official's page lists the main powers of their office that bear on responding to a violent attack, and which of them their verified actions used: for example, for the mayor, deploying police, providing city help to the family, or asking the state or federal government to act.
-The lists are kept in `powers` in the data file, one per kind of office, not per person, and are fixed before records are tagged.
+Each expected official's page can list the main powers of their office that bear on responding to a violent attack, and which of them their verified actions used.
+The lists are kept in `powers` in the data file, one per kind of office, not per person.
+A list is shown only after a reviewer has checked it against the office's legal authority and set `reviewed` to true; until then it is a draft.
+Lists differ in length, so the counts are not comparable across offices.
 A reviewer tags an action with the power it used when promoting it (`--powers`); only actions can use a power.
-The checklist does not change the score by itself.
-It shows what an office could have done, next to what it did.
+The checklist does not change the score.
 
 ### Raised first
 
@@ -208,8 +213,8 @@ Questions about the methodology, corrections, and offers to help: jackylianginde
 
 - 0.4, December 13, 2026:
   - The office multiplier applies to showing up and words as well as actions.
-  - Expected officials with no verified action by day 14 lose 10 to 20 points, scaled by office. Scores can go below 0, down to −50.
-  - Each expected official's page lists their office's powers and which ones their actions used.
+  - Expected officials with no verified action by day 14 lose 5 to 15 points, scaled by office, once a reviewer has confirmed the search; a later action lifts half. Scores can go below 0, down to −50.
+  - Draft checklists of each office's powers, shown once reviewed against the office's legal authority.
 
 - 0.3, December 12, 2026:
   - The clock starts when the victim is first publicly named (was: the first report of any kind).

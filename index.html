@@ -147,7 +147,7 @@ section.method ul{padding-left:1.2em;margin:0}
     <div class="wt" id="wt"></div>
     <p>Action, showing up and words are multiplied by speed (Raised first and Harm are not): within 3 days of the victim being first named publicly ×1, within a week ×0.75, within two weeks ×0.5, later ×0.25.</p>
     <p>Action, showing up and words are also multiplied by office power: mayor, governor or president ×0.5, district attorney or attorney general ×0.75, everyone else ×1. Bigger levers must do more for the same points.</p>
-    <p><b>No action</b>: an official expected to respond who has taken no verified action by day 14 loses 20 points (mayor, governor, president), 15 (district attorney, attorney general) or 10 (everyone else). Statements and appearances do not count; a verified action lifts it. Each expected official's page also lists their office's powers and which ones they used.</p></div>
+    <p><b>No action</b>: an official expected to respond who has taken no verified action by day 14 loses 15 points (mayor, governor, president), 10 (district attorney, attorney general) or 5 (everyone else). Statements and appearances do not count. An action after day 14 lifts half of it. It applies only after a reviewer has searched the official's website, X account and news, so a gap in our collection is not counted against them.</p></div>
   <div><h3>What counts as action</h3>
     <p>An action uses a lever the official holds (their office's power, a formal process, or their ability to mobilize people) and leaves something others can check. Posting a statement or attending someone else's event is not an action.</p>
     <ul>
@@ -158,7 +158,7 @@ section.method ul{padding-left:1.2em;margin:0}
       <li><b>Showed up, 10 each, up to 20</b>: a vigil, rally, town hall, or meeting the family.</li>
       <li><b>Words, up to 10</b>: the first public statement.</li>
       <li><b>Raised first, 10</b>: the official with the earliest verified public response to the case, before anyone else spoke. Officials who first spoke on the same day share it. Not multiplied by speed.</li>
-      <li><b>No action, minus 10 to 20</b>: expected officials with no verified action by day 14, scaled by office power.</li>
+      <li><b>No action, minus 5 to 15</b>: expected officials with no verified action by day 14, scaled by office power, after a reviewer confirms the search.</li>
       <li><b>Harm, minus 30</b>: blaming the victim, downplaying the attack, or scapegoating the community. Harsh words about a suspect do not count.</li>
     </ul></div>
   <div><h3>What it does not measure</h3>
@@ -166,12 +166,12 @@ section.method ul{padding-left:1.2em;margin:0}
     <h3 style="margin-top:20px">Which incidents</h3>
     <p>An Asian American victim, death or serious injury, in a tracked jurisdiction (New York City for now), reported by an accepted news outlet.</p></div>
   <div><h3>Who is expected to respond</h3>
-    <p>Officials whose office covers where it happened or where the victim lived: mayor, public advocate, comptroller, borough president, district attorney, governor, attorney general, both U.S. senators, and the council member, state legislators and U.S. representative for both places. Each one's page says why they are expected. Others who respond earn credit but are never penalized for silence. Expected officials with no verified action by day 14 lose points, more for bigger offices.</p>
+    <p>Officials whose office covers where it happened or where the victim lived: mayor, public advocate, comptroller, borough president, district attorney, governor, attorney general, both U.S. senators, and the council member, state legislators and U.S. representative for both places. Each one's page says why they are expected. Others who respond earn credit but are never penalized for silence. Expected officials with no verified action by day 14 lose points, more for bigger offices, once a reviewer confirms the search.</p>
     <p>"No public response found" means we searched their official website, official X account and major news. It is corrected as soon as a sourced record is verified.</p></div>
   <div><h3>Sources and review</h3>
     <p>Only the official's own government website, their own X account, and major news outlets with their own newsrooms, left-leaning, right-leaning and center alike, including major Chinese-language papers. Only news reporting of what an official did counts, not opinion pieces. No Wikipedia or blogs.</p>
     <p>Only verified, dated records are scored. An official's own claim of credit is not scored unless an independent source agrees. Two reviewers verify each submission, officials may reply, and every change is logged.</p>
-    <p class="note">Methodology version 0.4, Dec 13, 2026. Version 0.4 applies the office multiplier to showing up and words as well as actions, deducts points from expected officials who take no action by day 14, and lists each office's powers and which ones were used.</p></div>
+    <p class="note">Methodology version 0.4, Dec 13, 2026. Version 0.4 applies the office multiplier to showing up and words as well as actions, and deducts points from expected officials who take no action by day 14, after a reviewer confirms the search.</p></div>
 </div></section>
 
 <script>
@@ -198,7 +198,8 @@ const tier=o=>S.officials[o.id].office;
 const sil=()=>D.scoring.silence;
 const silDate=()=>{const d=pd(D.incident.public);d.setDate(d.getDate()+sil().after_days);return d.toLocaleDateString('en-US',{month:'short',day:'numeric'})};
 const minus=v=>'−'+Math.abs(v);
-const powersHtml=(p,s)=>{const P=D.powers?.[p.office];if(!P||!p.expected)return'';const used=new Set(s.powers_used);
+const pendingText=s=>s.silence_status==='awaiting_check'?`${minus(s.silence_pending)} once a reviewer confirms the search`:`${minus(s.silence_pending)} from ${silDate()} unless they act`;
+const powersHtml=(p,s)=>{const P=D.powers?.[p.office];if(!P||!p.expected||!P.reviewed)return'';const used=new Set(s.powers_used);
   return`<h4>Powers of the office used</h4><p class="note" style="margin-top:0">${s.powers_used.length} of ${s.powers_total} on the ${esc(P.name)} checklist, from verified actions. The checklist shows what this office could do; it does not change the score by itself.</p>
   <ul class="pw">${P.powers.map(x=>`<li class="${used.has(x.id)?'y':'n'}"><span aria-hidden="true">${used.has(x.id)?'✓':'○'}</span> ${esc(x.label)}${used.has(x.id)?'':'<span class="sr"> (not used)</span>'}</li>`).join('')}</ul>`};
 function renderCase(){
@@ -220,7 +221,7 @@ function renderBoard(){
     <td class="sc">${s.total<0?minus(s.total):s.total}</td></tr>`).join('');
   const quiet=rs.filter(r=>!r.s.any&&r.p.expected);
   $('#silent').innerHTML=`<h3>No public response found</h3><p class="note" style="margin:0">Officials whose office covers this case, as of ${S.as_of?fmt(S.as_of):'-'} (day ${S.as_of?days(D.incident.public,S.as_of):'-'} after he was first named). Unverified entries are not scored until confirmed by an accepted source.</p>
-  <ul>${quiet.map(({p,s})=>`<li><button data-id="${esc(p.id)}" style="all:unset;cursor:pointer"><b>${esc(p.name)}</b> · ${esc(p.role)}</button><span class="${s.other?'n':'d'}">${s.other?(recs(p.id).some(r=>r.status==='claim')?'Own claim only, not scored':'Unverified report only'):'Nothing found'}${s.silence?` · score ${s.total<0?minus(s.total):s.total} (no action ${minus(s.silence)})`:s.silence_pending?` · ${minus(s.silence_pending)} from ${silDate()} unless they act`:''}</span></li>`).join('')}</ul>`;
+  <ul>${quiet.map(({p,s})=>`<li><button data-id="${esc(p.id)}" style="all:unset;cursor:pointer"><b>${esc(p.name)}</b> · ${esc(p.role)}</button><span class="${s.other?'n':'d'}">${s.other?(recs(p.id).some(r=>r.status==='claim')?'Own claim only, not scored':'Unverified report only'):'Nothing found'}${s.silence?` · score ${s.total<0?minus(s.total):s.total} (no action ${minus(s.silence)})`:s.silence_pending?` · ${pendingText(s)}`:''}</span></li>`).join('')}</ul>`;
 }
 function renderDetail(){
   const p=D.officials.find(x=>x.id===sel);
@@ -230,8 +231,8 @@ function renderDetail(){
   const bar=(l,v,max,c)=>`<div class="pt"><span>${l}</span><div class="bar"><i class="${c}" style="width:${v/max*100}%"></i></div><span>${v} / ${max}</span></div>`;
   $('#detail').innerHTML=`<div class="dh"><div>${av(p)}<div><h2>${esc(p.name)}</h2><span class="sub">${esc(p.role)}${party?' · '+esc(p.party):''}</span></div></div>
     <div class="big"><b>${s.total<0?minus(s.total):s.total}</b><span>out of 100</span></div></div>
-  <div class="parts">${bar('Action',s.act,70,'ia')}${bar('Showed up',s.pres,20,'ip')}${bar('Words',s.words,10,'iw')}${s.first_bonus?bar('Raised first',s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>Harm</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${s.harm}</span></div>`:''}${s.silence?`<div class="pt harm"><span>No action</span><div class="bar"><i class="ih" style="width:${-s.silence/20*100}%"></i></div><span>${minus(s.silence)}</span></div>`:''}</div>
-  ${s.silence?`<p class="note">No action by day ${sil().after_days}: expected to respond, but no verified outcome, formal step or organized event. Words and appearances do not count. The deduction is lifted as soon as a verified action is recorded.</p>`:s.silence_pending?`<p class="note">No verified action yet. Unless one is recorded, ${minus(s.silence_pending)} applies from ${silDate()} (day ${sil().after_days}).</p>`:''}
+  <div class="parts">${bar('Action',s.act,70,'ia')}${bar('Showed up',s.pres,20,'ip')}${bar('Words',s.words,10,'iw')}${s.first_bonus?bar('Raised first',s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>Harm</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${s.harm}</span></div>`:''}${s.silence?`<div class="pt harm"><span>No action</span><div class="bar"><i class="ih" style="width:${-s.silence/15*100}%"></i></div><span>${minus(s.silence)}</span></div>`:''}</div>
+  ${s.silence?`<p class="note">${s.silence_status==='late_applied'?`First verified action came after day ${sil().after_days}, so half the no-action deduction applies.`:`No verified action by day ${sil().after_days}: expected to respond, but no verified outcome, formal step or organized event. Words and appearances do not count.`} A reviewer searched their website, X account and news before it was applied.</p>`:s.silence_pending?`<p class="note">No verified action by day ${sil().after_days}. ${pendingText(s)}.</p>`:''}
   ${tier(p)!==1?`<p class="note">Office multiplier ×${tier(p)} on actions, showing up and words: ${esc(D.tiers[p.tier].note)}</p>`:''}${p.expected_why?`<p class="note">Expected to respond. ${esc(p.expected_why)}</p>`:''}${p.note?`<p class="note">${esc(p.note)}</p>`:''}
   ${powersHtml(p,s)}
   <h4>Record</h4>

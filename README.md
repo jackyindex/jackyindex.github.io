@@ -28,12 +28,12 @@ Score = Action + Showed up + Words + Raised first − Harm − No action, from �
 | Words | 10 | The first public statement |
 | Raised first | 10 | The earliest verified public response to the case, by any official |
 | Harm | −30 | Blaming the victim, downplaying the attack, scapegoating the community |
-| No action | −10 to −20 | Expected to respond, but no verified action by day 14; more for bigger offices |
+| No action | −5 to −15 | Expected to respond, but no verified action by day 14 and a reviewer confirmed the search; more for bigger offices |
 
 Talk is cheap: 70 of 100 points can only be earned by doing something.
 Every part except Raised first is multiplied by speed, counted from the day the victim was first publicly named.
 Everything except Raised first and Harm is also scaled by office power, so a mayor or governor must do more for the same points.
-Each expected official's page lists the powers of their office and which ones they used.
+Once reviewed, each expected official's page lists the powers of their office and which ones they used.
 The full definition is in [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Sources
@@ -99,6 +99,7 @@ poetry run python -m pipeline pending          # candidates waiting for review, 
 poetry run python -m pipeline promote <id> --by "Your Name"
 poetry run python -m pipeline promote <id> --by "Your Name" --override "why the flag is wrong"
 poetry run python -m pipeline promote <id> --by "Your Name" --powers police,convene   # an action, tagged with the office powers it used
+poetry run python -m pipeline confirm-search <official> --by "Your Name"   # searched website, X and news: no action found
 poetry run python -m pipeline reject <id> --by "Your Name" --reason "why"
 poetry run python -m pipeline score            # recompute data/scores.json
 poetry run python -m pipeline validate         # check data, sources and scores
