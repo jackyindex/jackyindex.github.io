@@ -23,7 +23,10 @@ The complaint behind this version: powerful officials earned most of their point
 
 Score changes from 0.3: Mamdani 40 → 18, Gonzalez 36 → 23, James 18 → 9, Trump 17 → 8, Hochul 16 → 7, Wu 3 → 2. Legislators are unchanged.
 
-To review: the powers checklists and the power tags on existing actions in `data/jacky-liang.json`; and, from Dec 14, run `confirm-search` for each expected official with no verified action.
+To review: the powers checklists and the power tags on existing actions in `data/jacky-liang.json`; and any action that later lifts half of a deduction.
+
+Searches recorded on Dec 14 (X, own websites, news): no formal action by James, Levine, Williams, Reynoso, Schumer, Gillibrand, Avilés, Goldman, Sutton, Mitaynes or Eichenstein, so the no-action deduction now applies to all 11.
+Not recorded: Williams, Levine, Liu and Menin speaking at the Dec 12 National Action Network rally, which only Al Sharpton's X post and News 12 report (neither is an accepted source); and a 24-second clip of Williams there saying "black folks always get the brunt end of discussion", without its full context.
 
 ## Decisions made (Dec 12, methodology 0.3)
 

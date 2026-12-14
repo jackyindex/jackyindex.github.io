@@ -1257,6 +1257,19 @@
    "retrieved": "2026-12-12"
   },
   {
+   "id": "james-3",
+   "official": "james",
+   "kind": "p",
+   "date": "2026-12-12",
+   "status": "verified",
+   "summary": "Joined Rev. Al Sharpton and Rep. Grace Meng at the National Action Network rally in Harlem calling for Black and Asian unity.",
+   "excerpt": "This is a world and a city where cultures and races come together.",
+   "source": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
+   "source_name": "ABC7 New York",
+   "retrieved": "2026-12-14",
+   "review_note": "ABC7 reports she joined Sharpton and Meng at NAN on Dec 12 and quotes her there. Approved by the project owner on Dec 14; the AI checks did not run (no API key)."
+  },
+  {
    "id": "marte-1",
    "official": "marte",
    "kind": "p",
@@ -2606,5 +2619,116 @@
    "reviewed": false
   }
  },
- "silence_checks": []
+ "silence_checks": [
+  {
+   "official": "james",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "levine",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "williams",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "reynoso",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "schumer",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "gillibrand",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "aviles",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "goldman",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "sutton",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "mitaynes",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  },
+  {
+   "official": "eichenstein",
+   "date": "2026-12-14",
+   "by": "Project owner",
+   "searched": [
+    "news",
+    "website",
+    "x"
+   ]
+  }
+ ]
 }
