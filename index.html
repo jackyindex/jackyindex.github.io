@@ -70,9 +70,10 @@ th[aria-sort=ascending],th[aria-sort=descending]{color:var(--ink)}
 .silent{margin-top:22px;background:var(--panel);border-radius:10px;padding:16px 18px}
 .silent h3{font-size:20px;margin-bottom:4px}
 .silent ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
-.silent li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.silent li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;row-gap:2px;align-items:baseline}
 .silent .d{color:var(--accent);font-weight:700}
-.silent li>span{margin-left:auto;text-align:right}
+.silent li>span{text-align:right}
+@media (max-width:560px){.silent li{grid-template-columns:1fr}.silent li>span{text-align:left}}
 #detail{border-top:3px solid var(--ink);padding-top:16px}
 .dh{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
 .dh h2{font-size:clamp(26px,3.4vw,34px)}
