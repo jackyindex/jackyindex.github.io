@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  id-token: write # Claude API sign-in by Workload Identity Federation: no stored key
 
 concurrency:
   group: daily
@@ -40,8 +41,17 @@ jobs:
       - run: poetry install --no-root --no-interaction
       - name: Collect, extract, verify, score, validate
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: poetry run python -m pipeline daily ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
+          # IDs from the Console's GitHub Actions workload setup, saved as repository variables.
+          # They are not secrets: only this repository's main branch can use them.
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/github-oidc.jwt
+        run: |
+          .github/claude-token.sh once
+          .github/claude-token.sh loop &
+          poetry run python -m pipeline daily ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
       - name: Save new evidence copies to the private store
         if: ${{ !cancelled() }} # keep what was fetched even if validation failed
         working-directory: data/raw

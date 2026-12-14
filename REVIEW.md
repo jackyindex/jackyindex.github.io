@@ -196,7 +196,7 @@ Code fixes:
 ## Before publishing
 
 - Create the GitHub repository; until then the "Suggest a source" buttons lead to a 404.
-- Add `ANTHROPIC_API_KEY` as a repository secret for the daily job.
+- Set up Claude API sign-in for the daily job (Workload Identity Federation, see README) and save its IDs as repository variables.
 - Create a private repository `jk-index-evidence`, push the current copies to it from `data/raw/`, and add an `EVIDENCE_TOKEN` secret (a fine-grained token with contents read and write on that repository only). The daily and weekly jobs fail without it, so copies are never silently lost.
 - Require one approving review on pull requests, so every promoted record has a second reviewer.
 - Choose hosting (GitHub Pages is the current plan) and a visitor counter.
