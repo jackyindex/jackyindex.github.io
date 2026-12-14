@@ -21,28 +21,29 @@ GOLDEN = {
     "gonzalez": 23,
     "meng": 21,
     "malliotakis": 24,
-    "james": 9,
+    "james": 1,  # presence 3.75 (Dec 5) + 2.5 (Dec 12) = 6, words 5, no action -10
     "menin": 24,
     "hochul": 7,
     "trump": 8,
     "jeffries": 8,
-    "levine": 8,
-    "williams": 8,
+    "levine": 3,
+    "williams": 3,
     "aoc": 8,
     "marte": 10,
     "wu": 2,
     "velazquez": 5,
     "sairitupac": 5,
-    "reynoso": 8,
-    "schumer": 8,
-    "gillibrand": 0,
-    "goldman": 0,
-    "sutton": 10,
-    "eichenstein": 8,
+    "reynoso": 3,
+    "schumer": 3,
+    "gillibrand": -5,
+    "goldman": -5,
+    "sutton": 5,
+    "eichenstein": 3,
     "chang": 0,
-    "mitaynes": 0,
+    "mitaynes": -5,
     "wilson": 8,
     "chan": 10,
+    "aviles": 0,  # words 5, no action -5
     **dict.fromkeys(
         [
             "osse",
@@ -55,7 +56,6 @@ GOLDEN = {
             "louis",
             "epstein",
             "maloney",
-            "aviles",
             "hanif",
             "hankerson",
             "gutierrez",
@@ -235,6 +235,7 @@ def test_no_action_waits_for_day_14_and_a_confirmed_search():
     assert (s["silence"], s["silence_status"]) == (0, "awaiting_check")
     # a search recorded before the deadline does not count
     c = copy.deepcopy(CASE)
+    c["silence_checks"] = []
     _checked(c, "gillibrand", "2026-12-13")
     assert score.compute(c, "2026-12-20")["officials"]["gillibrand"]["silence"] == 0
     # day 14 and confirmed: words 10 x 1 x 0.33 = 3.3 -> 3, raised first 10, no action -15

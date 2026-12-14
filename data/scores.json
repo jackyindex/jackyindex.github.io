@@ -8,7 +8,7 @@
   -45,
   100
  ],
- "inputs_sha256": "16d1c09542f3cdd0cd9bd8a7866a61fa4b92aae6bb5a086d890a58bf4eb80014",
+ "inputs_sha256": "62a899106518d83cd11f8825836c33067a85286b4d20ddb24c14613d57116a0b",
  "officials": {
   "mamdani": {
    "total": 18,
@@ -156,15 +156,15 @@
    "other": false
   },
   "james": {
-   "total": 9,
+   "total": 1,
    "band": "minimal",
-   "silence": 0,
-   "silence_pending": -10,
-   "silence_status": "awaiting_check",
+   "silence": -10,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 3,
    "act": 0,
-   "pres": 4,
+   "pres": 6,
    "words": 5,
    "harm": 0,
    "first_bonus": 0,
@@ -232,11 +232,11 @@
    "other": false
   },
   "levine": {
-   "total": 8,
+   "total": 3,
    "band": "minimal",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 3,
    "act": 0,
@@ -289,11 +289,11 @@
    "other": false
   },
   "williams": {
-   "total": 8,
+   "total": 3,
    "band": "minimal",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 4,
    "act": 0,
@@ -308,11 +308,11 @@
    "other": false
   },
   "reynoso": {
-   "total": 8,
+   "total": 3,
    "band": "minimal",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 3,
    "act": 0,
@@ -327,11 +327,11 @@
    "other": false
   },
   "schumer": {
-   "total": 8,
+   "total": 3,
    "band": "minimal",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 4,
    "act": 0,
@@ -346,11 +346,11 @@
    "other": false
   },
   "gillibrand": {
-   "total": 0,
-   "band": "unchecked",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "total": -5,
+   "band": "none",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 4,
    "act": 0,
@@ -612,11 +612,11 @@
    "other": false
   },
   "aviles": {
-   "total": 5,
-   "band": "minimal",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "total": 0,
+   "band": "none",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 5,
    "act": 0,
@@ -954,11 +954,11 @@
    "other": true
   },
   "goldman": {
-   "total": 0,
-   "band": "unchecked",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "total": -5,
+   "band": "none",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 4,
    "act": 0,
@@ -973,11 +973,11 @@
    "other": false
   },
   "sutton": {
-   "total": 10,
+   "total": 5,
    "band": "minimal",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 4,
    "act": 0,
@@ -992,11 +992,11 @@
    "other": false
   },
   "mitaynes": {
-   "total": 0,
-   "band": "unchecked",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "total": -5,
+   "band": "none",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 4,
    "act": 0,
@@ -1011,11 +1011,11 @@
    "other": false
   },
   "eichenstein": {
-   "total": 8,
+   "total": 3,
    "band": "minimal",
-   "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "silence": -5,
+   "silence_pending": 0,
+   "silence_status": "applied",
    "powers_used": [],
    "powers_total": 4,
    "act": 0,
@@ -1254,6 +1254,12 @@
    "day": 5,
    "speed": 0.75,
    "presence": 3.75,
+   "office": 0.5
+  },
+  "james-3": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 2.5,
    "office": 0.5
   },
   "marte-1": {
