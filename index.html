@@ -137,7 +137,7 @@ section.method ul{padding-left:1.2em;margin:0}
     <p class="note">Records come from official websites, official X accounts and news reports. A daily pipeline collects new reports, and a person reviews each one before it counts. Every record, excerpt and source is kept in data/jacky-liang.json.</p>
     <a class="suggest" id="suggest-any" target="_blank" rel="noopener" hidden>Suggest a source for review</a>
     <p class="note" id="stamp"></p>
-    <p class="note">Visits are counted with GoatCounter, which sets no cookies and keeps no personal data.</p>
+    <p class="note"><span id="visits"></span>Visits are counted with GoatCounter, which sets no cookies and keeps no personal data.</p>
   </div>
   <div id="detail"></div>
 </main>
@@ -274,6 +274,16 @@ if (location.hostname === 'jackyindex.github.io') {
   s.async = true; s.src = 'https://gc.zgo.at/count.js';
   s.dataset.goatcounter = 'https://jackyindex.goatcounter.com/count';
   document.body.appendChild(s);
+  // Site-wide visit count, shown in the footer. Needs "Allow adding visitor counts" in GoatCounter settings.
+  // GoatCounter caches these public counts for hours, so the number lags the dashboard; the label says so.
+  // TOTAL.json, not this page's count: the per-page count was seen stuck for over 5 hours.
+  fetch('https://jackyindex.goatcounter.com/counter/TOTAL.json')
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      const n = Number(d && d.count);
+      if (n > 0) document.getElementById('visits').textContent = `${n.toLocaleString('en-US')} visits so far (updated every few hours). `;
+    })
+    .catch(() => {});
 }
 </script>
 </body>
