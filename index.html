@@ -274,8 +274,9 @@ if (location.hostname === 'jackyindex.github.io') {
   s.async = true; s.src = 'https://gc.zgo.at/count.js';
   s.dataset.goatcounter = 'https://jackyindex.goatcounter.com/count';
   document.body.appendChild(s);
-  // Public total, shown in the footer. Needs "Allow adding visitor counts" in GoatCounter settings.
-  fetch('https://jackyindex.goatcounter.com/counter/TOTAL.json')
+  // This page's count, shown in the footer. Needs "Allow adding visitor counts" in GoatCounter settings.
+  // Not TOTAL.json: GoatCounter caches the site total for hours, while a page's count is fresh.
+  fetch(`https://jackyindex.goatcounter.com/counter/${encodeURIComponent(location.pathname)}.json`)
     .then(r => r.ok ? r.json() : null)
     .then(d => { if (d && d.count) document.getElementById('visits').textContent = `${d.count} visits so far. `; })
     .catch(() => {});
