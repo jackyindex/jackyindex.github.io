@@ -1,6 +1,6 @@
 # Jacky Index - review
 
-State as of December 13, 2026, methodology version 0.4.
+State as of December 14, 2026, methodology version 0.4.
 This file is for reviewers: what changed, what is decided, what is still open, and how to check it.
 
 ## At a glance
