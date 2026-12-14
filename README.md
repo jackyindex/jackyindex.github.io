@@ -109,7 +109,8 @@ poetry run python -m pipeline audit            # weekly re-check of every scored
 ```
 
 Extraction calls the Claude API.
-Locally, sign in with `ant auth login` or set `ANTHROPIC_API_KEY`; in GitHub Actions, add `ANTHROPIC_API_KEY` as a repository secret.
+Locally, sign in with `ant auth login` or set `ANTHROPIC_API_KEY`; in GitHub Actions, the workflows sign in by Workload Identity Federation, so no key is stored.
+Set it up in the Console under API keys, Connect workload, GitHub Actions, for this repository's `main` branch, then save the IDs it shows as repository variables `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID` and, if the rule covers more than one workspace, `ANTHROPIC_WORKSPACE_ID`.
 
 To view the page locally, serve the folder, for example with `python3 -m http.server`, and open `http://localhost:8000`.
 Opening `index.html` as a file does not work, because the page loads its data with `fetch`.
