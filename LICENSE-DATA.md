@@ -9,7 +9,7 @@ Suggested credit: "The Jacky Index (CC BY 4.0)", with a link to this repository.
 ## What this covers
 
 - The records, scores and review data we wrote: `data/jacky-liang.json`, `data/scores.json`, `data/watch.json`, `data/candidates/`, `data/runs/`, `data/audits/`.
-- The documentation: `METHODOLOGY.md`, `README.md`, `REVIEW.md` and this file.
+- The documentation: `METHODOLOGY.md`, `README.md`, `CONTRIBUTING.md`, `TODO.md` and this file.
 
 The code (`pipeline/`, `tests/`, `index.html`, `.github/`) is under the MIT License in `LICENSE`.
 
