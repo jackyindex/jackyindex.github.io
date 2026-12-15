@@ -26,6 +26,20 @@ def speed(d: int, table: list[dict]) -> float:
     raise ValueError("speed table has no open-ended row")
 
 
+def in_window(r: dict, sc: dict) -> bool:
+    """A legislator's bill, amendment or hearing dated inside its legislature's window (v0.5).
+
+    A legislature out of session on day 0 can only act once it meets, so the step is timed from its
+    first session day, not from day 0. `legislative` names the legislature; validate checks the rest.
+    """
+    win = sc.get("legislative_window")
+    leg = r.get("legislative")
+    if not win or not leg or not r.get("date"):
+        return False
+    start = win["first_session_day"].get(leg)  # an unknown legislature is reported by validate
+    return start is not None and 0 <= days(start, r["date"]) <= win["days"]
+
+
 def counted(r: dict) -> bool:
     return r.get("status") == "verified" and bool(r.get("date"))
 
@@ -70,7 +84,7 @@ def no_action(o: dict, ev: list[dict], case: dict, day_now: int | None) -> tuple
         return 0, 0, "not_expected"
     due = deadline(case)
     actions = [r for r in ev if r["kind"] in sil["cleared_by"]]
-    if any(r["date"] <= due for r in actions):
+    if any(r["date"] <= due or in_window(r, case["scoring"]) for r in actions):
         return 0, 0, "acted"
     owed = sil["points"].get(o.get("tier"), 0)
     if actions:
@@ -145,8 +159,9 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
         acts = 0
         for r in ev:
             d = max(0, days(pub, r["date"]))
-            f = speed(d, sc["speed"])
-            row = {"day": d, "speed": f}
+            window = in_window(r, sc)
+            f = 1 if window else speed(d, sc["speed"])
+            row = {"day": d, "speed": f} | ({"window": True} if window else {})
             base = sc["action_points"].get(r["kind"])
             if base is not None:
                 pts = base * f * office

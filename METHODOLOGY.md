@@ -94,7 +94,7 @@ Raised first and harm are not.
 | 8 to 14 | 0.5 |
 | 15 or more | 0.25 |
 
-#### Legislative window (draft, v0.5)
+#### Legislative window
 
 A legislator can only file or amend a bill, or hold a hearing, when the legislature is in session.
 The speed table above would score a bill filed on the first day of session at ×0.25 even when it was the fastest step the lawmaker could take.
@@ -104,7 +104,9 @@ If the legislature is already in session on day 0, the normal speed table applie
 - What counts: a bill or amendment that is filed and public on the legislature's website, with a sponsor memo or bill text that names the incident or is reported by an accepted source as a response to it.
 - What does not: a bill filed before day 0 and left unchanged, co-sponsoring someone else's bill (a commitment, 5 points), or announcing a bill that is not yet filed (a commitment, upgraded when it is filed).
 - A legislator whose qualifying step lands in the window clears the no-action deduction in full, not by half: waiting for the session is not inaction.
-- The window is set per legislature, from its published calendar, and recorded in the case file: for the New York State Legislature in this case, from its first session day in January 2027.
+- The window is set per legislature, from its published calendar, and recorded in the case file.
+  For the New York State Legislature in this case it runs from January 6, 2027, its first session day (the first Wednesday after the first Monday in January, NY Constitution Article XIII, Section 4), through January 20, 2027.
+- A reviewer marks such a record with the legislature it was filed in (`"legislative": "ny_state_legislature"` in the case file); validation checks that it is a legislator's formal step in a known legislature.
 
 ### Office power
 
@@ -242,7 +244,7 @@ Questions about the methodology, corrections, and offers to help: jackylianginde
 
 ## Version history
 
-- 0.5, draft, not yet in effect:
+- 0.5, December 15, 2026:
   - Legislative window: a legislator's bill, amendment or hearing counts at full speed, and clears the no-action deduction in full, when it comes within 14 days of the first session day after the victim was named.
 
 - 0.4, December 13, 2026:

@@ -261,6 +261,28 @@ def test_late_action_lifts_only_half_and_promises_lift_nothing():
     assert promise["silence"] == -5
 
 
+def test_legislative_window_counts_a_bill_at_full_speed_and_clears_silence():
+    # NY session opens 2027-01-06; window runs through 2027-01-20.
+    bill = {"kind": "f", "legislative": "ny_state_legislature"}
+    inside = _expected_checked([bill | {"date": "2027-01-08"}], checked_through="2027-01-08")
+    # formal step 15 x 1 (window) x 1 (legislator) = 15; raised first 10; no deduction at all
+    assert (inside["act"], inside["silence"], inside["silence_status"]) == (15, 0, "acted")
+    after = _expected_checked([bill | {"date": "2027-01-21"}], checked_through="2027-01-21")
+    # outside the window: normal late speed 15 x 0.25 = 3.75 -> 4, and only half the deduction lifts
+    assert (after["act"], after["silence"], after["silence_status"]) == (4, -3, "late_applied")
+    plain = _expected_checked([{"kind": "f", "date": "2027-01-08"}], checked_through="2027-01-08")
+    assert plain["act"] == 4  # a step not marked legislative gets no window
+
+
+def test_validate_checks_legislative_records(data):
+    case = store.load(store.CASE)
+    r = next(x for x in case["records"] if x["official"] == "mamdani")
+    case["records"].append(r | {"id": "zz-4", "kind": "w", "legislative": "nowhere"})
+    store.save(store.CASE, case)
+    errs = " | ".join(validate.check())
+    assert "unknown legislature" in errs and "only a formal step" in errs and "only a legislator" in errs
+
+
 def test_hand_computed_totals():
     # Worked by hand from the records, not copied from the code's output.
     out = score.compute(CASE)["officials"]
