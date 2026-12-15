@@ -1,14 +1,14 @@
 {
  "methodology_version": "0.4",
  "incident": "jacky-liang",
- "as_of": "2026-12-14",
- "day": 14,
+ "as_of": "2026-12-15",
+ "day": 15,
  "adequate_bar": 27,
  "range": [
   -45,
   100
  ],
- "inputs_sha256": "62a899106518d83cd11f8825836c33067a85286b4d20ddb24c14613d57116a0b",
+ "inputs_sha256": "ea33a0ac42f7e6bbab1722dcf7b13851dd72d53fba36973cc2eb41159471c72a",
  "officials": {
   "mamdani": {
    "total": 18,
@@ -55,7 +55,7 @@
    "other": false
   },
   "hochul": {
-   "total": 7,
+   "total": 9,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
@@ -64,12 +64,12 @@
     "deploy"
    ],
    "powers_total": 5,
-   "act": 4,
+   "act": 6,
    "pres": 0,
    "words": 3,
    "harm": 0,
    "first_bonus": 0,
-   "acts": 1,
+   "acts": 2,
    "first": 2,
    "office": 0.33,
    "any": true,
@@ -97,19 +97,19 @@
    "other": false
   },
   "trump": {
-   "total": 8,
+   "total": 11,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
    "silence_status": "not_expected",
    "powers_used": [],
    "powers_total": 0,
-   "act": 6,
+   "act": 9,
    "pres": 0,
    "words": 2,
    "harm": 0,
    "first_bonus": 0,
-   "acts": 1,
+   "acts": 2,
    "first": 6,
    "office": 0.33,
    "any": true,
@@ -935,19 +935,19 @@
    "other": false
   },
   "chan": {
-   "total": 10,
+   "total": 11,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
    "silence_status": "not_expected",
    "powers_used": [],
    "powers_total": 0,
-   "act": 0,
+   "act": 1,
    "pres": 0,
    "words": 10,
    "harm": 0,
    "first_bonus": 0,
-   "acts": 0,
+   "acts": 1,
    "first": 3,
    "office": 1,
    "any": true,
@@ -1136,6 +1136,13 @@
    "words": 3,
    "office": 0.33
   },
+  "hochul-3": {
+   "day": 15,
+   "speed": 0.25,
+   "action_base": 25,
+   "office": 0.33,
+   "action": 2.0625
+  },
   "malliotakis-1": {
    "day": 7,
    "speed": 0.75,
@@ -1173,6 +1180,13 @@
    "speed": 0.75,
    "words": 2,
    "office": 0.33
+  },
+  "trump-3": {
+   "day": 10,
+   "speed": 0.5,
+   "action_base": 15,
+   "office": 0.33,
+   "action": 2.475
   },
   "zhuang-1": {
    "day": 1,
@@ -1551,6 +1565,13 @@
    "speed": 1,
    "words": 10,
    "office": 1
+  },
+  "chan-3": {
+   "day": 15,
+   "speed": 0.25,
+   "action_base": 5,
+   "office": 1,
+   "action": 1.25
   },
   "sutton-1": {
    "day": 1,
