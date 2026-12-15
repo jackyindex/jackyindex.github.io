@@ -94,6 +94,18 @@ Raised first and harm are not.
 | 8 to 14 | 0.5 |
 | 15 or more | 0.25 |
 
+#### Legislative window (draft, v0.5)
+
+A legislator can only file or amend a bill, or hold a hearing, when the legislature is in session.
+The speed table above would score a bill filed on the first day of session at ×0.25 even when it was the fastest step the lawmaker could take.
+So a legislator's formal step in the legislature itself (a bill introduced or amended, or a hearing held) counts at ×1 when it is dated within 14 days after the legislature's first session day after day 0.
+If the legislature is already in session on day 0, the normal speed table applies.
+
+- What counts: a bill or amendment that is filed and public on the legislature's website, with a sponsor memo or bill text that names the incident or is reported by an accepted source as a response to it.
+- What does not: a bill filed before day 0 and left unchanged, co-sponsoring someone else's bill (a commitment, 5 points), or announcing a bill that is not yet filed (a commitment, upgraded when it is filed).
+- A legislator whose qualifying step lands in the window clears the no-action deduction in full, not by half: waiting for the session is not inaction.
+- The window is set per legislature, from its published calendar, and recorded in the case file: for the New York State Legislature in this case, from its first session day in January 2027.
+
 ### Office power
 
 Officials with bigger levers must do more for the same points.
@@ -229,6 +241,9 @@ An official's overall index is the average of their scores across all tracked in
 Questions about the methodology, corrections, and offers to help: jackyliangindex@gmail.com.
 
 ## Version history
+
+- 0.5, draft, not yet in effect:
+  - Legislative window: a legislator's bill, amendment or hearing counts at full speed, and clears the no-action deduction in full, when it comes within 14 days of the first session day after the victim was named.
 
 - 0.4, December 13, 2026:
   - The office multiplier applies to showing up and words as well as actions, and is stronger: mayor, governor and president ×0.33 (was 0.5), district attorney and attorney general ×0.5 (was 0.75).
