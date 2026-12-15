@@ -1,6 +1,6 @@
 # The Jacky Index - definition and methodology
 
-Version 0.5, December 15, 2026.
+Version 0.6, December 15, 2026.
 
 ## Definition
 
@@ -38,6 +38,9 @@ Reviewers decide inclusion and record the reason.
 For New York City: the mayor, public advocate, comptroller, borough president, district attorney, the governor, attorney general, both U.S. senators, and the council member, state senator, assembly member and U.S. representative for the place of the attack and for the victim's home.
 Districts for the place come from official maps.
 The victim's home is usually private, so an official counts as representing it only when an accepted source says so, such as the official calling the victim a constituent.
+When a source is unclear, the stricter reading applies, because public officials should be held to it:
+- If an accepted source says an official represents the victim's district without saying whether that means the place of the attack or the victim's home, the official is expected.
+- If an official publicly claims the victim as a constituent or the case as their own, in their own words on their website, their X account or in an accepted outlet, the official is expected.
 Each expected official's record states why they are expected.
 An expected official with no verified response is listed under "No public response found."
 From day 14, an expected official with no verified action loses points once a reviewer confirms the search (see "No action" below).
@@ -246,6 +249,9 @@ Questions about the methodology, corrections, and offers to help: jackylianginde
 
 ## Version history
 
+- 0.6, December 15, 2026:
+  - Unclear sources are read strictly: an official whom an accepted source says represents the victim's district is expected, even when it does not say which place it means.
+  - An official who publicly claims the victim as a constituent, or the case as their own, is expected on their own word.
 - 0.5, December 15, 2026:
   - Legislative window: a legislator's bill (pre-filed bills included), amendment or hearing counts at full speed, and clears the no-action deduction in full, when filed from day 0 through 14 days after the legislature's first session day.
   - New band, No action: an official who responded but whose no-action deduction takes the score to 0 or below, so they are not labeled No response.

@@ -786,9 +786,8 @@
    "name": "Stephen T. Chan",
    "role": "NY State Senator, District 17",
    "party": "Republican",
-   "expected": false,
+   "expected": true,
    "tier": "legislator",
-   "note": "Issued an official statement on the attack demanding a hate crime investigation. Not marked expected: no accepted source says Liang lived in his district.",
    "photo": {
     "file": "img/chan.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:(01-08-25)_NYS_Senator_Steve_Chan_-_54256916600_(cropped).jpg",
@@ -797,7 +796,8 @@
     "author": "NY Senate Photo"
    },
    "x": "senstevechan",
-   "office": "state_senator"
+   "office": "state_senator",
+   "expected_why": "Fox News (Dec 15, 2026) reports that he \"represents the victim's district\". It does not say whether that means Liang's home or the attack site, and under methodology 0.6 the stricter reading applies."
   },
   {
    "id": "goldman",
@@ -872,7 +872,7 @@
    "expected": false,
    "x": "LesterforNY",
    "tier": "legislator",
-   "note": "Not marked expected: no accepted source yet says Liang lived in his district.",
+   "note": "Not marked expected: no accepted source, and nothing in his own words, says Liang lived in his district. ABC7 (Dec 13) reports he attended the Dec 12 vigil and plans to rename a subway-crime bill for Liang.",
    "office": "assembly_member"
   }
  ],
@@ -2337,7 +2337,7 @@
    "wsj.com"
   ]
  },
- "methodology_version": "0.5",
+ "methodology_version": "0.6",
  "scoring": {
   "action_points": {
    "o": 25,

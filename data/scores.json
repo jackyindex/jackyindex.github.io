@@ -1,5 +1,5 @@
 {
- "methodology_version": "0.5",
+ "methodology_version": "0.6",
  "incident": "jacky-liang",
  "as_of": "2026-12-15",
  "day": 15,
@@ -8,7 +8,7 @@
   -45,
   100
  ],
- "inputs_sha256": "e1c5eea2c821d464e9fd3d94270991ec7b4befd4ed109f133d22f17ba4f17d54",
+ "inputs_sha256": "93db91b18fdbc1059e45016460b59610b0217c5341d06b67e11c804dccaa4d89",
  "officials": {
   "mamdani": {
    "total": 18,
@@ -1004,8 +1004,8 @@
    "total": 11,
    "band": "minimal",
    "silence": 0,
-   "silence_pending": 0,
-   "silence_status": "not_expected",
+   "silence_pending": -5,
+   "silence_status": "awaiting_check",
    "powers_used": [],
    "powers_total": 4,
    "legislative_window": {

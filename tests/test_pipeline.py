@@ -288,6 +288,8 @@ def test_window_note_and_no_action_band():
     # Aviles posted (words 5) but took no action: 5 - 5 = 0 reads "no action", not "no response"
     assert (out["aviles"]["total"], out["aviles"]["band"]) == (0, "no_action")
     assert out["gillibrand"]["band"] == "none"
+    # v0.6: Fox says Chan "represents the victim's district"; read strictly, he is expected
+    assert (out["chan"]["silence_status"], out["chan"]["silence_pending"]) == ("awaiting_check", -5)
 
 
 def test_validate_checks_legislative_records(data):
