@@ -1,5 +1,7 @@
 # To do
 
+When a suggestion is adopted, credit it in README.md under "Suggestions adopted".
+
 Open work for the Jacky Index, newest ideas first.
 Decisions already made are recorded in `METHODOLOGY.md` ("Version history") and in the commit log.
 

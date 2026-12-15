@@ -17,6 +17,19 @@ He argued that voters should judge politicians by this rather than only by party
 This project is an independent attempt at part of that idea: it scores how officials respond when an Asian American is attacked.
 Michael Anti is not responsible for its data or methods.
 
+### Suggestions adopted
+
+Thank you to everyone whose suggestions changed the index.
+When we adopt a suggestion, we credit it here.
+
+- [@yuqianyi1001](https://x.com/yuqianyi1001), [@Mona321654987](https://x.com/Mona321654987) and [@NaomiPe45591225](https://x.com/NaomiPe45591225) argued that Trump was scored too low.
+  A recheck found his December 10 executive order, added on December 15, 2026.
+- [@tweetShanghai](https://x.com/tweetShanghai) suggested covering NGOs with "Asian" branding, and [@GDuckula](https://x.com/GDuckula) asked to add more people and organizations.
+  Both shaped the planned timeline of the case, which will include NGOs and public figures (see `TODO.md`).
+- Two outside reviews of the code, data and methodology (December 15, 2026) led to methodology 0.5's handling of pre-filed bills and its office checks, the No action band, treating Hochul's fare-gate funding as a commitment, a fix to the daily job's sign-in, and the lead on Council Member Oswald Feliz's hearing.
+
+Thanks also to [@mressen](https://x.com/mressen) (艾森 Essen) for sharing the index and bringing readers' feedback to it.
+
 ## The score
 
 Score = Action + Showed up + Words + Raised first − Harm − No action, from −45 to 100.
