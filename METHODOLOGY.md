@@ -1,7 +1,6 @@
 # The Jacky Index - definition and methodology
 
-Version 0.4, December 13, 2026.
-Draft for review before public launch.
+Version 0.5, December 15, 2026.
 
 ## Definition
 
@@ -98,15 +97,17 @@ Raised first and harm are not.
 
 A legislator can only file or amend a bill, or hold a hearing, when the legislature is in session.
 The speed table above would score a bill filed on the first day of session at ×0.25 even when it was the fastest step the lawmaker could take.
-So a legislator's formal step in the legislature itself (a bill introduced or amended, or a hearing held) counts at ×1 when it is dated within 14 days after the legislature's first session day after day 0.
+So a legislator's formal step in the legislature itself (a bill introduced, pre-filed or amended, or a hearing held) counts at ×1 when it is dated from day 0 through 14 days after the legislature's first session day.
+Bills pre-filed for the coming session count, since pre-filing is the earliest step available.
 If the legislature is already in session on day 0, the normal speed table applies.
 
 - What counts: a bill or amendment that is filed and public on the legislature's website, with a sponsor memo or bill text that names the incident or is reported by an accepted source as a response to it.
-- What does not: a bill filed before day 0 and left unchanged, co-sponsoring someone else's bill (a commitment, 5 points), or announcing a bill that is not yet filed (a commitment, upgraded when it is filed).
+- What does not: a bill filed before day 0 and left unchanged (in New York a bill also dies at the end of the two-year session, so it must be filed again), co-sponsoring someone else's bill (a commitment, 5 points), or announcing a bill that is not yet filed (a commitment, upgraded when it is filed).
 - A legislator whose qualifying step lands in the window clears the no-action deduction in full, not by half: waiting for the session is not inaction.
 - The window is set per legislature, from its published calendar, and recorded in the case file.
-  For the New York State Legislature in this case it runs from January 6, 2027, its first session day (the first Wednesday after the first Monday in January, NY Constitution Article XIII, Section 4), through January 20, 2027.
-- A reviewer marks such a record with the legislature it was filed in (`"legislative": "ny_state_legislature"` in the case file); validation checks that it is a legislator's formal step in a known legislature.
+  For the New York State Legislature in this case it runs from day 0 (November 30, 2026) through January 20, 2027, 14 days after its first session day on January 6, 2027 (the first Wednesday after the first Monday in January, NY Constitution Article XIII, Section 4), through January 20, 2027.
+- A reviewer marks such a record with the legislature it was filed in (`"legislative": "ny_state_legislature"` in the case file); validation checks that it is a formal step by a member of that legislature (state senators and Assembly members for New York).
+- Expected state legislators still face the day-14 no-action deduction, since they can act outside the legislature (a letter, a hearing request, an event); the official's page says that a bill filed in the window lifts it in full.
 
 ### Office power
 
@@ -173,6 +174,7 @@ A mayor or governor needs to use real powers to reach it, because the same packa
 |---|---|
 | Adequate | 27 or more |
 | Minimal | 1 to 26 |
+| No action | 0 or below: responded, but an expected official's no-action deduction outweighs it |
 | No response | 0 or below: nothing verified, or harm |
 | Not yet checked | An expected official with no verified response, before a reviewer has confirmed the search |
 
@@ -245,7 +247,8 @@ Questions about the methodology, corrections, and offers to help: jackylianginde
 ## Version history
 
 - 0.5, December 15, 2026:
-  - Legislative window: a legislator's bill, amendment or hearing counts at full speed, and clears the no-action deduction in full, when it comes within 14 days of the first session day after the victim was named.
+  - Legislative window: a legislator's bill (pre-filed bills included), amendment or hearing counts at full speed, and clears the no-action deduction in full, when filed from day 0 through 14 days after the legislature's first session day.
+  - New band, No action: an official who responded but whose no-action deduction takes the score to 0 or below, so they are not labeled No response.
 
 - 0.4, December 13, 2026:
   - The office multiplier applies to showing up and words as well as actions, and is stronger: mayor, governor and president ×0.33 (was 0.5), district attorney and attorney general ×0.5 (was 0.75).

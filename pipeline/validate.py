@@ -108,14 +108,14 @@ def check() -> list[str]:
                 if pw not in listed:
                     errs.append(f"{where}: power {pw} is not on the {owner_office} checklist")
         if rec.legislative:
-            sessions = case["scoring"].get("legislative_window", {}).get("first_session_day", {})
+            legs = case["scoring"].get("legislative_window", {}).get("legislatures", {})
             owner = officials.get(rec.official)
-            if rec.legislative not in sessions:
+            if rec.legislative not in legs:
                 errs.append(f"{where}: unknown legislature {rec.legislative}")
+            elif owner and owner.office not in legs[rec.legislative]["offices"]:
+                errs.append(f"{where}: {owner.id} ({owner.office}) does not sit in {rec.legislative}")
             if rec.kind != "f":
                 errs.append(f"{where}: only a formal step (a bill, amendment or hearing) can be legislative")
-            if owner and owner.tier != "legislator":
-                errs.append(f"{where}: only a legislator's step can be legislative")
         if rec.status not in case["status"]:
             errs.append(f"{where}: unknown status {rec.status}")
         try:

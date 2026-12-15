@@ -5,15 +5,21 @@ This file is for reviewers: what changed, what is decided, what is still open, a
 
 ## At a glance
 
-- 54 officials, 84 records: 81 verified and scored, 2 unverified and 1 claim (not scored).
-- Top scores: Zhuang 57 (the only Adequate), Menin 24, Gonzalez 23, Meng 21, Malliotakis 19, Mamdani 18, James 9, Trump 8, Hochul 7.
-- Expected to respond but nothing found: Gillibrand, Goldman, Mitaynes.
+- 54 officials, 89 records: 86 verified and scored, 2 unverified and 1 claim (not scored).
+- Top scores: Zhuang 57 (the only Adequate), Malliotakis 24, Menin 24, Gonzalez 23, Meng 21, Mamdani 18, Trump 11, Chan 11, Marte 10, Hochul 8.
+- No action (responded, but the no-action deduction outweighs it): Avilés 0.
+  No response: Gillibrand −5, Goldman −5, Mitaynes −5; Chang 0 is not expected.
 - All records are in `data/jacky-liang.json`; scores are generated into `data/scores.json`.
-- Tests (44) pass, lint is clean, and `python -m pipeline validate` reports no problems.
+- Tests (47) pass, lint is clean, and `python -m pipeline validate` reports no problems.
 
 ## Decisions made (Dec 15, methodology 0.5)
 
-- Legislative window: a legislator's bill, amendment or hearing counts at full speed, and clears the no-action deduction in full, when filed in the first 14 days of the next session (NY: Jan 6 to 20, 2027). Prompted by State Sen. Chan's announced amendment to S9938.
+- Legislative window: a legislator's bill (pre-filed included), amendment or hearing counts at full speed, and clears the no-action deduction in full, when filed from day 0 through 14 days after the next session opens (NY: through Jan 20, 2027).
+  Only members of that legislature qualify.
+  Prompted by State Sen. Chan's announced amendment to S9938, which dies with the 2025-2026 session and must be filed again.
+- New band, No action, for officials who responded but whose no-action deduction takes them to 0 or below (Avilés).
+- Hochul's $350M fare gates (hochul-3) is a commitment, not an outcome, until the money is in the MTA capital plan, matching Menin's funding (menin-3).
+  Hochul 9 to 8.
 - Office multipliers stay as in 0.4, despite reader objections that the president's actions count too little.
 - Opinion pieces are not published on the site; they go to GitHub Discussions (see CONTRIBUTING.md). PR #1, an essay, was closed with an invitation to post it there.
 - The name stays "Jacky Index".
@@ -203,10 +209,11 @@ Code fixes:
 - Malliotakis's official photo includes her dog; swap for a formal portrait if preferred.
 - The memorial portrait of Jacky Liang (`img/jacky-liang.jpg`) needs the family's permission before the site is public.
 
-## Before publishing
+## Still to set up
 
-- Create the GitHub repository; until then the "Suggest a source" buttons lead to a 404.
+The site is live at https://jackyindex.github.io, with GitHub Pages, GoatCounter and the private evidence repository in place.
+
 - Set up Claude API sign-in for the daily job (Workload Identity Federation, see README) and save its IDs as repository variables.
-- Create a private repository `jk-index-evidence`, push the current copies to it from `data/raw/`, and add an `EVIDENCE_TOKEN` secret (a fine-grained token with contents read and write on that repository only). The daily and weekly jobs fail without it, so copies are never silently lost.
+- Add the `EVIDENCE_TOKEN` secret (a fine-grained token with contents read and write on `jk-index-evidence` only).
+  The daily and weekly jobs fail without it, so copies are never silently lost.
 - Require one approving review on pull requests, so every promoted record has a second reviewer.
-- Choose hosting (GitHub Pages is the current plan) and a visitor counter.

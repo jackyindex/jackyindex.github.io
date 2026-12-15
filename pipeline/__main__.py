@@ -31,6 +31,10 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--note")
     p.add_argument("--override", help="why you are promoting a draft the checks flagged")
     p.add_argument("--powers", help="comma-separated office powers this action used, e.g. police,convene")
+    p.add_argument(
+        "--legislative",
+        help="legislature the bill, amendment or hearing is in, e.g. ny_state_legislature",
+    )
 
     p = sub.add_parser(
         "confirm-search",
@@ -109,6 +113,7 @@ def main(argv: list[str] | None = None) -> int:
             note=a.note,
             override=a.override,
             powers=[x.strip() for x in a.powers.split(",") if x.strip()] if a.powers else None,
+            legislative=a.legislative,
         )
         score.write()
         print(f"added {rec['id']} ({rec['status']}); scores updated")

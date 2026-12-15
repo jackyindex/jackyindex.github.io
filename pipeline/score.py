@@ -26,18 +26,30 @@ def speed(d: int, table: list[dict]) -> float:
     raise ValueError("speed table has no open-ended row")
 
 
-def in_window(r: dict, sc: dict) -> bool:
-    """A legislator's bill, amendment or hearing dated inside its legislature's window (v0.5).
+def legislature_for(office: str | None, sc: dict) -> tuple[str, dict] | tuple[None, None]:
+    """The legislature (key, settings) with a session window that this office sits in, if any."""
+    for key, leg in sc.get("legislative_window", {}).get("legislatures", {}).items():
+        if office in leg["offices"]:
+            return key, leg
+    return None, None
 
-    A legislature out of session on day 0 can only act once it meets, so the step is timed from its
-    first session day, not from day 0. `legislative` names the legislature; validate checks the rest.
+
+def window_end(leg: dict, sc: dict) -> str:
+    end = date.fromisoformat(leg["first_session_day"]) + timedelta(days=sc["legislative_window"]["days"])
+    return end.isoformat()
+
+
+def in_window(r: dict, office: str | None, sc: dict, pub: str) -> bool:
+    """A legislator's bill, amendment or hearing inside its legislature's window (v0.5).
+
+    A legislature out of session on day 0 can only act once it meets, so the step counts at full speed
+    from day 0 (pre-filed bills included) through 14 days after the first session day. The record
+    names its legislature in `legislative`; the official's office must sit in it.
     """
-    win = sc.get("legislative_window")
-    leg = r.get("legislative")
-    if not win or not leg or not r.get("date"):
+    key, leg = legislature_for(office, sc)
+    if r.get("kind") != "f" or not r.get("date") or key is None or r.get("legislative") != key:
         return False
-    start = win["first_session_day"].get(leg)  # an unknown legislature is reported by validate
-    return start is not None and 0 <= days(start, r["date"]) <= win["days"]
+    return pub <= r["date"] <= window_end(leg, sc)
 
 
 def counted(r: dict) -> bool:
@@ -84,7 +96,8 @@ def no_action(o: dict, ev: list[dict], case: dict, day_now: int | None) -> tuple
         return 0, 0, "not_expected"
     due = deadline(case)
     actions = [r for r in ev if r["kind"] in sil["cleared_by"]]
-    if any(r["date"] <= due or in_window(r, case["scoring"]) for r in actions):
+    office, pub = o.get("office"), case["incident"]["public"]
+    if any(r["date"] <= due or in_window(r, office, case["scoring"], pub) for r in actions):
         return 0, 0, "acted"
     owed = sil["points"].get(o.get("tier"), 0)
     if actions:
@@ -120,11 +133,14 @@ def adequate_bar(case: dict) -> int:
     return words + pres + act
 
 
-def band(total: int, bar: int, o: dict, status: str, responded_any: bool) -> str:
+def band(total: int, bar: int, o: dict, status: str, responded_any: bool, harm: int = 0) -> str:
     if total >= bar:
         return "adequate"
     if total > 0:
         return "minimal"
+    # Responded, but the no-action deduction took the score to 0 or below: not "no response".
+    if responded_any and not harm and status in ("applied", "late_applied"):
+        return "no_action"
     # Silence is only a verdict once a reviewer has confirmed the search.
     if o["expected"] and not responded_any and status in ("pending", "awaiting_check"):
         return "unchecked"
@@ -159,7 +175,7 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
         acts = 0
         for r in ev:
             d = max(0, days(pub, r["date"]))
-            window = in_window(r, sc)
+            window = in_window(r, o.get("office"), sc, pub)
             f = 1 if window else speed(d, sc["speed"])
             row = {"day": d, "speed": f} | ({"window": True} if window else {})
             base = sc["action_points"].get(r["kind"])
@@ -193,16 +209,21 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
 
         silence, owed, status = no_action(o, ev, case, day_now)
         listed = case.get("powers", {}).get(o.get("office"), {}).get("powers", [])
+        _, leg = legislature_for(o.get("office"), sc)
+        window = None
+        if leg and as_of and as_of <= window_end(leg, sc):
+            window = {"opens": leg["first_session_day"], "ends": window_end(leg, sc)}
         raw = words + pres + act + harm + first_bonus + silence
         total = max(lowest, min(sc["caps"]["total"], raw))
         officials_out[o["id"]] = {
             "total": total,
-            "band": band(total, bar, o, status, any(responded(r) for r in ev)),
+            "band": band(total, bar, o, status, any(responded(r) for r in ev), harm),
             "silence": silence,
             "silence_pending": owed if owed and not silence else 0,
             "silence_status": status,
             "powers_used": powers_used(o, ev, case),
             "powers_total": len(listed),
+            "legislative_window": window,
             "act": act,
             "pres": pres,
             "words": words,
