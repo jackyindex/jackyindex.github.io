@@ -99,6 +99,7 @@ h4{font-size:15px;margin:20px 0 8px}
 select,input[type=text],input[type=date],input[type=url]{min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
 .btn{min-height:44px;padding:8px 18px;border:0;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer;justify-self:start}
 .suggest{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;margin-top:14px;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-weight:600;text-decoration:none}
+.suggest+.suggest{margin-left:8px}
 .suggest:hover{background:var(--panel)}
 .suggest:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 section.method{border-top:1px solid var(--line)}
@@ -138,6 +139,7 @@ section.method ul{padding-left:1.2em;margin:0}
     <div class="silent" id="silent"></div>
     <p class="note">Records come from official websites, official X accounts and news reports. A daily pipeline collects new reports, and a person reviews each one before it counts. Every record, excerpt and source is kept in data/jacky-liang.json.</p>
     <a class="suggest" id="suggest-any" target="_blank" rel="noopener" hidden>Suggest a source for review</a>
+    <a class="suggest" href="https://github.com/jackyindex/jackyindex.github.io/discussions" target="_blank" rel="noopener">Join the discussion</a>
     <p class="note" id="stamp"></p>
     <p class="note"><span id="visits"></span>Visits are counted with GoatCounter, which sets no cookies and keeps no personal data.</p>
   </div>
