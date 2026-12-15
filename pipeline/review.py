@@ -31,6 +31,7 @@ def promote(
     note: str | None = None,
     override: str | None = None,
     powers: list[str] | None = None,
+    legislative: str | None = None,
 ) -> dict:
     """Checks are advisory, but a flagged or unchecked draft needs the reviewer's written reason."""
     path, data, c = _find(cand_id)
@@ -71,24 +72,37 @@ def promote(
             raise ValueError(
                 f"not on the {office} checklist: {', '.join(bad)}; use one of {', '.join(sorted(listed))}"
             )
+    if legislative:
+        office = next((o.get("office") for o in case["officials"] if o["id"] == c["official"]), None)
+        legs = case["scoring"].get("legislative_window", {}).get("legislatures", {})
+        if legislative not in legs:
+            raise ValueError(f"unknown legislature {legislative!r}; use one of {', '.join(legs)}")
+        if office not in legs[legislative]["offices"]:
+            raise ValueError(f"{c['official']} ({office}) does not sit in {legislative}")
+        if final_kind != "f":
+            raise ValueError("only a formal step (a bill, amendment or hearing) can be legislative")
     rid = record_id or _next_id(case, c["official"])
     if any(r["id"] == rid for r in case["records"]):
         raise ValueError(f"record id {rid} exists")
-    record = {
-        "id": rid,
-        "official": c["official"],
-        "kind": final_kind,
-        "date": final_date,
-        "summary": summary or c["summary"],
-        "excerpt": c["excerpt"],
-        "source": c["source"],
-        "source_name": c["source_name"],
-        "status": "claim" if c["claimed_credit"] else "verified",
-        "retrieved": c["found"],
-        "review_note": " ".join(
-            filter(None, [f"From pipeline candidate {cand_id}, reviewed by {reviewer}.", checks, note])
-        ),
-    } | ({"powers": powers} if powers else {})
+    record = (
+        {
+            "id": rid,
+            "official": c["official"],
+            "kind": final_kind,
+            "date": final_date,
+            "summary": summary or c["summary"],
+            "excerpt": c["excerpt"],
+            "source": c["source"],
+            "source_name": c["source_name"],
+            "status": "claim" if c["claimed_credit"] else "verified",
+            "retrieved": c["found"],
+            "review_note": " ".join(
+                filter(None, [f"From pipeline candidate {cand_id}, reviewed by {reviewer}.", checks, note])
+            ),
+        }
+        | ({"powers": powers} if powers else {})
+        | ({"legislative": legislative} if legislative else {})
+    )
     case["records"].append(record)
     store.save(store.CASE, case)
     c["status"] = "accepted"

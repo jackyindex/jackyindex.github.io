@@ -80,7 +80,7 @@ th[aria-sort=ascending],th[aria-sort=descending]{color:var(--ink)}
 .big{text-align:end}
 .big b{font-size:60px;line-height:1;font-weight:900;display:block}
 .big span{font-size:13px;color:var(--mute)}
-.band{font-weight:700}.b-adequate{color:var(--good)}.b-none{color:var(--bad)}
+.band{font-weight:700}.b-adequate{color:var(--good)}.b-none,.b-no_action{color:var(--bad)}
 .parts{display:grid;gap:8px;margin:18px 0}
 .pt{display:grid;grid-template-columns:7em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px}
 .pt .bar{height:10px;background:var(--na);border-radius:5px;overflow:hidden}
@@ -150,8 +150,8 @@ section.method ul{padding-left:1.2em;margin:0}
   <div><h3>The score</h3>
     <p>Action + Showed up + Words + Raised first − Harm − No action, from −45 to 100 for each incident. 70 points can only be earned by doing something.</p>
     <div class="wt" id="wt"></div>
-    <p>Action, showing up and words are multiplied by speed (Raised first and Harm are not): within 3 days of the victim being first named publicly ×1, within a week ×0.75, within two weeks ×0.5, later ×0.25.</p>
-    <p>Bands: <b>Adequate</b> is the score of a minimum response, a statement, an appearance and one formal step within the first week by an official with factor 1 (<span class="barv"></span> points). <b>Minimal</b> is anything above 0 but below that. <b>No response</b> means nothing verified, or harm. An expected official with no verified response is <b>not yet checked</b> until a reviewer confirms the search.</p>
+    <p>Action, showing up and words are multiplied by speed (Raised first and Harm are not): within 3 days of the victim being first named publicly ×1, within a week ×0.75, within two weeks ×0.5, later ×0.25. A legislator's bill, amendment or hearing counts at ×1 when filed (or pre-filed) by the end of the first two weeks of the next legislative session, since a legislature out of session cannot act sooner.</p>
+    <p>Bands: <b>Adequate</b> is the score of a minimum response, a statement, an appearance and one formal step within the first week by an official with factor 1 (<span class="barv"></span> points). <b>Minimal</b> is anything above 0 but below that. <b>No action</b> means they responded, but the no-action deduction took the score to 0 or below. <b>No response</b> means nothing verified, or harm. An expected official with no verified response is <b>not yet checked</b> until a reviewer confirms the search.</p>
     <p>Action, showing up and words are also multiplied by office power: mayor, governor or president ×0.33, district attorney or attorney general ×0.5, everyone else ×1. Bigger levers must do more for the same points.</p>
     <p><b>No action</b>: an official expected to respond who has taken no verified action by day 14 loses 15 points (mayor, governor, president), 10 (district attorney, attorney general) or 5 (everyone else). Statements and appearances do not count. An action after day 14 lifts half of it. It applies only after a reviewer has searched the official's website, X account and news, so a gap in our collection is not counted against them.</p></div>
   <div><h3>What counts as action</h3>
@@ -177,7 +177,7 @@ section.method ul{padding-left:1.2em;margin:0}
   <div><h3>Sources and review</h3>
     <p>Only the official's own government website, their own X account, and major news outlets with their own newsrooms, left-leaning, right-leaning and center alike, including major Chinese-language papers. Only news reporting of what an official did counts, not opinion pieces. No Wikipedia or blogs.</p>
     <p>Only verified, dated records are scored. An official's own claim of credit is not scored unless an independent source agrees. Two reviewers verify each submission, officials may reply, and every change is logged.</p>
-    <p class="note">Methodology version 0.4, Dec 13, 2026. Version 0.4 applies the office multiplier to showing up and words as well as actions, and deducts points from expected officials who take no action by day 14, after a reviewer confirms the search.</p></div>
+    <p class="note">Methodology version 0.5, Dec 15, 2026. Version 0.5 times a legislator's bill, amendment or hearing from the start of the next legislative session. Version 0.4 applied the office multiplier to showing up and words as well as actions, and deducts points from expected officials who take no action by day 14, after a reviewer confirms the search.</p></div>
 </div></section>
 
 <script>
@@ -204,7 +204,7 @@ const tier=o=>S.officials[o.id].office;
 const sil=()=>D.scoring.silence;
 const silDate=()=>{const d=pd(D.incident.public);d.setDate(d.getDate()+sil().after_days);return d.toLocaleDateString('en-US',{month:'short',day:'numeric'})};
 const minus=v=>'−'+Math.abs(v);
-const BANDS={adequate:'Adequate',minimal:'Minimal',none:'No response',unchecked:'Not yet checked'};
+const BANDS={adequate:'Adequate',minimal:'Minimal',no_action:'No action',none:'No response',unchecked:'Not yet checked'};
 const pendingText=s=>s.silence_status==='awaiting_check'?`${minus(s.silence_pending)} once a reviewer confirms the search`:`${minus(s.silence_pending)} from ${silDate()} unless they act`;
 const powersHtml=(p,s)=>{const P=D.powers?.[p.office];if(!P||!p.expected||!P.reviewed)return'';const used=new Set(s.powers_used);
   return`<h4>Powers of the office used</h4><p class="note" style="margin-top:0">${s.powers_used.length} of ${s.powers_total} on the ${esc(P.name)} checklist, from verified actions. The checklist shows what this office could do; it does not change the score by itself.</p>
@@ -239,7 +239,7 @@ function renderDetail(){
   $('#detail').innerHTML=`<div class="dh"><div>${av(p)}<div><h2>${esc(p.name)}</h2><span class="sub">${esc(p.role)}${party?' · '+esc(p.party):''}</span></div></div>
     <div class="big"><b>${s.total<0?minus(s.total):s.total}</b><span class="band b-${s.band}">${BANDS[s.band]}</span></div></div>
   <div class="parts">${bar('Action',s.act,70,'ia')}${bar('Showed up',s.pres,20,'ip')}${bar('Words',s.words,10,'iw')}${s.first_bonus?bar('Raised first',s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>Harm</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${s.harm}</span></div>`:''}${s.silence?`<div class="pt harm"><span>No action</span><div class="bar"><i class="ih" style="width:${-s.silence/15*100}%"></i></div><span>${minus(s.silence)}</span></div>`:''}</div>
-  ${s.silence?`<p class="note">${s.silence_status==='late_applied'?`First verified action came after day ${sil().after_days}, so half the no-action deduction applies.`:`No verified action by day ${sil().after_days}: expected to respond, but no verified outcome, formal step or organized event. Words and appearances do not count.`} A reviewer searched their website, X account and news before it was applied.</p>`:s.silence_pending?`<p class="note">No verified action by day ${sil().after_days}. ${pendingText(s)}.</p>`:''}
+  ${s.silence?`<p class="note">${s.silence_status==='late_applied'?`First verified action came after day ${sil().after_days}, so half the no-action deduction applies.`:`No verified action by day ${sil().after_days}: expected to respond, but no verified outcome, formal step or organized event. Words and appearances do not count.`} A reviewer searched their website, X account and news before it was applied.${s.legislative_window?` Their legislature was out of session: it opens ${fmt(s.legislative_window.opens)}, and a bill, amendment or hearing filed by ${fmt(s.legislative_window.ends)} counts at full speed and lifts this deduction in full.`:''}</p>`:s.silence_pending?`<p class="note">No verified action by day ${sil().after_days}. ${pendingText(s)}.</p>`:''}
   ${tier(p)!==1?`<p class="note">Office multiplier ×${tier(p)} on actions, showing up and words: ${esc(D.tiers[p.tier].note)}</p>`:''}${p.expected_why?`<p class="note">Expected to respond. ${esc(p.expected_why)}</p>`:''}${p.note?`<p class="note">${esc(p.note)}</p>`:''}
   ${powersHtml(p,s)}
   <h4>Record</h4>
@@ -250,7 +250,7 @@ function renderDetail(){
 function calc(r,p){
   if(!r)return'';
   let t='';
-  if(r.action!=null)t+=` +${num(r.action)} (${r.action_base} × ${r.speed} speed${r.office!==1?` × ${r.office} office`:''})`;
+  if(r.action!=null)t+=` +${num(r.action)} (${r.action_base} × ${r.speed} ${r.window?'speed, first two weeks of session':'speed'}${r.office!==1?` × ${r.office} office`:''})`;
   const off=r.office!=null&&r.office!==1?` × ${r.office} office`:'';
   if(r.presence!=null)t+=r.action!=null?` · showed up +${num(r.presence)}`:` +${num(r.presence)} (10 × ${r.speed} speed${off})`;
   if(r.words!=null)t+=r.words?` +${r.words} (10 × ${r.speed} speed${off})`:' · no points: only the first statement counts';
