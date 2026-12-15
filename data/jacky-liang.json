@@ -239,7 +239,8 @@
    "role": "NY Assembly member-elect",
    "party": "Democrat",
    "expected": false,
-   "tier": "legislator"
+   "tier": "legislator",
+   "office": "assembly_member"
   },
   {
    "id": "williams",

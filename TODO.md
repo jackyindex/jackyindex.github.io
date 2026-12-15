@@ -18,6 +18,7 @@ A single timeline of how the case unfolded and who joined when, from the attack 
 
 - [ ] Add Council Member Oswald Feliz (D-Bronx, Public Safety chair).
   On December 10 he chaired a joint Council hearing on subway safety that cited Liang's killing ([amNY](https://www.amny.com/news/city-council-hearing-on-subway-safety/)); that is a formal step.
+  Before adding, check the Legistar notice for the Transportation co-chair (possibly Brooks-Powers), so a joint hearing credits both chairs, and whether the agenda names Liang (amNY reports it as a response, which meets the bar).
 - [ ] Accept News 12 (news12.com) as a news source.
   It is the only accepted-outlet candidate placing Williams, and NAN's own post placing Levine, Liu and Menin, at the December 12 National Action Network rally.
 - [ ] Mark Chan as expected only when his office or a second outlet says Liang lived in his district.
@@ -45,7 +46,7 @@ A single timeline of how the case unfolded and who joined when, from the attack 
 - [ ] `meng`: find the source for her Dec 5 remarks on federal cuts; policy criticism is not harm.
 - [ ] Re-check nyc.gov for a mayor's statement between November 25 and December 7; the news archive did not render.
 - [ ] Jeffries joined the House moment of silence on December 8 (Meng's release); decide whether it belongs on his timeline.
-- [ ] New York Post (December 12): Mamdani rejected Menin's request to hire more NYPD officers; not yet reviewed.
+- [ ] New York Post (December 12): Mamdani rejected Menin's request to hire more NYPD officers; review and close (likely a policy disagreement, not harm).
 - [ ] Check act4us.org for leads (suggested by @firstpaper on X).
 
 ## Rubric questions
@@ -67,7 +68,7 @@ A single timeline of how the case unfolded and who joined when, from the attack 
 
 ## Site and photos
 
-- [ ] Get the family's permission for the memorial portrait (`img/jacky-liang.jpg`).
+- [ ] Priority: get the family's permission for the memorial portrait (`img/jacky-liang.jpg`); the site is live.
 - [ ] Photos still missing: Sairitupac, Eichenstein, Chang.
 - [ ] Malliotakis's official photo includes her dog; swap for a formal portrait if preferred.
 - [ ] A Chinese version of the page: most engagement on X is in Chinese.

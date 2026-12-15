@@ -105,7 +105,7 @@ If the legislature is already in session on day 0, the normal speed table applie
 - What does not: a bill filed before day 0 and left unchanged (in New York a bill also dies at the end of the two-year session, so it must be filed again), co-sponsoring someone else's bill (a commitment, 5 points), or announcing a bill that is not yet filed (a commitment, upgraded when it is filed).
 - A legislator whose qualifying step lands in the window clears the no-action deduction in full, not by half: waiting for the session is not inaction.
 - The window is set per legislature, from its published calendar, and recorded in the case file.
-  For the New York State Legislature in this case it runs from day 0 (November 30, 2026) through January 20, 2027, 14 days after its first session day on January 6, 2027 (the first Wednesday after the first Monday in January, NY Constitution Article XIII, Section 4), through January 20, 2027.
+  For the New York State Legislature in this case it runs from day 0 (November 30, 2026) through January 20, 2027, 14 days after its first session day on January 6, 2027 (the first Wednesday after the first Monday in January, NY Constitution Article XIII, Section 4).
 - A reviewer marks such a record with the legislature it was filed in (`"legislative": "ny_state_legislature"` in the case file); validation checks that it is a formal step by a member of that legislature (state senators and Assembly members for New York).
 - Expected state legislators still face the day-14 no-action deduction, since they can act outside the legislature (a letter, a hearing request, an event); the official's page says that a bill filed in the window lifts it in full.
 

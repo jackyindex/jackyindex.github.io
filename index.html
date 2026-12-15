@@ -250,7 +250,7 @@ function renderDetail(){
 function calc(r,p){
   if(!r)return'';
   let t='';
-  if(r.action!=null)t+=` +${num(r.action)} (${r.action_base} × ${r.speed} ${r.window?'speed, first two weeks of session':'speed'}${r.office!==1?` × ${r.office} office`:''})`;
+  if(r.action!=null)t+=` +${num(r.action)} (${r.action_base} × ${r.speed} ${r.window?'speed, legislative window':'speed'}${r.office!==1?` × ${r.office} office`:''})`;
   const off=r.office!=null&&r.office!==1?` × ${r.office} office`:'';
   if(r.presence!=null)t+=r.action!=null?` · showed up +${num(r.presence)}`:` +${num(r.presence)} (10 × ${r.speed} speed${off})`;
   if(r.words!=null)t+=r.words?` +${r.words} (10 × ${r.speed} speed${off})`:' · no points: only the first statement counts';
