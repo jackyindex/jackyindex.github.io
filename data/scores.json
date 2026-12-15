@@ -1,5 +1,5 @@
 {
- "methodology_version": "0.4",
+ "methodology_version": "0.5",
  "incident": "jacky-liang",
  "as_of": "2026-12-15",
  "day": 15,
@@ -8,7 +8,7 @@
   -45,
   100
  ],
- "inputs_sha256": "ea33a0ac42f7e6bbab1722dcf7b13851dd72d53fba36973cc2eb41159471c72a",
+ "inputs_sha256": "b6e06b53fa5c463815c3155e068ce15cbc1ed7edd289e2848955485bc4a9dd7a",
  "officials": {
   "mamdani": {
    "total": 18,

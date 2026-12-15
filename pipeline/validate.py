@@ -50,6 +50,7 @@ class Record(Strict):
     retrieved: str
     review_note: str | None = None
     powers: list[str] = []
+    legislative: str | None = None
 
 
 def _iso(s: str | None) -> date | None:
@@ -106,6 +107,15 @@ def check() -> list[str]:
             for pw in rec.powers:
                 if pw not in listed:
                     errs.append(f"{where}: power {pw} is not on the {owner_office} checklist")
+        if rec.legislative:
+            sessions = case["scoring"].get("legislative_window", {}).get("first_session_day", {})
+            owner = officials.get(rec.official)
+            if rec.legislative not in sessions:
+                errs.append(f"{where}: unknown legislature {rec.legislative}")
+            if rec.kind != "f":
+                errs.append(f"{where}: only a formal step (a bill, amendment or hearing) can be legislative")
+            if owner and owner.tier != "legislator":
+                errs.append(f"{where}: only a legislator's step can be legislative")
         if rec.status not in case["status"]:
             errs.append(f"{where}: unknown status {rec.status}")
         try:

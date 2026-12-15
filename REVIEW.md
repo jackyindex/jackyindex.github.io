@@ -1,6 +1,6 @@
 # Jacky Index - review
 
-State as of December 15, 2026, methodology version 0.4.
+State as of December 15, 2026, methodology version 0.5.
 This file is for reviewers: what changed, what is decided, what is still open, and how to check it.
 
 ## At a glance
@@ -10,6 +10,13 @@ This file is for reviewers: what changed, what is decided, what is still open, a
 - Expected to respond but nothing found: Gillibrand, Goldman, Mitaynes.
 - All records are in `data/jacky-liang.json`; scores are generated into `data/scores.json`.
 - Tests (44) pass, lint is clean, and `python -m pipeline validate` reports no problems.
+
+## Decisions made (Dec 15, methodology 0.5)
+
+- Legislative window: a legislator's bill, amendment or hearing counts at full speed, and clears the no-action deduction in full, when filed in the first 14 days of the next session (NY: Jan 6 to 20, 2027). Prompted by State Sen. Chan's announced amendment to S9938.
+- Office multipliers stay as in 0.4, despite reader objections that the president's actions count too little.
+- Opinion pieces are not published on the site; they go to GitHub Discussions (see CONTRIBUTING.md). PR #1, an essay, was closed with an invitation to post it there.
+- The name stays "Jacky Index".
 
 ## Decisions made (Dec 13, methodology 0.4)
 
