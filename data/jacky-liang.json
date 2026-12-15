@@ -1094,6 +1094,19 @@
    "review_note": "He also called the 13-year-old suspect an animal. Not marked harmful: it is about a suspect, not the Asian community."
   },
   {
+   "id": "trump-3",
+   "official": "trump",
+   "kind": "f",
+   "date": "2026-12-10",
+   "status": "verified",
+   "summary": "Signed an executive order urging states to prosecute minors as adults for serious violent crimes, citing the subway killing.",
+   "excerpt": "As the horror on the New York subway shows, we must also reform juvenile justice to allow lifetime sentences for juvenile thugs",
+   "source": "https://www.nbcnews.com/politics/donald-trump/trump-seeks-adult-prosecution-minors-violent-crimes-executive-order-rcna614028",
+   "source_name": "NBC News",
+   "retrieved": "2026-12-15",
+   "review_note": "Counted as a formal step, not an outcome: the order sets up a voluntary compact with states and changes no penalty by itself. Raised by readers on X. Approved by the project owner on Dec 15; the AI checks did not run (no API key)."
+  },
+  {
    "id": "zhuang-1",
    "official": "zhuang",
    "kind": "w",
@@ -1267,7 +1280,10 @@
    "source": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
    "source_name": "ABC7 New York",
    "retrieved": "2026-12-14",
-   "review_note": "ABC7 reports she joined Sharpton and Meng at NAN on Dec 12 and quotes her there. Approved by the project owner on Dec 14; the AI checks did not run (no API key)."
+   "review_note": "ABC7 reports she joined Sharpton and Meng at NAN on Dec 12 and quotes her there. Approved by the project owner on Dec 14; the AI checks did not run (no API key).",
+   "also": [
+    "https://meng.house.gov/media-center/press-releases/meng-joins-rev-al-sharpton-and-national-action-network-memorialize"
+   ]
   },
   {
    "id": "marte-1",
@@ -1931,6 +1947,19 @@
    "retrieved": "2026-12-12"
   },
   {
+   "id": "hochul-3",
+   "official": "hochul",
+   "kind": "o",
+   "date": "2026-12-15",
+   "status": "verified",
+   "summary": "Announced $350 million for modern fare gates at 50 more subway stations, prioritizing the station the suspects entered, citing Liang's killing.",
+   "excerpt": "Jacky should still be alive today.",
+   "source": "https://www.amny.com/nyc-transit/more-subway-station-fare-gates-hochul-jacky-liang/",
+   "source_name": "amNY",
+   "retrieved": "2026-12-15",
+   "review_note": "Approved by the project owner on Dec 15; the AI checks did not run (no API key)."
+  },
+  {
    "id": "schumer-1",
    "official": "schumer",
    "kind": "w",
@@ -2070,6 +2099,19 @@
    "source_name": "Fox News live coverage",
    "review_note": "Fox reported the vigil as upcoming on the morning of Dec 12. Unverified until an accepted source reports it took place; other officials' X posts say it did.",
    "retrieved": "2026-12-12"
+  },
+  {
+   "id": "chan-3",
+   "official": "chan",
+   "kind": "c",
+   "date": "2026-12-15",
+   "status": "verified",
+   "summary": "Said he is amending his transit-crime bill S9938 to remove juvenile and youthful-offender protections for anyone under 19 convicted of a Class B violent felony.",
+   "excerpt": "Chan said he is amending his transit-crime bill, S9938, to strip juvenile- and youthful-offender protections",
+   "source": "https://www.foxnews.com/politics/mamdani-blames-ny-law-shielding-12-year-old-subway-beating-suspect-law-fellow-dems-could-change",
+   "source_name": "Fox News",
+   "retrieved": "2026-12-15",
+   "review_note": "A commitment until the amendment is filed; then it becomes a formal step. S9938 itself was introduced April 16, 2026, before the attack (https://www.nysenate.gov/legislation/bills/2025/S9938). Approved by the project owner on Dec 15; the AI checks did not run (no API key)."
   },
   {
    "id": "chang-1",

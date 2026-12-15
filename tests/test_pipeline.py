@@ -23,8 +23,8 @@ GOLDEN = {
     "malliotakis": 24,
     "james": 1,  # presence 3.75 (Dec 5) + 2.5 (Dec 12) = 6, words 5, no action -10
     "menin": 24,
-    "hochul": 7,
-    "trump": 8,
+    "hochul": 9,
+    "trump": 11,
     "jeffries": 8,
     "levine": 3,
     "williams": 3,
@@ -42,7 +42,7 @@ GOLDEN = {
     "chang": 0,
     "mitaynes": -5,
     "wilson": 8,
-    "chan": 10,
+    "chan": 11,
     "aviles": 0,  # words 5, no action -5
     **dict.fromkeys(
         [
