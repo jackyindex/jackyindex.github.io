@@ -88,7 +88,7 @@ Anyone can suggest a source with the "Suggest a source" button on the page, whic
 | `tests/` | Tests, including locked expected scores. |
 | `LICENSE`, `LICENSE-DATA.md` | Licenses for the code, and for the data and documentation. |
 | `METHODOLOGY.md` | The definition of the index. |
-| `REVIEW.md` | Open review items and rubric questions. |
+| `TODO.md` | Open work, decisions waiting and rubric questions. |
 
 ## Running it
 
