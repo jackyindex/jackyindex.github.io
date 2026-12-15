@@ -711,7 +711,8 @@
     "from": "Wikimedia Commons",
     "license": "CC BY 4.0",
     "author": "Tessa Bury"
-   }
+   },
+   "office": "state_senator"
   },
   {
    "id": "bottcher",
@@ -727,7 +728,8 @@
     "from": "Wikimedia Commons",
     "license": "CC BY 2.0",
     "author": "Metropolitan Transportation Authority"
-   }
+   },
+   "office": "state_senator"
   },
   {
    "id": "liu",
@@ -743,7 +745,8 @@
     "from": "Wikimedia Commons",
     "license": "CC BY 2.0",
     "author": "New York Senate Photo"
-   }
+   },
+   "office": "state_senator"
   },
   {
    "id": "grace-lee",
@@ -758,7 +761,8 @@
     "source": "https://nyassembly.gov/mem/Grace-Lee",
     "from": "official site",
     "license": "Official government website"
-   }
+   },
+   "office": "assembly_member"
   },
   {
    "id": "simone",
@@ -773,7 +777,8 @@
     "source": "https://nyassembly.gov/mem/Tony-Simone",
     "from": "official site",
     "license": "Official government website"
-   }
+   },
+   "office": "assembly_member"
   },
   {
    "id": "chan",
@@ -790,7 +795,8 @@
     "license": "CC BY 2.0",
     "author": "NY Senate Photo"
    },
-   "x": "senstevechan"
+   "x": "senstevechan",
+   "office": "state_senator"
   },
   {
    "id": "goldman",
@@ -865,7 +871,8 @@
    "expected": false,
    "x": "LesterforNY",
    "tier": "legislator",
-   "note": "Not marked expected: no accepted source yet says Liang lived in his district."
+   "note": "Not marked expected: no accepted source yet says Liang lived in his district.",
+   "office": "assembly_member"
   }
  ],
  "kinds": {
@@ -1949,15 +1956,15 @@
   {
    "id": "hochul-3",
    "official": "hochul",
-   "kind": "o",
+   "kind": "c",
    "date": "2026-12-15",
    "status": "verified",
-   "summary": "Announced $350 million for modern fare gates at 50 more subway stations, prioritizing the station the suspects entered, citing Liang's killing.",
+   "summary": "Announced $350 million for modern fare gates at 50 more subway stations by 2029, prioritizing the station the suspects entered, citing Liang's killing.",
    "excerpt": "Jacky should still be alive today.",
    "source": "https://www.amny.com/nyc-transit/more-subway-station-fare-gates-hochul-jacky-liang/",
    "source_name": "amNY",
    "retrieved": "2026-12-15",
-   "review_note": "Approved by the project owner on Dec 15; the AI checks did not run (no API key)."
+   "review_note": "A commitment until the funding is in the MTA capital plan: her spokesperson said it must be added through an amendment, as with menin-3. Upgraded to an outcome when the amendment is approved. Approved by the project owner on Dec 15; the AI checks did not run (no API key)."
   },
   {
    "id": "schumer-1",
@@ -2392,12 +2399,16 @@
   },
   "legislative_window": {
    "days": 14,
-   "note": "A legislator's bill, amendment or hearing in a legislature that was out of session on day 0 counts at speed 1, and clears the no-action deduction in full, when dated from that legislature's first session day through the next 14 days.",
-   "first_session_day": {
-    "ny_state_legislature": "2027-01-06"
-   },
-   "first_session_day_source": {
-    "ny_state_legislature": "NY Constitution, Article XIII, Section 4: the legislature assembles on the first Wednesday after the first Monday in January."
+   "note": "A legislator's bill, amendment or hearing in a legislature that was out of session on day 0 counts at speed 1, and clears the no-action deduction in full, when dated from day 0 through 14 days after that legislature's first session day. Bills pre-filed before the session count.",
+   "legislatures": {
+    "ny_state_legislature": {
+     "first_session_day": "2027-01-06",
+     "offices": [
+      "state_senator",
+      "assembly_member"
+     ],
+     "source": "NY Constitution, Article XIII, Section 4: the legislature assembles on the first Wednesday after the first Monday in January."
+    }
    }
   }
  },

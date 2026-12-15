@@ -23,7 +23,7 @@ GOLDEN = {
     "malliotakis": 24,
     "james": 1,  # presence 3.75 (Dec 5) + 2.5 (Dec 12) = 6, words 5, no action -10
     "menin": 24,
-    "hochul": 9,
+    "hochul": 8,
     "trump": 11,
     "jeffries": 8,
     "levine": 3,
@@ -262,25 +262,43 @@ def test_late_action_lifts_only_half_and_promises_lift_nothing():
 
 
 def test_legislative_window_counts_a_bill_at_full_speed_and_clears_silence():
-    # NY session opens 2027-01-06; window runs through 2027-01-20.
+    # NY session opens 2027-01-06; the window runs from day 0 (pre-filed bills count) to 2027-01-20.
     bill = {"kind": "f", "legislative": "ny_state_legislature"}
-    inside = _expected_checked([bill | {"date": "2027-01-08"}], checked_through="2027-01-08")
-    # formal step 15 x 1 (window) x 1 (legislator) = 15; raised first 10; no deduction at all
+    sen = {"office": "state_senator"}
+    inside = _expected_checked([bill | {"date": "2027-01-08"}], checked_through="2027-01-08", **sen)
+    # formal step 15 x 1 (window) x 1 (legislator) = 15; no deduction at all
     assert (inside["act"], inside["silence"], inside["silence_status"]) == (15, 0, "acted")
-    after = _expected_checked([bill | {"date": "2027-01-21"}], checked_through="2027-01-21")
+    prefiled = _expected_checked([bill | {"date": "2026-12-28"}], checked_through="2026-12-28", **sen)
+    assert (prefiled["act"], prefiled["silence_status"]) == (15, "acted")
+    after = _expected_checked([bill | {"date": "2027-01-21"}], checked_through="2027-01-21", **sen)
     # outside the window: normal late speed 15 x 0.25 = 3.75 -> 4, and only half the deduction lifts
     assert (after["act"], after["silence"], after["silence_status"]) == (4, -3, "late_applied")
-    plain = _expected_checked([{"kind": "f", "date": "2027-01-08"}], checked_through="2027-01-08")
+    plain = _expected_checked([{"kind": "f", "date": "2027-01-08"}], checked_through="2027-01-08", **sen)
     assert plain["act"] == 4  # a step not marked legislative gets no window
+    council = _expected_checked([bill | {"date": "2027-01-08"}], checked_through="2027-01-08")
+    assert council["act"] == 4  # a council member does not sit in the state legislature
+    statement = _expected_checked([bill | {"kind": "c", "date": "2027-01-08"}], "legislator", **sen)
+    assert statement["act"] == 1  # only a formal step gets the window: 5 x 0.25 = 1.25 -> 1
+
+
+def test_window_note_and_no_action_band():
+    out = score.compute(CASE, "2026-12-15")["officials"]
+    assert out["sutton"]["legislative_window"] == {"opens": "2027-01-06", "ends": "2027-01-20"}
+    assert out["gillibrand"]["legislative_window"] is None  # Congress was in session
+    # Aviles posted (words 5) but took no action: 5 - 5 = 0 reads "no action", not "no response"
+    assert (out["aviles"]["total"], out["aviles"]["band"]) == (0, "no_action")
+    assert out["gillibrand"]["band"] == "none"
 
 
 def test_validate_checks_legislative_records(data):
     case = store.load(store.CASE)
     r = next(x for x in case["records"] if x["official"] == "mamdani")
     case["records"].append(r | {"id": "zz-4", "kind": "w", "legislative": "nowhere"})
+    case["records"].append(r | {"id": "zz-5", "kind": "f", "legislative": "ny_state_legislature"})
     store.save(store.CASE, case)
     errs = " | ".join(validate.check())
-    assert "unknown legislature" in errs and "only a formal step" in errs and "only a legislator" in errs
+    assert "unknown legislature" in errs and "only a formal step" in errs
+    assert "mamdani (mayor) does not sit in ny_state_legislature" in errs
 
 
 def test_hand_computed_totals():
@@ -570,6 +588,8 @@ def test_promote_and_reject_flow(data):
     verify.run("2026-12-15", client=client)
     with pytest.raises(ValueError, match="excerpt"):
         review.promote(cands["w"], "Reviewer A")
+    with pytest.raises(ValueError, match="does not sit in ny_state_legislature"):
+        review.promote(cands["m"], "Reviewer A", legislative="ny_state_legislature")
     rec = review.promote(cands["m"], "Reviewer A")
     assert "Checks passed." in rec["review_note"]
     top = max(int(r["id"].rsplit("-", 1)[1]) for r in CASE["records"] if r["official"] == "zhuang")

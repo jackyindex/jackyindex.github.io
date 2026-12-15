@@ -50,8 +50,14 @@ jobs:
           ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
           ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/github-oidc.jwt
         run: |
+          # An unset repository variable arrives as "", which is not the same as unset.
+          [ -n "$ANTHROPIC_WORKSPACE_ID" ] || unset ANTHROPIC_WORKSPACE_ID
+          [ -n "$ANTHROPIC_SERVICE_ACCOUNT_ID" ] || unset ANTHROPIC_SERVICE_ACCOUNT_ID
           .github/claude-token.sh once
-          .github/claude-token.sh loop &
+          # Detached from the step's output and stopped on exit, so it cannot keep the step running.
+          .github/claude-token.sh loop >/dev/null 2>&1 &
+          token_pid=$!
+          trap 'kill "$token_pid" 2>/dev/null || true' EXIT
           poetry run python -m pipeline audit ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
       - name: Save new evidence copies to the private store
         if: ${{ !cancelled() }} # keep what was fetched even if validation failed
