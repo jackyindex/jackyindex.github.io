@@ -161,6 +161,8 @@ The Jacky Index is an open-source project, and we are happy to collaborate.
 For questions, corrections, or to help, email [jackyliangindex@gmail.com](mailto:jackyliangindex@gmail.com).
 To suggest a source, use the "Suggest a source" button on the page.
 Pull requests are welcome; every change to a record goes through the same review as the daily pipeline.
+To propose a scoring change or share a view, use [Discussions](https://github.com/jackyindex/jackyindex.github.io/discussions); posts there are their authors' own.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for what the site accepts.
 
 ## License
 
