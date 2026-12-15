@@ -284,7 +284,7 @@ if (location.hostname === 'jackyindex.github.io') {
   fetch('https://jackyindex.goatcounter.com/counter/TOTAL.json')
     .then(r => r.ok ? r.json() : null)
     .then(d => {
-      const n = Number(d && d.count);
+      const n = Number(String(d && d.count).replace(/\D/g, '')); // GoatCounter groups thousands with a space: "1 266"
       if (n > 0) document.getElementById('visits').textContent = `${n.toLocaleString('en-US')} visits so far (updated every few hours). `;
     })
     .catch(() => {});
