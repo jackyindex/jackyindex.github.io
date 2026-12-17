@@ -56,7 +56,7 @@ Already on the timeline from before: National Action Network (`ev-nan`) and Unit
    `ev-oca-whv` and `ev-icaa` are drafted as examples of local groups.
 2. **Who to look for next.** Not found yet: Chinese-American Planning Council, AAFE, CCBA, Brooklyn Chinese-American Association.
    Their silence would only matter once NGOs are scored, so for now they are listed in `TODO.md`.
-3. **An X list on your account.** I can make a private X list on @HenryYsQ of these groups' accounts, so you can follow them in one feed without following them publicly; a private list notifies no one.
+3. **X list.** Done: a private list "Jacky Index: NGOs" on @HenryYsQ with 12 accounts (the 7 groups found posting, plus the 5 not found). Private, so no one is notified.
 
 ## 2. The whole page in English and Chinese
 

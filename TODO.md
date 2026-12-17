@@ -20,6 +20,7 @@ Decided Dec 16: unelected officials are included (not scored); NGOs and public f
 3. [x] Page: a "Timeline of the case" section with filters and an English/中文 switch; drafts listed under "Awaiting review" with a "Confirm or correct" form.
 4. [ ] Daily routine: look for new events as well as new records.
    Include the X accounts of timeline actors (the `x` field), searched for "Liang", as the project owner does by hand on X.
+   The project owner keeps a private X list, "Jacky Index: NGOs", of 12 NGO accounts; add new NGO actors to it.
 4b. [ ] NGOs on the timeline (before any scoring): 13 NGO and community drafts so far, 4 of them from the groups' own X posts.
    Not found yet: Chinese-American Planning Council, AAFE, CCBA, Brooklyn Chinese-American Association.
    Decide the scope: national and New York groups only, or every local group that held a vigil.
