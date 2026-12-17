@@ -12,10 +12,12 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 CASE = DATA / "jacky-liang.json"
+TIMELINE = DATA / "timeline.json"
 WATCH = DATA / "watch.json"
 SCORES = DATA / "scores.json"
 RAW = DATA / "raw"
 RUNS = DATA / "runs"
+SAVED = DATA / "sources" / "manifest.json"  # pages saved by hand for the timeline
 CANDIDATES = DATA / "candidates"
 LLM_CACHE = DATA / "llm-cache"
 AUDITS = DATA / "audits"

@@ -8,23 +8,31 @@ Decisions already made are recorded in `METHODOLOGY.md` ("Version history") and 
 ## Next feature: a timeline of the case
 
 A single timeline of how the case unfolded and who joined when, from the attack on November 25, 2026 onward.
+Rules are in `METHODOLOGY.md`, "Timeline".
+Decided Dec 16: unelected officials are included (not scored); NGOs and public figures may be cited from their own website or X account; media events only when they led to an action; the timeline is in English and Chinese.
 
-- [ ] Show every dated event on one line: the attack, the victim first named, his death, charges and court dates, rallies, vigils, the funeral, and each official's first response.
-- [ ] Include people and groups the score does not cover: NGOs and community groups (for example act4us.org, National Action Network) and public figures (for example Eddie Thomas).
-  They appear on the timeline only; they are not scored, because they hold no public office.
-- [ ] Decide the source rules for non-officials: the same accepted sources as for officials, or also the group's or person's own account.
-- [ ] Decide whether NGOs that raise money under an "Asian" banner get a separate, scored accountability view (suggested by @tweetShanghai on X), with its own rules for fundraising and actions.
-- [ ] Reuse the existing records for officials, so the timeline and the scores never disagree.
+1. [x] Data format and checks: `data/timeline.json` (actors and events), checked by `validate`; `python -m pipeline timeline-check` matches every excerpt to its saved source.
+2. [ ] Backfill: 15 draft events so far (status "draft"), for the project owner to review; see `HANDOVER.md`.
+   11 have English and Chinese sources; still English only: S9938, the Attorney General's letter, the family lawyer's statement, NYPD at 300.
+   Find UCA's Chinese name in a source; add UCA's own site or X account as an actor source.
+   Still to draft: the Dec 10 Council hearing (amNY), the Dec 5 Brooklyn Bridge march, the SoHo mural, Trump's remarks, the funeral (Dec 18), the Family Court rulings, act4us.org.
+   Eddie Thomas: named in the owner's request; an outside review also found no link to the case. Check the original notes.
+3. [ ] Page: a "Timeline" section from day 0 with filters (case, officials, agencies, community, NGOs, public figures) and an English/Chinese switch; official events link to the official's scorecard; the attack, first naming and death come from the incident record.
+4. [ ] Daily routine: look for new events as well as new records.
+5. [ ] Later, as its own methodology: a scored accountability view for NGOs (where funds go, what they did), suggested by @tweetShanghai.
 
 ## Decisions waiting
 
+- [ ] `gonzalez`: on Dec 14 the 17-year-old was arraigned on a murder indictment and the judge kept the case in adult court ([Brooklyn DA](https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/)).
+  First decide a general rule for prosecutions that move through stages (complaint, indictment, conviction), so one case cannot stack three or four outcomes.
+  Options: the indictment goes on the timeline only; or it scores once more, as f (about 27) or o (about 29, Adequate), with nothing further until conviction or sentencing.
+- [ ] `mamdani`: NYPD's extra subway deployment rose from 100 to 300 officers (NBC, Dec 16); decide whether the increase is a second outcome.
+  NBC attributes the figure to MTA Chair Lieber, and Commissioner Tisch appeared with federal officials that day without Mamdani: first confirm the increase was ordered by the mayor's office, beyond the Dec 9 rollout in `mamdani-5`.
 - [ ] Add Council Member Oswald Feliz (D-Bronx, Public Safety chair).
   On December 10 he chaired a joint Council hearing on subway safety that cited Liang's killing ([amNY](https://www.amny.com/news/city-council-hearing-on-subway-safety/)); that is a formal step.
   Before adding, check the Legistar notice for the Transportation co-chair (possibly Brooks-Powers), so a joint hearing credits both chairs, and whether the agenda names Liang (amNY reports it as a response, which meets the bar).
 - [ ] Accept News 12 (news12.com) as a news source.
   It is the only accepted-outlet candidate placing Williams, and NAN's own post placing Levine, Liu and Menin, at the December 12 National Action Network rally.
-- [ ] Mark Chan as expected only when his office or a second outlet says Liang lived in his district.
-  Fox News (December 15) says he "represents the victim's district", which may mean the attack site, in Sutton's district.
 - [ ] Mark Chang as expected if an accepted source confirms Liang lived in Assembly District 49.
 - [ ] Revisit the ×0.33 executive multiplier.
   A governor's outcome in week 2 (25 × 0.5 × 0.33 ≈ 4) earns less than a council member's co-signed letter (5), which is the main reader objection on X.

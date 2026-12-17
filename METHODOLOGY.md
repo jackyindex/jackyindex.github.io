@@ -227,6 +227,28 @@ A record without a date is not scored.
 - Any official may submit a response, shown beside the records about them, by emailing jackyliangindex@gmail.com.
 - Every change to a record or score is logged publicly with a date and reason.
 
+## Timeline
+
+The site also keeps a timeline of the case: every dated event from the attack onward, including people and groups the score does not cover.
+Nothing on the timeline outside officials' records is scored.
+
+- Officials' records appear on the timeline straight from the scored records, so the two never disagree.
+- Other events are recorded in `data/timeline.json`: the case itself (charges, court dates, the funeral), agencies and officials who are not elected (police, transit, prosecutors, the U.S. Attorney General), community action (rallies, vigils, fundraising), NGOs and public figures.
+- Media events are included only when they led to an action, such as a cancelled show or a letter from officials.
+- Sources: the same accepted sources as for records.
+  An NGO's or public figure's own website or X account is also accepted for that group's or person's own events, as an official's own website or X account is for theirs.
+  An X post is accepted only from the account of the event's own actor.
+- Each event aims for at least one English-language and one Chinese-language source, so readers of either language can check it.
+  An event covered in only one language is still recorded, and the gap is listed until a source in the other language is found.
+- Each source carries an excerpt copied word for word from it.
+  A Chinese excerpt also carries an English translation, marked as ours.
+- Each event has a date, a summary in English and Chinese, and a named reviewer before it is shown.
+- A person is named only for what they did in public, such as speaking at a rally.
+  Slurs and racist slogans are described, not repeated.
+- Rumors and unsourced claims are not recorded.
+- People charged in the case are named as the accepted sources name them.
+  Liang's family appears only through what they or their lawyers have said publicly.
+
 ## Overall index
 
 An official's overall index is the average of their scores across all tracked incidents where they were expected to respond or did respond.

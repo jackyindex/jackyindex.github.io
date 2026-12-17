@@ -1,0 +1,455 @@
+{
+ "about": "Dated events in the Jacky Liang case beyond the scored records. Officials' scored records are shown on the timeline from data/jacky-liang.json. Nothing here is scored.",
+ "actors": [
+  {
+   "id": "brooklyn-da-office",
+   "name": "Brooklyn District Attorney's Office",
+   "name_zh": "布鲁克林地区检察官办公室",
+   "kind": "agency",
+   "role": "Prosecutes the 17-year-old in adult court",
+   "website": "https://www.brooklynda.org"
+  },
+  {
+   "id": "nyc-law-department",
+   "name": "NYC Law Department",
+   "name_zh": "纽约市法律部",
+   "kind": "agency",
+   "role": "Prosecutes the two younger suspects in Family Court"
+  },
+  {
+   "id": "nypd",
+   "name": "NYPD",
+   "name_zh": "纽约市警察局",
+   "kind": "agency",
+   "role": "City police, including the Transit Bureau"
+  },
+  {
+   "id": "mta",
+   "name": "MTA",
+   "name_zh": "大都会运输署",
+   "kind": "agency",
+   "role": "Runs the subway"
+  },
+  {
+   "id": "us-attorney-general",
+   "name": "U.S. Attorney General Todd Blanche",
+   "name_zh": "美国司法部长 Todd Blanche",
+   "kind": "agency",
+   "role": "Head of the U.S. Department of Justice (appointed, not elected)"
+  },
+  {
+   "id": "sdny-fbi",
+   "name": "U.S. Attorney's Office (SDNY) and FBI New York",
+   "name_zh": "纽约南区联邦检察官办公室与FBI纽约分局",
+   "kind": "agency",
+   "role": "Federal prosecutors and investigators in Manhattan"
+  },
+  {
+   "id": "national-action-network",
+   "name": "National Action Network",
+   "name_zh": "全国行动网络（NAN）",
+   "kind": "ngo",
+   "role": "Civil rights group led by Rev. Al Sharpton",
+   "website": "https://nationalactionnetwork.net"
+  },
+  {
+   "id": "liang-family",
+   "name": "Liang's family",
+   "name_zh": "梁杰财家属",
+   "kind": "family",
+   "role": "Speaking through their lawyers and his cousin Jiming (Jimmy) Wu"
+  },
+  {
+   "id": "community",
+   "name": "Community organizers and supporters",
+   "name_zh": "社区组织者与支持者",
+   "kind": "community",
+   "role": "Rallies, vigils and fundraising"
+  },
+  {
+   "id": "jake-lang",
+   "name": "Jake Lang",
+   "name_zh": "杰克·朗（Jake Lang）",
+   "kind": "public_figure",
+   "role": "Far-right activist; a January 6 defendant pardoned by President Trump"
+  },
+  {
+   "id": "united-chinese-americans",
+   "name": "United Chinese Americans (UCA)",
+   "kind": "ngo",
+   "role": "Nonprofit that coordinated National Jacky Liang Day"
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-s9938",
+   "date": "2026-04-16",
+   "category": "background",
+   "actor": null,
+   "summary": "State Sen. Stephen Chan introduced S9938, which treats specified crimes on public transportation as one degree more serious and creates a Class A-I felony for shoving or striking someone so they fall onto the tracks. After Liang's killing he said he would amend it.",
+   "summary_zh": "州参议员陈学理提出 S9938 法案：在公共交通上犯下特定罪行，罪级提高一级；并新设A-I级重罪，惩治推撞他人致其跌落轨道的行为。梁杰财遇害后，他表示将修改这项法案。",
+   "sources": [
+    {
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S9938",
+     "name": "NY Senate (bill text)",
+     "lang": "en",
+     "excerpt": "Reckless endangerment on public transportation is a class A-I felony."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-blanche-letter",
+   "date": "2026-12-09",
+   "category": "agency",
+   "actor": "us-attorney-general",
+   "summary": "U.S. Attorney General Todd Blanche wrote to Mayor Mamdani calling the added patrols insufficient and offering a surge of federal law enforcement.",
+   "summary_zh": "美国司法部长 Todd Blanche 致信市长 Mamdani，称增派的巡逻警力不足，并提出派遣联邦执法力量。",
+   "sources": [
+    {
+     "url": "https://www.dailywire.com/news/trump-doj-presses-mamdani-to-accept-federal-help-after-subway-killings",
+     "name": "The Daily Wire",
+     "lang": "en",
+     "excerpt": "Attorney General Todd Blanche on Wednesday called on New York City Democrat Mayor Zohran Mamdani to accept help from the federal government to reduce violent crime in the city's subway system."
+    },
+    {
+     "url": "https://www.nbcnewyork.com/brooklyn/jacky-liang-new-york-city-murder-rates/6584448/",
+     "name": "NBC New York",
+     "lang": "en",
+     "excerpt": "In a letter this week to Mamdani, Blanche called the increased patrols \"insufficient\""
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-lawdept-girl",
+   "date": "2026-12-10",
+   "category": "agency",
+   "actor": "nyc-law-department",
+   "summary": "In Family Court, city prosecutors said the 15-year-old girl's actions instigated the assault.",
+   "summary_zh": "在家庭法庭上，市政府检察官称15岁女孩的行为挑起了这次袭击。",
+   "sources": [
+    {
+     "url": "https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say",
+     "name": "Gothamist",
+     "lang": "en",
+     "excerpt": "prosecutors for the city's Law Department said the girl's actions"
+    },
+    {
+     "url": "https://www.worldjournal.com/wj/story/121470/9933473",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "但我們的立場是,她的行為引發了導致梁傑財死亡的攻擊",
+     "excerpt_en": "but our position is that her actions set off the attack that led to Jacky Liang's death"
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "review_note": "Gothamist says this was said \"on Thursday\", which is Dec 10."
+  },
+  {
+   "id": "ev-court-rally",
+   "date": "2026-12-10",
+   "category": "community",
+   "actor": "community",
+   "summary": "About a hundred people rallied outside Brooklyn Family Court as the two younger suspects appeared, calling for justice for Liang and attention to Asian Americans' rights.",
+   "summary_zh": "两名较年幼嫌犯出庭当天，近百名民众在布鲁克林家事法庭外集会，要求为梁杰财伸张正义，呼吁重视亚裔权益。",
+   "sources": [
+    {
+     "url": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death",
+     "name": "Fox News",
+     "lang": "en",
+     "excerpt": "Protesters gathered Thursday outside a Brooklyn family court building in support of Jacky Liang"
+    },
+    {
+     "url": "https://www.worldjournal.com/wj/story/121470/9933443",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "當日上午布碌崙家事法庭外集結近百位民眾,現場聲援者舉牌抗議,呼籲重視亞裔權益並為梁傑財伸張正義。",
+     "excerpt_en": "That morning nearly a hundred people gathered outside Brooklyn Family Court; supporters on site held up signs in protest, calling for attention to Asian Americans' rights and for justice for Jacky Liang."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-jake-lang",
+   "date": "2026-12-10",
+   "category": "public_figure",
+   "actor": "jake-lang",
+   "summary": "Jake Lang, a far-right activist and pardoned January 6 defendant, spoke at the Family Court rally and held signs disparaging Black people; opponents confronted him, and some Chinese American supporters said he used the case for his own politics and drowned out their voices.",
+   "summary_zh": "极右翼活动人士、获赦免的1月6日国会骚乱被告杰克·朗在家事法庭外集会上发言，并举着贬低黑人的标语；反对者与他对峙，部分华裔声援者批评他借梁案宣扬自己的政治主张，盖过了华人的声音。",
+   "sources": [
+    {
+     "url": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death",
+     "name": "Fox News",
+     "lang": "en",
+     "excerpt": "Pardoned January 6 defendant Jake Lang spoke at a rally Thursday outside a Brooklyn family courthouse in support of Jacky Liang"
+    },
+    {
+     "url": "https://www.worldjournal.com/wj/story/121470/9933452",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "極右翼活動人士傑克・朗(Jake Lang)舉牌發言,反對他的人也到場駁斥,雙方數度爆發口角。部分華裔聲援者不滿他借梁案宣揚自己的政治主張。",
+     "excerpt_en": "Far-right activist Jake Lang held up signs and spoke; people who opposed him came to rebut him, and the two sides argued several times. Some Chinese American supporters were unhappy that he used the Liang case to promote his own political views."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "review_note": "Fox News also reports his signs read \"Black Parents Are Failures\" and \"Black culture is disgusting\"; the summary describes them rather than repeating them."
+  },
+  {
+   "id": "ev-family-arrives",
+   "date": "2026-12-11",
+   "category": "case",
+   "actor": "liang-family",
+   "summary": "Liang's family arrived in New York from China after expedited visas were approved.",
+   "summary_zh": "在签证获加急批准后，梁杰财的家人从中国抵达纽约。",
+   "sources": [
+    {
+     "url": "https://www.foxnews.com/us/family-slain-subway-victim-jacky-liang-arrives-nyc-trump-approves-visas-mamdani-says",
+     "name": "Fox News",
+     "lang": "en",
+     "excerpt": "Mayor Zohran Mamdani said Liang's family had arrived from China after President Donald Trump approved expedited visas for them."
+    },
+    {
+     "url": "https://www.worldjournal.com/wj/story/121172/9938858",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "促成梁傑財的14名親友來美參加追悼活動和喪禮",
+     "excerpt_en": "[Trump said he worked with Xi Jinping to] bring 14 of Jacky Liang's relatives and friends to the United States for the memorial and funeral"
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "review_note": "Fox says Mamdani announced it on Friday (Dec 11)."
+  },
+  {
+   "id": "ev-gofundme",
+   "date": "2026-12-12",
+   "category": "community",
+   "actor": "liang-family",
+   "summary": "The GoFundMe for Liang's family, started by his cousin Jiming Wu, passed $12 million, the platform's largest fundraiser of the year.",
+   "summary_zh": "梁杰财表弟吴吉明发起的 GoFundMe 筹款超过1200万美元，成为该平台当年最大的筹款活动。",
+   "sources": [
+    {
+     "url": "https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/",
+     "name": "Washington Examiner",
+     "lang": "en",
+     "excerpt": "has become the biggest fundraiser on the website this year"
+    },
+    {
+     "url": "https://www.worldjournal.com/wj/story/121172/9937132",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "累積金額已突破1200萬元,創下該平台今年最高紀錄,並躋身平台史上前十大募款專案。",
+     "excerpt_en": "The total has passed $12 million, the platform's highest this year and among the ten largest fundraisers in its history."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-national-day",
+   "date": "2026-12-12",
+   "category": "ngo",
+   "actor": "united-chinese-americans",
+   "summary": "National Jacky Liang Day, coordinated by United Chinese Americans: rallies and vigils in more than 100 cities, including about 1,000 people at Los Angeles City Hall.",
+   "summary_zh": "由非营利组织 United Chinese Americans（UCA）统筹的全国梁杰财纪念日：全美100多个城市举行集会和悼念活动，洛杉矶市政厅外约有1000人参加。",
+   "sources": [
+    {
+     "url": "https://nypost.com/2026/12/12/us-news/thousands-gather-across-the-country-to-demand-justice-for-jacky-liang/",
+     "name": "New York Post",
+     "lang": "en",
+     "excerpt": "according to the nonprofit United Chinese Americans, which organized the events"
+    },
+    {
+     "url": "https://nypost.com/2026/12/12/us-news/californians-take-to-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+     "name": "New York Post",
+     "lang": "en",
+     "excerpt": "took to the streets across California on Saturday during a nationwide march"
+    },
+    {
+     "url": "https://www.singtaousa.com/2026/12/13/news/china/jacky-liang-fundraising-halted-celebrities-support/",
+     "name": "Sing Tao Daily (星岛日报)",
+     "lang": "zh",
+     "excerpt": "全美超過100個城市在12月12日舉行了集會、遊行及悼念活動,參與者高呼「我們都是梁傑財」等口號。",
+     "excerpt_en": "More than 100 cities across the US held rallies, marches and memorials on December 12, with participants chanting slogans such as \"We are all Jacky Liang\"."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "review_note": "UCA's Chinese name is not yet confirmed from a source; check it before verifying."
+  },
+  {
+   "id": "ev-nan",
+   "date": "2026-12-12",
+   "category": "ngo",
+   "actor": "national-action-network",
+   "summary": "Rev. Al Sharpton and the National Action Network held a memorial for Liang with elected officials and called for unity.",
+   "summary_zh": "沙普顿牧师与全国行动网络联合民选官员为梁杰财举行纪念活动，呼吁团结。",
+   "sources": [
+    {
+     "url": "https://meng.house.gov/media-center/press-releases/meng-joins-rev-al-sharpton-and-national-action-network-memorialize",
+     "name": "Rep. Grace Meng press release",
+     "lang": "en",
+     "excerpt": "joined Reverend Al Sharpton, the National Action Network, Attorney General Letitia James and local officials to memorialize Jacky Liang"
+    },
+    {
+     "url": "https://www.worldjournal.com/wj/story/121470/9936877",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "悼念活動在全國行動網絡位於哈林區的正義之家(House of Justice)舉行",
+     "excerpt_en": "The memorial was held at the National Action Network's House of Justice in Harlem"
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-vigil",
+   "date": "2026-12-12",
+   "category": "community",
+   "actor": "community",
+   "summary": "Thousands joined a candlelight vigil with Liang's family at the Fort Hamilton Parkway station, where he was attacked.",
+   "summary_zh": "数千人与梁杰财家属一起在他遇袭的 Fort Hamilton Parkway 地铁站举行烛光守夜。",
+   "sources": [
+    {
+     "url": "https://abc7ny.com/post/family-jacky-liang-attends-candlelight-vigil-subway-station-where-he-was-attacked/20154075/",
+     "name": "ABC7 New York",
+     "lang": "en",
+     "excerpt": "Thousands of people gathered at the Fort Hamilton Parkway subway station in Brooklyn, where Jacky Liang was attacked"
+    },
+    {
+     "url": "https://www.singtaousa.com/2026/12/13/news/china/nyc-vigil-jacky-liang-community-solidarity/",
+     "name": "Sing Tao Daily (星岛日报)",
+     "lang": "zh",
+     "excerpt": "當地時間12月12日晚,數千民眾於紐約漢密爾頓堡公園道地鐵站外參與燭光追思晚會,悼念遇害的華裔廚師梁傑財。",
+     "excerpt_en": "On the evening of December 12, local time, thousands of people joined a candlelight memorial outside the Fort Hamilton Parkway subway station in New York to mourn the murdered Chinese chef Jacky Liang."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-banks-postponed",
+   "date": "2026-12-12",
+   "category": "media",
+   "actor": null,
+   "summary": "Sony Hall postponed Azealia Banks' Dec 14 show after backlash over her remarks about Liang's killing, following a letter from 31 elected officials.",
+   "summary_zh": "在31位民选官员联名致信之后，Sony Hall 因 Azealia Banks 对梁杰财遇害的言论引发强烈反对，推迟了她12月14日的演出。",
+   "sources": [
+    {
+     "url": "https://abc7ny.com/post/azealia-banks-show-postponed-remarks-slain-chef-jacky-liang/20154852/",
+     "name": "ABC7 New York",
+     "lang": "en",
+     "excerpt": "has been postponed following backlash over her remarks about the murder of Brooklyn chef Jacky Liang"
+    },
+    {
+     "url": "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/",
+     "name": "amNY",
+     "lang": "en",
+     "excerpt": "Thirty-one New York elected officials, including City Council Speaker Julie Menin, are calling on Sony Hall to cancel"
+    },
+    {
+     "url": "https://www.worldjournal.com/wj/story/121470/9936880",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "演出場地Sony Hall決定推遲原定14日(周一)舉行的演唱會。",
+     "excerpt_en": "The venue, Sony Hall, decided to postpone the concert originally set for Monday the 14th."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "review_note": "Date is approximate: ABC7 reported it early on Dec 13."
+  },
+  {
+   "id": "ev-family-juvenile-law",
+   "date": "2026-12-13",
+   "category": "case",
+   "actor": "liang-family",
+   "summary": "Liang's family called for changes to New York's juvenile justice laws, saying the 18-month maximum for the youngest defendant is not enough.",
+   "summary_zh": "梁杰财家属呼吁修改纽约少年司法法律，认为对最年幼被告最高18个月的处罚远远不够。",
+   "sources": [
+    {
+     "url": "https://abc7ny.com/post/jacky-liang-family-seeks-tougher-juvenile-law-sandy-hook-mom-urges-ar-15-ban/20157278/",
+     "name": "ABC7 New York",
+     "lang": "en",
+     "excerpt": "The family of Brooklyn chef Jacky Jie Cai Liang is calling for changes to New York's juvenile justice laws"
+    },
+    {
+     "url": "https://www.worldjournal.com/wj/story/121172/9938858",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "他們認為「體制辜負了他們」,因為被控踹踏梁傑財致死的12歲嫌犯,最高僅面臨18個月監禁處分。",
+     "excerpt_en": "They believe \"the system failed them\", because the 12-year-old suspect accused of stomping Jacky Liang to death faces at most 18 months of confinement."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-family-lawyer",
+   "date": "2026-12-14",
+   "category": "case",
+   "actor": "liang-family",
+   "summary": "After the 17-year-old's arraignment on murder charges in adult court, the family's lawyer Hugh Mo said they are not seeking vengeance but want changes on juvenile violence and public safety.",
+   "summary_zh": "17岁嫌犯在成人法庭以谋杀罪被提审后，家属律师莫虎表示，家属并非寻求报复，而是希望在青少年暴力和公共安全方面带来改变。",
+   "sources": [
+    {
+     "url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/",
+     "name": "NBC New York",
+     "lang": "en",
+     "excerpt": "We want to send a message across America that Jacky's death should not be in vain"
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-nypd-300",
+   "date": "2026-12-16",
+   "category": "agency",
+   "actor": "nypd",
+   "summary": "The NYPD's extra subway deployment rose from 100 to 300 officers, the MTA chair said.",
+   "summary_zh": "据大都会运输署主席介绍，纽约市警察局在地铁增派的警力从100人增至300人。",
+   "sources": [
+    {
+     "url": "https://www.nbcnewyork.com/new-york-city/jacky-liang-case-update-nyc-subway-beating-funeral/6585406/",
+     "name": "NBC New York",
+     "lang": "en",
+     "excerpt": "a number that rose Wednesday to 300 total, the head of the MTA said"
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-safe-passage",
+   "date": "2026-12-16",
+   "category": "agency",
+   "actor": "sdny-fbi",
+   "summary": "Federal prosecutors and the FBI, with Police Commissioner Tisch, announced \"Operation Safe Passage\" to bring federal charges for subway attacks, framed as a response to Liang's killing.",
+   "summary_zh": "联邦检察官和FBI与警察局长 Tisch 一起宣布\"安全通行行动\"，对地铁袭击案提起联邦指控，并称这是对梁杰财遇害的回应。",
+   "sources": [
+    {
+     "url": "https://www.amny.com/news/feds-charge-nyc-subway-attackers-transit-crime/",
+     "name": "amNY",
+     "lang": "en",
+     "excerpt": "in what they dubbed \"Operation Safe Passage.\""
+    },
+    {
+     "url": "https://www.worldjournal.com/wj/story/121382/9945144",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "聯邦調查局(FBI)16日宣布聯合紐約南區聯邦檢方及市警(NYPD)啟動「安全通行行動」(Operation Safe Passage),今後逐案審查地鐵暴力犯罪是否符合聯邦起訴條件。",
+     "excerpt_en": "On the 16th the FBI announced that, with federal prosecutors for the Southern District of New York and the NYPD, it is launching \"Operation Safe Passage\", which will review violent subway crimes case by case to see whether they meet the bar for federal charges."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  }
+ ]
+}

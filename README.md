@@ -25,8 +25,9 @@ When we adopt a suggestion, we credit it here.
 - [@yuqianyi1001](https://x.com/yuqianyi1001), [@Mona321654987](https://x.com/Mona321654987) and [@NaomiPe45591225](https://x.com/NaomiPe45591225) argued that Trump was scored too low.
   A recheck found his December 10 executive order, added on December 15, 2026.
 - [@tweetShanghai](https://x.com/tweetShanghai) suggested covering NGOs with "Asian" branding, and [@GDuckula](https://x.com/GDuckula) asked to add more people and organizations.
-  Both shaped the planned timeline of the case, which will include NGOs and public figures (see `TODO.md`).
+  Both shaped the timeline of the case, which includes NGOs and public figures (see "The case timeline").
 - Two outside reviews of the code, data and methodology (December 15, 2026) led to methodology 0.5's handling of pre-filed bills and its office checks, the No action band, treating Hochul's fare-gate funding as a commitment, a fix to the daily job's sign-in, and the lead on Council Member Oswald Feliz's hearing.
+- A third outside review (December 16, 2026) corrected the date of the Attorney General's letter, and led to the bill text for S9938, crediting United Chinese Americans for National Jacky Liang Day, and several fixes to the timeline checks.
 
 Thanks also to [@mressen](https://x.com/mressen) (艾森 Essen) for sharing the index and bringing readers' feedback to it.
 
@@ -83,6 +84,21 @@ Two models from the same family can share blind spots, so a pass is not proof, a
 Nothing a visitor does changes the data.
 Anyone can suggest a source with the "Suggest a source" button on the page, which opens a short form; a reviewer checks every suggestion.
 
+## The case timeline
+
+Besides the scores, the project keeps a timeline of the case from the attack onward: court dates, agencies, rallies and vigils, fundraising, NGOs, public figures, and media events that led to an action.
+It is in progress: events are drafted in `data/timeline.json`, and the page does not show them yet.
+Nothing on the timeline outside officials' records is scored.
+The rules are in `METHODOLOGY.md`, "Timeline".
+
+- **Officials** appear on the timeline from their scored records, so the timeline and the scores never disagree.
+- **Everything else** is an event in `data/timeline.json`, made by an actor (an agency, NGO, public figure, the family or the community).
+- **Sources.** The accepted sources above, plus an NGO's or public figure's own website or X account for their own events.
+  Each event aims for one English-language and one Chinese-language source.
+  Every source carries an excerpt copied word for word, and a Chinese excerpt also carries our English translation.
+- **Evidence.** Each source is saved to the evidence repo with `save-source`, and `timeline-check` confirms every excerpt is in its saved copy.
+- **Review.** Events start as `draft`; a named reviewer marks each one `verified`, with summaries in English and Chinese, before it is shown.
+
 ## Repository layout
 
 | Path | What it is |
@@ -90,6 +106,8 @@ Anyone can suggest a source with the "Suggest a source" button on the page, whic
 | `index.html` | The page. It reads the two data files below. |
 | `data/jacky-liang.json` | The evidence: incident, officials, records, scoring rules, source policy. Edited only through review. |
 | `data/scores.json` | Generated scores. Never edit by hand. |
+| `data/timeline.json` | The case timeline: events and the people and groups behind them, not scored. |
+| `data/sources/manifest.json` | Pages saved by hand for timeline events (`python -m pipeline save-source URL`); the copies are in the evidence repo. |
 | `data/watch.json` | What the daily job reads: press pages, outlet feeds, model settings. |
 | `data/runs/<date>/manifest.json` | What each daily run fetched. |
 | `data/raw/` | Copies of source pages, by content hash. Not in this repository: see "Evidence copies". |
@@ -119,6 +137,8 @@ poetry run python -m pipeline reject <id> --by "Your Name" --reason "why"
 poetry run python -m pipeline score            # recompute data/scores.json
 poetry run python -m pipeline validate         # check data, sources and scores
 poetry run python -m pipeline audit            # weekly re-check of every scored record
+poetry run python -m pipeline save-source <url>  # save one page to the evidence repo, for a timeline event
+poetry run python -m pipeline timeline-check   # every timeline excerpt against its saved page; notes events missing a language
 ```
 
 Extraction calls the Claude API.
