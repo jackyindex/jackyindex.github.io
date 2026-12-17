@@ -78,6 +78,58 @@
    "name": "United Chinese Americans (UCA)",
    "kind": "ngo",
    "role": "Nonprofit that coordinated National Jacky Liang Day"
+  },
+  {
+   "id": "taaf",
+   "name": "The Asian American Foundation (TAAF)",
+   "name_zh": "亚裔美国人基金会（TAAF）",
+   "kind": "ngo",
+   "role": "National Asian American philanthropy",
+   "website": "https://taaf.org",
+   "x": "taaforg"
+  },
+  {
+   "id": "stop-aapi-hate",
+   "name": "Stop AAPI Hate",
+   "kind": "ngo",
+   "role": "National coalition tracking anti-Asian hate",
+   "website": "https://stopaapihate.org"
+  },
+  {
+   "id": "aaldef",
+   "name": "Asian American Legal Defense and Education Fund (AALDEF)",
+   "kind": "ngo",
+   "role": "Civil rights legal group, here with Advancing Justice | AAJC, Asian Law Caucus and the Legal Defense Fund",
+   "website": "https://www.aaldef.org"
+  },
+  {
+   "id": "aft",
+   "name": "American Federation of Teachers (AFT)",
+   "name_zh": "美国教师联合会（AFT）",
+   "kind": "ngo",
+   "role": "Teachers' union, through its Asian American, Native Hawaiian and Pacific Islander Task Force",
+   "website": "https://www.aft.org"
+  },
+  {
+   "id": "caipa",
+   "name": "Chinese American Independent Practice Association (CAIPA) and partners",
+   "name_zh": "亚美医师协会（CAIPA）等",
+   "kind": "ngo",
+   "role": "Physicians' groups: CAIPA, the CAIPA Foundation and the American Chinese Association of Physicians"
+  },
+  {
+   "id": "chinatown-leaders",
+   "name": "Chinatown community leaders",
+   "name_zh": "华埠社区人士",
+   "kind": "community",
+   "role": "Manhattan Chinatown groups and Democratic district leaders"
+  },
+  {
+   "id": "enping-associations",
+   "name": "Enping hometown associations",
+   "name_zh": "恩平侨团",
+   "kind": "community",
+   "role": "Associations of people from Enping, Guangdong, Liang's home region"
   }
  ],
  "events": [
@@ -98,6 +150,81 @@
    ],
    "status": "draft",
    "retrieved": "2026-12-16"
+  },
+  {
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "id": "ev-taaf",
+   "date": "2026-12-04",
+   "category": "ngo",
+   "actor": "taaf",
+   "summary": "TAAF mourned Liang and said it had connected his family to pro bono legal counsel through Jennifer Wu, co-chair of its legal network.",
+   "summary_zh": "TAAF 悼念梁杰财，并表示已通过其法律网络联合主席吴珍妮（Jennifer Wu）为家属联系了无偿法律顾问。",
+   "sources": [
+    {
+     "url": "https://taaf.org/news/taaf-statement-on-the-passing-of-jie-cai-jacky-liang",
+     "name": "TAAF statement",
+     "lang": "en",
+     "excerpt": "TAAF connected Liang's family to expert pro bono legal counsel through Jennifer Wu"
+    }
+   ]
+  },
+  {
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "id": "ev-stop-aapi-hate",
+   "date": "2026-12-07",
+   "category": "ngo",
+   "actor": "stop-aapi-hate",
+   "summary": "Stop AAPI Hate mourned Liang and called for a full investigation of the attack and justice for his family.",
+   "summary_zh": "Stop AAPI Hate 悼念梁杰财，呼吁全面调查这次袭击，为其家人伸张正义。",
+   "sources": [
+    {
+     "url": "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/",
+     "name": "Stop AAPI Hate statement",
+     "lang": "en",
+     "excerpt": "we continue to call for a full investigation into the fatal attack on Jacky Liang and justice for his family"
+    }
+   ]
+  },
+  {
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "id": "ev-chinatown-presser",
+   "date": "2026-12-08",
+   "category": "community",
+   "actor": "chinatown-leaders",
+   "summary": "At a Chinatown press conference titled \"No longer silent\", community groups and Democratic district leaders called for bail and juvenile justice reform and more police, and criticized government-funded nonprofits as out of touch with the community.",
+   "summary_zh": "在以“不再沉默”为主题的华埠记者会上，社区团体和民主党区领袖呼吁修改保释和少年司法法律、增派警力，并批评部分获政府资助的非营利组织脱离社区需要。",
+   "sources": [
+    {
+     "url": "https://www.worldjournal.com/wj/story/121470/9928561",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "由紐約東華協會及多名民主黨區領袖共同發起的記者會,以「不再沉默,社區的訴求」為主題",
+     "excerpt_en": "The press conference, organized by the New York Tung Wah Association and several Democratic district leaders, was titled \"No longer silent: the community's demands\""
+    }
+   ],
+   "review_note": "Also reports a proposed \"Jackie's Law\" from Wai Wah Chin; check whether it overlaps with the officials' bills."
+  },
+  {
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "id": "ev-enping",
+   "date": "2026-12-08",
+   "category": "community",
+   "actor": "enping-associations",
+   "summary": "Enping hometown associations in New York raised more than $30,000 for Liang's family from members in the US and abroad.",
+   "summary_zh": "纽约恩平侨团发动海内外乡亲为梁杰财家属捐款，已筹得逾3万美元。",
+   "sources": [
+    {
+     "url": "https://www.worldjournal.com/wj/story/121470/9928561",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "紐約恩平僑團亦發動海內外鄉親捐款援助梁傑財家屬,至今已籌得逾3萬元。",
+     "excerpt_en": "New York's Enping associations have also rallied people from Enping at home and abroad to donate to Jacky Liang's family, raising more than $30,000 so far."
+    }
+   ]
   },
   {
    "id": "ev-blanche-letter",
@@ -122,6 +249,24 @@
    ],
    "status": "draft",
    "retrieved": "2026-12-16"
+  },
+  {
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "id": "ev-civil-rights-coalition",
+   "date": "2026-12-09",
+   "category": "ngo",
+   "actor": "aaldef",
+   "summary": "AALDEF, Advancing Justice | AAJC, the Asian Law Caucus and the Legal Defense Fund jointly mourned Liang, called for unity between Asian and Black communities, and condemned violence and militarization.",
+   "summary_zh": "AALDEF、Advancing Justice | AAJC、Asian Law Caucus 和 Legal Defense Fund 联合悼念梁杰财，呼吁亚裔与非裔社区团结，并谴责暴力和军事化。",
+   "sources": [
+    {
+     "url": "https://www.aaldef.org/press-release/national-asian-and-black-civil-rights-groups-call-for-unity-and-condemn-violence-following/",
+     "name": "AALDEF press release",
+     "lang": "en",
+     "excerpt": "a multi-racial coalition of national civil rights organizations issued a statement calling for a unified response to the killing of Jie Cai \"Jacky\" Liang and condemning violence and militarization"
+    }
+   ]
   },
   {
    "id": "ev-lawdept-girl",
@@ -227,6 +372,24 @@
    "status": "draft",
    "retrieved": "2026-12-16",
    "review_note": "Fox says Mamdani announced it on Friday (Dec 11)."
+  },
+  {
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "id": "ev-aft",
+   "date": "2026-12-11",
+   "category": "ngo",
+   "actor": "aft",
+   "summary": "The American Federation of Teachers and its Asian American, Native Hawaiian and Pacific Islander Task Force mourned Liang and urged the community to come together.",
+   "summary_zh": "美国教师联合会及其亚裔、夏威夷原住民和太平洋岛民工作组悼念梁杰财，呼吁社区团结。",
+   "sources": [
+    {
+     "url": "https://www.aft.org/press-release/aft-leaders-mourn-tragic-death-jacky-liang-after-horrific-subway-attack",
+     "name": "AFT press release",
+     "lang": "en",
+     "excerpt": "The AFT and its Asian American, Native Hawaiian, and Pacific Islander Task Force is deeply saddened by the death of Jacky Liang"
+    }
+   ]
   },
   {
    "id": "ev-gofundme",
@@ -452,6 +615,26 @@
    ],
    "status": "draft",
    "retrieved": "2026-12-16"
+  },
+  {
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "id": "ev-physicians",
+   "date": "2026-12-16",
+   "category": "ngo",
+   "actor": "caipa",
+   "summary": "Three physicians' groups, led by CAIPA, said their members had donated $73,500 to Liang's family, and called for treating Asian Americans' safety as a public health issue.",
+   "summary_zh": "以亚美医师协会为首的三个医师团体宣布会员共捐款7.35万美元给梁杰财家属，并呼吁把亚裔安全视为公共卫生问题。",
+   "sources": [
+    {
+     "url": "https://www.worldjournal.com/wj/story/121390/9943004",
+     "name": "World Journal (世界日报)",
+     "lang": "zh",
+     "excerpt": "宣布醫師會員共捐贈7萬3500元善款給梁傑財的親屬",
+     "excerpt_en": "announced that their physician members had donated $73,500 to Jacky Liang's relatives"
+    }
+   ],
+   "review_note": "Dated by the World Journal report (Dec 16); the statement itself is described as recent. Find its own date."
   }
  ]
 }
