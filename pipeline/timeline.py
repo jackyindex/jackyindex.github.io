@@ -186,6 +186,9 @@ def check_excerpts() -> tuple[list[str], list[str]]:
     errors, notes = [], []
     for e in load().get("events", []):
         for src in e["sources"]:
+            if policy.host(src["url"]) in policy.X_HOSTS:  # X cannot be fetched automatically, as for records
+                notes.append(f"{e['id']}: X post, check the excerpt by hand: {src['url']}")
+                continue
             text = evidence_text(src["url"])
             if text is None:
                 errors.append(f"{e['id']}: no saved copy of {src['url']} (save it with `save-source`)")

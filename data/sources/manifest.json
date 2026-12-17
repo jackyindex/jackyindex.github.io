@@ -117,6 +117,96 @@
    "content_type": "application/pdf",
    "sha256": "5f448112dd0ff553bc2765a6d701593ef5a662a7961754f7ca4a4d925557adc5",
    "stored": true
+  },
+  {
+   "url": "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/",
+   "fetched_at": "2026-12-17T02:06:36+00:00",
+   "status": 200,
+   "final_url": "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/",
+   "content_type": "text/html",
+   "sha256": "e59953b89a0bbf78f1bc75bf5104107b45c2b7c953c559a19394dafe88e0fb01",
+   "stored": true
+  },
+  {
+   "url": "https://taaf.org/news/taaf-statement-on-the-passing-of-jie-cai-jacky-liang",
+   "fetched_at": "2026-12-17T02:06:40+00:00",
+   "status": 200,
+   "final_url": "https://taaf.org/news/taaf-statement-on-the-passing-of-jie-cai-jacky-liang",
+   "content_type": "text/html",
+   "sha256": "b1d81025939b5c69ddf11b16465b5cfdf97ac95df347d8be6759bf4f06c5fb46",
+   "stored": true
+  },
+  {
+   "url": "https://www.aaldef.org/press-release/national-asian-and-black-civil-rights-groups-call-for-unity-and-condemn-violence-following/",
+   "fetched_at": "2026-12-17T02:06:43+00:00",
+   "status": 200,
+   "final_url": "https://www.aaldef.org/press-release/national-asian-and-black-civil-rights-groups-call-for-unity-and-condemn-violence-following/",
+   "content_type": "text/html",
+   "sha256": "5b17600d33936411e0f3475a9f19527982d07f57e7ea6b2cf271942ef201c0b8",
+   "stored": true
+  },
+  {
+   "url": "https://www.aft.org/press-release/aft-leaders-mourn-tragic-death-jacky-liang-after-horrific-subway-attack",
+   "fetched_at": "2026-12-17T02:06:45+00:00",
+   "status": 200,
+   "final_url": "https://www.aft.org/press-release/aft-leaders-mourn-tragic-death-jacky-liang-after-horrific-subway-attack",
+   "content_type": "text/html",
+   "sha256": "2483ca0b3103a73333191d18fb6af4eb48639c70e63508a03fd5f5a71bdbcec1",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121390/9943004",
+   "fetched_at": "2026-12-17T02:07:51+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121390/9943004",
+   "content_type": "text/html",
+   "sha256": "be79b6899561f84e1fa244928acb3fbebb113d53d50eebc342dadb6eb89233cf",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9928561",
+   "fetched_at": "2026-12-17T02:07:54+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9928561",
+   "content_type": "text/html",
+   "sha256": "c1ad39042a09dcc250d0604f76ee0307810b85a1732636cd0ffdfad67b5ab699",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121359/9943074",
+   "fetched_at": "2026-12-17T02:17:54+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121359/9943074",
+   "content_type": "text/html",
+   "sha256": "145cdf5c8dfcb7fb3729da7adab2a373bf62accf744d68aee26e75c066dbf4f7",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121390/9943003",
+   "fetched_at": "2026-12-17T02:17:57+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121390/9943003",
+   "content_type": "text/html",
+   "sha256": "7b2a507ad3b1b68f8dfa74e514035acb180e3a2ef06afad15368d32ada0c7f71",
+   "stored": true
+  },
+  {
+   "url": "https://www.oca-whv.org/event-details/jackyliang",
+   "fetched_at": "2026-12-17T02:17:59+00:00",
+   "status": 200,
+   "final_url": "https://www.oca-whv.org/event-details/jackyliang",
+   "content_type": "text/html",
+   "sha256": "9ca4451307b9aad9329c2a07279a4789488000748f40bbcca7d61e0dbfed01df",
+   "stored": true
+  },
+  {
+   "url": "https://www.ocanational.org/press-releases/oca-mourns-jacky-jie-cai-liang-and-calls-for-action",
+   "fetched_at": "2026-12-17T02:47:00+00:00",
+   "status": 200,
+   "final_url": "https://www.ocanational.org/press-releases/oca-mourns-jacky-jie-cai-liang-and-calls-for-action",
+   "content_type": "text/html",
+   "sha256": "fb5df052e3355594d4677e95c370d1705d5505c9250a420e51badc97059a0c5e",
+   "stored": true
   }
  ]
 }

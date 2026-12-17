@@ -87,7 +87,7 @@ Anyone can suggest a source with the "Suggest a source" button on the page, whic
 ## The case timeline
 
 Besides the scores, the project keeps a timeline of the case from the attack onward: court dates, agencies, rallies and vigils, fundraising, NGOs, public figures, and media events that led to an action.
-It is on the page under "Timeline of the case", with filters by category and an English/中文 switch.
+It is on the page under "Timeline of the case", with filters by category.
 Officials appear there automatically from their verified records: each action and appearance, and each official's first statement, grouped by day.
 Other events join the timeline once a reviewer has verified them.
 Until then they are listed under "Awaiting review", where anyone can confirm or correct one with the "Confirm or correct" button (a GitHub form).
@@ -104,6 +104,14 @@ The rules are in `METHODOLOGY.md`, "Timeline".
   A named reviewer marks each one `verified` (`reviewer`), with summaries in English and Chinese.
   Events marked `sensitive` need a second, different reviewer (`second_reviewer`).
   Public reviews inform the decision; they never publish an event by themselves.
+
+## English and Chinese
+
+The whole page is in English and Chinese, with one English/中文 switch in the header (and one on the timeline).
+The choice is remembered in the visitor's browser, and `?lang=zh` or `?lang=en` in a link opens the page in that language.
+Chinese-language browsers open in Chinese by default.
+The interface, the methodology, office titles and dates are translated in `index.html`.
+Officials' record summaries, quotes and notes are still in English only, and the Chinese page says so; timeline events carry their own Chinese summaries.
 
 ## Repository layout
 
