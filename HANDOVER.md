@@ -1,8 +1,29 @@
 # Handover: NGOs on the timeline, and the page in English and Chinese (Dec 16, 2026)
 
-Branch `ngo-timeline`, not pushed.
+Branch `ngo-timeline`, pushed to GitHub; not merged, so the live site is unchanged.
 This file is for review only; remove it before merging.
 Everything lasting is in `README.md` ("The case timeline", "English and Chinese") and `METHODOLOGY.md`.
+
+## How to review
+
+1. Read this file, then the decisions at the end of section 1.
+2. See the page as it will look: from the repo, `git checkout ngo-timeline && python3 -m http.server 8765`, then open http://127.0.0.1:8765/ and http://127.0.0.1:8765/?lang=zh.
+   "Timeline of the case" shows "Awaiting review (28)"; the new NGO drafts are in that list.
+3. Open the 4 X posts in section 1 and confirm each quote.
+4. When it is right: remove this file, merge, and the site updates in about a minute.
+   Drafts stay under "Awaiting review" until a named reviewer verifies them; merging does not verify them.
+
+## What changed, by file
+
+| File | Change |
+|---|---|
+| `index.html` | The whole page in English and Chinese (section 2). |
+| `data/timeline.json` | 13 NGO and community drafts and 11 actors, with X handles. |
+| `data/sources/manifest.json` | The saved NGO pages (copies in the evidence repo, pushed). |
+| `pipeline/timeline.py` | `timeline-check` lists X sources for a hand check instead of failing. |
+| `tests/test_pipeline.py` | A test for that. |
+| `README.md` | New section "English and Chinese". |
+| `TODO.md` | NGO progress, groups not found, the X list, the daily routine. |
 
 ## 1. NGOs on the timeline
 
@@ -48,6 +69,7 @@ Already on the timeline from before: National Action Network (`ev-nan`) and Unit
 - `ev-physicians` is dated by the World Journal report (Dec 16); the statement itself is only described as recent.
 - `ev-oca-whv`: OCA's page names its partner CSA, World Journal says SCA.
 - `ev-chinatown-presser` also reports a proposed "Jackie's Law" from Wai Wah Chin; it may overlap with officials' bills.
+- New since the list was made: the Asian American Federation reposted a Dec 16 interview with its CEO, Catherine Chen, on why the killing struck a nerve; a candidate for one more draft.
 - Chinese names: I left out names I could not confirm from a source (AALDEF, UCA, Stop AAPI Hate keep their English names in the Chinese summaries).
 
 ### Decisions for you
@@ -64,7 +86,8 @@ Already on the timeline from before: National Action Network (`ev-nan`) and Unit
 - The choice is remembered in the browser; `?lang=zh` or `?lang=en` in a link opens that language; Chinese-language browsers open in Chinese.
 - Translated: the interface, the methodology, office titles (for example 纽约市议员（第43选区）), bands, dates, notes about the no-action deduction, the scoring details on each record.
 - Still English only: officials' record summaries and quotes, the notes under each official, and the powers checklist; the Chinese page says so.
-- Checked in Chrome on desktop and at phone width, in both languages, with no console errors.
+- Checked in Chrome on desktop and at phone width, in both languages, with no console errors; checked again with the NGO drafts (28 drafts listed, Chinese summaries shown, no errors).
+- In Chinese, English-language quotes are shown as they are, without a translation; Chinese quotes get an English translation in English mode.
 
 ### Points to check
 
