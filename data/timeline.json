@@ -146,14 +146,16 @@
    "name": "Asian American Federation",
    "kind": "ngo",
    "role": "New York umbrella group for Asian American community organizations",
-   "x": "AAFederation"
+   "x": "AAFederation",
+   "website": "https://www.aafederation.org"
   },
   {
    "id": "asian-law-caucus",
    "name": "Asian Law Caucus",
    "kind": "ngo",
    "role": "Civil rights legal group in San Francisco",
-   "x": "AsianLawCaucus"
+   "x": "AsianLawCaucus",
+   "website": "https://www.asianlawcaucus.org"
   },
   {
    "id": "oca-national",

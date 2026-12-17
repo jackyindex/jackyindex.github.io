@@ -291,8 +291,9 @@ const tier=o=>S.officials[o.id].office;
 const sil=()=>D.scoring.silence;
 const silDate=()=>{const d=pd(D.incident.public);d.setDate(d.getDate()+sil().after_days);return fmt(`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`)};
 const minus=v=>'−'+Math.abs(v);
-const stkLabel=s=>[L('Action','行动')+' '+s.act,L('showed up','到场')+' '+s.pres,L('words','发言')+' '+s.words,s.first_bonus?L('raised first','率先发声')+' '+s.first_bonus:'',s.harm?L('harm','有害言论')+' '+minus(s.harm):'',s.silence?L('no action','未采取行动')+' '+minus(s.silence):'',s.harm||s.silence?L('total','总分')+' '+s.total:''].filter(Boolean).join(L(', ','，'));
-const stkTitle=s=>[s.harm?L('Harm','有害言论')+' '+minus(s.harm):'',s.silence?L('No action','未采取行动')+' '+minus(s.silence):'',L('Total','总分')+' '+s.total].filter(Boolean).join(L('. ','。'))+L('.','。');
+const signed=v=>v<0?minus(v):v;
+const stkLabel=s=>[L('Action','行动')+' '+s.act,L('showed up','到场')+' '+s.pres,L('words','发言')+' '+s.words,s.first_bonus?L('raised first','率先发声')+' '+s.first_bonus:'',s.harm?L('harm','有害言论')+' '+minus(s.harm):'',s.silence?L('no action','未采取行动')+' '+minus(s.silence):'',s.harm||s.silence?L('total','总分')+' '+signed(s.total):''].filter(Boolean).join(L(', ','，'));
+const stkTitle=s=>[s.harm?L('Harm','有害言论')+' '+minus(s.harm):'',s.silence?L('No action','未采取行动')+' '+minus(s.silence):'',L('Total','总分')+' '+signed(s.total)].filter(Boolean).join(L('. ','。'))+L('.','。');
 const PARTY_ZH={Democrat:'民主党',Republican:'共和党'};
 const partyName=p=>zh()&&PARTY_ZH[p.party]?PARTY_ZH[p.party]:p.party;
 const BANDS_EN={adequate:'Adequate',minimal:'Minimal',no_action:'No action',none:'No response',unchecked:'Not yet checked'},BANDS_ZH={adequate:'合格',minimal:'最低限度',no_action:'未采取行动',none:'无回应',unchecked:'尚未核查'};
@@ -319,10 +320,10 @@ function renderBoard(){
     <td><div class="stk${s.harm||s.silence?' harmed':''}" aria-label="${esc(stkLabel(s))}"${s.harm||s.silence?` title="${esc(stkTitle(s))}"`:''}><i class="ia" style="width:${s.act}%"></i><i class="ip" style="width:${s.pres}%"></i><i class="iw" style="width:${s.words}%"></i><i class="if" style="width:${s.first_bonus}%"></i></div></td>
     <td class="c">${s.acts?s.acts:`<span class="n">${L('None','无')}</span>`}</td>
     <td class="c">${s.first==null?'':L('Day '+s.first,`第 ${s.first} 天`)}</td>
-    <td class="sc">${s.total<0?minus(s.total):s.total}</td></tr>`).join('');
+    <td class="sc">${signed(s.total)}</td></tr>`).join('');
   const quiet=rs.filter(r=>!r.s.any&&r.p.expected);
   $('#silent').innerHTML=`<h3>${L('No public response found','未发现公开回应')}</h3><p class="note" style="margin:0">${L(`Officials whose office covers this case, as of ${S.as_of?fmt(S.as_of):'-'} (day ${S.as_of?days(D.incident.public,S.as_of):'-'} after he was first named). Unverified entries are not scored until confirmed by an accepted source.`,`职权覆盖此案的官员，截至${S.as_of?fmt(S.as_of):'-'}（他首次被公开报道姓名后第 ${S.as_of?days(D.incident.public,S.as_of):'-'} 天）。未经核实的条目在得到认可来源证实之前不计分。`)}</p>
-  <ul>${quiet.map(({p,s})=>`<li><button data-id="${esc(p.id)}" style="all:unset;cursor:pointer"><b>${esc(p.name)}</b> · ${esc(role(p))}</button><span class="${s.other?'n':'d'}">${s.other?(recs(p.id).some(r=>r.status==='claim')?L('Own claim only, not scored','仅本人声称，不计分'):L('Unverified report only','仅有未经核实的报道')):L('Nothing found','未发现任何回应')}${s.silence?L(` · score ${s.total<0?minus(s.total):s.total} (no action ${minus(s.silence)})`,` · 得分 ${s.total<0?minus(s.total):s.total}（未采取行动 ${minus(s.silence)}）`):s.silence_pending?` · ${pendingText(s)}`:''}</span></li>`).join('')}</ul>`;
+  <ul>${quiet.map(({p,s})=>`<li><button data-id="${esc(p.id)}" style="all:unset;cursor:pointer"><b>${esc(p.name)}</b> · ${esc(role(p))}</button><span class="${s.other?'n':'d'}">${s.other?(recs(p.id).some(r=>r.status==='claim')?L('Own claim only, not scored','仅本人声称，不计分'):L('Unverified report only','仅有未经核实的报道')):L('Nothing found','未发现任何回应')}${s.silence?L(` · score ${signed(s.total)} (no action ${minus(s.silence)})`,` · 得分 ${signed(s.total)}（未采取行动 ${minus(s.silence)}）`):s.silence_pending?` · ${pendingText(s)}`:''}</span></li>`).join('')}</ul>`;
 }
 function renderDetail(){
   const p=D.officials.find(x=>x.id===sel);
@@ -331,7 +332,7 @@ function renderDetail(){
   const ev=recs(p.id).sort((a,b)=>(a.date||'9').localeCompare(b.date||'9'));
   const bar=(l,v,max,c)=>`<div class="pt"><span>${l}</span><div class="bar"><i class="${c}" style="width:${v/max*100}%"></i></div><span>${v} / ${max}</span></div>`;
   $('#detail').innerHTML=`<div class="dh"><div>${av(p)}<div><h2>${esc(p.name)}</h2><span class="sub">${esc(role(p))}${party?' · '+esc(partyName(p)):''}</span></div></div>
-    <div class="big"><b>${s.total<0?minus(s.total):s.total}</b><span class="band b-${s.band}">${band(s.band)}</span></div></div>
+    <div class="big"><b>${signed(s.total)}</b><span class="band b-${s.band}">${band(s.band)}</span></div></div>
   <div class="parts">${bar(L('Action','行动'),s.act,70,'ia')}${bar(L('Showed up','到场'),s.pres,20,'ip')}${bar(L('Words','发言'),s.words,10,'iw')}${s.first_bonus?bar(L('Raised first','率先发声'),s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>${L('Harm','有害言论')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${minus(s.harm)}</span></div>`:''}${s.silence?`<div class="pt harm"><span>${L('No action','未采取行动')}</span><div class="bar"><i class="ih" style="width:${-s.silence/15*100}%"></i></div><span>${minus(s.silence)}</span></div>`:''}</div>
   ${s.silence?`<p class="note">${s.silence_status==='late_applied'?L(`First verified action came after day ${sil().after_days}, so half the no-action deduction applies.`,`首个经核实的行动发生在第 ${sil().after_days} 天之后，因此扣除一半的“未采取行动”分数。`):L(`No verified action by day ${sil().after_days}: expected to respond, but no verified outcome, formal step or organized event. Words and appearances do not count.`,`到第 ${sil().after_days} 天仍无经核实的行动：应作出回应，但没有经核实的成果、正式程序或组织活动。发言和到场不算。`)} ${L('A reviewer searched their website, X account and news before it was applied.','扣分前，审核人已搜索其网站、X 账号和新闻。')}${winText(s)}</p>`:s.silence_pending?`<p class="note">${L(`No verified action by day ${sil().after_days}. ${pendingText(s)}.`,`到第 ${sil().after_days} 天仍无经核实的行动。${pendingText(s)}。`)}${winText(s)}</p>`:''}
   ${tier(p)!==1?`<p class="note">${L(`Office multiplier ×${tier(p)} on actions, showing up and words: ${esc(D.tiers[p.tier].note)}`,`行动、到场和发言乘以职务系数 ×${tier(p)}：${TIER_ZH[p.tier]||esc(D.tiers[p.tier].note)}`)}</p>`:''}${p.expected_why?`<p class="note">${L('Expected to respond.','应作出回应。')} ${enOnly(esc(p.expected_why))}</p>`:''}${p.note?`<p class="note">${enOnly(esc(p.note))}</p>`:''}
