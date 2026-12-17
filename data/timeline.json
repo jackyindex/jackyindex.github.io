@@ -138,15 +138,8 @@
    "id": "oca-whv",
    "name": "OCA Westchester Hudson Valley",
    "kind": "ngo",
-   "role": "Local chapter of OCA, a national Asian American advocacy group",
+   "role": "Westchester chapter of OCA - Asian Pacific American Advocates",
    "website": "https://www.oca-whv.org"
-  },
-  {
-   "id": "icaa",
-   "name": "Inland Chinese American Association (ICAA)",
-   "name_zh": "美国内陆华美协会（ICAA）",
-   "kind": "ngo",
-   "role": "Chinese American community group in Riverside, California"
   },
   {
    "id": "aaf",
@@ -161,6 +154,13 @@
    "kind": "ngo",
    "role": "Civil rights legal group in San Francisco",
    "x": "AsianLawCaucus"
+  },
+  {
+   "id": "oca-national",
+   "name": "OCA - Asian Pacific American Advocates",
+   "kind": "ngo",
+   "role": "National Asian American advocacy group, with a New York chapter (OCA-NY)",
+   "website": "https://www.ocanational.org"
   }
  ],
  "events": [
@@ -315,6 +315,24 @@
    "review_note": "Its full statement is linked from the post; save it from the group's site."
   },
   {
+   "id": "ev-oca-national",
+   "date": "2026-12-08",
+   "category": "ngo",
+   "actor": "oca-national",
+   "summary": "OCA mourned Liang; its New York chapter, which had joined the Dec 5 march, called for accountability, support families can get in their own languages, and lasting investment in preventing violence.",
+   "summary_zh": "OCA 悼念梁杰财；曾参加12月5日游行的 OCA 纽约分会呼吁追究责任、为受影响家庭提供母语支持，并持续投入暴力预防。",
+   "sources": [
+    {
+     "url": "https://www.ocanational.org/press-releases/oca-mourns-jacky-jie-cai-liang-and-calls-for-action",
+     "name": "OCA press release",
+     "lang": "en",
+     "excerpt": "We are calling for accountability, support that affected families can access in their own languages, and sustained investment in preventing violence."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16"
+  },
+  {
    "id": "ev-blanche-letter",
    "date": "2026-12-09",
    "category": "agency",
@@ -345,14 +363,20 @@
    "date": "2026-12-09",
    "category": "ngo",
    "actor": "aaldef",
-   "summary": "AALDEF, Advancing Justice | AAJC, the Asian Law Caucus and the Legal Defense Fund jointly mourned Liang, called for unity between Asian and Black communities, and condemned violence and militarization.",
-   "summary_zh": "AALDEF、Advancing Justice | AAJC、Asian Law Caucus 和 Legal Defense Fund 联合悼念梁杰财，呼吁亚裔与非裔社区团结，并谴责暴力和军事化。",
+   "summary": "AALDEF, Advancing Justice | AAJC, the Asian Law Caucus and the Legal Defense Fund jointly mourned Liang and called for unity between Asian and Black communities; they opposed adding more police and troops to the subway and urged community programs such as transit ambassadors instead.",
+   "summary_zh": "AALDEF、Advancing Justice | AAJC、Asian Law Caucus 和 Legal Defense Fund 联合悼念梁杰财，呼吁亚裔与非裔社区团结；他们反对在地铁增派警察和军队，主张改为投入地铁大使等社区项目。",
    "sources": [
     {
      "url": "https://www.aaldef.org/press-release/national-asian-and-black-civil-rights-groups-call-for-unity-and-condemn-violence-following/",
      "name": "AALDEF press release",
      "lang": "en",
-     "excerpt": "a multi-racial coalition of national civil rights organizations issued a statement calling for a unified response to the killing of Jie Cai \"Jacky\" Liang and condemning violence and militarization"
+     "excerpt": "a multi-racial coalition of national civil rights organizations issued a statement calling for a unified response to the killing of Jie Cai \"Jacky\" Liang"
+    },
+    {
+     "url": "https://www.aaldef.org/press-release/national-asian-and-black-civil-rights-groups-call-for-unity-and-condemn-violence-following/",
+     "name": "AALDEF press release",
+     "lang": "en",
+     "excerpt": "adding more troops and police officers will undermine that goal for our most vulnerable communities"
     }
    ]
   },
@@ -623,8 +647,8 @@
    "date": "2026-12-12",
    "category": "ngo",
    "actor": "oca-whv",
-   "summary": "OCA Westchester Hudson Valley and a partner group held a vigil for Liang in Scarsdale, N.Y.; nearly all local elected officials attended and spoke, and several state legislators said they would look at changes to the law.",
-   "summary_zh": "OCA 威彻斯特哈德逊河谷分会与合作团体在纽约州斯卡斯代尔为梁杰财举行追思活动；当地民选官员几乎全部到场发言，多名州议员表示将研究修法。",
+   "summary": "OCA Westchester Hudson Valley and the CSA held a vigil for Liang in Scarsdale, N.Y.; nearly all local elected officials attended and spoke, and several state legislators said they would look at changes to the law.",
+   "summary_zh": "OCA 威彻斯特哈德逊河谷分会与 CSA 在纽约州斯卡斯代尔为梁杰财举行追思活动；当地民选官员几乎全部到场发言，多名州议员表示将研究修法。",
    "sources": [
     {
      "url": "https://www.oca-whv.org/event-details/jackyliang",
@@ -642,7 +666,7 @@
    ],
    "status": "draft",
    "retrieved": "2026-12-16",
-   "review_note": "OCA's page names the partner as CSA, World Journal as SCA; confirm. The Westchester officials are not tracked by the index."
+   "review_note": "OCA's page names the co-host CSA; World Journal writes SCA. The Westchester officials are not tracked by the index."
   },
   {
    "id": "ev-family-juvenile-law",
@@ -668,26 +692,6 @@
    ],
    "status": "draft",
    "retrieved": "2026-12-16"
-  },
-  {
-   "id": "ev-icaa",
-   "date": "2026-12-13",
-   "category": "ngo",
-   "actor": "icaa",
-   "summary": "The Inland Chinese American Association led a rally for Liang in Riverside, California, joined by Rep. Mark Takano and Black community members, calling for public safety and accountability for violent crime by young offenders.",
-   "summary_zh": "美国内陆华美协会在加州河滨市发起声援梁杰财的集会游行，联邦众议员高野（Mark Takano）和非裔社区代表参加，呼吁加强公共安全、追究青少年暴力犯罪责任。",
-   "sources": [
-    {
-     "url": "https://www.worldjournal.com/wj/story/121359/9943074",
-     "name": "World Journal (世界日报)",
-     "lang": "zh",
-     "excerpt": "美國內陸華美協會(ICAA)13日在河濱市中心發起聲援紐約",
-     "excerpt_en": "The Inland Chinese American Association (ICAA) on the 13th led [a rally] in downtown Riverside in support of the New York [subway victim]"
-    }
-   ],
-   "status": "draft",
-   "retrieved": "2026-12-16",
-   "review_note": "One of many local rallies outside New York; see the handover's scope question."
   },
   {
    "id": "ev-family-lawyer",

@@ -182,7 +182,7 @@ section.method ul{padding-left:1.2em;margin:0}
   <div id="detail"></div>
 </main>
 
-<section class="tline" id="timeline" lang="en"><div class="wrap">
+<section class="tline" id="timeline"><div class="wrap">
   <div class="th"><h2 id="tlTitle">Timeline of the case</h2>
     <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="zh" aria-pressed="false" lang="zh">中文</button></div></div>
   <p class="note" id="tlAbout"></p>
@@ -230,7 +230,7 @@ section.method ul{padding-left:1.2em;margin:0}
     <p>行动 + 到场 + 发言 + 率先发声 − 有害言论 − 未采取行动，每个事件得分为 −45 到 100。其中 70 分只能通过实际行动获得。</p>
     <div class="wt"></div>
     <p>行动、到场和发言乘以速度系数（率先发声和有害言论不乘）：受害者首次被公开报道姓名后 3 天内 ×1，一周内 ×0.75，两周内 ×0.5，之后 ×0.25。议员的法案、修正案或听证会，若在下一个立法会期头两周结束前提交（或预先提交），按 ×1 计算，因为休会中的立法机构无法更早行动。</p>
-    <p>等级：<b>合格</b>是最低限度回应的分数，即职务系数为 1 的官员在第一周内发表声明、到场一次并采取一项正式程序（<span class="barv"></span> 分）。<b>最低限度</b>指高于 0 但低于该分数。<b>未采取行动</b>指有所回应，但“未采取行动”扣分使总分降到 0 或以下。<b>无回应</b>指没有经核实的回应，或有有害言论。应回应的官员若没有经核实的回应，在审核人确认搜索之前显示为<b>尚未核查</b>。</p>
+    <p>等级：<b>合格</b>是基本达标回应的分数，即职务系数为 1 的官员在第一周内发表声明、到场一次并采取一项正式程序（<span class="barv"></span> 分）。<b>最低限度</b>指高于 0 但低于该分数。<b>未采取行动</b>指有所回应，但“未采取行动”扣分使总分降到 0 或以下。<b>无回应</b>指没有经核实的回应，或有有害言论。应回应的官员若没有经核实的回应，在审核人确认搜索之前显示为<b>尚未核查</b>。</p>
     <p>行动、到场和发言还要乘以职务权力系数：市长、州长或总统 ×0.33，地区检察官或州总检察长 ×0.5，其他所有人 ×1。权力越大，得到同样的分数需要做得越多。</p>
     <p><b>未采取行动</b>：应回应的官员若到第 14 天仍无经核实的行动，扣 15 分（市长、州长、总统）、10 分（地区检察官、州总检察长）或 5 分（其他人）。声明和到场不算行动。第 14 天之后的行动可抵消一半扣分。只有在审核人搜索过该官员的网站、X 账号和新闻之后才会扣分，因此我们收集上的遗漏不会算到官员头上。</p></div>
   <div class="zh" lang="zh"><h3>什么算行动</h3>
@@ -291,6 +291,10 @@ const tier=o=>S.officials[o.id].office;
 const sil=()=>D.scoring.silence;
 const silDate=()=>{const d=pd(D.incident.public);d.setDate(d.getDate()+sil().after_days);return fmt(`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`)};
 const minus=v=>'−'+Math.abs(v);
+const stkLabel=s=>[L('Action','行动')+' '+s.act,L('showed up','到场')+' '+s.pres,L('words','发言')+' '+s.words,s.first_bonus?L('raised first','率先发声')+' '+s.first_bonus:'',s.harm?L('harm','有害言论')+' '+minus(s.harm):'',s.silence?L('no action','未采取行动')+' '+minus(s.silence):'',s.harm||s.silence?L('total','总分')+' '+s.total:''].filter(Boolean).join(L(', ','，'));
+const stkTitle=s=>[s.harm?L('Harm','有害言论')+' '+minus(s.harm):'',s.silence?L('No action','未采取行动')+' '+minus(s.silence):'',L('Total','总分')+' '+s.total].filter(Boolean).join(L('. ','。'))+L('.','。');
+const PARTY_ZH={Democrat:'民主党',Republican:'共和党'};
+const partyName=p=>zh()&&PARTY_ZH[p.party]?PARTY_ZH[p.party]:p.party;
 const BANDS_EN={adequate:'Adequate',minimal:'Minimal',no_action:'No action',none:'No response',unchecked:'Not yet checked'},BANDS_ZH={adequate:'合格',minimal:'最低限度',no_action:'未采取行动',none:'无回应',unchecked:'尚未核查'};
 const band=b=>(zh()?BANDS_ZH:BANDS_EN)[b];
 const winText=s=>s.legislative_window?L(` Their legislature was out of session: it opens ${fmt(s.legislative_window.opens)}, and a bill, amendment or hearing filed by ${fmt(s.legislative_window.ends)} counts at full speed and lifts this deduction in full.`,`其所在立法机构正在休会：将于${fmt(s.legislative_window.opens)}开会，${fmt(s.legislative_window.ends)}前提交的法案、修正案或听证会按全速计算，并可全额抵消此扣分。`):'';
@@ -311,8 +315,8 @@ function renderBoard(){
   $('#boardTitle').textContent=L('Who acted for '+D.incident.name,'谁为'+D.incident.name_zh+'采取了行动');
   if(!sel||!D.officials.some(p=>p.id===sel))sel=shown[0]?.p.id||'';
   $('#board tbody').innerHTML=shown.map(({p,s})=>`<tr data-id="${esc(p.id)}" aria-selected="${p.id===sel}" tabindex="0">
-    <td><div class="who">${av(p)}<div><span class="nm">${esc(p.name)}</span><span class="sub">${esc(role(p))}${party?' · '+esc(p.party):''}</span></div></div></td>
-    <td><div class="stk${s.harm||s.silence?' harmed':''}" aria-label="Action ${s.act}, showed up ${s.pres}, words ${s.words}${s.first_bonus?', raised first '+s.first_bonus:''}${s.harm?`, harm ${s.harm}`:''}${s.silence?`, no action ${s.silence}`:''}${s.harm||s.silence?`, total ${s.total}`:''}"${s.harm||s.silence?` title="${s.harm?'Harm '+s.harm+'. ':''}${s.silence?'No action '+s.silence+'. ':''}Total ${s.total}"`:''}><i class="ia" style="width:${s.act}%"></i><i class="ip" style="width:${s.pres}%"></i><i class="iw" style="width:${s.words}%"></i><i class="if" style="width:${s.first_bonus}%"></i></div></td>
+    <td><div class="who">${av(p)}<div><span class="nm">${esc(p.name)}</span><span class="sub">${esc(role(p))}${party?' · '+esc(partyName(p)):''}</span></div></div></td>
+    <td><div class="stk${s.harm||s.silence?' harmed':''}" aria-label="${esc(stkLabel(s))}"${s.harm||s.silence?` title="${esc(stkTitle(s))}"`:''}><i class="ia" style="width:${s.act}%"></i><i class="ip" style="width:${s.pres}%"></i><i class="iw" style="width:${s.words}%"></i><i class="if" style="width:${s.first_bonus}%"></i></div></td>
     <td class="c">${s.acts?s.acts:`<span class="n">${L('None','无')}</span>`}</td>
     <td class="c">${s.first==null?'':L('Day '+s.first,`第 ${s.first} 天`)}</td>
     <td class="sc">${s.total<0?minus(s.total):s.total}</td></tr>`).join('');
@@ -326,9 +330,9 @@ function renderDetail(){
   const s=score(p),pub=D.incident.public;
   const ev=recs(p.id).sort((a,b)=>(a.date||'9').localeCompare(b.date||'9'));
   const bar=(l,v,max,c)=>`<div class="pt"><span>${l}</span><div class="bar"><i class="${c}" style="width:${v/max*100}%"></i></div><span>${v} / ${max}</span></div>`;
-  $('#detail').innerHTML=`<div class="dh"><div>${av(p)}<div><h2>${esc(p.name)}</h2><span class="sub">${esc(role(p))}${party?' · '+esc(p.party):''}</span></div></div>
+  $('#detail').innerHTML=`<div class="dh"><div>${av(p)}<div><h2>${esc(p.name)}</h2><span class="sub">${esc(role(p))}${party?' · '+esc(partyName(p)):''}</span></div></div>
     <div class="big"><b>${s.total<0?minus(s.total):s.total}</b><span class="band b-${s.band}">${band(s.band)}</span></div></div>
-  <div class="parts">${bar(L('Action','行动'),s.act,70,'ia')}${bar(L('Showed up','到场'),s.pres,20,'ip')}${bar(L('Words','发言'),s.words,10,'iw')}${s.first_bonus?bar(L('Raised first','率先发声'),s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>${L('Harm','有害言论')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${s.harm}</span></div>`:''}${s.silence?`<div class="pt harm"><span>${L('No action','未采取行动')}</span><div class="bar"><i class="ih" style="width:${-s.silence/15*100}%"></i></div><span>${minus(s.silence)}</span></div>`:''}</div>
+  <div class="parts">${bar(L('Action','行动'),s.act,70,'ia')}${bar(L('Showed up','到场'),s.pres,20,'ip')}${bar(L('Words','发言'),s.words,10,'iw')}${s.first_bonus?bar(L('Raised first','率先发声'),s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>${L('Harm','有害言论')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${minus(s.harm)}</span></div>`:''}${s.silence?`<div class="pt harm"><span>${L('No action','未采取行动')}</span><div class="bar"><i class="ih" style="width:${-s.silence/15*100}%"></i></div><span>${minus(s.silence)}</span></div>`:''}</div>
   ${s.silence?`<p class="note">${s.silence_status==='late_applied'?L(`First verified action came after day ${sil().after_days}, so half the no-action deduction applies.`,`首个经核实的行动发生在第 ${sil().after_days} 天之后，因此扣除一半的“未采取行动”分数。`):L(`No verified action by day ${sil().after_days}: expected to respond, but no verified outcome, formal step or organized event. Words and appearances do not count.`,`到第 ${sil().after_days} 天仍无经核实的行动：应作出回应，但没有经核实的成果、正式程序或组织活动。发言和到场不算。`)} ${L('A reviewer searched their website, X account and news before it was applied.','扣分前，审核人已搜索其网站、X 账号和新闻。')}${winText(s)}</p>`:s.silence_pending?`<p class="note">${L(`No verified action by day ${sil().after_days}. ${pendingText(s)}.`,`到第 ${sil().after_days} 天仍无经核实的行动。${pendingText(s)}。`)}${winText(s)}</p>`:''}
   ${tier(p)!==1?`<p class="note">${L(`Office multiplier ×${tier(p)} on actions, showing up and words: ${esc(D.tiers[p.tier].note)}`,`行动、到场和发言乘以职务系数 ×${tier(p)}：${TIER_ZH[p.tier]||esc(D.tiers[p.tier].note)}`)}</p>`:''}${p.expected_why?`<p class="note">${L('Expected to respond.','应作出回应。')} ${enOnly(esc(p.expected_why))}</p>`:''}${p.note?`<p class="note">${enOnly(esc(p.note))}</p>`:''}
   ${powersHtml(p,s)}
@@ -392,7 +396,7 @@ function tlItems(){
   const actors=Object.fromEntries((TL.T?.actors||[]).map(a=>[a.id,a]));
   for(const e of TL.T?.events||[]){
     const a=actors[e.actor];
-    items.push({id:e.id,date:e.date,cat:e.category,actor:a?(zh()&&a.name_zh?a.name_zh:a.name):'',text:zh()&&e.summary_zh?e.summary_zh:e.summary,draft:e.status!=='verified',sensitive:e.sensitive,sources:e.sources});
+    items.push({id:e.id,date:e.date,cat:e.category,actor:a?(zh()&&a.name_zh?a.name_zh:a.name):'',text:zh()&&e.summary_zh?e.summary_zh:e.summary,en:zh()&&!e.summary_zh,draft:e.status!=='verified',sensitive:e.sensitive,sources:e.sources});
   }
   const order={case:0,background:0};
   return items.sort((a,b)=>a.date.localeCompare(b.date)||(order[a.cat]??1)-(order[b.cat]??1));

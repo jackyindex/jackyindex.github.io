@@ -4,6 +4,19 @@ Branch `ngo-timeline`, pushed to GitHub; not merged, so the live site is unchang
 This file is for review only; remove it before merging.
 Everything lasting is in `README.md` ("The case timeline", "English and Chinese") and `METHODOLOGY.md`.
 
+## Changes after the fifth outside review
+
+- Timeline section no longer declares `lang="en"`, so it follows the page language.
+- Methodology (Chinese): 合格 is now "基本达标回应的分数", so it no longer repeats 最低限度.
+- Party names show as 民主党 / 共和党 in Chinese; the score bar's tooltip and screen-reader label are translated; harm shows with a typographic minus, like no action.
+- A draft without `summary_zh` is marked English only in Chinese mode.
+- Scope, as recommended: national groups plus New York City and State groups. `ev-icaa` (Riverside, California) and its actor were removed; out-of-state vigils are covered by `ev-national-day`. Westchester (`ev-oca-whv`) stays as a New York State group.
+- New draft `ev-oca-national` (Dec 8): OCA's national release, with OCA-NY's statement; so OCA New York is no longer on the not-found list.
+- `ev-oca-whv`: co-host named CSA, as OCA's own page has it.
+- `ev-civil-rights-coalition`: now says what "militarization" meant (opposing more police and troops on the subway, favoring transit ambassadors), with that sentence as a second excerpt.
+- UCA's Chinese name: the reviewer suggests 美国华人联合会; it is not in ucausa.org's page text, so it stays unconfirmed in `TODO.md`.
+- `TODO.md`: language counts corrected (12 both, 13 English only, 3 Chinese only).
+
 ## How to review
 
 1. Read this file, then the decisions at the end of section 1.
@@ -32,7 +45,7 @@ NGOs go on the timeline first, unscored; a scored NGO view comes later, with its
 - Our daily news sources had almost nothing on NGOs, so these come from a web search, in English and Chinese.
 - Each NGO's own statement on its own website is accepted for its own event, as the methodology allows; the rest come from accepted outlets (mostly World Journal).
 - Every page was saved to the evidence repo, and every quote matches its saved copy (`timeline-check`).
-- 13 new drafts and 11 new actors: 9 from websites and news, 4 from the groups' own X posts.
+- 13 new drafts and 11 new actors: 9 from websites and news, 4 from the groups' own X posts (after review 5: `ev-icaa` out, `ev-oca-national` in).
   They join the 15 earlier drafts under "Awaiting review" on the page, with a "Confirm or correct" button.
 
 | Date | Id | Group | Summary | Sources | Languages |
@@ -41,10 +54,11 @@ NGOs go on the timeline first, unscored; a scored NGO view comes later, with its
 | 2026-12-07 | `ev-stop-aapi-hate` | Stop AAPI Hate | Stop AAPI Hate mourned Liang and called for a full investigation of the attack and justice for his family. | Stop AAPI Hate statement | en |
 | 2026-12-08 | `ev-chinatown-presser` | Chinatown community leaders | At a Chinatown press conference titled "No longer silent", community groups and Democratic district leaders called for bail and juvenile justice reform and more police, and criticized government-funded nonprofits as out of touch with the community. | World Journal | zh |
 | 2026-12-08 | `ev-enping` | Enping hometown associations | Enping hometown associations in New York raised more than $30,000 for Liang's family from members in the US and abroad. | World Journal | zh |
-| 2026-12-09 | `ev-civil-rights-coalition` | Asian American Legal Defense and Education Fund (AALDEF) | AALDEF, Advancing Justice | AAJC, the Asian Law Caucus and the Legal Defense Fund jointly mourned Liang, called for unity between Asian and Black communities, and condemned violence and militarization. | AALDEF press release | en |
+| 2026-12-09 | `ev-civil-rights-coalition` | Asian American Legal Defense and Education Fund (AALDEF) | AALDEF, Advancing Justice \| AAJC, the Asian Law Caucus and the Legal Defense Fund jointly mourned Liang, called for unity between Asian and Black communities, and condemned violence and militarization. | AALDEF press release | en |
 | 2026-12-11 | `ev-aft` | American Federation of Teachers (AFT) | The American Federation of Teachers and its Asian American, Native Hawaiian and Pacific Islander Task Force mourned Liang and urged the community to come together. | AFT press release | en |
 | 2026-12-12 | `ev-oca-whv` | OCA Westchester Hudson Valley | OCA Westchester Hudson Valley and a partner group held a vigil for Liang in Scarsdale, N.Y.; nearly all local elected officials attended and spoke, and several state legislators said they would look at changes to the law. | OCA-WHV event page, World Journal | en+zh |
-| 2026-12-13 | `ev-icaa` | Inland Chinese American Association (ICAA) | The Inland Chinese American Association led a rally for Liang in Riverside, California, joined by Rep. Mark Takano and Black community members, calling for public safety and accountability for violent crime by young offenders. | World Journal | zh |
+| 2026-12-08 | `ev-oca-national` | OCA - Asian Pacific American Advocates | OCA mourned Liang; OCA-NY called for accountability, in-language support and violence prevention. | OCA press release | en |
+| ~~2026-12-13~~ | ~~`ev-icaa`~~ (removed) | Inland Chinese American Association (ICAA) | The Inland Chinese American Association led a rally for Liang in Riverside, California, joined by Rep. Mark Takano and Black community members, calling for public safety and accountability for violent crime by young offenders. | World Journal | zh |
 | 2026-12-16 | `ev-physicians` | Chinese American Independent Practice Association (CAIPA) and partners | Three physicians' groups, led by CAIPA, said their members had donated $73,500 to Liang's family, and called for treating Asian Americans' safety as a public health issue. | World Journal | zh |
 
 ### From the groups' own X accounts (searched from @HenryYsQ, read only)
@@ -67,16 +81,14 @@ Already on the timeline from before: National Action Network (`ev-nan`) and Unit
 ### Points to check
 
 - `ev-physicians` is dated by the World Journal report (Dec 16); the statement itself is only described as recent.
-- `ev-oca-whv`: OCA's page names its partner CSA, World Journal says SCA.
 - `ev-chinatown-presser` also reports a proposed "Jackie's Law" from Wai Wah Chin; it may overlap with officials' bills.
 - New since the list was made: the Asian American Federation reposted a Dec 16 interview with its CEO, Catherine Chen, on why the killing struck a nerve; a candidate for one more draft.
 - Chinese names: I left out names I could not confirm from a source (AALDEF, UCA, Stop AAPI Hate keep their English names in the Chinese summaries).
 
 ### Decisions for you
 
-1. **Scope.** Include every local group that held a vigil (Boston, Philadelphia, Livingston NJ, Riverside CA and others), or only national groups and New York groups?
-   `ev-oca-whv` and `ev-icaa` are drafted as examples of local groups.
-2. **Who to look for next.** Not found yet: Chinese-American Planning Council, AAFE, CCBA, Brooklyn Chinese-American Association.
+1. **Scope.** Applied the reviewer's recommendation: national groups plus New York City and State groups. Say if you want local groups elsewhere back.
+2. **Who to look for next.** Not found yet: Chinese-American Planning Council, AAFE, CCBA, Brooklyn Chinese-American Association (the reviewer agrees these are the priorities).
    Their silence would only matter once NGOs are scored, so for now they are listed in `TODO.md`.
 3. **X list.** Done: a private list "Jacky Index: NGOs" on @HenryYsQ with 12 accounts (the 7 groups found posting, plus the 5 not found). Private, so no one is notified.
 
@@ -92,8 +104,8 @@ Already on the timeline from before: National Action Network (`ev-nan`) and Unit
 ### Points to check
 
 - Read the Chinese methodology section on the page; it is my translation of the English one.
-- Wording choices: 合格 (Adequate), 最低限度 (Minimal), 未采取行动 (No action), 尚未核查 (Not yet checked), 率先发声 (Raised first).
+- Wording choices (the reviewer found them fine after the 最低限度 fix): 合格 (Adequate), 最低限度 (Minimal), 未采取行动 (No action), 尚未核查 (Not yet checked), 率先发声 (Raised first).
 
 ## Checks
 
-`validate` ok, `timeline-check` ok (4 X posts listed for a hand check), 54 tests pass, ruff clean.
+`validate` ok, `timeline-check` ok (4 X posts listed for a hand check), 54 tests pass, ruff clean; page rechecked in Chrome after the review fixes.
