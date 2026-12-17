@@ -6,7 +6,7 @@ from datetime import date
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from . import policy, score, store
+from . import policy, score, store, timeline
 
 
 class Strict(BaseModel):
@@ -160,6 +160,8 @@ def check() -> list[str]:
                 errs.append(f"{p.name} {c['id']}: bad status {c['status']}")
             if c["status"] == "accepted" and c["review"]["record"] not in seen:
                 errs.append(f"{p.name} {c['id']}: accepted into missing record {c['review']['record']}")
+
+    errs += timeline.check(case)
 
     if not score.is_current():
         errs.append("data/scores.json is stale: run `python -m pipeline score`")

@@ -1,0 +1,122 @@
+{
+ "note": "Pages saved by hand for the timeline.",
+ "entries": [
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9933443",
+   "fetched_at": "2026-12-17T01:20:34+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9933443",
+   "content_type": "text/html",
+   "sha256": "83fc4ac5077a40c659bf048d434de86e35328843a2dd26c3cc37b9cad9bba749",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9933452",
+   "fetched_at": "2026-12-17T01:20:36+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9933452",
+   "content_type": "text/html",
+   "sha256": "25d1dc8c4b9f8d82adefc8b7bcbe5a4ff9c2d3c76ab9c41596fa02c32fe612c6",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/13/news/china/nyc-vigil-jacky-liang-community-solidarity/",
+   "fetched_at": "2026-12-17T01:21:16+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/13/news/china/nyc-vigil-jacky-liang-community-solidarity/",
+   "content_type": "text/html",
+   "sha256": "43f6e91ce44dbb8edc8b4a9c6c0673af07b25da2373ff0d107206c15dc35d3d0",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121382/9945144",
+   "fetched_at": "2026-12-17T01:21:22+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121382/9945144",
+   "content_type": "text/html",
+   "sha256": "89a47cf3a324a3b8b08b3d160e27bf3c90cf7dc990f23e5bc8419e8c82b50aa0",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121172/9938858",
+   "fetched_at": "2026-12-17T01:21:25+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121172/9938858",
+   "content_type": "text/html",
+   "sha256": "36cf215e1041d2b2b7f5476b2b2e4b072331a97ba457e69cf7a335e623bb2731",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9936880",
+   "fetched_at": "2026-12-17T01:21:56+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9936880",
+   "content_type": "text/html",
+   "sha256": "c18571542dc3ada285e0dad04efadd3bb87e9100b840a00af704b4d4f791b95f",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9933473",
+   "fetched_at": "2026-12-17T01:21:59+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9933473",
+   "content_type": "text/html",
+   "sha256": "449332d7390f6b4cb033b8ec71650a0fda3b4b8bd9ee43f05e160af23d56d138",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9936877",
+   "fetched_at": "2026-12-17T01:22:41+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9936877",
+   "content_type": "text/html",
+   "sha256": "30429982ef6a9e06cb655ad5dbcc1bd02f44d31efdf100f0c1a9c55f52edbb4c",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121172/9937132",
+   "fetched_at": "2026-12-17T01:22:43+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121172/9937132",
+   "content_type": "text/html",
+   "sha256": "9f63af372ec31fb42f04d07df84566fdd82ae29a03c3889c7360b140d57a107c",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/13/news/china/jacky-liang-fundraising-halted-celebrities-support/",
+   "fetched_at": "2026-12-17T01:22:47+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/13/news/china/jacky-liang-fundraising-halted-celebrities-support/",
+   "content_type": "text/html",
+   "sha256": "d3a2a9e034197d5a277f4d4530d6520f4d96bf5a147a9409b4f2f3051f48efa3",
+   "stored": true
+  },
+  {
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S9938",
+   "fetched_at": "2026-12-17T01:22:50+00:00",
+   "status": 200,
+   "final_url": "https://www.nysenate.gov/legislation/bills/2025/S9938",
+   "content_type": "text/html",
+   "sha256": "8df2e43f51ba34b6ef2bdc04f0058f9ddfc701775c536612d88d8eab499f30c3",
+   "stored": true
+  },
+  {
+   "url": "https://www.dailywire.com/news/trump-doj-presses-mamdani-to-accept-federal-help-after-subway-killings",
+   "fetched_at": "2026-12-17T01:32:33+00:00",
+   "status": 200,
+   "final_url": "https://www.dailywire.com/news/trump-doj-presses-mamdani-to-accept-federal-help-after-subway-killings",
+   "content_type": "text/html",
+   "sha256": "a92c7af0767efebe1d70888e96ca696821ca0fc45cb36a00cf2891ca2bb0cc43",
+   "stored": true
+  },
+  {
+   "url": "https://legislation.nysenate.gov/pdf/bills/2025/S9938",
+   "fetched_at": "2026-12-17T01:32:36+00:00",
+   "status": 200,
+   "final_url": "https://legislation.nysenate.gov/pdf/bills/2025/S9938",
+   "content_type": "application/pdf",
+   "sha256": "5f448112dd0ff553bc2765a6d701593ef5a662a7961754f7ca4a4d925557adc5",
+   "stored": true
+  }
+ ]
+}

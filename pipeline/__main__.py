@@ -5,7 +5,7 @@ from __future__ import annotations
 import argparse
 import sys
 
-from . import audit, collect, extract, review, score, store, validate, verify
+from . import audit, collect, extract, review, score, store, timeline, validate, verify
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -19,6 +19,9 @@ def main(argv: list[str] | None = None) -> int:
             p.add_argument("--offline", action="store_true", help="use cached model output only")
     sub.add_parser("score")
     sub.add_parser("validate")
+    sub.add_parser("timeline-check", help="check every timeline excerpt against its saved source")
+    p = sub.add_parser("save-source", help="save one page to the evidence store, for a timeline event")
+    p.add_argument("url")
     sub.add_parser("pending")
 
     p = sub.add_parser("promote")
@@ -90,6 +93,18 @@ def main(argv: list[str] | None = None) -> int:
             print("INVALID:", e, file=sys.stderr)
         print("ok" if not errs else f"{len(errs)} problems")
         return 1 if errs else 0
+    elif a.cmd == "timeline-check":
+        errors, notes = timeline.check_excerpts()
+        for n in notes:
+            print("NOTE:", n)
+        for p in errors:
+            print("PROBLEM:", p, file=sys.stderr)
+        print("ok" if not errors else f"{len(errors)} problems")
+        return 1 if errors else 0
+    elif a.cmd == "save-source":
+        e = timeline.save_source(a.url)
+        print(e.get("status"), e.get("sha256", ""), a.url)
+        return 0 if e.get("status") == 200 else 1
     elif a.cmd == "pending":
         for c in review.pending():
             v = c.get("verification") or {

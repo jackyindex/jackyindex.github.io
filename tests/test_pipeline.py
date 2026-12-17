@@ -5,7 +5,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from pipeline import audit, collect, extract, policy, review, score, store, validate, verify
+from pipeline import audit, collect, extract, policy, review, score, store, timeline, validate, verify
 from pipeline.text import contains_verbatim, document_to_text, html_to_text, mentions
 
 CASE = store.load(store.CASE)
@@ -475,10 +475,12 @@ def data(tmp_path, monkeypatch):
     for name, sub in [
         ("DATA", ""),
         ("CASE", "jacky-liang.json"),
+        ("TIMELINE", "timeline.json"),
         ("WATCH", "watch.json"),
         ("SCORES", "scores.json"),
         ("RAW", "raw"),
         ("RUNS", "runs"),
+        ("SAVED", "sources/manifest.json"),
         ("CANDIDATES", "candidates"),
         ("LLM_CACHE", "llm-cache"),
         ("AUDITS", "audits"),
@@ -819,3 +821,88 @@ def test_silence_is_not_a_band_until_the_search_is_confirmed():
     assert (unchecked["total"], unchecked["band"]) == (0, "unchecked")
     checked = _expected_checked([], "executive", "mayor", "2026-12-20")
     assert (checked["total"], checked["band"]) == (-15, "none")
+
+
+def test_timeline_rules(data):
+    tl = store.load(store.TIMELINE)
+    base = next(e for e in tl["events"] if e["id"] == "ev-vigil")
+    en = base["sources"][0]
+
+    def src(**kw):
+        return [en | kw]
+
+    tl["events"] += [
+        base | {"id": "t-1", "category": "gossip"},
+        base | {"id": "t-2", "status": "verified"},  # no reviewer
+        base | {"id": "t-3", "date": "2026-11-01"},  # before the attack, not background
+        base
+        | {"id": "t-5", "sources": src(url="https://x.com/someone/status/1")},  # not the actor's own account
+        base | {"id": "t-6", "sources": src(url="https://example.com/blog")},
+        base | {"id": "t-7", "sources": src(lang="zh")},  # Chinese with no translation
+        base | {"id": "t-9", "sources": []},
+        base | {"id": "t-12", "sources": src(excerpt="  ")},  # empty after stripping
+        base | {"id": "t-13", "reviewer": ""},
+    ]
+    store.save(store.TIMELINE, tl)
+    errs = " | ".join(validate.check())
+    assert "t-1: unknown category gossip" in errs
+    assert "t-2: verified, so needs the reviewer's name" in errs
+    assert "t-3: dated before the attack" in errs
+    assert "t-5: X post is not from the actor's own account" in errs
+    assert "t-6: source outside policy" in errs
+    assert "t-7: Chinese excerpt needs an English translation" in errs
+    assert "t-9: needs at least one source" in errs
+    assert "event t-12:" in errs and "at least 1 character" in errs
+    assert "event t-13:" in errs
+    assert "ev-vigil" not in errs
+
+
+def test_timeline_accepts_an_actors_own_site():
+    case = store.load(store.CASE)
+    tl = store.load(store.TIMELINE)
+    nan = next(a for a in tl["actors"] if a["id"] == "national-action-network")
+    actor = timeline.Actor.model_validate(nan)
+    assert timeline._own("https://nationalactionnetwork.net/news/jacky", actor)
+    assert not timeline._own("https://example.org/jacky", actor)
+    assert timeline.check(case) == []
+
+
+def test_official_x_post_is_not_a_source_for_another_actor(data):
+    tl = store.load(store.TIMELINE)
+    case = store.load(store.CASE)
+    official = next(o for o in case["officials"] if o.get("x"))
+    base = next(e for e in tl["events"] if e["id"] == "ev-nan")
+    url = f"https://x.com/{official['x']}/status/1"
+    tl["events"].append(base | {"id": "t-x", "sources": [base["sources"][0] | {"url": url}]})
+    store.save(store.TIMELINE, tl)
+    assert any("t-x: X post is not from the actor's own account" in e for e in validate.check())
+
+
+def test_timeline_check_separates_errors_from_language_gaps(data, monkeypatch):
+    monkeypatch.setattr(timeline, "evidence_text", lambda url: "nothing to see here")
+    errors, notes = timeline.check_excerpts()
+    assert errors and all("excerpt not found" in e for e in errors)
+    assert any("ev-nypd-300: no Chinese-language source yet" == n for n in notes)
+    assert not any("language" in e for e in errors)
+
+
+def test_save_source_skips_failures_and_replaces_repeats(data, monkeypatch):
+    from pipeline import collect
+
+    replies = iter([{"status": 404}, {"status": 200, "sha256": "a"}, {"status": 200, "sha256": "b"}])
+
+    class FakeFetcher:
+        def __init__(self, *a):
+            pass
+
+        def get(self, url, keep=False):
+            return {"url": url} | next(replies)
+
+    monkeypatch.setattr(collect, "Fetcher", FakeFetcher)
+    url = "https://www.worldjournal.com/wj/story/1/2"
+    assert timeline.save_source(url)["status"] == 404
+    assert not store.SAVED.exists() or all(x["url"] != url for x in store.load(store.SAVED)["entries"])
+    timeline.save_source(url)
+    timeline.save_source(url)
+    saved = [x for x in store.load(store.SAVED)["entries"] if x["url"] == url]
+    assert [x["sha256"] for x in saved] == ["b"]
