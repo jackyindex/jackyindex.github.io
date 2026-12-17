@@ -121,6 +121,11 @@ ol.ev>li.c-draft::before{border-style:dashed}
 ol.ev .k{font-size:12px;font-weight:700;color:var(--mute)}
 ol.ev .s{display:block;margin-top:2px}
 ol.ev .q{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+details.review{margin-top:22px;background:var(--panel);border-radius:10px;padding:14px 18px}
+details.review summary{cursor:pointer;padding:8px 0}
+details.review summary h3{display:inline;font-size:20px}
+details.review ol.ev>li::before{background:var(--panel)}
+.suggest.rv{min-height:36px;padding:4px 12px;margin-top:8px;font-size:14px;background:var(--bg)}
 ol.ev button.who{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 ol.ev button.who:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .case a+a{margin-left:0}
@@ -174,7 +179,9 @@ section.method ul{padding-left:1.2em;margin:0}
   <p class="note" id="tlAbout"></p>
   <div class="chips" id="tlChips" role="group" aria-label="Filter"></div>
   <ol class="ev" id="tlList"></ol>
-  <p class="note" id="tlNote"></p>
+  <details class="review" id="tlReview" hidden><summary><h3 id="tlReviewTitle"></h3></summary>
+    <p class="note" id="tlReviewAbout"></p>
+    <ol class="ev" id="tlDrafts"></ol></details>
 </div></section>
 
 <section class="method" id="method"><div class="wrap">
@@ -299,18 +306,18 @@ $('#board').addEventListener('keydown',e=>{if(e.target.closest('button'))return;
 $('#party').addEventListener('change',e=>{party=e.target.checked;render()});
 
 // Timeline of the case. Loaded on its own, so a problem here never hides the scores.
-const TL={lang:'en',cat:'all',T:null,drafts:new URLSearchParams(location.search).has('drafts')};
+const TL={lang:'en',cat:'all',T:null};
 const TX={
   en:{title:'Timeline of the case',all:'All',case:'Case',official:'Officials',agency:'Agencies',community:'Community',ngo:'NGOs',public_figure:'Public figures',media:'Media',background:'Background',
     about:'How the case unfolded and who joined when, from the attack on. Officials\' entries come from their scored records; everything else is recorded with an English and, where available, a Chinese source, and is not scored.',
     attack:'Jacky Liang was attacked on the platform of the Fort Hamilton Parkway subway station in Brooklyn.',named:'First publicly named. Response times are counted from this day.',died:'Jacky Liang died of his injuries.',
     day:'day',words:n=>n>1?`First statements from ${n} officials`:'First statement',trans:'our translation from Chinese',enonly:'',draft:'Draft, not yet reviewed',
-    pending:n=>`${n} more event${n>1?'s are':' is'} drafted and waiting for review.`,none:'No events in this filter yet.',kinds:{o:'Outcome',f:'Formal step',m:'Organized',c:'Commitment',p:'Showed up',h:'Harmful'}},
+    review:n=>`Awaiting review (${n})`,reviewAbout:'These events are drafted from accepted sources but not yet verified. Anyone can help: confirm one, correct it, or add an English or Chinese source. A named reviewer decides, and sensitive events need two.',reviewBtn:'Confirm or correct',sens:'Sensitive: needs two reviewers',none:'No events in this filter yet.',kinds:{o:'Outcome',f:'Formal step',m:'Organized',c:'Commitment',p:'Showed up',h:'Harmful'}},
   zh:{title:'案件时间线',all:'全部',case:'案件',official:'民选官员',agency:'政府机构',community:'社区',ngo:'非营利组织',public_figure:'公众人物',media:'媒体',background:'背景',
     about:'从遇袭起，案件如何发展、各方何时介入。民选官员的条目来自其评分记录；其他事件均附英文来源，并尽可能附中文来源，不计分。',
     attack:'梁杰财在布鲁克林 Fort Hamilton Parkway 地铁站月台遭袭击。',named:'首次被公开报道姓名。官员回应时间从这一天起计算。',died:'梁杰财伤重不治。',
     day:'第',words:n=>`${n} 位官员首次发表声明`,trans:'中文原文，英文为本站翻译',enonly:'（仅英文）',draft:'草稿，尚未审核',
-    pending:n=>`另有 ${n} 个事件已起草，等待审核。`,none:'此类别暂无事件。',kinds:{o:'成果',f:'正式行动',m:'组织活动',c:'承诺',p:'到场',h:'有害言论'}},
+    review:n=>`待审核（${n}）`,reviewAbout:'以下事件已依据认可来源起草，但尚未核实。欢迎任何人参与：确认、指正，或补充英文或中文来源。由具名审核人决定是否发布，敏感事件需两人审核。',reviewBtn:'确认或指正',sens:'敏感事件：需两人审核',none:'此类别暂无事件。',kinds:{o:'成果',f:'正式行动',m:'组织活动',c:'承诺',p:'到场',h:'有害言论'}},
 };
 const CATS=['all','case','official','agency','community','ngo','public_figure','media','background'];
 const dayOf=d=>{const n=days(D.incident.public,d);return n<0?'':TL.lang==='zh'?` · 第 ${n} 天`:` · day ${n}`};
@@ -332,9 +339,8 @@ function tlItems(){
   for(const [d,ps] of Object.entries(items.wordsByDay||{}))items.push({date:d,cat:'official',words:ps});
   const actors=Object.fromEntries((TL.T?.actors||[]).map(a=>[a.id,a]));
   for(const e of TL.T?.events||[]){
-    if(e.status!=='verified'&&!TL.drafts)continue;
     const a=actors[e.actor];
-    items.push({date:e.date,cat:e.category,actor:a?(TL.lang==='zh'&&a.name_zh?a.name_zh:a.name):'',text:TL.lang==='zh'&&e.summary_zh?e.summary_zh:e.summary,draft:e.status!=='verified',sources:e.sources});
+    items.push({id:e.id,date:e.date,cat:e.category,actor:a?(TL.lang==='zh'&&a.name_zh?a.name_zh:a.name):'',text:TL.lang==='zh'&&e.summary_zh?e.summary_zh:e.summary,draft:e.status!=='verified',sensitive:e.sensitive,sources:e.sources});
   }
   const order={case:0,background:0};
   return items.sort((a,b)=>a.date.localeCompare(b.date)||(order[a.cat]??1)-(order[b.cat]??1));
@@ -345,6 +351,16 @@ function srcHtml(x){
   const tr=x.lang==='zh'&&TL.lang==='en'&&x.excerpt_en;
   return`<span class="q"${tr?'':x.lang==='zh'?' lang="zh"':' lang="en"'}>"${esc(tr?x.excerpt_en:x.excerpt)}"${tr?` <i>(${t.trans})</i>`:''} · ${link}</span>`;
 }
+const reviewUrl=i=>SUGGEST+'?'+new URLSearchParams({template:'review-event.yml',title:'Review: '+i.id,event:i.id});
+function itemHtml(i){
+  const t=TX[TL.lang];
+  const head=`${fmtL(i.date)}${dayOf(i.date)} · ${esc(t[i.cat]||i.cat)}${i.kind?' · '+esc(t.kinds[i.kind]||''):''}${i.actor?' · '+esc(i.actor):''}`;
+  let body;
+  if(i.words)body=`<span class="s">${esc(t.words(i.words.length))}: ${i.words.map(p=>`<button type="button" class="who" data-id="${esc(p.id)}">${esc(p.name)}</button>`).join(', ')}</span>`;
+  else body=`<span class="s">${i.who?`<button type="button" class="who" data-id="${esc(i.who.id)}">${esc(i.who.name)}</button>: `:''}<span${i.en?' lang="en"':''}>${esc(i.text)}</span>${i.en&&TL.lang==='zh'?`<span class="note">${t.enonly}</span>`:''}</span>`+(i.sources||[]).map(srcHtml).join('');
+  const rv=i.draft&&SUGGEST?`<a class="suggest rv" href="${esc(reviewUrl(i))}" target="_blank" rel="noopener">${esc(t.reviewBtn)}</a>`:'';
+  return`<li class="c-${i.cat==='case'?'case':i.cat==='official'?'official':'other'}${i.draft?' c-draft':''}"><span class="k">${head}</span>${i.sensitive&&i.draft?`<span class="tag">${esc(t.sens)}</span>`:''}${body}${rv}</li>`;
+}
 function renderTimeline(){
   const t=TX[TL.lang];
   const sec=$('#timeline');sec.lang=TL.lang==='zh'?'zh':'en';
@@ -353,16 +369,11 @@ function renderTimeline(){
   const all=tlItems();
   const present=new Set(all.map(i=>i.cat));
   $('#tlChips').innerHTML=CATS.filter(c=>c==='all'||present.has(c)).map(c=>`<button type="button" class="chip" data-cat="${c}" aria-pressed="${TL.cat===c}">${esc(t[c])}</button>`).join('');
-  const shown=all.filter(i=>TL.cat==='all'||i.cat===TL.cat);
-  $('#tlList').innerHTML=shown.length?shown.map(i=>{
-    const head=`${fmtL(i.date)}${dayOf(i.date)} · ${esc(t[i.cat]||i.cat)}${i.kind?' · '+esc(t.kinds[i.kind]||''):''}${i.actor?' · '+esc(i.actor):''}`;
-    let body;
-    if(i.words)body=`<span class="s">${esc(t.words(i.words.length))}: ${i.words.map(p=>`<button type="button" class="who" data-id="${esc(p.id)}">${esc(p.name)}</button>`).join(', ')}</span>`;
-    else body=`<span class="s">${i.who?`<button type="button" class="who" data-id="${esc(i.who.id)}">${esc(i.who.name)}</button>: `:''}<span${i.en?' lang="en"':''}>${esc(i.text)}</span>${i.en&&TL.lang==='zh'?`<span class="note">${t.enonly}</span>`:''}</span>`
-      +(i.sources||[]).map(srcHtml).join('');
-    return`<li class="c-${i.cat==='case'?'case':i.cat==='official'?'official':'other'}${i.draft?' c-draft':''}"><span class="k">${head}</span>${i.draft?`<span class="tag">${esc(t.draft)}</span>`:''}${body}</li>`}).join(''):`<li><span class="s">${esc(t.none)}</span></li>`;
-  const pend=(TL.T?.events||[]).filter(e=>e.status!=='verified').length;
-  $('#tlNote').textContent=pend&&!TL.drafts?t.pending(pend):'';
+  const inCat=i=>TL.cat==='all'||i.cat===TL.cat;
+  const shown=all.filter(i=>!i.draft&&inCat(i)),drafts=all.filter(i=>i.draft&&inCat(i));
+  $('#tlList').innerHTML=shown.length?shown.map(itemHtml).join(''):`<li><span class="s">${esc(t.none)}</span></li>`;
+  const box=$('#tlReview');box.hidden=!drafts.length;
+  if(drafts.length){$('#tlReviewTitle').textContent=t.review(drafts.length);$('#tlReviewAbout').textContent=t.reviewAbout;$('#tlDrafts').innerHTML=drafts.map(itemHtml).join('')}
 }
 $('#timeline').addEventListener('click',e=>{
   const c=e.target.closest('[data-cat]');if(c){TL.cat=c.dataset.cat;renderTimeline();return}

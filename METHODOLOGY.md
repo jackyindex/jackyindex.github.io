@@ -242,7 +242,10 @@ Nothing on the timeline outside officials' records is scored.
   An event covered in only one language is still recorded, and the gap is listed until a source in the other language is found.
 - Each source carries an excerpt copied word for word from it.
   A Chinese excerpt also carries an English translation, marked as ours.
-- Each event has a date, a summary in English and Chinese, and a named reviewer before it is shown.
+- Each event has a date, a summary in English and Chinese, and a named reviewer before it joins the timeline.
+  Sensitive events, such as claims about people charged as minors or about a public figure's conduct, need two different reviewers.
+- Drafts are shown publicly as awaiting review, so anyone can confirm or correct them, or add a source.
+  Public reviews inform the reviewers' decision; there is no vote, and a review does not publish an event by itself.
 - A person is named only for what they did in public, such as speaking at a rally.
   Slurs and racist slogans are described, not repeated.
 - Rumors and unsourced claims are not recorded.

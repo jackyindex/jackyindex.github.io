@@ -65,6 +65,8 @@ class Event(Strict):
     status: Text
     retrieved: Text
     reviewer: Text | None = None
+    second_reviewer: Text | None = None
+    sensitive: bool = False  # sensitive events need two reviewers before they are shown
     review_note: Text | None = None
 
 
@@ -122,6 +124,10 @@ def check(case: dict) -> list[str]:
             errs.append(f"{where}: unknown status {ev.status}")
         if ev.status == "verified" and not ev.reviewer:
             errs.append(f"{where}: verified, so needs the reviewer's name")
+        if ev.status == "verified" and ev.sensitive and not ev.second_reviewer:
+            errs.append(f"{where}: sensitive, so verifying needs a second reviewer")
+        if ev.second_reviewer and ev.second_reviewer == ev.reviewer:
+            errs.append(f"{where}: the second reviewer must be a different person")
         if ev.status == "verified" and not ev.summary_zh:
             errs.append(f"{where}: verified, so needs a Chinese summary")
         try:

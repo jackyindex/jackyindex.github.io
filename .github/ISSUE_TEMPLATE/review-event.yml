@@ -1,0 +1,41 @@
+name: Review a timeline event
+description: Confirm or correct an event on the case timeline. Your review helps a reviewer decide; it does not publish the event by itself.
+title: "Review: "
+labels: ["timeline-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Events on the timeline are shown once a named reviewer verifies them, and sensitive events need two.
+        Your confirmation, correction or extra source goes to that reviewer, and we credit adopted reviews by name or handle (tell us if you would rather not be named).
+        Accepted sources: the news outlets the index accepts, English or Chinese, or a group's or person's own website or X account for their own events.
+        中文也可以：请用中文填写，我们会审核。
+  - type: input
+    id: event
+    attributes:
+      label: Event
+      description: The event's id, filled in when you open this form from the page.
+    validations:
+      required: true
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Your review
+      options:
+        - "Correct as written"
+        - "Needs a correction"
+        - "I have another source (English or Chinese)"
+        - "Should not be on the timeline"
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Details
+      description: What is wrong and what it should say, or why it should be removed. A short quote from a source helps.
+  - type: input
+    id: url
+    attributes:
+      label: Source link
+      description: A source that supports your review, if you have one.
+      placeholder: https://

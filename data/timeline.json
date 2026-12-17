@@ -147,7 +147,8 @@
    ],
    "status": "draft",
    "retrieved": "2026-12-16",
-   "review_note": "Gothamist says this was said \"on Thursday\", which is Dec 10."
+   "review_note": "Gothamist says this was said \"on Thursday\", which is Dec 10.",
+   "sensitive": true
   },
   {
    "id": "ev-court-rally",
@@ -198,7 +199,8 @@
    ],
    "status": "draft",
    "retrieved": "2026-12-16",
-   "review_note": "Fox News also reports his signs read \"Black Parents Are Failures\" and \"Black culture is disgusting\"; the summary describes them rather than repeating them."
+   "review_note": "Fox News also reports his signs read \"Black Parents Are Failures\" and \"Black culture is disgusting\"; the summary describes them rather than repeating them.",
+   "sensitive": true
   },
   {
    "id": "ev-family-arrives",

@@ -17,7 +17,7 @@ Decided Dec 16: unelected officials are included (not scored); NGOs and public f
    Find UCA's Chinese name in a source; add UCA's own site or X account as an actor source.
    Still to draft: the Dec 10 Council hearing (amNY), the Dec 5 Brooklyn Bridge march, the SoHo mural, Trump's remarks, the funeral (Dec 18), the Family Court rulings, act4us.org.
    Eddie Thomas: named in the owner's request; an outside review also found no link to the case. Check the original notes.
-3. [x] Page: a "Timeline of the case" section with filters and an English/中文 switch; preview drafts with `?drafts=1`.
+3. [x] Page: a "Timeline of the case" section with filters and an English/中文 switch; drafts listed under "Awaiting review" with a "Confirm or correct" form.
 4. [ ] Daily routine: look for new events as well as new records.
 5. [ ] Later, as its own methodology: a scored accountability view for NGOs (where funds go, what they did), suggested by @tweetShanghai.
 

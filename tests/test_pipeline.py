@@ -906,3 +906,20 @@ def test_save_source_skips_failures_and_replaces_repeats(data, monkeypatch):
     timeline.save_source(url)
     saved = [x for x in store.load(store.SAVED)["entries"] if x["url"] == url]
     assert [x["sha256"] for x in saved] == ["b"]
+
+
+def test_sensitive_event_needs_two_different_reviewers(data):
+    tl = store.load(store.TIMELINE)
+    base = next(e for e in tl["events"] if e["id"] == "ev-jake-lang")
+    assert base["sensitive"]
+    done = {"status": "verified", "reviewer": "A Reviewer"}
+    tl["events"] += [
+        base | {"id": "s-1"} | done,
+        base | {"id": "s-2", "second_reviewer": "A Reviewer"} | done,
+        base | {"id": "s-3", "second_reviewer": "B Reviewer"} | done,
+    ]
+    store.save(store.TIMELINE, tl)
+    errs = " | ".join(validate.check())
+    assert "s-1: sensitive, so verifying needs a second reviewer" in errs
+    assert "s-2: the second reviewer must be a different person" in errs
+    assert "s-3" not in errs

@@ -89,7 +89,8 @@ Anyone can suggest a source with the "Suggest a source" button on the page, whic
 Besides the scores, the project keeps a timeline of the case from the attack onward: court dates, agencies, rallies and vigils, fundraising, NGOs, public figures, and media events that led to an action.
 It is on the page under "Timeline of the case", with filters by category and an English/中文 switch.
 Officials appear there automatically from their verified records: each action and appearance, and each official's first statement, grouped by day.
-Other events are shown once a reviewer has verified them; add `?drafts=1` to the page address to preview drafts, marked as not yet reviewed.
+Other events join the timeline once a reviewer has verified them.
+Until then they are listed under "Awaiting review", where anyone can confirm or correct one with the "Confirm or correct" button (a GitHub form).
 Nothing on the timeline outside officials' records is scored.
 The rules are in `METHODOLOGY.md`, "Timeline".
 
@@ -99,7 +100,10 @@ The rules are in `METHODOLOGY.md`, "Timeline".
   Each event aims for one English-language and one Chinese-language source.
   Every source carries an excerpt copied word for word, and a Chinese excerpt also carries our English translation.
 - **Evidence.** Each source is saved to the evidence repo with `save-source`, and `timeline-check` confirms every excerpt is in its saved copy.
-- **Review.** Events start as `draft`; a named reviewer marks each one `verified`, with summaries in English and Chinese, before it is shown.
+- **Review.** Events start as `draft`, shown under "Awaiting review" for anyone to confirm or correct.
+  A named reviewer marks each one `verified` (`reviewer`), with summaries in English and Chinese.
+  Events marked `sensitive` need a second, different reviewer (`second_reviewer`).
+  Public reviews inform the decision; they never publish an event by themselves.
 
 ## Repository layout
 
