@@ -87,7 +87,9 @@ Anyone can suggest a source with the "Suggest a source" button on the page, whic
 ## The case timeline
 
 Besides the scores, the project keeps a timeline of the case from the attack onward: court dates, agencies, rallies and vigils, fundraising, NGOs, public figures, and media events that led to an action.
-It is in progress: events are drafted in `data/timeline.json`, and the page does not show them yet.
+It is on the page under "Timeline of the case", with filters by category and an English/中文 switch.
+Officials appear there automatically from their verified records: each action and appearance, and each official's first statement, grouped by day.
+Other events are shown once a reviewer has verified them; add `?drafts=1` to the page address to preview drafts, marked as not yet reviewed.
 Nothing on the timeline outside officials' records is scored.
 The rules are in `METHODOLOGY.md`, "Timeline".
 
