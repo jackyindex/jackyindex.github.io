@@ -12,7 +12,7 @@ Rules are in `METHODOLOGY.md`, "Timeline".
 Decided Dec 16: unelected officials are included (not scored); NGOs and public figures may be cited from their own website or X account; media events only when they led to an action; the timeline is in English and Chinese.
 
 1. [x] Data format and checks: `data/timeline.json` (actors and events), checked by `validate`; `python -m pipeline timeline-check` matches every excerpt to its saved source.
-2. [ ] Backfill: 15 draft events so far (status "draft"), for the project owner to review; see `HANDOVER.md`.
+2. [ ] Backfill: 15 draft events so far (status "draft"), for the project owner to review in `data/timeline.json`.
    11 have English and Chinese sources; still English only: S9938, the Attorney General's letter, the family lawyer's statement, NYPD at 300.
    Find UCA's Chinese name in a source; add UCA's own site or X account as an actor source.
    Still to draft: the Dec 10 Council hearing (amNY), the Dec 5 Brooklyn Bridge march, the SoHo mural, Trump's remarks, the funeral (Dec 18), the Family Court rulings, act4us.org.
