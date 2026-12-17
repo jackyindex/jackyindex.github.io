@@ -923,3 +923,10 @@ def test_sensitive_event_needs_two_different_reviewers(data):
     assert "s-1: sensitive, so verifying needs a second reviewer" in errs
     assert "s-2: the second reviewer must be a different person" in errs
     assert "s-3" not in errs
+
+
+def test_timeline_check_notes_x_posts_for_a_hand_check(data, monkeypatch):
+    monkeypatch.setattr(timeline, "evidence_text", lambda url: None)
+    errors, notes = timeline.check_excerpts()
+    assert any("ev-aaf-march: X post, check the excerpt by hand" in n for n in notes)
+    assert not any("AAFederation" in e for e in errors)

@@ -11,7 +11,7 @@ NGOs go on the timeline first, unscored; a scored NGO view comes later, with its
 - Our daily news sources had almost nothing on NGOs, so these come from a web search, in English and Chinese.
 - Each NGO's own statement on its own website is accepted for its own event, as the methodology allows; the rest come from accepted outlets (mostly World Journal).
 - Every page was saved to the evidence repo, and every quote matches its saved copy (`timeline-check`).
-- 9 new drafts, 9 new actors.
+- 13 new drafts and 11 new actors: 9 from websites and news, 4 from the groups' own X posts.
   They join the 15 earlier drafts under "Awaiting review" on the page, with a "Confirm or correct" button.
 
 | Date | Id | Group | Summary | Sources | Languages |
@@ -26,6 +26,21 @@ NGOs go on the timeline first, unscored; a scored NGO view comes later, with its
 | 2026-12-13 | `ev-icaa` | Inland Chinese American Association (ICAA) | The Inland Chinese American Association led a rally for Liang in Riverside, California, joined by Rep. Mark Takano and Black community members, calling for public safety and accountability for violent crime by young offenders. | World Journal | zh |
 | 2026-12-16 | `ev-physicians` | Chinese American Independent Practice Association (CAIPA) and partners | Three physicians' groups, led by CAIPA, said their members had donated $73,500 to Liang's family, and called for treating Asian Americans' safety as a public health issue. | World Journal | zh |
 
+### From the groups' own X accounts (searched from @HenryYsQ, read only)
+
+| Date | Id | Group | What the post says |
+|---|---|---|---|
+| 2026-12-04 | `ev-aaf-statement` | Asian American Federation (@AAFederation) | Mourned Liang the day he died; called for resources to keep the community safe. |
+| 2026-12-05 | `ev-aaf-march` | Asian American Federation | Joined the Brooklyn Bridge march (posted Dec 6, "yesterday"). |
+| 2026-12-08 | `ev-asian-law-caucus` | Asian Law Caucus (@AsianLawCaucus) | Statement mourning Liang. |
+| 2026-12-14 | `ev-taaf-letter` | TAAF (@taaforg) | Co-founder Peng Zhao's open letter. |
+
+- X posts cannot be saved automatically, as with officials' records, so `timeline-check` now lists them as "check the excerpt by hand" instead of failing; please open each link and confirm the quote.
+- I added the groups' X handles to their actors (`x`), so their own posts count as sources for their own events, and so a daily search can follow them later (`TODO.md`, step 4).
+- 亚美联盟 is my Chinese rendering of the Asian American Federation; confirm it.
+- Searched on X with no post about Liang found: Chinese-American Planning Council (@cpc_nyc), CACF (@cacf), Homecrest Community Services (@HCS_Homecrest), OCA New York (@OCANewYork), United Chinese Americans (handle not confirmed).
+  X search can miss posts, so none of them is treated as silent; this is listed in `TODO.md`.
+
 Already on the timeline from before: National Action Network (`ev-nan`) and United Chinese Americans (`ev-national-day`).
 
 ### Points to check
@@ -39,8 +54,9 @@ Already on the timeline from before: National Action Network (`ev-nan`) and Unit
 
 1. **Scope.** Include every local group that held a vigil (Boston, Philadelphia, Livingston NJ, Riverside CA and others), or only national groups and New York groups?
    `ev-oca-whv` and `ev-icaa` are drafted as examples of local groups.
-2. **Who to look for next.** Not found yet: Chinese-American Planning Council, Asian American Federation, AAFE, CCBA, Brooklyn Chinese-American Association.
+2. **Who to look for next.** Not found yet: Chinese-American Planning Council, AAFE, CCBA, Brooklyn Chinese-American Association.
    Their silence would only matter once NGOs are scored, so for now they are listed in `TODO.md`.
+3. **An X list on your account.** I can make a private X list on @HenryYsQ of these groups' accounts, so you can follow them in one feed without following them publicly; a private list notifies no one.
 
 ## 2. The whole page in English and Chinese
 
@@ -57,4 +73,4 @@ Already on the timeline from before: National Action Network (`ev-nan`) and Unit
 
 ## Checks
 
-`validate` ok, `timeline-check` ok, 53 tests pass, ruff clean.
+`validate` ok, `timeline-check` ok (4 X posts listed for a hand check), 54 tests pass, ruff clean.

@@ -12,16 +12,19 @@ Rules are in `METHODOLOGY.md`, "Timeline".
 Decided Dec 16: unelected officials are included (not scored); NGOs and public figures may be cited from their own website or X account; media events only when they led to an action; the timeline is in English and Chinese.
 
 1. [x] Data format and checks: `data/timeline.json` (actors and events), checked by `validate`; `python -m pipeline timeline-check` matches every excerpt to its saved source.
-2. [ ] Backfill: 24 draft events so far (status "draft"), for review under "Awaiting review" on the page.
+2. [ ] Backfill: 28 draft events so far (status "draft"), for review under "Awaiting review" on the page.
    11 have English and Chinese sources; still English only: S9938, the Attorney General's letter, the family lawyer's statement, NYPD at 300.
    Find UCA's Chinese name in a source; add UCA's own site or X account as an actor source.
    Still to draft: the Dec 10 Council hearing (amNY), the Dec 5 Brooklyn Bridge march, the SoHo mural, Trump's remarks, the funeral (Dec 18), the Family Court rulings, act4us.org.
    Eddie Thomas: named in the owner's request; an outside review also found no link to the case. Check the original notes.
 3. [x] Page: a "Timeline of the case" section with filters and an English/中文 switch; drafts listed under "Awaiting review" with a "Confirm or correct" form.
 4. [ ] Daily routine: look for new events as well as new records.
-4b. [ ] NGOs on the timeline (before any scoring): 9 NGO and community drafts so far.
-   Not found yet: Chinese-American Planning Council, Asian American Federation (NPR quote, page would not save), AAFE, CCBA, Brooklyn Chinese-American Association.
+   Include the X accounts of timeline actors (the `x` field), searched for "Liang", as the project owner does by hand on X.
+4b. [ ] NGOs on the timeline (before any scoring): 13 NGO and community drafts so far, 4 of them from the groups' own X posts.
+   Not found yet: Chinese-American Planning Council, AAFE, CCBA, Brooklyn Chinese-American Association.
    Decide the scope: national and New York groups only, or every local group that held a vigil.
+   Searched on X (Dec 16) with no post about Liang found: Chinese-American Planning Council (@cpc_nyc), Coalition for Asian American Children and Families (@cacf), Homecrest Community Services (@HCS_Homecrest), OCA New York (@OCANewYork), United Chinese Americans (@UcaUnited, @united_chinese; handle not confirmed).
+   X search can miss posts; check their websites before treating any of them as silent.
 5. [ ] Later, as its own methodology: a scored accountability view for NGOs (where funds go, what they did), suggested by @tweetShanghai.
 
 ## Decisions waiting

@@ -50,7 +50,8 @@
    "name_zh": "全国行动网络（NAN）",
    "kind": "ngo",
    "role": "Civil rights group led by Rev. Al Sharpton",
-   "website": "https://nationalactionnetwork.net"
+   "website": "https://nationalactionnetwork.net",
+   "x": "NationalAction"
   },
   {
    "id": "liang-family",
@@ -93,14 +94,16 @@
    "name": "Stop AAPI Hate",
    "kind": "ngo",
    "role": "National coalition tracking anti-Asian hate",
-   "website": "https://stopaapihate.org"
+   "website": "https://stopaapihate.org",
+   "x": "StopAAPIHate"
   },
   {
    "id": "aaldef",
    "name": "Asian American Legal Defense and Education Fund (AALDEF)",
    "kind": "ngo",
    "role": "Civil rights legal group, here with Advancing Justice | AAJC, Asian Law Caucus and the Legal Defense Fund",
-   "website": "https://www.aaldef.org"
+   "website": "https://www.aaldef.org",
+   "x": "aaldef"
   },
   {
    "id": "aft",
@@ -144,6 +147,20 @@
    "name_zh": "美国内陆华美协会（ICAA）",
    "kind": "ngo",
    "role": "Chinese American community group in Riverside, California"
+  },
+  {
+   "id": "aaf",
+   "name": "Asian American Federation",
+   "kind": "ngo",
+   "role": "New York umbrella group for Asian American community organizations",
+   "x": "AAFederation"
+  },
+  {
+   "id": "asian-law-caucus",
+   "name": "Asian Law Caucus",
+   "kind": "ngo",
+   "role": "Civil rights legal group in San Francisco",
+   "x": "AsianLawCaucus"
   }
  ],
  "events": [
@@ -182,6 +199,44 @@
      "excerpt": "TAAF connected Liang's family to expert pro bono legal counsel through Jennifer Wu"
     }
    ]
+  },
+  {
+   "id": "ev-aaf-statement",
+   "date": "2026-12-04",
+   "category": "ngo",
+   "actor": "aaf",
+   "summary": "The Asian American Federation mourned Liang the day he died and called on the community to demand the resources and support to keep one another safe.",
+   "summary_zh": "亚美联盟（Asian American Federation）在梁杰财去世当天发文悼念，呼吁社区团结起来，争取保障彼此安全所需的资源和支持。",
+   "sources": [
+    {
+     "url": "https://x.com/AAFederation/status/2129076908298314234",
+     "name": "@AAFederation on X",
+     "lang": "en",
+     "excerpt": "We must come together as a community and demand the resources and support we need to keep one another safe."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "review_note": "Posted 11:54 p.m. ET on Dec 4."
+  },
+  {
+   "id": "ev-aaf-march",
+   "date": "2026-12-05",
+   "category": "ngo",
+   "actor": "aaf",
+   "summary": "The Asian American Federation joined the Dec 5 march across the Brooklyn Bridge.",
+   "summary_zh": "亚美联盟参加了12月5日跨越布鲁克林大桥的游行。",
+   "sources": [
+    {
+     "url": "https://x.com/AAFederation/status/2129733456267809202",
+     "name": "@AAFederation on X",
+     "lang": "en",
+     "excerpt": "Yesterday we joined thousands of New Yorkers united by grief, anger and a demand for change after the murder of Jacky Jie Cai Liang."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "review_note": "Posted Dec 6 (\"yesterday\"), so the march day, Dec 5."
   },
   {
    "status": "draft",
@@ -239,6 +294,25 @@
      "excerpt_en": "New York's Enping associations have also rallied people from Enping at home and abroad to donate to Jacky Liang's family, raising more than $30,000 so far."
     }
    ]
+  },
+  {
+   "id": "ev-asian-law-caucus",
+   "date": "2026-12-08",
+   "category": "ngo",
+   "actor": "asian-law-caucus",
+   "summary": "The Asian Law Caucus issued a statement mourning Liang and noting the violence against Asian Americans since the pandemic.",
+   "summary_zh": "Asian Law Caucus 发表声明悼念梁杰财，并指出疫情以来亚裔社区成员多次遭受暴力袭击。",
+   "sources": [
+    {
+     "url": "https://x.com/AsianLawCaucus/status/2130404628714148170",
+     "name": "@AsianLawCaucus on X",
+     "lang": "en",
+     "excerpt": "His tragic death follows multiple incidents of violence against Asian American community members since the pandemic."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "review_note": "Its full statement is linked from the post; save it from the group's site."
   },
   {
    "id": "ev-blanche-letter",
@@ -632,6 +706,25 @@
    ],
    "status": "draft",
    "retrieved": "2026-12-16"
+  },
+  {
+   "id": "ev-taaf-letter",
+   "date": "2026-12-14",
+   "category": "ngo",
+   "actor": "taaf",
+   "summary": "TAAF co-founder Peng Zhao published an open letter about the American dream he and Liang both came to pursue.",
+   "summary_zh": "TAAF 联合创始人 Peng Zhao 发表公开信，讲述他和梁杰财都为之来到美国的美国梦。",
+   "sources": [
+    {
+     "url": "https://x.com/taaforg/status/2132601563457687727",
+     "name": "@taaforg on X",
+     "lang": "en",
+     "excerpt": "TAAF Co-Founder Peng Zhao reflects on the shared American dream he and Jacky Liang came to pursue."
+    }
+   ],
+   "status": "draft",
+   "retrieved": "2026-12-16",
+   "review_note": "Save the letter itself from taaf.org."
   },
   {
    "id": "ev-nypd-300",
