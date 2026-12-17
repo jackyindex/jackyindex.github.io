@@ -1,0 +1,60 @@
+# Handover: NGOs on the timeline, and the page in English and Chinese (Dec 16, 2026)
+
+Branch `ngo-timeline`, not pushed.
+This file is for review only; remove it before merging.
+Everything lasting is in `README.md` ("The case timeline", "English and Chinese") and `METHODOLOGY.md`.
+
+## 1. NGOs on the timeline
+
+NGOs go on the timeline first, unscored; a scored NGO view comes later, with its own rules (`TODO.md`, step 5).
+
+- Our daily news sources had almost nothing on NGOs, so these come from a web search, in English and Chinese.
+- Each NGO's own statement on its own website is accepted for its own event, as the methodology allows; the rest come from accepted outlets (mostly World Journal).
+- Every page was saved to the evidence repo, and every quote matches its saved copy (`timeline-check`).
+- 9 new drafts, 9 new actors.
+  They join the 15 earlier drafts under "Awaiting review" on the page, with a "Confirm or correct" button.
+
+| Date | Id | Group | Summary | Sources | Languages |
+|---|---|---|---|---|---|
+| 2026-12-04 | `ev-taaf` | The Asian American Foundation (TAAF) | TAAF mourned Liang and said it had connected his family to pro bono legal counsel through Jennifer Wu, co-chair of its legal network. | TAAF statement | en |
+| 2026-12-07 | `ev-stop-aapi-hate` | Stop AAPI Hate | Stop AAPI Hate mourned Liang and called for a full investigation of the attack and justice for his family. | Stop AAPI Hate statement | en |
+| 2026-12-08 | `ev-chinatown-presser` | Chinatown community leaders | At a Chinatown press conference titled "No longer silent", community groups and Democratic district leaders called for bail and juvenile justice reform and more police, and criticized government-funded nonprofits as out of touch with the community. | World Journal | zh |
+| 2026-12-08 | `ev-enping` | Enping hometown associations | Enping hometown associations in New York raised more than $30,000 for Liang's family from members in the US and abroad. | World Journal | zh |
+| 2026-12-09 | `ev-civil-rights-coalition` | Asian American Legal Defense and Education Fund (AALDEF) | AALDEF, Advancing Justice | AAJC, the Asian Law Caucus and the Legal Defense Fund jointly mourned Liang, called for unity between Asian and Black communities, and condemned violence and militarization. | AALDEF press release | en |
+| 2026-12-11 | `ev-aft` | American Federation of Teachers (AFT) | The American Federation of Teachers and its Asian American, Native Hawaiian and Pacific Islander Task Force mourned Liang and urged the community to come together. | AFT press release | en |
+| 2026-12-12 | `ev-oca-whv` | OCA Westchester Hudson Valley | OCA Westchester Hudson Valley and a partner group held a vigil for Liang in Scarsdale, N.Y.; nearly all local elected officials attended and spoke, and several state legislators said they would look at changes to the law. | OCA-WHV event page, World Journal | en+zh |
+| 2026-12-13 | `ev-icaa` | Inland Chinese American Association (ICAA) | The Inland Chinese American Association led a rally for Liang in Riverside, California, joined by Rep. Mark Takano and Black community members, calling for public safety and accountability for violent crime by young offenders. | World Journal | zh |
+| 2026-12-16 | `ev-physicians` | Chinese American Independent Practice Association (CAIPA) and partners | Three physicians' groups, led by CAIPA, said their members had donated $73,500 to Liang's family, and called for treating Asian Americans' safety as a public health issue. | World Journal | zh |
+
+Already on the timeline from before: National Action Network (`ev-nan`) and United Chinese Americans (`ev-national-day`).
+
+### Points to check
+
+- `ev-physicians` is dated by the World Journal report (Dec 16); the statement itself is only described as recent.
+- `ev-oca-whv`: OCA's page names its partner CSA, World Journal says SCA.
+- `ev-chinatown-presser` also reports a proposed "Jackie's Law" from Wai Wah Chin; it may overlap with officials' bills.
+- Chinese names: I left out names I could not confirm from a source (AALDEF, UCA, Stop AAPI Hate keep their English names in the Chinese summaries).
+
+### Decisions for you
+
+1. **Scope.** Include every local group that held a vigil (Boston, Philadelphia, Livingston NJ, Riverside CA and others), or only national groups and New York groups?
+   `ev-oca-whv` and `ev-icaa` are drafted as examples of local groups.
+2. **Who to look for next.** Not found yet: Chinese-American Planning Council, Asian American Federation, AAFE, CCBA, Brooklyn Chinese-American Association.
+   Their silence would only matter once NGOs are scored, so for now they are listed in `TODO.md`.
+
+## 2. The whole page in English and Chinese
+
+- One English/中文 switch in the header; the timeline's switch stays in step with it.
+- The choice is remembered in the browser; `?lang=zh` or `?lang=en` in a link opens that language; Chinese-language browsers open in Chinese.
+- Translated: the interface, the methodology, office titles (for example 纽约市议员（第43选区）), bands, dates, notes about the no-action deduction, the scoring details on each record.
+- Still English only: officials' record summaries and quotes, the notes under each official, and the powers checklist; the Chinese page says so.
+- Checked in Chrome on desktop and at phone width, in both languages, with no console errors.
+
+### Points to check
+
+- Read the Chinese methodology section on the page; it is my translation of the English one.
+- Wording choices: 合格 (Adequate), 最低限度 (Minimal), 未采取行动 (No action), 尚未核查 (Not yet checked), 率先发声 (Raised first).
+
+## Checks
+
+`validate` ok, `timeline-check` ok, 53 tests pass, ruff clean.

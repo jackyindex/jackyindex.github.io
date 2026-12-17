@@ -171,6 +171,33 @@
    "content_type": "text/html",
    "sha256": "c1ad39042a09dcc250d0604f76ee0307810b85a1732636cd0ffdfad67b5ab699",
    "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121359/9943074",
+   "fetched_at": "2026-12-17T02:17:54+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121359/9943074",
+   "content_type": "text/html",
+   "sha256": "145cdf5c8dfcb7fb3729da7adab2a373bf62accf744d68aee26e75c066dbf4f7",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121390/9943003",
+   "fetched_at": "2026-12-17T02:17:57+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121390/9943003",
+   "content_type": "text/html",
+   "sha256": "7b2a507ad3b1b68f8dfa74e514035acb180e3a2ef06afad15368d32ada0c7f71",
+   "stored": true
+  },
+  {
+   "url": "https://www.oca-whv.org/event-details/jackyliang",
+   "fetched_at": "2026-12-17T02:17:59+00:00",
+   "status": 200,
+   "final_url": "https://www.oca-whv.org/event-details/jackyliang",
+   "content_type": "text/html",
+   "sha256": "9ca4451307b9aad9329c2a07279a4789488000748f40bbcca7d61e0dbfed01df",
+   "stored": true
   }
  ]
 }
