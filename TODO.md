@@ -42,7 +42,7 @@ The 73 drafts and 7 no-reply entries were reviewed on December 19 by Claude and 
 
 - [ ] `gonzalez`: on Dec 14 the 17-year-old was arraigned on a murder indictment and the judge kept the case in adult court ([Brooklyn DA](https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/)).
   First decide a general rule for prosecutions that move through stages (complaint, indictment, conviction), so one case cannot stack three or four outcomes.
-  Options: the indictment goes on the timeline only; or it scores once more, as f (about 27) or o (about 29, Adequate), with nothing further until conviction or sentencing.
+  Options: the indictment goes on the timeline only; or it scores once more, as f (about 27) or o (about 29), with nothing further until conviction or sentencing.
 - [ ] `mamdani`: NYPD's extra subway deployment rose from 100 to 300 officers (NBC, Dec 16); decide whether the increase is a second outcome.
   NBC attributes the figure to MTA Chair Lieber, and Commissioner Tisch appeared with federal officials that day without Mamdani: first confirm the increase was ordered by the mayor's office, beyond the Dec 9 rollout in `mamdani-5`.
 - [ ] Accept News 12 (news12.com) as a news source.

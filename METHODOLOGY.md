@@ -1,6 +1,6 @@
 # The Jacky Index - definition and methodology
 
-Version 0.8, December 19, 2026.
+Version 0.9, December 19, 2026.
 
 ## Definition
 
@@ -170,25 +170,17 @@ Unverified reports and the official's own claims do not count toward it.
 It is not multiplied by speed or office: being first is the point.
 If an earlier verified response is found later, the credit moves to that official.
 
-### Bands
+### Labels
 
-Each score is labeled with a band.
-The bar for "Adequate" is defined in words first and then computed by the same rules as every score, so it cannot be set by looking at where officials land.
+A score of 0 or below is labeled with the reason.
+A score above 0 has no label: officials are elected to act, so no amount is called adequate.
 
-The minimum adequate response: within the first week, a public statement, one appearance (a vigil, rally or meeting with the family), and one formal step (a letter, hearing, bill or official request).
-Scored on day 7 for an office with factor 1, that is 8 + 8 + 11 = 27 points.
-A mayor or governor needs to use real powers to reach it, because the same package earns them about a third as much.
-
-| Band | Score |
+| Label | Score |
 |---|---|
-| Adequate | 27 or more |
-| Minimal | 1 to 26 |
 | No action | 0 or below: responded, but the deductions outweigh it |
 | Finger-pointing | 0 or below, with a finger-pointing deduction and no harm |
 | No response | 0 or below: nothing verified, or harm |
 | Not yet checked | An expected official with no verified response, before a reviewer has confirmed the search |
-
-If the scoring rules change, the bar is recomputed from the same definition; the definition itself changes only with a new methodology version.
 
 ### Harm
 
@@ -329,6 +321,8 @@ Questions about the methodology, corrections, and offers to help: jackylianginde
 
 ## Version history
 
+- 0.9, December 19, 2026:
+  - The Adequate and Minimal labels are gone, and the 27-point bar with them: no amount is called enough. No score changes.
 - 0.8, December 19, 2026:
   - Finger-pointing: a statement that only blames others costs 10 points once, unless the official also acted on the case.
   - Asked, no reply: leaving an accepted outlet's question about the case unanswered costs an official in office 5 points once.

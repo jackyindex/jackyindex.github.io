@@ -949,18 +949,9 @@ def test_floor_is_the_lowest_reachable_score():
     assert harmful_silent["total"] == -45
 
 
-def test_adequate_bar_comes_from_the_written_definition():
-    # Statement, appearance and formal step, each on day 7 (x0.75), office factor 1:
-    # words 7.5 -> 8, showed up 7.5 -> 8, formal step 11.25 -> 11.
-    assert score.adequate_bar(CASE) == 8 + 8 + 11 == 27
-    legislator = _one(
-        [
-            {"kind": "w", "date": "2026-12-07"},
-            {"kind": "p", "date": "2026-12-07"},
-            {"kind": "f", "date": "2026-12-07"},
-        ]
-    )
-    assert legislator["total"] - legislator["first_bonus"] == 27 and legislator["band"] == "adequate"
+def test_scores_above_zero_have_no_label():
+    out = _one([{"kind": k, "date": "2026-12-07"} for k in ("w", "p", "f")])
+    assert out["total"] - out["first_bonus"] == 8 + 8 + 11 and out["band"] is None
 
 
 def test_silence_is_not_a_band_until_the_search_is_confirmed():

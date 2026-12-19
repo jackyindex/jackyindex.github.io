@@ -137,28 +137,10 @@ def floor_score(sc: dict) -> int:
     )
 
 
-def adequate_bar(case: dict) -> int:
-    """The score of the written minimum response, run through the same rules as everyone.
-
-    The reference (METHODOLOGY.md, "Bands") is a statement, an appearance and one formal step, each on
-    the last day of the first week, by an office with factor 1. The bar follows from the scoring rules;
-    it is never set by looking at where officials land.
-    """
-    sc, ref = case["scoring"], case["scoring"]["bands"]["adequate"]
-    f = speed(ref["day"], sc["speed"])
-    words = min(sc["caps"]["words"], round_half_up(sc["words_points"] * f))
-    pres = min(sc["caps"]["presence"], round_half_up(sc["presence_points"] * f))
-    act = min(sc["caps"]["action"], round_half_up(sc["action_points"][ref["action"]] * f))
-    return words + pres + act
-
-
-def band(
-    total: int, bar: int, o: dict, status: str, responded_any: bool, harm: int = 0, blame: int = 0
-) -> str:
-    if total >= bar:
-        return "adequate"
+def band(total: int, o: dict, status: str, responded_any: bool, harm: int = 0, blame: int = 0) -> str | None:
+    """Why a score is 0 or below. A score above 0 has no label: no amount is called enough."""
     if total > 0:
-        return "minimal"
+        return None
     if blame and not harm:
         return "blame"
     # Responded, but the deductions took the score to 0 or below: not "no response".
@@ -205,7 +187,6 @@ def compute(case: dict, checked_through: str | None = None, asked: list[dict] | 
         "incident": case["incident"]["id"],
         "as_of": as_of,
         "day": day_now,
-        "adequate_bar": adequate_bar(case),
         "range": [floor_score(case["scoring"]), case["scoring"]["caps"]["total"]],
         "inputs_sha256": store.sha256(store.dumps({"case": case, "inquiries": asked})),
         "officials": officials_out,
@@ -227,7 +208,6 @@ def tally(case: dict, asked: list[dict], as_of: str | None) -> tuple[dict, dict]
 
     day_now = max(0, days(pub, as_of)) if as_of else None
 
-    bar = adequate_bar(case)
     lowest = floor_score(sc)
     records_out: dict[str, dict] = {}
     officials_out: dict[str, dict] = {}
@@ -291,7 +271,7 @@ def tally(case: dict, asked: list[dict], as_of: str | None) -> tuple[dict, dict]
         total = max(lowest, min(sc["caps"]["total"], raw))
         officials_out[o["id"]] = {
             "total": total,
-            "band": band(total, bar, o, status, any(responded(r) for r in ev), harm, blame),
+            "band": band(total, o, status, any(responded(r) for r in ev), harm, blame),
             "silence": silence,
             "silence_pending": owed if owed and not silence else 0,
             "silence_status": status,
