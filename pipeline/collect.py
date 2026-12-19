@@ -140,7 +140,7 @@ def run(date: str) -> dict:
     seen: set[str] = set()
     for official, urls in watch["press"].items():
         for url in urls:
-            idx = add(f.get(url), kind="press-index", official=official)
+            idx = add(f.get(url, keep=True), kind="press-index", official=official)
             if not idx["body"]:
                 continue
             for link in matching_links(idx["body"], idx["final_url"], keywords)[:MAX_FOLLOW_PER_SOURCE]:
@@ -149,7 +149,7 @@ def run(date: str) -> dict:
                     add(f.get(link, keep=True), kind="press-item", official=official, found_on=url)
 
     for feed in watch["feeds"]:
-        fe = add(f.get(feed["url"]), kind="feed", outlet=feed["name"], lean=feed["lean"])
+        fe = add(f.get(feed["url"], keep=True), kind="feed", outlet=feed["name"], lean=feed["lean"])
         if not fe["body"]:
             continue
         try:

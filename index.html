@@ -70,12 +70,14 @@ th[aria-sort=ascending],th[aria-sort=descending]{color:var(--ink)}
 .ih{background:var(--bad)}.ia{background:var(--act)}.ip{background:var(--pres)}.iw{background:var(--word)}.if{background:var(--first)}
 .sc{font-weight:900;font-size:22px;text-align:end;white-space:nowrap}
 .n{color:var(--mute)}.x{color:var(--bad);font-weight:700}
+.ask{border-top:1px solid var(--line);padding:8px 0}.note+.ask{margin-top:10px}.ask summary{cursor:pointer;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}.ask summary::before{content:'+';width:10px;margin-inline-end:-8px}.ask[open] summary::before{content:'−'}.ask summary::-webkit-details-marker{display:none}.ask summary b{flex:1 1 auto}.ask dl{margin:8px 0 4px;font-size:14px;line-height:1.5}.ask dt{font-weight:600;margin-top:6px}.ask dd{margin:0}
 .silent{margin-top:22px;background:var(--panel);border-radius:10px;padding:16px 18px}
 .silent h3{font-size:20px;margin-bottom:4px}
 .silent ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
 .silent li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;row-gap:2px;align-items:baseline}
 .silent .d{color:var(--accent);font-weight:700}
 .silent li>span{text-align:right}
+@media (min-width:561px){#asked li{grid-template-columns:auto minmax(0,1fr)}}
 @media (max-width:560px){.silent li{grid-template-columns:1fr}.silent li>span{text-align:left}}
 #detail{border-top:3px solid var(--ink);padding-top:16px}
 .dh{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
@@ -83,7 +85,7 @@ th[aria-sort=ascending],th[aria-sort=descending]{color:var(--ink)}
 .big{text-align:end}
 .big b{font-size:60px;line-height:1;font-weight:900;display:block}
 .big span{font-size:13px;color:var(--mute)}
-.band{font-weight:700}.b-adequate{color:var(--good)}.b-none,.b-no_action{color:var(--bad)}
+.band{font-weight:700}.b-adequate{color:var(--good)}.b-none,.b-no_action,.b-blame{color:var(--bad)}
 .parts{display:grid;gap:8px;margin:18px 0}
 .pt{display:grid;grid-template-columns:7em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px}
 .pt .bar{height:10px;background:var(--na);border-radius:5px;overflow:hidden}
@@ -105,6 +107,33 @@ select,input[type=text],input[type=date],input[type=url]{min-height:44px;padding
 .suggest+.suggest{margin-left:8px}
 .suggest:hover{background:var(--panel)}
 .suggest:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+section.chart{border-top:1px solid var(--line)}
+section.chart .wrap{padding-top:28px;padding-bottom:32px}
+section.chart h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:6px}
+section.chart .note{max-width:80ch;margin:0}
+.cctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 8px}
+.cctl select{min-height:36px;padding:4px 10px;font-size:14px;max-width:100%}
+.key{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:18px;font-size:14px;background:var(--bg)}
+button.key{cursor:pointer}button.key:hover{background:var(--panel)}
+.key i{width:16px;height:3px;border-radius:2px;background:var(--c)}
+.plot{position:relative;--s0:light-dark(#257de0,#338ced);--s1:light-dark(#f47230,#e76624);--s2:light-dark(#00b894,#00a888)}
+.cctl{--s0:light-dark(#257de0,#338ced);--s1:light-dark(#f47230,#e76624);--s2:light-dark(#00b894,#00a888)}
+.plot svg{display:block;width:100%;touch-action:pan-y;cursor:crosshair}
+.plot text{font-size:12px;fill:var(--mute)}.plot text.end{font-size:13px;font-weight:700;fill:var(--ink)}
+.plot .grid{stroke:var(--line)}.plot .zero{stroke:var(--mute)}.plot .adq{stroke:var(--mute);stroke-dasharray:4 4}
+.plot path{fill:none;stroke-linejoin:round}.plot .bgl{stroke:var(--mute);stroke-width:1;opacity:.4}
+.plot .hl{stroke:var(--c);stroke-width:2}.plot .halo{stroke:var(--bg);stroke-width:5}.plot circle{fill:var(--c);stroke:var(--bg);stroke-width:2}
+.plot .cross{stroke:var(--ink);stroke-width:1}
+.pop{position:absolute;top:8px;width:min(340px,calc(100% - 16px));max-height:calc(100% - 16px);overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:12px 14px;font-size:13px;pointer-events:none}
+.pop.pin{pointer-events:auto}
+@media(max-width:640px){.pop{position:static;width:auto;max-height:none;margin-top:8px;box-shadow:none}}
+.pop .pd{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--mute)}
+.pop .pd button{all:unset;cursor:pointer;min-width:28px;min-height:28px;text-align:center;font-size:18px;color:var(--ink)}.pop .pd button:focus-visible{outline:3px solid var(--accent)}
+.pop .pp{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:center;margin-top:10px}.pop .pp i{height:3px;border-radius:2px;background:var(--c)}.pop .pp b:last-child{font-size:16px}
+.pop ul{list-style:none;margin:4px 0 0;padding:0 0 0 22px}.pop li{margin:0 0 6px}.pop li b{display:block;font-size:12px}
+.ctab{margin-top:10px}.ctab summary{cursor:pointer;min-height:36px;display:inline-flex;align-items:center;font-weight:600;font-size:14px}
+.ctab table{font-size:14px}.ctab td{vertical-align:top}
+@media(max-width:600px){.ctab table{min-width:520px}}
 section.tline{border-top:1px solid var(--line)}
 section.tline .wrap{padding-top:28px;padding-bottom:40px;max-width:980px}
 .th{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:end}
@@ -149,7 +178,7 @@ section.method ul{padding-left:1.2em;margin:0}
 .wt .bar{height:10px;border-radius:5px;background:var(--na);overflow:hidden}
 .wt .bar i{display:block;height:100%}
 .scroll{overflow-x:auto}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute)}.stack td.c{text-align:start}.stack td:empty{display:none}}
+@media(max-width:600px){#board tbody tr[aria-selected=true]{box-shadow:-8px 0 0 var(--panel),-12px 0 0 var(--accent)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute)}.stack td.c{text-align:start}.stack td:empty{display:none}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const th=c.closest('table').rows[0].cells[i],sp=th?.querySelector(document.documentElement.lang.startsWith('zh')?'.zh':'.en');c.dataset.l=(sp||th)?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
 <header><div class="wrap">
@@ -176,7 +205,8 @@ section.method ul{padding-left:1.2em;margin:0}
     <div class="legend"><span><i class="ia"></i><span class="en">Action (up to 70)</span><span class="zh" lang="zh">行动（最多 70）</span></span><span><i class="ip"></i><span class="en">Showed up (up to 20)</span><span class="zh" lang="zh">到场（最多 20）</span></span><span><i class="iw"></i><span class="en">Words (up to 10)</span><span class="zh" lang="zh">发言（最多 10）</span></span><span><i class="if"></i><span class="en">Raised first (10)</span><span class="zh" lang="zh">率先发声（10）</span></span></div>
     <div class="scroll"><table id="board" class="stack"><thead><tr><th><span class="en">Official</span><span class="zh" lang="zh">官员</span></th><th><span class="en">Breakdown</span><span class="zh" lang="zh">分项</span></th><th class="c" aria-sort="none"><button class="sort" data-k="acts"><span class="en">Actions</span><span class="zh" lang="zh">行动</span></button></th><th class="c" aria-sort="none"><button class="sort" data-k="first"><span class="en">First response</span><span class="zh" lang="zh">首次回应</span></button></th><th style="text-align:end" aria-sort="descending"><button class="sort" data-k="total"><span class="en">Score</span><span class="zh" lang="zh">得分</span></button></th></tr></thead><tbody></tbody></table></div>
     <div class="silent" id="silent"></div>
-    <p class="note"><span class="en">Records come from official websites, official X accounts and news reports. A daily pipeline collects new reports, and a person reviews each one before it counts. Every record, excerpt and source is kept in data/jacky-liang.json.</span><span class="zh" lang="zh">记录来自官方网站、官方 X 账号和新闻报道。每日程序收集新报道，每条都经人工审核后才计分。所有记录、摘录和来源都保存在 data/jacky-liang.json 中。</span></p>
+    <div class="silent" id="asked" hidden></div>
+    <p class="note"><span class="en">Records come from official websites, officials' own social media accounts and news reports. A daily pipeline collects new reports, and each record's page entry says who checked it. <span class="unsigned"></span> Every record, excerpt and source is kept in data/jacky-liang.json.</span><span class="zh" lang="zh">记录来自官方网站、官员本人的社交媒体账号和新闻报道。每日程序收集新报道，每条记录都注明由谁核查。<span class="unsigned"></span>所有记录、摘录和来源都保存在 data/jacky-liang.json 中。</span></p>
     <a class="suggest" id="suggest-any" target="_blank" rel="noopener" hidden><span class="en">Suggest a source for review</span><span class="zh" lang="zh">推荐来源供审核</span></a>
     <a class="suggest" href="https://github.com/jackyindex/jackyindex.github.io/discussions" target="_blank" rel="noopener"><span class="en">Join the discussion</span><span class="zh" lang="zh">参与讨论</span></a>
     <p class="note" id="stamp"></p>
@@ -184,6 +214,14 @@ section.method ul{padding-left:1.2em;margin:0}
   </div>
   <div id="detail"></div>
 </main>
+
+<section class="chart" id="chart"><div class="wrap">
+  <h2 id="cTitle"></h2>
+  <p class="note" id="cAbout"></p>
+  <div class="cctl" id="cCtl"></div>
+  <div class="plot" id="plot"></div>
+  <details class="ctab"><summary id="cTabTitle"></summary><div class="scroll"><table id="cTab"></table></div></details>
+</div></section>
 
 <section class="tline" id="timeline"><div class="wrap">
   <div class="th"><h2 id="tlTitle">Timeline of the case</h2>
@@ -198,10 +236,10 @@ section.method ul{padding-left:1.2em;margin:0}
 
 <section class="method" id="method"><div class="wrap">
   <div class="en"><h3>The score</h3>
-    <p>Action + Showed up + Words + Raised first − Harm − No action, from −45 to 100 for each incident. 70 points can only be earned by doing something.</p>
+    <p>Action + Showed up + Words + Raised first − Harm − No action − Finger-pointing − Asked, no reply, from −60 to 100 for each incident. 70 points can only be earned by doing something.</p>
     <div class="wt"></div>
     <p>Action, showing up and words are multiplied by speed (Raised first and Harm are not): within 3 days of the victim being first named publicly ×1, within a week ×0.75, within two weeks ×0.5, later ×0.25. A legislator's bill, amendment or hearing counts at ×1 when filed (or pre-filed) by the end of the first two weeks of the next legislative session, since a legislature out of session cannot act sooner.</p>
-    <p>Bands: <b>Adequate</b> is the score of a minimum response, a statement, an appearance and one formal step within the first week by an official with factor 1 (<span class="barv"></span> points). <b>Minimal</b> is anything above 0 but below that. <b>No action</b> means they responded, but the no-action deduction took the score to 0 or below. <b>No response</b> means nothing verified, or harm. An expected official with no verified response is <b>not yet checked</b> until a reviewer confirms the search.</p>
+    <p>Bands: <b>Adequate</b> is the score of a minimum response, a statement, an appearance and one formal step within the first week by an official with factor 1 (<span class="barv"></span> points). <b>Minimal</b> is anything above 0 but below that. <b>No action</b> means they responded, but deductions took the score to 0 or below. <b>Finger-pointing</b> means 0 or below after only blaming others. <b>No response</b> means nothing verified, or harm. An expected official with no verified response is <b>not yet checked</b> until a reviewer confirms the search.</p>
     <p>Action, showing up and words are also multiplied by office power: mayor, governor or president ×0.33, district attorney or attorney general ×0.5, everyone else ×1. Bigger levers must do more for the same points.</p>
     <p><b>No action</b>: an official expected to respond who has taken no verified action by day 14 loses 15 points (mayor, governor, president), 10 (district attorney, attorney general) or 5 (everyone else). Statements and appearances do not count. An action after day 14 lifts half of it. It applies only after a reviewer has searched the official's website, X account and news, so a gap in our collection is not counted against them.</p></div>
   <div class="en"><h3>What counts as action</h3>
@@ -216,24 +254,26 @@ section.method ul{padding-left:1.2em;margin:0}
       <li><b>Raised first, 10</b>: the official with the earliest verified public response to the case, before anyone else spoke. Officials who first spoke on the same day share it. Not multiplied by speed.</li>
       <li><b>No action, minus 5 to 15</b>: expected officials with no verified action by day 14, scaled by office power, after a reviewer confirms the search.</li>
       <li><b>Harm, minus 30</b>: blaming the victim, downplaying the attack, or scapegoating the community. Harsh words about a suspect do not count.</li>
+      <li><b>Finger-pointing, minus 10</b>: a statement that only blames an opponent, a party, a political side or other officials, with nothing for the victim and no demand that the attackers answer for it. Counted once, for either party. It is lifted if the official also acts on the case: if you think others got it wrong, fix it.</li>
+      <li><b>Asked, no reply, minus 5</b>: an accepted outlet asked the official about the case and reported no reply. Counted once, however many asked, and not if they answered later. The report must say what was asked; "did not immediately respond" is not enough.</li>
     </ul></div>
   <div class="en"><h3>What it does not measure</h3>
     <p>General policy positions, voting records, party, or private conduct. Whether an attack was legally a hate crime: incidents qualify on the victim and the harm, not on charging decisions.</p>
     <h3 style="margin-top:20px">Which incidents</h3>
     <p>An Asian American victim, death or serious injury, in a tracked jurisdiction (New York City for now), reported by an accepted news outlet.</p></div>
   <div class="en"><h3>Who is expected to respond</h3>
-    <p>Officials whose office covers where it happened or where the victim lived: mayor, public advocate, comptroller, borough president, district attorney, governor, attorney general, both U.S. senators, and the council member, state legislators and U.S. representative for both places. When a source is unclear, the stricter reading applies: an official a source says represents the victim's district, or who claims the victim or the case as their own, is expected. Each one's page says why they are expected. Others who respond earn credit but are never penalized for silence. Expected officials with no verified action by day 14 lose points, more for bigger offices, once a reviewer confirms the search.</p>
+    <p>Officials whose office covers where it happened or where the victim lived: mayor, public advocate, comptroller, borough president, district attorney, governor, attorney general, both U.S. senators, and the council member, state legislators and U.S. representative for both places. When a source is unclear, the stricter reading applies: an official a source says represents the victim's district, or who claims the victim or the case as their own, is expected. Each one's page says why they are expected. Others who respond earn credit but are never penalized for silence, unless an outlet asked them directly and got no reply. Expected officials with no verified action by day 14 lose points, more for bigger offices, once a reviewer confirms the search.</p>
     <p>"No public response found" means we searched their official website, official X account and major news. It is corrected as soon as a sourced record is verified.</p></div>
   <div class="en"><h3>Sources and review</h3>
-    <p>Only the official's own government website, their own X account, and major news outlets with their own newsrooms, left-leaning, right-leaning and center alike, including major Chinese-language papers. Only news reporting of what an official did counts, not opinion pieces. No Wikipedia or blogs.</p>
-    <p>Only verified, dated records are scored. An official's own claim of credit is not scored unless an independent source agrees. Two reviewers verify each submission, officials may reply, and every change is logged.</p>
-    <p class="note">Methodology version 0.6, Dec 15, 2026. Version 0.6 reads unclear sources strictly when deciding who is expected to respond. Version 0.5 times a legislator's bill, amendment or hearing from the start of the next legislative session. Version 0.4 applied the office multiplier to showing up and words as well as actions, and deducts points from expected officials who take no action by day 14, after a reviewer confirms the search.</p></div>
+    <p>Only the official's own government website, their own managed social media accounts (X, Bluesky, Facebook, Instagram, Threads, YouTube), and news outlets with their own newsrooms: major ones, left-leaning, right-leaning and center alike, including major Chinese-language papers, and regional ones. Only news reporting of what an official did counts, not opinion pieces. No Wikipedia or blogs.</p>
+    <p>Only verified, dated records are scored. An official's own claim of credit is not scored unless an independent source agrees. Each record says who checked it: an AI reviewer, a second separate AI check, and a person once one has signed it off. A deduction needs two checks that agree. Officials may reply, and every change is logged.</p>
+    <p class="note">Methodology version 0.8, Dec 19, 2026. Version 0.8 deducts points for finger-pointing and for leaving a question about the case unanswered, and accepts regional news outlets. Version 0.7 accepts an official's own account on platforms other than X, and covers officials outside New York who respond; they are never penalized for silence. Version 0.6 reads unclear sources strictly when deciding who is expected to respond. Version 0.5 times a legislator's bill, amendment or hearing from the start of the next legislative session. Version 0.4 applied the office multiplier to showing up and words as well as actions, and deducts points from expected officials who take no action by day 14, after a reviewer confirms the search.</p></div>
 
   <div class="zh" lang="zh"><h3>评分</h3>
-    <p>行动 + 到场 + 发言 + 率先发声 − 有害言论 − 未采取行动，每个事件得分为 −45 到 100。其中 70 分只能通过实际行动获得。</p>
+    <p>行动 + 到场 + 发言 + 率先发声 − 有害言论 − 未采取行动 − 互相指责 − 被问未答，每个事件得分为 −60 到 100。其中 70 分只能通过实际行动获得。</p>
     <div class="wt"></div>
     <p>行动、到场和发言乘以速度系数（率先发声和有害言论不乘）：受害者首次被公开报道姓名后 3 天内 ×1，一周内 ×0.75，两周内 ×0.5，之后 ×0.25。议员的法案、修正案或听证会，若在下一个立法会期头两周结束前提交（或预先提交），按 ×1 计算，因为休会中的立法机构无法更早行动。</p>
-    <p>等级：<b>合格</b>是基本达标回应的分数，即职务系数为 1 的官员在第一周内发表声明、到场一次并采取一项正式程序（<span class="barv"></span> 分）。<b>最低限度</b>指高于 0 但低于该分数。<b>未采取行动</b>指有所回应，但“未采取行动”扣分使总分降到 0 或以下。<b>无回应</b>指没有经核实的回应，或有有害言论。应回应的官员若没有经核实的回应，在审核人确认搜索之前显示为<b>尚未核查</b>。</p>
+    <p>等级：<b>合格</b>是基本达标回应的分数，即职务系数为 1 的官员在第一周内发表声明、到场一次并采取一项正式程序（<span class="barv"></span> 分）。<b>最低限度</b>指高于 0 但低于该分数。<b>未采取行动</b>指有所回应，但扣分使总分降到 0 或以下。<b>互相指责</b>指因只指责他人而使得分为 0 或以下。<b>无回应</b>指没有经核实的回应，或有有害言论。应回应的官员若没有经核实的回应，在审核人确认搜索之前显示为<b>尚未核查</b>。</p>
     <p>行动、到场和发言还要乘以职务权力系数：市长、州长或总统 ×0.33，地区检察官或州总检察长 ×0.5，其他所有人 ×1。权力越大，得到同样的分数需要做得越多。</p>
     <p><b>未采取行动</b>：应回应的官员若到第 14 天仍无经核实的行动，扣 15 分（市长、州长、总统）、10 分（地区检察官、州总检察长）或 5 分（其他人）。声明和到场不算行动。第 14 天之后的行动可抵消一半扣分。只有在审核人搜索过该官员的网站、X 账号和新闻之后才会扣分，因此我们收集上的遗漏不会算到官员头上。</p></div>
   <div class="zh" lang="zh"><h3>什么算行动</h3>
@@ -248,18 +288,20 @@ section.method ul{padding-left:1.2em;margin:0}
       <li><b>率先发声，10 分</b>：在其他人发声之前，最早对此案作出经核实公开回应的官员。同一天首次发声的官员共享此分。不乘速度系数。</li>
       <li><b>未采取行动，扣 5 至 15 分</b>：到第 14 天仍无经核实行动的应回应官员，按职务权力计算，经审核人确认搜索后扣分。</li>
       <li><b>有害言论，扣 30 分</b>：指责受害者、淡化袭击或把社区当替罪羊。对嫌疑人的严厉言辞不算。</li>
+      <li><b>互相指责，扣 10 分</b>：声明只指责对手、某个政党、某一政治阵营或其他官员，既没有为受害者说话，也没有要求追究凶手。只扣一次，不分党派。若该官员也为此案采取了行动，则不扣分：认为别人做错了，就动手去改。</li>
+      <li><b>被问未答，扣 5 分</b>：认可的媒体就此案询问该官员，并报道未获答复。无论多少家询问，只扣一次；若事后作出答复则不扣。报道须说明询问内容；仅称“未立即回复”不算。</li>
     </ul></div>
   <div class="zh" lang="zh"><h3>不衡量什么</h3>
     <p>一般政策立场、投票记录、党派或私人行为。也不衡量袭击在法律上是否构成仇恨犯罪：事件是否纳入取决于受害者和伤害程度，而不是起诉决定。</p>
     <h3 style="margin-top:20px">哪些事件</h3>
     <p>受害者为亚裔美国人，造成死亡或重伤，发生在追踪的辖区内（目前为纽约市），并由认可的新闻机构报道。</p></div>
   <div class="zh" lang="zh"><h3>谁应作出回应</h3>
-    <p>职权覆盖案发地或受害者住所的官员：市长、公益维护人、主计长、区长、地区检察官、州长、州总检察长、两位联邦参议员，以及这两处的市议员、州议员和联邦众议员。来源不明确时，采用更严格的解读：来源称其代表受害者选区的官员，或本人认领受害者或此案的官员，均视为应回应。每位官员的页面都会说明其为何应回应。其他回应者可以得分，但不会因沉默被扣分。应回应的官员到第 14 天仍无经核实行动的，经审核人确认搜索后扣分，职位越高扣得越多。</p>
+    <p>职权覆盖案发地或受害者住所的官员：市长、公益维护人、主计长、区长、地区检察官、州长、州总检察长、两位联邦参议员，以及这两处的市议员、州议员和联邦众议员。来源不明确时，采用更严格的解读：来源称其代表受害者选区的官员，或本人认领受害者或此案的官员，均视为应回应。每位官员的页面都会说明其为何应回应。其他回应者可以得分，不会因沉默被扣分，除非媒体直接询问而未获答复。应回应的官员到第 14 天仍无经核实行动的，经审核人确认搜索后扣分，职位越高扣得越多。</p>
     <p>“未发现公开回应”表示我们搜索了其官方网站、官方 X 账号和主要新闻。一旦有来源的记录经过核实，会立即更正。</p></div>
   <div class="zh" lang="zh"><h3>来源与审核</h3>
-    <p>只采用官员本人的政府网站、本人的 X 账号，以及拥有自己新闻编辑部的主要新闻机构，左倾、右倾和中间立场一视同仁，包括主要中文报纸。只计算对官员所作所为的新闻报道，不计评论文章。不采用维基百科或博客。</p>
-    <p>只有经核实、有日期的记录才计分。官员自称的功劳，除非有独立来源证实，否则不计分。每条提交由两名审核人核实，官员可以回应，每次修改都有记录。</p>
-    <p class="note">方法论版本 0.6，2026 年 12 月 15 日。0.6 版在判断谁应回应时，对不明确的来源采用严格解读。0.5 版自下一个立法会期开始起计算议员的法案、修正案或听证会时间。0.4 版将职务系数同时用于到场和发言，并在审核人确认搜索后，对到第 14 天仍未采取行动的应回应官员扣分。</p></div>
+    <p>只采用官员本人的政府网站、由本人或其办公室管理的社交媒体账号（X、Bluesky、Facebook、Instagram、Threads、YouTube），以及拥有自己新闻编辑部的新闻机构：主要媒体（左倾、右倾和中间立场一视同仁，包括主要中文报纸）和地区媒体。只计算对官员所作所为的新闻报道，不计评论文章。不采用维基百科或博客。</p>
+    <p>只有经核实、有日期的记录才计分。官员自称的功劳，除非有独立来源证实，否则不计分。每条记录都注明由谁核查：AI 审核、另一次独立的 AI 核查，以及人工签核（签核后注明）。扣分须两次核查意见一致。官员可以回应，每次修改都有记录。</p>
+    <p class="note">方法论版本 0.8，2026 年 12 月 19 日。0.8 版对互相指责和被问未答扣分，并认可地区新闻媒体。0.7 版认可官员在 X 以外平台上的本人账号，并纳入纽约以外作出回应的官员，他们不会因沉默被扣分。0.6 版在判断谁应回应时，对不明确的来源采用严格解读。0.5 版自下一个立法会期开始起计算议员的法案、修正案或听证会时间。0.4 版将职务系数同时用于到场和发言，并在审核人确认搜索后，对到第 14 天仍未采取行动的应回应官员扣分。</p></div>
 </div></section>
 
 <script>
@@ -268,9 +310,16 @@ const LS=(()=>{try{return localStorage}catch{return null}})();
 let LANG=(()=>{const q=new URLSearchParams(location.search).get('lang');if(q==='zh'||q==='en')return q;const v=LS?.getItem('lang');if(v==='zh'||v==='en')return v;return/^zh/i.test(navigator.language||'')?'zh':'en'})();
 const zh=()=>LANG==='zh';
 const L=(en,z)=>zh()?z:en;
-const KIND={w:['Words','w','发言'],p:['Showed up','p','到场'],m:['Action: organized','a','行动：组织'],o:['Action: outcome','a','行动：成果'],f:['Action: formal step','a','行动：正式程序'],c:['Action: commitment','a','行动：承诺'],h:['Harmful','h','有害言论']};
-const ROLES=[[/^NYC Council member, District (\d+)$/,'纽约市议员（第$1选区）'],[/^U\.S\. Representative, NY-(\d+)$/,'联邦众议员（纽约州第$1选区）'],[/^NY State Senator, District (\d+)$/,'纽约州参议员（第$1选区）'],[/^NY Assembly [Mm]ember, District (\d+)$/,'纽约州众议员（第$1选区）'],[/^NY Assembly member-elect$/,'纽约州众议员当选人'],[/^U\.S\. Senator, New York$/,'联邦参议员（纽约州）'],[/^Mayor of New York City$/,'纽约市长'],[/^Brooklyn District Attorney$/,'布鲁克林地区检察官'],[/^Governor of New York$/,'纽约州州长'],[/^President of the United States$/,'美国总统'],[/^New York Attorney General$/,'纽约州总检察长'],[/^Mayor of Boston$/,'波士顿市长'],[/^NYC Comptroller$/,'纽约市主计长'],[/^NYC Public Advocate$/,'纽约市公益维护人'],[/^Brooklyn Borough President$/,'布鲁克林区长'],[/^Manhattan Borough President$/,'曼哈顿区长'],[/^NYC Council Speaker$/,'纽约市议会议长'],[/^NYC Council Majority Leader, District (\d+)$/,'纽约市议会多数党领袖（第$1选区）'],[/^NYC Council Deputy Speaker, District (\d+)$/,'纽约市议会副议长（第$1选区）'],[/^NYC Council Deputy Majority Leader, District (\d+)$/,'纽约市议会多数党副领袖（第$1选区）']];
-const role=p=>{if(!zh())return p.role;for(const[re,z]of ROLES)if(re.test(p.role))return p.role.replace(re,z);return p.role};
+const KIND={w:['Words','w','发言'],p:['Showed up','p','到场'],m:['Action: organized','a','行动：组织'],o:['Action: outcome','a','行动：成果'],f:['Action: formal step','a','行动：正式程序'],c:['Action: commitment','a','行动：承诺'],h:['Harmful','h','有害言论'],b:['Finger-pointing','h','互相指责']};
+const ROLES=[[/^San Francisco Supervisor, District (\d+)$/,'旧金山市参事（第$1选区）'],[/^NYC Council member, District (\d+)$/,'纽约市议员（第$1选区）'],[/^U\.S\. Representative, NY-(\d+)$/,'联邦众议员（纽约州第$1选区）'],[/^NY State Senator, District (\d+)$/,'纽约州参议员（第$1选区）'],[/^NY Assembly [Mm]ember, District (\d+)$/,'纽约州众议员（第$1选区）'],[/^NY Assembly member-elect$/,'纽约州众议员当选人'],[/^U\.S\. Senator, New York$/,'联邦参议员（纽约州）'],[/^Mayor of New York City$/,'纽约市长'],[/^Brooklyn District Attorney$/,'布鲁克林地区检察官'],[/^Governor of New York$/,'纽约州州长'],[/^President of the United States$/,'美国总统'],[/^New York Attorney General$/,'纽约州总检察长'],[/^Mayor of Boston$/,'波士顿市长'],[/^NYC Comptroller$/,'纽约市主计长'],[/^NYC Public Advocate$/,'纽约市公益维护人'],[/^Brooklyn Borough President$/,'布鲁克林区长'],[/^Manhattan Borough President$/,'曼哈顿区长'],[/^NYC Council Speaker$/,'纽约市议会议长'],[/^NYC Council Majority Leader, District (\d+)$/,'纽约市议会多数党领袖（第$1选区）'],[/^NYC Council Deputy Speaker, District (\d+)$/,'纽约市议会副议长（第$1选区）'],[/^NYC Council Deputy Majority Leader, District (\d+)$/,'纽约市议会多数党副领袖（第$1选区）']];
+const STATE_ZH={AZ:'亚利桑那州',CA:'加利福尼亚州',CT:'康涅狄格州',FL:'佛罗里达州',HI:'夏威夷州',IL:'伊利诺伊州',MA:'马萨诸塞州',MD:'马里兰州',MI:'密歇根州',MN:'明尼苏达州',NJ:'新泽西州',NY:'纽约州',TX:'得克萨斯州',VT:'佛蒙特州',NV:'内华达州',OH:'俄亥俄州',SC:'南卡罗来纳州',WA:'华盛顿州',WI:'威斯康星州',WV:'西弗吉尼亚州',ME:'缅因州',NC:'北卡罗来纳州'};
+const CITY_ZH={'New York City':'纽约市','San Francisco':'旧金山','Saint Paul':'圣保罗市',Scarsdale:'斯卡斯代尔',Dublin:'都柏林市',Pleasanton:'普莱森顿市',Danville:'丹维尔','San Antonio':'圣安东尼奥'},COUNTY_ZH={'Los Angeles County':'洛杉矶县','Alameda County':'阿拉米达县','Westchester County':'韦斯特切斯特县'};
+const OCC_ZH={'U.S. Representative':'联邦众议员','U.S. Senator':'联邦参议员','State Senator':'州参议员','State Assembly Member':'州众议员','State Representative':'州众议员','City Council Member':'市议员','Attorney General':'州总检察长','Lieutenant Governor':'副州长','State Treasurer':'州财务长','City Attorney':'市检察官','District Attorney':'地区检察官','County Executive':'县长','County Supervisor':'县参事',Mayor:'市长',Governor:'州长'};
+// Titles without their own translation above are built from the office and place on record.
+const roleZh=p=>{const o=OCC_ZH[p.occupation],a=p.place;if(!o)return p.role;
+  const where=[a.city?CITY_ZH[a.city]||a.city:a.county?COUNTY_ZH[a.county]||a.county:'',STATE_ZH[a.state]||a.state].filter(Boolean),d=a.district==='AL'?'全州选区':a.district?`第${a.district}选区`:'';
+  return`${o}${p.elect?'当选人':''}（${where.reverse().join('')}${d}）`};
+const role=p=>{if(!zh())return p.role;for(const[re,z]of ROLES)if(re.test(p.role))return p.role.replace(re,z);return roleZh(p)};
 const TIER_ZH={executive:'市长、州长、总统：权力最大，因此同样的行动、到场或声明只按三分之一计算。',prosecutor:'地区检察官、州总检察长：起诉和调查是其核心职责，因此一切按一半计算。',legislator:'市议员、州议员、国会议员及其他全市性官员。'};
 const enOnly=t=>zh()?`<span lang="en">${t}</span>`:t;
 const WEIGHTS=[['Action',70,'ia','行动'],['Showed up',20,'ip','到场'],['Words',10,'iw','发言'],['Raised first',10,'if','率先发声']];
@@ -283,7 +332,7 @@ const url=u=>/^https?:\/\//.test(u||'')?esc(u):'#';
 const $=s=>document.querySelector(s);
 const SUGGEST=document.querySelector('meta[name=suggest-url]')?.content||'';
 const suggestUrl=p=>SUGGEST+'?'+new URLSearchParams({template:'suggest-source.yml',...(p?{official:`${p.name}, ${p.role}`,title:`Source: ${p.name}`}:{})});
-let D,S,sel=location.hash.slice(1),party=false,sortK='total',sortDir=-1;
+let D,S,Q,sel=location.hash.slice(1),party=false,sortK='total',sortDir=-1;
 const recs=id=>D.records.filter(r=>r.official===id);
 const counted=r=>r.status==='verified'&&r.date;
 const initials=n=>{const w=n.split(/\s+/).filter(x=>!/^[A-Z]\.$/.test(x));return(w[0][0]+(w.length>1?w[w.length-1][0]:'')).toUpperCase()};
@@ -295,11 +344,13 @@ const sil=()=>D.scoring.silence;
 const silDate=()=>{const d=pd(D.incident.public);d.setDate(d.getDate()+sil().after_days);return fmt(`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`)};
 const minus=v=>'−'+Math.abs(v);
 const signed=v=>v<0?minus(v):v;
-const stkLabel=s=>[L('Action','行动')+' '+s.act,L('showed up','到场')+' '+s.pres,L('words','发言')+' '+s.words,s.first_bonus?L('raised first','率先发声')+' '+s.first_bonus:'',s.harm?L('harm','有害言论')+' '+minus(s.harm):'',s.silence?L('no action','未采取行动')+' '+minus(s.silence):'',s.harm||s.silence?L('total','总分')+' '+signed(s.total):''].filter(Boolean).join(L(', ','，'));
-const stkTitle=s=>[s.harm?L('Harm','有害言论')+' '+minus(s.harm):'',s.silence?L('No action','未采取行动')+' '+minus(s.silence):'',L('Total','总分')+' '+signed(s.total)].filter(Boolean).join(L('. ','。'))+L('.','。');
-const PARTY_ZH={Democrat:'民主党',Republican:'共和党'};
+const ded=s=>s.harm||s.silence||s.blame||s.no_reply;
+const extra=s=>[s.blame?L('finger-pointing','互相指责')+' '+minus(s.blame):'',s.no_reply?L('asked, no reply','被问未答')+' '+minus(s.no_reply):''];
+const stkLabel=s=>[L('Action','行动')+' '+s.act,L('showed up','到场')+' '+s.pres,L('words','发言')+' '+s.words,s.first_bonus?L('raised first','率先发声')+' '+s.first_bonus:'',s.harm?L('harm','有害言论')+' '+minus(s.harm):'',s.silence?L('no action','未采取行动')+' '+minus(s.silence):'',...extra(s),ded(s)?L('total','总分')+' '+signed(s.total):''].filter(Boolean).join(L(', ','，'));
+const stkTitle=s=>[s.harm?L('Harm','有害言论')+' '+minus(s.harm):'',s.silence?L('No action','未采取行动')+' '+minus(s.silence):'',...extra(s),L('Total','总分')+' '+signed(s.total)].filter(Boolean).join(L('. ','。'))+L('.','。');
+const PARTY_ZH={Democrat:'民主党',Republican:'共和党',Independent:'无党派','No party preference':'无政党倾向','Nonpartisan office':'无党派职位'};
 const partyName=p=>zh()&&PARTY_ZH[p.party]?PARTY_ZH[p.party]:p.party;
-const BANDS_EN={adequate:'Adequate',minimal:'Minimal',no_action:'No action',none:'No response',unchecked:'Not yet checked'},BANDS_ZH={adequate:'合格',minimal:'最低限度',no_action:'未采取行动',none:'无回应',unchecked:'尚未核查'};
+const BANDS_EN={adequate:'Adequate',minimal:'Minimal',no_action:'No action',blame:'Finger-pointing',none:'No response',unchecked:'Not yet checked'},BANDS_ZH={adequate:'合格',minimal:'最低限度',no_action:'未采取行动',blame:'互相指责',none:'无回应',unchecked:'尚未核查'};
 const band=b=>(zh()?BANDS_ZH:BANDS_EN)[b];
 const winText=s=>s.legislative_window?L(` Their legislature was out of session: it opens ${fmt(s.legislative_window.opens)}, and a bill, amendment or hearing filed by ${fmt(s.legislative_window.ends)} counts at full speed and lifts this deduction in full.`,`其所在立法机构正在休会：将于${fmt(s.legislative_window.opens)}开会，${fmt(s.legislative_window.ends)}前提交的法案、修正案或听证会按全速计算，并可全额抵消此扣分。`):'';
 const pendingText=s=>s.silence_status==='awaiting_check'?L(`${minus(s.silence_pending)} once a reviewer confirms the search`,`审核人确认搜索后扣 ${Math.abs(s.silence_pending)} 分`):L(`${minus(s.silence_pending)} from ${silDate()} unless they act`,`若仍不行动，自${silDate()}起扣 ${Math.abs(s.silence_pending)} 分`);
@@ -320,14 +371,31 @@ function renderBoard(){
   if(!sel||!D.officials.some(p=>p.id===sel))sel=shown[0]?.p.id||'';
   $('#board tbody').innerHTML=shown.map(({p,s})=>`<tr data-id="${esc(p.id)}" aria-selected="${p.id===sel}" tabindex="0">
     <td><div class="who">${av(p)}<div><span class="nm">${esc(p.name)}</span><span class="sub">${esc(role(p))}${party?' · '+esc(partyName(p)):''}</span></div></div></td>
-    <td><div class="stk${s.harm||s.silence?' harmed':''}" aria-label="${esc(stkLabel(s))}"${s.harm||s.silence?` title="${esc(stkTitle(s))}"`:''}><i class="ia" style="width:${s.act}%"></i><i class="ip" style="width:${s.pres}%"></i><i class="iw" style="width:${s.words}%"></i><i class="if" style="width:${s.first_bonus}%"></i></div></td>
+    <td><div class="stk${ded(s)?' harmed':''}" aria-label="${esc(stkLabel(s))}"${ded(s)?` title="${esc(stkTitle(s))}"`:''}><i class="ia" style="width:${s.act}%"></i><i class="ip" style="width:${s.pres}%"></i><i class="iw" style="width:${s.words}%"></i><i class="if" style="width:${s.first_bonus}%"></i></div></td>
     <td class="c">${s.acts?s.acts:`<span class="n">${L('None','无')}</span>`}</td>
     <td class="c">${s.first==null?'':L('Day '+s.first,`第 ${s.first} 天`)}</td>
     <td class="sc">${signed(s.total)}</td></tr>`).join('');
+  const all=(Q?.entries||[]).filter(q=>q.status==='verified').sort((a,b)=>a.date.localeCompare(b.date));
+  $('#asked').hidden=!all.length;
+  $('#asked').innerHTML=`<h3>${L('Asked, no reply','被问未答')}</h3><p class="note" style="margin:0">${L(`Every report we found that someone was asked about the case and did not reply, or was called out by name. No reply costs an official in office ${Math.abs(D.scoring.no_reply_points)} points once, but only if the report says what was asked and no public answer followed.`,`我们找到的所有“被问及此案而未答复”或“被点名”的报道。在任官员未答复扣 ${Math.abs(D.scoring.no_reply_points)} 分，只扣一次；仅限报道写明所问内容、且事后没有公开答复的情况。`)} ${all.some(q=>counts(q))?'':L('None costs points now.','目前没有一条扣分。')}</p>
+  ${all.map(q=>`<details class="ask"><summary><b>${esc(q.name)}</b><span class="${counts(q)?'d':'n'}">${fmt(q.date)} · ${enOnly(esc(q.asked_by))} · ${outcome(q)}</span></summary><dl>
+    <dt>${L('Asked about','询问内容')}</dt><dd>${enOnly(esc(q.asked_about))}</dd>
+    <dt>${L('The report says','报道原文')}</dt><dd><span lang="${/[\u4e00-\u9fff]/.test(q.excerpt)?'zh':'en'}">"${esc(q.excerpt)}"</span> <a href="${url(q.source)}" target="_blank" rel="noopener">${L('Source','来源')}</a></dd>
+    ${q.answered||q.not_counted?`<dt>${L('Why no deduction','不扣分原因')}</dt><dd>${enOnly(esc(q.answered||q.not_counted))}</dd>`:''}
+    <dt>${L('What they said','本人表态')}</dt><dd>${q.spoke.length?q.spoke.map(x=>`${fmt(x.date)}: ${enOnly(esc(x.note))} <a href="${url(x.url)}" target="_blank" rel="noopener">${L('Source','来源')}</a>`).join('<br>'):L('No statement found','未发现表态')} (${L('checked ','查核于')}${fmt(q.spoke_checked)})</dd></dl></details>`).join('')}`;
+  const wait=D.records.filter(r=>r.status==='verified'&&r.review&&!r.review.person).length;
+  document.querySelectorAll('.unsigned').forEach(x=>x.textContent=wait?(x.closest('.zh')?`其中 ${wait} 条由 AI 核查，尚待人工签核。`:`${wait} records were checked by AI and still await a person's sign-off.`):'');
   const quiet=rs.filter(r=>!r.s.any&&r.p.expected);
   $('#silent').innerHTML=`<h3>${L('No public response found','未发现公开回应')}</h3><p class="note" style="margin:0">${L(`Officials whose office covers this case, as of ${S.as_of?fmt(S.as_of):'-'} (day ${S.as_of?days(D.incident.public,S.as_of):'-'} after he was first named). Unverified entries are not scored until confirmed by an accepted source.`,`职权覆盖此案的官员，截至${S.as_of?fmt(S.as_of):'-'}（他首次被公开报道姓名后第 ${S.as_of?days(D.incident.public,S.as_of):'-'} 天）。未经核实的条目在得到认可来源证实之前不计分。`)}</p>
   <ul>${quiet.map(({p,s})=>`<li><button data-id="${esc(p.id)}" style="all:unset;cursor:pointer"><b>${esc(p.name)}</b> · ${esc(role(p))}</button><span class="${s.other?'n':'d'}">${s.other?(recs(p.id).some(r=>r.status==='claim')?L('Own claim only, not scored','仅本人声称，不计分'):L('Unverified report only','仅有未经核实的报道')):L('Nothing found','未发现任何回应')}${s.silence?L(` · score ${signed(s.total)} (no action ${minus(s.silence)})`,` · 得分 ${signed(s.total)}（未采取行动 ${minus(s.silence)}）`):s.silence_pending?` · ${pendingText(s)}`:''}</span></li>`).join('')}</ul>`;
 }
+const asks=id=>(Q?.entries||[]).filter(q=>q.type==='no_reply'&&q.status==='verified'&&(!id||q.official===id)).sort((a,b)=>a.date.localeCompare(b.date));
+const checked=v=>v?`<br><span class="note">${[L('Checked by ','核查：')+esc(v.by),v.second?L(`a ${esc(v.second)}`,'第二个 AI 核查'):'',v.person?L(`${esc(v.person)} (person)`,`${esc(v.person)}（人工）`):''].filter(Boolean).join(L(' and ','、'))}${v.person?'':L('; not yet by a person','；尚无人工签核')}${L('. ','。')}${v.independent_source?`<a href="${url(v.independent_source)}" target="_blank" rel="noopener">${L('Second source','另一来源')}</a>`:L('No second source found.','未找到另一来源。')}</span>`:'';
+const ccLink=l=>{const m=/^CC (BY(?:-SA)?) (\d\.\d)$/.exec(l);return m?`<a href="https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/" target="_blank" rel="noopener">${esc(l)}</a>`:esc(l)};
+const counts=q=>q.type==='no_reply'&&q.in_office&&open(q);
+const outcome=q=>q.type==='called_out'?L('called out, never scored','被点名，不计分'):!q.in_office?L('not in office, not scored','不在任，不计分'):q.answered?L('answered, no deduction','已答复，不扣分'):q.not_counted?L('report too thin, no deduction','报道依据不足，不扣分'):minus(D.scoring.no_reply_points);
+const open=q=>!q.answered&&!q.not_counted;
+const askHtml=q=>`<li>${fmt(q.date)} · ${enOnly(esc(q.asked_by))}: <a href="${url(q.source)}" target="_blank" rel="noopener">${L('reported no reply','报道未获答复')}</a> <span class="note">${!q.in_office?L('Not in office, so not scored.','不在任，不计分。'):q.answered?L('No deduction: ','不扣分：')+enOnly(esc(q.answered)):q.not_counted?L('Not counted: ','不计：')+enOnly(esc(q.not_counted)):L('Asked about: ','询问内容：')+enOnly(esc(q.asked_about))}</span></li>`;
 function renderDetail(){
   const p=D.officials.find(x=>x.id===sel);
   if(!p){$('#detail').innerHTML='';return}
@@ -336,14 +404,15 @@ function renderDetail(){
   const bar=(l,v,max,c)=>`<div class="pt"><span>${l}</span><div class="bar"><i class="${c}" style="width:${v/max*100}%"></i></div><span>${v} / ${max}</span></div>`;
   $('#detail').innerHTML=`<div class="dh"><div>${av(p)}<div><h2>${esc(p.name)}</h2><span class="sub">${esc(role(p))}${party?' · '+esc(partyName(p)):''}</span></div></div>
     <div class="big"><b>${signed(s.total)}</b><span class="band b-${s.band}">${band(s.band)}</span></div></div>
-  <div class="parts">${bar(L('Action','行动'),s.act,70,'ia')}${bar(L('Showed up','到场'),s.pres,20,'ip')}${bar(L('Words','发言'),s.words,10,'iw')}${s.first_bonus?bar(L('Raised first','率先发声'),s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>${L('Harm','有害言论')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${minus(s.harm)}</span></div>`:''}${s.silence?`<div class="pt harm"><span>${L('No action','未采取行动')}</span><div class="bar"><i class="ih" style="width:${-s.silence/15*100}%"></i></div><span>${minus(s.silence)}</span></div>`:''}</div>
+  <div class="parts">${bar(L('Action','行动'),s.act,70,'ia')}${bar(L('Showed up','到场'),s.pres,20,'ip')}${bar(L('Words','发言'),s.words,10,'iw')}${s.first_bonus?bar(L('Raised first','率先发声'),s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>${L('Harm','有害言论')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${minus(s.harm)}</span></div>`:''}${s.silence?`<div class="pt harm"><span>${L('No action','未采取行动')}</span><div class="bar"><i class="ih" style="width:${-s.silence/15*100}%"></i></div><span>${minus(s.silence)}</span></div>`:''}${s.blame?`<div class="pt harm"><span>${L('Finger-pointing','互相指责')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${minus(s.blame)}</span></div>`:''}${s.no_reply?`<div class="pt harm"><span>${L('No reply','被问未答')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${minus(s.no_reply)}</span></div>`:''}</div>
   ${s.silence?`<p class="note">${s.silence_status==='late_applied'?L(`First verified action came after day ${sil().after_days}, so half the no-action deduction applies.`,`首个经核实的行动发生在第 ${sil().after_days} 天之后，因此扣除一半的“未采取行动”分数。`):L(`No verified action by day ${sil().after_days}: expected to respond, but no verified outcome, formal step or organized event. Words and appearances do not count.`,`到第 ${sil().after_days} 天仍无经核实的行动：应作出回应，但没有经核实的成果、正式程序或组织活动。发言和到场不算。`)} ${L('A reviewer searched their website, X account and news before it was applied.','扣分前，审核人已搜索其网站、X 账号和新闻。')}${winText(s)}</p>`:s.silence_pending?`<p class="note">${L(`No verified action by day ${sil().after_days}. ${pendingText(s)}.`,`到第 ${sil().after_days} 天仍无经核实的行动。${pendingText(s)}。`)}${winText(s)}</p>`:''}
-  ${tier(p)!==1?`<p class="note">${L(`Office multiplier ×${tier(p)} on actions, showing up and words: ${esc(D.tiers[p.tier].note)}`,`行动、到场和发言乘以职务系数 ×${tier(p)}：${TIER_ZH[p.tier]||esc(D.tiers[p.tier].note)}`)}</p>`:''}${p.expected_why?`<p class="note">${L('Expected to respond.','应作出回应。')} ${enOnly(esc(p.expected_why))}</p>`:''}${p.note?`<p class="note">${enOnly(esc(p.note))}</p>`:''}
+  ${tier(p)!==1?`<p class="note">${L(`Office multiplier ×${tier(p)} on actions, showing up and words: ${esc(D.tiers[p.tier].note)}`,`行动、到场和发言乘以职务系数 ×${tier(p)}：${TIER_ZH[p.tier]||esc(D.tiers[p.tier].note)}`)}</p>`:''}${p.expected_why?`<p class="note">${L('Expected to respond.','应作出回应。')} ${enOnly(esc(p.expected_why))}</p>`:''}${p.elect?`<p class="note"><b>${L('Elected, not yet in office.','已当选，尚未就任。')}</b> ${L('They take office in January 2027. Until then they do not hold the powers of the office; they are scored on what they do now.','将于 2027 年 1 月就任。在此之前尚无该职位的职权；得分依据其目前的作为。')}${p.photo?'':' '+L('An official photo will be added once they are sworn in.','就职后将补上官方照片。')}</p>`:''}${p.note?`<p class="note">${enOnly(esc(p.note))}</p>`:''}
+  ${asks(p.id).length?`<h4>${L('Asked, no reply','被问未答')}</h4><ul class="pw">${asks(p.id).map(askHtml).join('')}</ul>`:''}
   ${powersHtml(p,s)}
-  <h4>${L('Record','记录')}</h4>${zh()?'<p class="note" style="margin-top:0">记录摘要和引文暂仅有英文。</p>':''}
-  ${ev.length?`<ol class="tl">${ev.map(e=>{const k=KIND[e.kind]||['Other','w','其他'],ok=counted(e);return`<li class="k-${k[1]} ${ok?'':'pend'}"><span class="k">${e.date?fmt(e.date)+L(' · day '+Math.max(0,days(pub,e.date)),` · 第 ${Math.max(0,days(pub,e.date))} 天`):L('Date not confirmed','日期未确认')} · ${L(k[0],k[2])}${ok?calc(S.records[e.id],p):''}</span>${ok?'':`<span class="tag">${STATUS[e.status]?L(...STATUS[e.status]):L('Not scored','不计分')}</span>`}<br><span lang="en">${esc(e.summary)}</span>${e.excerpt?`<br><span class="note" lang="en">"${esc(e.excerpt)}"</span>`:''}<br><a class="note" href="${url(e.source)}" target="_blank" rel="noopener">${esc(e.source_name)}</a>${(e.also||[]).map((u,i)=>` · <a class="note" href="${url(u)}" target="_blank" rel="noopener">${L('also','另见')} ${i+1}</a>`).join('')}${e.review_note?`<br><span class="note">${L('Review:','审核：')} <span lang="en">${esc(e.review_note)}</span></span>`:''}</li>`}).join('')}</ol>`:`<p class="x">${L('No public response found.','未发现公开回应。')}</p>`}
+  <h4>${L('Record','记录')}</h4>${zh()?'<p class="note" style="margin-top:0">记录摘要暂仅有英文，引文为原文。</p>':''}
+  ${ev.length?`<ol class="tl">${ev.map(e=>{const k=KIND[e.kind]||['Other','w','其他'],ok=counted(e);return`<li class="k-${k[1]} ${ok?'':'pend'}"><span class="k">${e.date?fmt(e.date)+L(' · day '+Math.max(0,days(pub,e.date)),` · 第 ${Math.max(0,days(pub,e.date))} 天`):L('Date not confirmed','日期未确认')} · ${L(k[0],k[2])}${ok?calc(S.records[e.id],p):''}</span>${ok?'':`<span class="tag">${STATUS[e.status]?L(...STATUS[e.status]):L('Not scored','不计分')}</span>`}<br><span lang="en">${esc(e.summary)}</span>${e.excerpt?`<br><span class="note" lang="${/[\u4e00-\u9fff]/.test(e.excerpt)?'zh':'en'}">${/^["“]/.test(e.excerpt)?esc(e.excerpt):`"${esc(e.excerpt)}"`}</span>`:''}${e.context?`<br><span class="note" lang="en">${esc(e.context)}</span>`:''}<br><a class="note" href="${url(e.source)}" target="_blank" rel="noopener">${esc(e.source_name)}</a>${(e.also||[]).map((u,i)=>` · <a class="note" href="${url(u)}" target="_blank" rel="noopener">${L('also','另见')} ${i+1}</a>`).join('')}${checked(e.review)}${e.review_note?(e.review?`<details class="note"><summary>${L('Review note','审核说明')}</summary><span lang="en">${esc(e.review_note)}</span></details>`:`<br><span class="note">${L('Review:','审核：')} <span lang="en">${esc(e.review_note)}</span></span>`):''}</li>`}).join('')}</ol>`:`<p class="x">${L('No public response found.','未发现公开回应。')}</p>`}
   ${SUGGEST?`<a class="suggest" href="${esc(suggestUrl(p))}" target="_blank" rel="noopener">${L(`Suggest a source about ${esc(p.name)}`,`推荐关于 ${esc(p.name)} 的来源`)}</a>`:''}
-  ${p.photo?`<p class="credit">${L('Photo:','照片：')} <a href="${url(p.photo.source)}" target="_blank" rel="noopener">${esc(p.photo.from)}</a>${p.photo.from==='Wikimedia Commons'?(p.photo.author?' · '+esc(p.photo.author):'')+' · '+esc(p.photo.license):''}</p>`:''}`;
+  ${p.photo?`<p class="credit">${L('Photo:','照片：')} <a href="${url(p.photo.source)}" target="_blank" rel="noopener">${esc(p.photo.from)}</a>${p.photo.from==='Wikimedia Commons'?(p.photo.author?' · '+esc(p.photo.author):'')+' · '+ccLink(p.photo.license)+L(' · cropped',' · 经裁剪'):''}</p>`:''}`;
 }
 function calc(r,p){
   if(!r)return'';
@@ -354,16 +423,94 @@ function calc(r,p){
   if(r.presence!=null)t+=r.action!=null?` · ${L('showed up','到场')} +${num(r.presence)}`:` +${num(r.presence)} (10 × ${r.speed} ${sp}${off})`;
   if(r.words!=null)t+=r.words?` +${r.words} (10 × ${r.speed} ${sp}${off})`:L(' · no points: only the first statement counts',' · 不计分：只计第一次声明');
   if(r.harm!=null)t+=` ${r.harm} ${L('harm','有害言论')}`;
+  if(r.blame!=null)t+=r.blame?` ${minus(r.blame)}`:r.lifted?L(' · no deduction: they also acted',' · 不扣分：其后有实际行动'):L(' · no points: deducted once only',' · 不计分：只扣一次');
   return t;
 }
-function render(){renderBoard();renderDetail()}
+function render(){renderBoard();renderDetail();renderChart()}
 function renderStamp(){const el=$('#stamp');if(el)el.textContent=L(`Scores computed from reviewed records, checked through ${S.as_of?fmt(S.as_of)+', '+S.as_of.slice(0,4):'-'}. Methodology version ${S.methodology_version}.`,`分数根据已审核的记录计算，核查截至 ${S.as_of?S.as_of.slice(0,4)+'年'+fmt(S.as_of):'-'}。方法论版本 ${S.methodology_version}。`)}
 document.querySelectorAll('.wt').forEach((el,i)=>el.innerHTML=WEIGHTS.map(([l,v,c,z])=>`<div><span>${el.closest('.zh')?z:l}</span><div class="bar"><i class="${c}" style="width:${v}%"></i></div><span>${v}</span></div>`).join(''));
 const pick=e=>{const t=e.target.closest('[data-id]');if(!t)return;sel=t.dataset.id;history.replaceState(null,'','#'+sel);render()};
 $('#board').addEventListener('click',e=>{const b=e.target.closest('button.sort');if(b){const k=b.dataset.k;sortDir=k===sortK?-sortDir:(k==='first'?1:-1);sortK=k;renderBoard();return}pick(e)});
-$('#silent').addEventListener('click',pick);
+$('#silent').addEventListener('click',pick);$('#asked').addEventListener('click',pick);
 $('#board').addEventListener('keydown',e=>{if(e.target.closest('button'))return;if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(e)}});
 $('#party').addEventListener('change',e=>{party=e.target.checked;render()});
+
+// Score over time. The line is computed by the pipeline (scores.json, history); this only draws it.
+const CH={pins:null,day:null,pinned:false};
+const dateAt=n=>{const d=pd(D.incident.public);d.setDate(d.getDate()+n);return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const totalAt=(s,date)=>{let v=0;for(const[d,t]of s.history){if(d>date)break;v=t}return v};
+const surname=p=>{const w=p.name.replace(/\s+(Jr\.|Sr\.|I{2,3}|IV)$/,'').split(' ');return w[w.length-1]};
+function dayEvents(p,date){
+  const s=score(p),due=dateAt(sil().after_days);
+  const ev=recs(p.id).filter(r=>counted(r)&&r.date===date).map(r=>({k:L(KIND[r.kind][0],KIND[r.kind][2]),text:r.summary,src:r.source,name:r.source_name}));
+  if(s.no_reply_date===date){const q=asks(p.id).find(open);ev.push({k:L('Asked, no reply','被问未答'),text:q?`${q.asked_by} reported no reply.`:'',src:q?.source,name:q?.asked_by})}
+  if(s.silence&&date===due)ev.push({k:L('No action by day '+sil().after_days,`到第 ${sil().after_days} 天未采取行动`),text:''});
+  return ev;
+}
+// What moved the score that day, from the pipeline, so it always adds up to the change in the total.
+const PART={act:['Action','行动'],pres:['Showed up','到场'],words:['Words','发言'],first_bonus:['Raised first','率先发声'],harm:['Harm','有害言论'],silence:['No action','未采取行动'],blame:['Finger-pointing','互相指责'],no_reply:['Asked, no reply','被问未答'],limit:['Held at the score limit','达到分数上下限']};
+const moved=(s,date)=>{const h=s.history.find(h=>h[0]===date);return h?Object.entries(h[2]).map(([k,v])=>`${L(...PART[k])}${v>0&&['harm','silence','blame','no_reply'].includes(k)?L(' lifted',' 撤销'):''} ${v>0?'+'+v:minus(v)}`).join(' · '):''};
+// Up to three pinned officials keep their own color; the one open in the panel is drawn in ink if not pinned.
+function chartLines(){
+  const by=id=>D.officials.find(o=>o.id===id);
+  if(!CH.pins)CH.pins=D.officials.map(p=>[p.id,score(p).total]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>x[0]);
+  const out=CH.pins.map((id,i)=>id&&{p:by(id),c:`var(--s${i})`,slot:i}).filter(Boolean);
+  if(sel&&!CH.pins.includes(sel)&&by(sel))out.push({p:by(sel),c:'var(--ink)',slot:null});
+  return out;
+}
+function renderChart(){
+  const lines=chartLines(),last=S.day,box=$('#plot');
+  $('#cTitle').textContent=L('How each score moved','分数如何变化');
+  $('#cAbout').textContent=L('Each line is one official\'s score, day by day since Jacky Liang was first named. It rises when they act, show up or speak, and falls when points are deducted. Point at a day to see what they did and what it earned; click to keep it open. Gray lines are everyone else.','每条线是一位官员自梁杰财首次被公开报道姓名以来每天的得分。行动、到场或发言时上升，扣分时下降。把光标移到某一天可查看其所作所为和得分，点击可固定显示。灰线为其他官员。');
+  const free=CH.pins.includes(null);
+  $('#cCtl').innerHTML=lines.map(l=>l.slot==null?`<span class="key" style="--c:${l.c}"><i></i>${esc(l.p.name)}</span>`:`<button type="button" class="key" style="--c:${l.c}" data-unpin="${l.slot}" aria-label="${esc(L('Remove ','移除 ')+l.p.name)}"><i></i>${esc(l.p.name)} <span aria-hidden="true">×</span></button>`).join('')
+    +`<select id="cAdd" aria-label="${L('Compare an official','比较官员')}"${free?'':' disabled'}><option value="">${free?L('Compare an official…','比较官员…'):L('Remove one to add another','移除一位后可再添加')}</option>${free?D.officials.filter(p=>!CH.pins.includes(p.id)&&score(p).history.length).sort((a,b)=>a.name.localeCompare(b.name)).map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join(''):''}</select>`;
+  const W=Math.max(280,box.clientWidth),narrow=W<600,H=narrow?320:400,m={t:14,r:narrow?34:132,b:30,l:34};
+  const all=D.officials.flatMap(p=>score(p).history.map(h=>h[1]));
+  const lo=Math.floor(Math.min(0,...all)/10)*10,hi=Math.ceil(Math.max(S.adequate_bar,...all)/10)*10;
+  const x=n=>m.l+n/Math.max(1,last)*(W-m.l-m.r),y=v=>m.t+(hi-v)/(hi-lo)*(H-m.t-m.b);
+  const path=s=>{let d=`M${x(0)} ${y(0)}`;for(const[dt,t]of s.history)d+=`H${x(days(D.incident.public,dt)).toFixed(1)}V${y(t).toFixed(1)}`;return d+`H${x(last)}`};
+  const on=new Set(lines.map(l=>l.p.id)),yt=[],xt=[];
+  const step=hi-lo>60?20:10;for(let v=0;v<=hi;v+=step)yt.push(v);for(let v=-step;v>lo;v-=step)yt.push(v);if(lo<0)yt.push(lo);
+  for(let n=0;n<=last;n+=narrow?5:3)xt.push(n);
+  const ends=lines.map(l=>({l,v:score(l.p).total,y:y(score(l.p).total)})).sort((a,b)=>a.y-b.y);
+  for(let i=1;i<ends.length;i++)ends[i].y=Math.max(ends[i].y,ends[i-1].y+16);
+  const over=ends.length?ends[ends.length-1].y-(H-m.b):0;if(over>0)for(const e of ends)e.y-=over;
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" tabindex="0" role="group" aria-label="${esc(L('Score by day. Use the left and right arrow keys to move between days, Enter to keep the details open.','每日得分。用左右方向键切换日期，按回车键固定详情。'))}">
+    ${yt.map(v=>`<line class="${v?'grid':'zero'}" x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${signed(v)}</text>`).join('')}
+    ${xt.map(n=>`<text x="${x(n)}" y="${H-8}" text-anchor="${n||narrow?'middle':'start'}">${fmt(dateAt(n))}</text>`).join('')}
+    <path class="bgl" d="${D.officials.filter(p=>!on.has(p.id)&&score(p).history.length).map(p=>path(score(p))).join('')}"/>
+    <line class="adq" x1="${m.l}" x2="${W-m.r}" y1="${y(S.adequate_bar)}" y2="${y(S.adequate_bar)}"/><text x="${m.l+6}" y="${y(S.adequate_bar)-6}">${L('Adequate','合格')} (${S.adequate_bar})</text>
+    <line class="cross" id="cCross" y1="${m.t}" y2="${H-m.b}" visibility="hidden"/>
+    ${lines.slice().reverse().map(l=>`<g style="--c:${l.c}"><path class="halo" d="${path(score(l.p))}"/><path class="hl" d="${path(score(l.p))}"/>${[...Array(last+1).keys()].filter(n=>dayEvents(l.p,dateAt(n)).length).map(n=>`<circle cx="${x(n)}" cy="${y(totalAt(score(l.p),dateAt(n)))}" r="5"/>`).join('')}</g>`).join('')}
+    ${ends.map(e=>`<text class="end" x="${W-m.r+10}" y="${e.y+4}">${narrow?signed(e.v):`${esc(surname(e.l.p))} ${signed(e.v)}`}</text>`).join('')}</svg><div class="pop" id="cPop" role="status" hidden></div>`;
+  CH.x=x;CH.W=W;CH.m=m;CH.last=last;
+  $('#cTabTitle').textContent=L('Show these officials as a table','以表格显示这些官员');
+  $('#cTab').innerHTML=`<thead><tr><th>${L('Official','官员')}</th><th>${L('Date','日期')}</th><th>${L('What they did','所作所为')}</th><th>${L('Score that day','当日得分')}</th></tr></thead><tbody>${lines.flatMap(l=>[...Array(last+1).keys()].flatMap(n=>dayEvents(l.p,dateAt(n)).map(e=>`<tr><td>${esc(l.p.name)}</td><td>${fmt(dateAt(n))}</td><td><b>${e.k}</b> ${enOnly(esc(e.text))}</td><td>${signed(totalAt(score(l.p),dateAt(n)))}<br><span class="note">${moved(score(l.p),dateAt(n))}</span></td></tr>`))).join('')}</tbody>`;
+  showDay();
+}
+function showDay(){
+  const pop=$('#cPop'),cr=$('#cCross');if(!pop)return;
+  if(CH.day==null){pop.hidden=true;cr.setAttribute('visibility','hidden');return}
+  const n=CH.day,date=dateAt(n),X=CH.x(n),prev=n?dateAt(n-1):'',lines=chartLines(),on=new Set(lines.map(l=>l.p.id));
+  cr.setAttribute('x1',X);cr.setAttribute('x2',X);cr.setAttribute('visibility','visible');
+  const others=D.officials.filter(p=>!on.has(p.id)&&score(p).history.some(h=>h[0]===date)).length;
+  pop.className='pop'+(CH.pinned?' pin':'');pop.hidden=false;
+  pop.innerHTML=`<div class="pd"><span>${fmt(date)}${L(' · day '+n,` · 第 ${n} 天`)}</span>${CH.pinned?`<button type="button" aria-label="${L('Close','关闭')}">×</button>`:''}</div>`
+    +lines.map(l=>{const s=score(l.p),a=n?totalAt(s,prev):0,b=totalAt(s,date),ev=dayEvents(l.p,date),mv=moved(s,date);
+      return`<div class="pp" style="--c:${l.c}"><i></i><span>${esc(l.p.name)}</span><b>${a!==b?`${signed(a)} → `:''}${signed(b)}</b></div>${mv?`<p class="note" style="margin:2px 0 0 18px">${mv}</p>`:ev.length?`<p class="note" style="margin:2px 0 0 18px">${L('No change in score','得分无变化')}</p>`:''}${ev.length?`<ul>${ev.map(e=>`<li><b>${e.k}</b> ${enOnly(esc(e.text))}${e.src?` <a href="${url(e.src)}" target="_blank" rel="noopener"${CH.pinned?'':' tabindex="-1"'}>${esc(e.name)}</a>`:''}</li>`).join('')}</ul>`:''}`}).join('')
+    +(others?`<p class="note" style="margin-top:10px">${L(`${others} other official${others>1?'s':''} changed score that day.`,`当天另有 ${others} 位官员得分变化。`)}</p>`:'');
+  const w=pop.offsetWidth;pop.style.left=Math.max(8,Math.min(CH.W-w-8,X+14+w<=CH.W?X+14:X-w-14))+'px';
+}
+const dayFrom=e=>{const r=$('#plot svg').getBoundingClientRect();return Math.max(0,Math.min(CH.last,Math.round(((e.clientX-r.left)/r.width*CH.W-CH.m.l)/(CH.W-CH.m.l-CH.m.r)*CH.last)))};
+$('#plot').addEventListener('pointermove',e=>{if(CH.pinned||e.pointerType==='touch'||!e.target.closest('svg'))return;const n=dayFrom(e);if(n!==CH.day){CH.day=n;showDay()}});
+$('#plot').addEventListener('pointerleave',()=>{if(!CH.pinned){CH.day=null;showDay()}});
+const closeDay=()=>{CH.pinned=false;CH.day=null;showDay()};
+$('#plot').addEventListener('click',e=>{if(e.target.closest('.pop button')){closeDay();$('#plot svg').focus();return}if(!e.target.closest('svg'))return;const n=dayFrom(e);if(CH.pinned&&n===CH.day)closeDay();else{CH.day=n;CH.pinned=true;showDay()}});
+$('#plot').addEventListener('keydown',e=>{if(e.key==='Escape'){closeDay();$('#plot svg').focus();return}if(!e.target.matches('svg'))return;const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();CH.day=CH.day==null?(d>0?0:CH.last):Math.max(0,Math.min(CH.last,CH.day+d));showDay()}else if(e.key==='Enter'&&CH.day!=null){CH.pinned=!CH.pinned;showDay()}});
+$('#cCtl').addEventListener('click',e=>{const b=e.target.closest('[data-unpin]');if(b){CH.pins[b.dataset.unpin]=null;renderChart()}});
+$('#cCtl').addEventListener('change',e=>{const i=CH.pins.indexOf(null);if(e.target.value&&i>=0){CH.pins[i]=e.target.value;renderChart()}});
+let cw=0;new ResizeObserver(([e])=>{const w=Math.round(e.contentRect.width);if(D&&S&&w!==cw){cw=w;renderChart()}}).observe($('#plot'));
 
 // Timeline of the case. Loaded on its own, so a problem here never hides the scores.
 const TL={cat:'all',T:null};
@@ -372,12 +519,12 @@ const TX={
     about:'How the case unfolded and who joined when, from the attack on. Officials\' entries come from their scored records; everything else is recorded with an English and, where available, a Chinese source, and is not scored.',
     attack:'Jacky Liang was attacked on the platform of the Fort Hamilton Parkway subway station in Brooklyn.',named:'First publicly named. Response times are counted from this day.',died:'Jacky Liang died of his injuries.',
     day:'day',words:n=>n>1?`First statements from ${n} officials`:'First statement',trans:'our translation from Chinese',enonly:'',draft:'Draft, not yet reviewed',
-    review:n=>`Awaiting review (${n})`,reviewAbout:'These events are drafted from accepted sources but not yet verified. Anyone can help: confirm one, correct it, or add an English or Chinese source. A named reviewer decides, and sensitive events need two.',reviewBtn:'Confirm or correct',sens:'Sensitive: needs two reviewers',none:'No events in this filter yet.',kinds:{o:'Outcome',f:'Formal step',m:'Organized',c:'Commitment',p:'Showed up',h:'Harmful'}},
+    review:n=>`Awaiting review (${n})`,reviewAbout:'These events are drafted from accepted sources but not yet verified. Anyone can help: confirm one, correct it, or add an English or Chinese source. A named reviewer decides, and sensitive events need two.',reviewBtn:'Confirm or correct',sens:'Sensitive: needs two reviewers',none:'No events in this filter yet.',kinds:{o:'Outcome',f:'Formal step',m:'Organized',c:'Commitment',p:'Showed up',h:'Harmful',b:'Finger-pointing'}},
   zh:{title:'案件时间线',all:'全部',case:'案件',official:'民选官员',agency:'政府机构',community:'社区',ngo:'非营利组织',public_figure:'公众人物',media:'媒体',background:'背景',
     about:'从遇袭起，案件如何发展、各方何时介入。民选官员的条目来自其评分记录；其他事件均附英文来源，并尽可能附中文来源，不计分。',
     attack:'梁杰财在布鲁克林 Fort Hamilton Parkway 地铁站月台遭袭击。',named:'首次被公开报道姓名。官员回应时间从这一天起计算。',died:'梁杰财伤重不治。',
     day:'第',words:n=>n>1?`${n} 位官员首次发表声明`:'首次发表声明',trans:'中文原文，英文为本站翻译',enonly:'（仅英文）',draft:'草稿，尚未审核',
-    review:n=>`待审核（${n}）`,reviewAbout:'以下事件已依据认可来源起草，但尚未核实。欢迎任何人参与：确认、指正，或补充英文或中文来源。由具名审核人决定是否发布，敏感事件需两人审核。',reviewBtn:'确认或指正',sens:'敏感事件：需两人审核',none:'此类别暂无事件。',kinds:{o:'成果',f:'正式行动',m:'组织活动',c:'承诺',p:'到场',h:'有害言论'}},
+    review:n=>`待审核（${n}）`,reviewAbout:'以下事件已依据认可来源起草，但尚未核实。欢迎任何人参与：确认、指正，或补充英文或中文来源。由具名审核人决定是否发布，敏感事件需两人审核。',reviewBtn:'确认或指正',sens:'敏感事件：需两人审核',none:'此类别暂无事件。',kinds:{o:'成果',f:'正式行动',m:'组织活动',c:'承诺',p:'到场',h:'有害言论',b:'互相指责'}},
 };
 const CATS=['all','case','official','agency','community','ngo','public_figure','media','background'];
 const dayOf=d=>{const n=days(D.incident.public,d);return n<0?'':zh()?` · 第 ${n} 天`:` · day ${n}`};
@@ -448,10 +595,10 @@ function setLang(l,save){
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if(b)setLang(b.dataset.lang,true)});
 setLang(LANG,false);
-window.showVisits=function(){const n=window.VISITS;if(n>0)$('#visits').textContent=L(`${n.toLocaleString('en-US')} visits so far (updated every few hours). `,`目前已有 ${n.toLocaleString('en-US')} 次访问（每几小时更新一次）。`)};
+window.showVisits=function(){const n=window.VISITS;if(n>0)$('#visits').textContent=L(`${n.toLocaleString('en-US')} visits so far (updated hourly). `,`目前已有 ${n.toLocaleString('en-US')} 次访问（每小时更新）。`)};
 const showVisits=window.showVisits;
 const get=f=>fetch(f).then(r=>{if(!r.ok)throw new Error(f+': '+r.status);return r.json()});
-Promise.all([get('data/jacky-liang.json'),get('data/scores.json')]).then(([d,s])=>{D=d;S=s;renderCase();render();renderStamp();document.querySelectorAll('.barv').forEach(e=>e.textContent=S.adequate_bar);const a=$('#suggest-any');if(SUGGEST){a.href=suggestUrl();a.hidden=false}renderTimeline();get('data/timeline.json').then(t=>{TL.T=t;renderTimeline()}).catch(()=>{});if(location.hash==='#timeline')$('#timeline').scrollIntoView()}).catch(err=>{$('#boardTitle').textContent=L('Could not load data','数据加载失败');$('#silent').innerHTML='<p class="note">'+L('The record file did not load (','记录文件未能加载（')+esc(err.message)+L('). Open this page through a web server, not as a local file.','）。请通过网页服务器打开本页，不要直接打开本地文件。')+'</p>'});
+Promise.all([get('data/jacky-liang.json'),get('data/scores.json'),get('data/inquiries.json').catch(()=>null)]).then(([d,s,q])=>{D=d;S=s;Q=q;renderCase();render();renderStamp();document.querySelectorAll('.barv').forEach(e=>e.textContent=S.adequate_bar);const a=$('#suggest-any');if(SUGGEST){a.href=suggestUrl();a.hidden=false}renderTimeline();get('data/timeline.json').then(t=>{TL.T=t;renderTimeline()}).catch(()=>{});if(location.hash==='#timeline')$('#timeline').scrollIntoView()}).catch(err=>{$('#boardTitle').textContent=L('Could not load data','数据加载失败');$('#silent').innerHTML='<p class="note">'+L('The record file did not load (','记录文件未能加载（')+esc(err.message)+L('). Open this page through a web server, not as a local file.','）。请通过网页服务器打开本页，不要直接打开本地文件。')+'</p>'});
 }
 </script>
 <script>
@@ -464,9 +611,11 @@ if (location.hostname === 'jackyindex.github.io') {
   s.dataset.goatcounter = 'https://jackyindex.goatcounter.com/count';
   document.body.appendChild(s);
   // Site-wide visit count, shown in the footer. Needs "Allow adding visitor counts" in GoatCounter settings.
-  // GoatCounter caches these public counts for hours, so the number lags the dashboard; the label says so.
+  // GoatCounter caches each address for hours, sometimes well past its stated expiry. A start date before the
+  // site opened (December 2026) still gives the full total, so a different one each hour gets a fresh number.
+  const from = new Date(Date.UTC(2026, 0, 1 + Math.floor(Date.now() / 36e5) % 300)).toISOString().slice(0, 10);
   // TOTAL.json, not this page's count: the per-page count was seen stuck for over 5 hours.
-  fetch('https://jackyindex.goatcounter.com/counter/TOTAL.json')
+  fetch(`https://jackyindex.goatcounter.com/counter/TOTAL.json?start=${from}`)
     .then(r => r.ok ? r.json() : null)
     .then(d => {
       const n = Number(String(d && d.count).replace(/\D/g, '')); // GoatCounter groups thousands with a space: "1 266"

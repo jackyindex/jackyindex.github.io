@@ -1,0 +1,908 @@
+{
+ "date": "2026-12-18",
+ "keywords": [
+  "Jacky Liang",
+  "Jie Cai Liang",
+  "Liang Jie Cai",
+  "Jacky Jie Cai",
+  "梁杰财",
+  "梁傑財"
+ ],
+ "entries": [
+  {
+   "url": "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+   "fetched_at": "2026-12-18T23:28:22+00:00",
+   "status": 200,
+   "final_url": "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+   "content_type": "text/html",
+   "sha256": "0926d8efb58f392c9fbefed1e0b3643aff15f802693b8e932c2570b04128bb43",
+   "stored": true,
+   "kind": "article",
+   "outlet": "ABC7 New York",
+   "lean": "center",
+   "found_on": "https://abc7ny.com/feed/",
+   "feed_item": {
+    "title": "Family, city leaders gather to say final farewell to Jacky Liang",
+    "link": "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+    "summary": "Brian Shlonsky has more.",
+    "published": "Fri, 18 Dec 2026 23:15:37 +0000"
+   }
+  },
+  {
+   "url": "https://abc7ny.com/story/profound-sadness-funeral-set-jie-cai-jacky-liang-amid-national-outrage-fatal-subway-beating/20174514/",
+   "fetched_at": "2026-12-18T23:28:24+00:00",
+   "status": 404,
+   "final_url": "https://abc7ny.com/story/profound-sadness-funeral-set-jie-cai-jacky-liang-amid-national-outrage-fatal-subway-beating/20174514/",
+   "content_type": "text/html",
+   "kind": "article",
+   "outlet": "ABC7 New York",
+   "lean": "center",
+   "found_on": "https://abc7ny.com/feed/",
+   "feed_item": {
+    "title": "Family, city leaders gather to say final farewell to Jacky Liang",
+    "link": "https://abc7ny.com/story/profound-sadness-funeral-set-jie-cai-jacky-liang-amid-national-outrage-fatal-subway-beating/20174514/",
+    "summary": "A funeral is held for subway attack victim Jacky Liang.",
+    "published": "Fri, 18 Dec 2026 21:55:43 +0000"
+   }
+  },
+  {
+   "url": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+   "fetched_at": "2026-12-18T23:28:01+00:00",
+   "status": 200,
+   "final_url": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+   "content_type": "text/html",
+   "sha256": "8709606f0618d696844c1253f1f886c8f099bbf0e15a7e85df8c49c7e06cba4f",
+   "stored": true,
+   "kind": "article",
+   "outlet": "Gothamist",
+   "lean": "center-left",
+   "found_on": "https://gothamist.com/feed",
+   "feed_item": {
+    "title": "'We loved you back’: Large crowd turns out for slain Chinese chef who family says loved NYC",
+    "link": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+    "summary": "<img src=\"https://images-prod.gothamist.com/original_images/LIANG_FUNERAL_PORTRAIT_.jpg\" alt=\"An image of Jie Cai Liang&#x27;s portrait adorned with flowers.\" />\n  \n    <p>Jie Cai Liang&#x27;s portrait sat atop his casket as it was driven out of Brooklyn.</p>\n  \n\n<p>Mayor Mamdani and Gov. Kathy Hochul were among many speakers at Liang Jiecai’s funeral. [ <a href=\"https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform\">more ›</a> ]</p>",
+    "published": "Fri, 18 Dec 2026 17:52:00 +0000"
+   }
+  },
+  {
+   "url": "https://nypost.com/2026/12/18/us-news/jacky-liang-remembered-as-devoted-hardworking-family-man-during-tearful-goodbye/",
+   "fetched_at": "2026-12-18T23:27:32+00:00",
+   "status": 200,
+   "final_url": "https://nypost.com/2026/12/18/us-news/jacky-liang-remembered-as-devoted-hardworking-family-man-during-tearful-goodbye/",
+   "content_type": "text/html",
+   "sha256": "951380b142513f0b7c7a366be896a6b022e77349270f25c48417c0fbcfb2bdca",
+   "stored": true,
+   "kind": "article",
+   "outlet": "New York Post Metro",
+   "lean": "right",
+   "found_on": "https://nypost.com/metro/feed/",
+   "feed_item": {
+    "title": "Jacky Liang remembered as devoted, hardworking family man during tearful goodbye: ‘You can rest now’",
+    "link": "https://nypost.com/2026/12/18/us-news/jacky-liang-remembered-as-devoted-hardworking-family-man-during-tearful-goodbye/",
+    "summary": "\"We are Jacky. We are one.\"",
+    "published": "Fri, 18 Dec 2026 15:38:23 -0500"
+   }
+  },
+  {
+   "url": "https://nypost.com/2026/12/18/us-news/jacky-liangs-family-demands-action-in-powerful-eulogies/",
+   "fetched_at": "2026-12-18T23:27:28+00:00",
+   "status": 200,
+   "final_url": "https://nypost.com/2026/12/18/us-news/jacky-liangs-family-demands-action-in-powerful-eulogies/",
+   "content_type": "text/html",
+   "sha256": "28c5e766ddd5a87a03cb282bcb708704514ebbca27c4ecc425b893b93c57f189",
+   "stored": true,
+   "kind": "article",
+   "outlet": "New York Post Metro",
+   "lean": "right",
+   "found_on": "https://nypost.com/metro/feed/",
+   "feed_item": {
+    "title": "Jacky Liang’s family demands ‘action’ in powerful eulogies — as Mamdani, Hochul offer platitudes: ‘Do more than mourn the dead’",
+    "link": "https://nypost.com/2026/12/18/us-news/jacky-liangs-family-demands-action-in-powerful-eulogies/",
+    "summary": "In an impassioned speech from Liang’s cousin, Jimmy Wu, issued a desperate plea to lawmakers for immediate changes to prevent any other family from experiencing such a tragedy. “We need more than condolences.\"",
+    "published": "Fri, 18 Dec 2026 17:05:33 -0500"
+   }
+  },
+  {
+   "url": "https://www.amny.com/news/funeral-murdered-chef-jacky-liang-brooklyn/",
+   "fetched_at": "2026-12-18T23:28:28+00:00",
+   "status": 200,
+   "final_url": "https://www.amny.com/news/funeral-murdered-chef-jacky-liang-brooklyn/",
+   "content_type": "text/html",
+   "sha256": "ed6b2e8c5def9d66c2a1d831b7c19dd0d9e6b6027ff326fd21001476a8d5a786",
+   "stored": true,
+   "kind": "article",
+   "outlet": "amNY",
+   "lean": "center",
+   "found_on": "https://www.amny.com/feed/",
+   "feed_item": {
+    "title": "‘We are Jacky’: Family and friends of murdered chef Jacky Liang pay final respects in Brooklyn as hundreds show up in support",
+    "link": "https://www.amny.com/news/funeral-murdered-chef-jacky-liang-brooklyn/",
+    "summary": "Family and friends of murdered chef Jacky Liang said their final goodbyes Friday to the immigrant brutally beaten at a Brooklyn subway station last month. The Big Apple was left stunned when Liang was fatally attacked aboard a D train on Nov. 25; the subsequently released video showing two youths stomping Liang on the platform...<br> <a class=\"read-more\" href=\"https://www.amny.com/news/funeral-murdered-chef-jacky-liang-brooklyn/\">Read More</a>",
+    "published": "Fri, 18 Dec 2026 19:35:58 +0000"
+   }
+  },
+  {
+   "url": "https://www.amny.com/news/mamdani-federal-subway-crime-crackdown-jacky-liang/",
+   "fetched_at": "2026-12-18T23:28:30+00:00",
+   "status": 200,
+   "final_url": "https://www.amny.com/news/mamdani-federal-subway-crime-crackdown-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "e9cdc830829e8c4545412537ad7d2298dc5ceaba9a0159be169b78d721775a10",
+   "stored": true,
+   "kind": "article",
+   "outlet": "amNY",
+   "lean": "center",
+   "found_on": "https://www.amny.com/feed/",
+   "feed_item": {
+    "title": "Mamdani defends federal role in subway crime crackdown after Jacky Liang killing as civil rights groups condemn Trump collaboration",
+    "link": "https://www.amny.com/news/mamdani-federal-subway-crime-crackdown-jacky-liang/",
+    "summary": "Mayor Zohran Mamdani defended on Thursday the federal government’s involvement in prosecuting subway crimes, even as civil rights groups accused his administration of lending support to President Donald Trump’s tough-on-crime agenda. Speaking to NY1&#8217;s Errol Louis on Inside City Hall, Mamdani compared the new effort to longstanding federal prosecutions of gun offenses, but sidestepped questions...<br> <a class=\"read-more\" href=\"https://www.amny.com/news/mamdani-federal-subway-crime-crackdown-jacky-liang/\">Read More</a>",
+    "published": "Fri, 18 Dec 2026 18:40:31 +0000"
+   }
+  },
+  {
+   "url": "https://www.dailywire.com/news/brooklyn-judge-releases-15-year-old-charged-in-jacky-liang-murder",
+   "fetched_at": "2026-12-18T23:27:42+00:00",
+   "status": 200,
+   "final_url": "https://www.dailywire.com/news/brooklyn-judge-releases-15-year-old-charged-in-jacky-liang-murder",
+   "content_type": "text/html",
+   "sha256": "b125e68e6c837a24815ee258ac502a3118b71a5b194a3e28d0f5c2a83c20ee98",
+   "stored": true,
+   "kind": "article",
+   "outlet": "Daily Wire",
+   "lean": "right",
+   "found_on": "https://www.dailywire.com/feeds/rss.xml",
+   "feed_item": {
+    "title": "Mom Brings Chinese Prop To Court As Judge Rules On Thug Daughter’s Release In Subway Stomping Case",
+    "link": "https://www.dailywire.com/news/brooklyn-judge-releases-15-year-old-charged-in-jacky-liang-murder",
+    "summary": "The 15-year-old girl arrested in connection with the brutal subway attack that killed Chinese immigrant Jacky Liang has been released from custody. Yana Jackson faces misdemeanor charges in connection with the fatal attack on the 42-year-old chef at a Brooklyn subway station last month. Brooklyn Family Court Judge Raymi Ramseur-Ushe ruled Thursday that Jackson may ...",
+    "published": "Fri, 18 Dec 2026 06:05:48 GMT"
+   }
+  },
+  {
+   "url": "https://www.dailywire.com/news/new-york-dems-walk-on-eggshells-in-jacky-liang-eulogies-food-for-thought",
+   "fetched_at": "2026-12-18T23:27:40+00:00",
+   "status": 200,
+   "final_url": "https://www.dailywire.com/news/new-york-dems-walk-on-eggshells-in-jacky-liang-eulogies-food-for-thought",
+   "content_type": "text/html",
+   "sha256": "0a31b7f1ad47b23ba726c05a14e225adef7abd100ca620c6fb55c6100ab57dc9",
+   "stored": true,
+   "kind": "article",
+   "outlet": "Daily Wire",
+   "lean": "right",
+   "found_on": "https://www.dailywire.com/feeds/rss.xml",
+   "feed_item": {
+    "title": "New York Dems Walk On Eggshells In Jacky Liang Eulogies: ‘Food For Thought’",
+    "link": "https://www.dailywire.com/news/new-york-dems-walk-on-eggshells-in-jacky-liang-eulogies-food-for-thought",
+    "summary": "New York’s top Democratic officials gathered Friday to eulogize Jacky Liang, but their speeches largely avoided the central question hanging over his killing: what will be done to prevent another attack, and how will those responsible be held accountable? Mayor Zohran Mamdani, Gov. Kathy Hochul, and Attorney General Letitia James offered condolences to Liang’s family ...",
+    "published": "Fri, 18 Dec 2026 12:38:18 GMT"
+   }
+  },
+  {
+   "url": "https://www.foxnews.com/us/former-cia-officer-shares-nyc-subway-safety-playbook-fatal-attack-brooklyn-chef-jacky-liang",
+   "fetched_at": "2026-12-18T23:27:36+00:00",
+   "status": 200,
+   "final_url": "https://www.foxnews.com/us/former-cia-officer-shares-nyc-subway-safety-playbook-fatal-attack-brooklyn-chef-jacky-liang",
+   "content_type": "text/html",
+   "sha256": "e787cb9a0e7c23899f93241b3d9806750f5985dbd37b50d0c24911cc2395dfef",
+   "stored": true,
+   "kind": "article",
+   "outlet": "Fox News US",
+   "lean": "right",
+   "found_on": "https://moxie.foxnews.com/google-publisher/us.xml",
+   "feed_item": {
+    "title": "Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang",
+    "link": "https://www.foxnews.com/us/former-cia-officer-shares-nyc-subway-safety-playbook-fatal-attack-brooklyn-chef-jacky-liang",
+    "summary": "Former CIA Officer Matt Osborne says New York City subway riders should focus on &quot;awareness, not fear&quot; after a fatal Brooklyn platform beating.",
+    "published": "Thu, 17 Dec 2026 19:33:24 -0500"
+   }
+  },
+  {
+   "url": "https://www.nbcnewyork.com/bronx/subway-killing-nyc-fordham-road-rockefeller-plaza/6585959/",
+   "fetched_at": "2026-12-18T23:28:13+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnewyork.com/bronx/subway-killing-nyc-fordham-road-rockefeller-plaza/6585959/",
+   "content_type": "text/html",
+   "sha256": "1e94d5001dce9f14885439c8e6f7ec88a63f5d0a9afe5d8cbf5bbf2564c3c6e1",
+   "stored": true,
+   "kind": "article",
+   "outlet": "NBC New York",
+   "lean": "center",
+   "found_on": "https://www.nbcnewyork.com/news/local/feed/",
+   "feed_item": {
+    "title": "Person of interest in Bronx subway killing nabbed trying to catch Newark flight",
+    "link": "https://www.nbcnewyork.com/bronx/subway-killing-nyc-fordham-road-rockefeller-plaza/6585959/",
+    "summary": "<p class=\"wp-block-paragraph\">A person of interest has been taken into custody in connection with the deadly stabbing of a 37-year-old subway rider at a Bronx station earlier this month, police said Thursday. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Law enforcement sources say the 23-year-old person of interest was trying to board an international flight to Guyana at Newark Airport when he was apprehended. Members of the U.S. Marshals Service in New Jersey and the NYPD&#8217;s Bronx violent felony squad made the arrest.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The person is awaiting extradition back to New York.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Authorities had been looking for the stabber since the Dec. 4 killing at Fordham Road. Police sources say the incident began with two couples arguing at the Rockefeller Plaza subway station that afternoon.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The four rode the same train from Midtown to the Bronx, where they got off at Fordham Road, police sources said. They were standing on the platform when one of the men stabbed another in the chest.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The victim made it up to street level, where he stumbled outside and collapsed, surveillance video obtained by NBC New York showed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It wasn&#8217;t clear what sparked the argument. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The Dec. 4 stabbing death came the same day Jacky Liang, the 42-year-old beaten in a Brooklyn subway station late last month, triggering global outrage, died. His funeral is scheduled for Friday. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Recent high-profile incidents like those and a hammer attack at Rockefeller Center&#8217;s subway station just this week <a href=\"https://www.nbcnewyork.com/new-york-city/jacky-liang-case-update-nyc-subway-beating-funeral/6585406/\" target=\"_blank\" rel=\"noopener\">are eroding public trust in the system, transit authorities acknowledge. </a></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>",
+    "published": "Thu, Dec 17 2026 12:32:24 PM"
+   }
+  },
+  {
+   "url": "https://www.nbcnewyork.com/brooklyn/jacky-liang-case-update-girl-release-subway-beating-death/6585843/",
+   "fetched_at": "2026-12-18T23:28:15+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnewyork.com/brooklyn/jacky-liang-case-update-girl-release-subway-beating-death/6585843/",
+   "content_type": "text/html",
+   "sha256": "02d695946456be436929d3a6f3c596b89005e61a168a4dd2b454c87ff4a78dfd",
+   "stored": true,
+   "kind": "article",
+   "outlet": "NBC New York",
+   "lean": "center",
+   "found_on": "https://www.nbcnewyork.com/news/local/feed/",
+   "feed_item": {
+    "title": "15-year-old girl tied to Jacky Liang subway death released to her mother's custody",
+    "link": "https://www.nbcnewyork.com/brooklyn/jacky-liang-case-update-girl-release-subway-beating-death/6585843/",
+    "summary": "<p class=\"wp-block-paragraph\">The <a href=\"https://www.nbcnewyork.com/brooklyn/why-jacky-liang-attack-nyc-subway-beating-death-brooklyn/6583373/\" target=\"_blank\" rel=\"noopener\">15-year-old girl charged in connection with the deadly subway attack </a>on Brooklyn chef Jacky Liang was ordered to be released and will be allowed to live with her mother as she awaits trial, a judge ruled on Thursday.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The girl is not accused of participating in the beating that caused Jie Cai &#8220;Jacky&#8221; Liang’s death, but city attorneys argue she <a href=\"https://www.nbcnewyork.com/brooklyn/girl-involved-nyc-subway-fight-chef-death-remain-behind-bars/6584077/\" target=\"_blank\" rel=\"noopener\">escalated the confrontation that precipitated it</a>. She is accused of jumping a turnstile to board the train without paying, as well as menacing and attempted assault, all misdemeanors.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Her attorney has argued repeatedly that she be released to her mother in Connecticut pending trial, arguing she faces much lesser charges than the murder offenses levied against the 17-year-old boy and then-12-year-old boy seen on video punching and stomping on Liang&#8217;s head as he lay unconscious on the ground. The attorney said her client had nothing to do with Liang&#8217;s death because she never left the subway car, while the fatal attack occurred on the platform.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The girl must stay at her family&#8217;s home in Stamford unless otherwise accompanied by her mother or a guardian, the judge ruled. She is only allowed to leave her home for reasons like work, medical appointments or school-related outings. She will be homeschooled and monitored by a program called Good Shepard, which would report to the court if any violations of the rules are found. </p>\n\n\n\n<p class=\"wp-block-paragraph\">“Do you know what you need to do?” the judge asked the girl.</p>\n\n\n\n<p class=\"wp-block-paragraph\">“Stay home and remain in school,&#8221; she responded, adding, “And not come here,” referring to Brooklyn.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The teen had been held at a non-secure detention facility for 10 days after turning herself in to police. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Her family didn’t comment as they exited the courthouse, though her mother said earlier in the day, &#8220;She ain’t a murderer. She didn’t touch nobody.”</p>\n\n\n\n<p class=\"wp-block-paragraph\">The girl, who concealed her face with the hood of her puffy coat as she left, is due back in court in January.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Her lawyer, Robert Marinelli, argued that she be excused for that hearing or at least be allowed to attend virtually, as the scene outside court, where protesters gathered Thursday, could prove “very difficult” and “unpleasant for many people.”</p>\n\n\n\n<p class=\"wp-block-paragraph\">The judge said she would consider the request closer to the date and after reviewing reports of the girl&#8217;s conduct while she&#8217;s released.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The family court judge on Dec. 11 had agreed the girl did not instigate the <a href=\"https://www.nbcnewyork.com/brooklyn/why-jacky-liang-attack-nyc-subway-beating-death-brooklyn/6583373/\">subway confrontation</a> that led to the beating death of the Chinese chef, and left the door open to the possibility she could still go home before her trial.</p>\n\n\n\t\t\t<div class=\"recirc-module\">\n\t\t\t<h3 class=\"recirc__heading\">More coverage</h3>\n\t\t\t<p class=\"recirc__subheading\"></p>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"recirc__post\">\n\t\t\t\t\t<div class=\"post__wrap\">\n\t\t\t\t\t\t<div class=\"post__image-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"What happened on the subway? How the attack on Jie Cai ‘Jacky&apos; Liang unfolded\" href=\"https://www.nbcnewyork.com/brooklyn/why-jacky-liang-attack-nyc-subway-beating-death-brooklyn/6583373/\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img alt=\"\" class=\"post__image\" srcset=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=130&amp;h=73&amp;crop=1&amp;strip=all 130w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=170&amp;h=96&amp;crop=1&amp;strip=all 170w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=210&amp;h=118&amp;crop=1&amp;strip=all 210w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=250&amp;h=141&amp;crop=1&amp;strip=all 250w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=290&amp;h=163&amp;crop=1&amp;strip=all 290w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=330&amp;h=186&amp;crop=1&amp;strip=all 330w\" src=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all\" loading=\"lazy\" sizes=\"(min-width: 768px) 166px, 124px\" />\n\t\t\t\t\t\t\t\t</a>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"format-icon format-icon--video\"></span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div class=\"post__text\">\n\t\t\t\t\t\t\t<div class=\"post__meta\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Brooklyn\" class=\"post__tag\" href=\"https://www.nbcnewyork.com/tag/brooklyn/\">Brooklyn</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"post__date post__date--has-category\">\n\t\t\t\t\t\t\t\t\t\t<time class=\"entry-date published\" datetime=\"2026-12-10T15:09:40+00:00\">Dec 10</time>\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h3 class=\"post__title\">\n\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"What happened on the subway? How the attack on Jie Cai ‘Jacky&apos; Liang unfolded\" class=\"post__title--link\" href=\"https://www.nbcnewyork.com/brooklyn/why-jacky-liang-attack-nyc-subway-beating-death-brooklyn/6583373/\">\n\t\t\t\t\t\t\t\t\t\tWhat happened on the subway? How the attack on Jie Cai ‘Jacky&#039; Liang unfolded\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</h3>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"recirc__post\">\n\t\t\t\t\t<div class=\"post__wrap\">\n\t\t\t\t\t\t<div class=\"post__image-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Is it enough? NYPD floods subways with 300 extra cops amid Jacky Liang death fallout\" href=\"https://www.nbcnewyork.com/new-york-city/jacky-liang-case-update-nyc-subway-beating-funeral/6585406/\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img alt=\"\" class=\"post__image\" srcset=\"https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=130&amp;h=73&amp;crop=1&amp;strip=all 130w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=170&amp;h=96&amp;crop=1&amp;strip=all 170w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=210&amp;h=118&amp;crop=1&amp;strip=all 210w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=250&amp;h=141&amp;crop=1&amp;strip=all 250w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=290&amp;h=163&amp;crop=1&amp;strip=all 290w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=330&amp;h=186&amp;crop=1&amp;strip=all 330w\" src=\"https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all\" loading=\"lazy\" sizes=\"(min-width: 768px) 166px, 124px\" />\n\t\t\t\t\t\t\t\t</a>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"format-icon format-icon--video\"></span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div class=\"post__text\">\n\t\t\t\t\t\t\t<div class=\"post__meta\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"New York City\" class=\"post__tag\" href=\"https://www.nbcnewyork.com/tag/new-york-city/\">New York City</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"post__date post__date--has-category\">\n\t\t\t\t\t\t\t\t\t\t<time class=\"entry-date published\" datetime=\"2026-12-16T16:06:16+00:00\">Dec 16</time>\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h3 class=\"post__title\">\n\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Is it enough? NYPD floods subways with 300 extra cops amid Jacky Liang death fallout\" class=\"post__title--link\" href=\"https://www.nbcnewyork.com/new-york-city/jacky-liang-case-update-nyc-subway-beating-funeral/6585406/\">\n\t\t\t\t\t\t\t\t\t\tIs it enough? NYPD floods subways with 300 extra cops amid Jacky Liang death fallout\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</h3>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\n\n\n<p class=\"wp-block-paragraph\">Lawyers for the city had argued for her to remain in custody, saying she is a chronic runaway who made frequent trips to New York to visit her boyfriend, the 17-year-old who is charged with killing Liang. He has pleaded not guilty to murder and other charges and is being tried as an adult; a judge remanded him last week.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In the girl&#8217;s case, Judge Raymi Ramseur-Usher previously said she&#8217;d consider release if her lawyers and family could show she&#8217;d receive appropriate services in Connecticut, including curfew monitoring. The judge had concerns about releasing the teen without proper oversight in place that could put her at risk of failing to return to court to face charges.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The girl has been reported missing 10 times in six months, according to information cited by the judge. She was also under supervision by a probation office in Connecticut although the nature of her case there has not been made public.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Two other youths are accused of chasing Liang off the train and pummeling him on the platform. One of them, a 13-year-old boy who was 12 at the time of the Nov. 25 attack, is also having his case handled in family court.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Liang, 42, spent more than a week in the hospital before his Dec. 4 death. The beating triggered global outrage and rattled Asian American communities, while also reviving concerns about safety in the New York City subway system at the height of the holiday tourism season. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Thousands are expected to mourn Liang at a funeral on Friday. He came to the U.S. in 2022 and worked long hours as a chef at various Chinese restaurants in Brooklyn in order to send money to his family in China, including an 11-year-old son. He had dreams of opening his own restaurant, his cousin said.</p>",
+    "published": "Thu, Dec 17 2026 07:14:11 AM"
+   }
+  },
+  {
+   "url": "https://www.nbcnewyork.com/brooklyn/mamdani-hochul-speak-brooklyn-funeral-subway-attack-victim-jacky-liang/6586242/",
+   "fetched_at": "2026-12-18T23:28:12+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnewyork.com/brooklyn/mamdani-hochul-speak-brooklyn-funeral-subway-attack-victim-jacky-liang/6586242/",
+   "content_type": "text/html",
+   "sha256": "4e5e70b36c299bb96f5a823ab5e8bb5b809f7c098ca9bc49e650505be2042981",
+   "stored": true,
+   "kind": "article",
+   "outlet": "NBC New York",
+   "lean": "center",
+   "found_on": "https://www.nbcnewyork.com/news/local/feed/",
+   "feed_item": {
+    "title": "Family, NY officials mourn subway attack victim Jacky Liang at Brooklyn funeral",
+    "link": "https://www.nbcnewyork.com/brooklyn/mamdani-hochul-speak-brooklyn-funeral-subway-attack-victim-jacky-liang/6586242/",
+    "summary": "<p class=\"wp-block-paragraph\">Jie Cai &#8220;Jacky&#8221; Liang, the Chinese chef who was fatally beaten in a New York City subway station, was mourned Friday as a devoted family man who toiled long days and nights in kitchens to achieve his American dream of opening his own restaurant.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Liang died Dec. 4 after spending several days hospitalized with severe head trauma from a brutal attack that led to arrests of three youths and struck a nerve with Asian Americans in New York City and beyond. He was 42.</p>\n\n\n\n<p class=\"wp-block-paragraph\">His funeral in Brooklyn drew a large crowd of family, politicians and people who never met Liang but said his story — that of a hardworking immigrant trying to better his life — resonated with them.</p>\n\n\n\n\n\n\n\n<p class=\"wp-block-paragraph\">“I am so heartbroken that his devotion to New York was repaid with such cruelty. Jacky deserves so much better, and I am heartbroken that so many of our Asian American neighbors saw themselves, their families and their deepest fears reflected in the horror of Jacky’s killing,” Mayor Zohran Mamdani said.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Liang arrived in the U.S. in 2022, working in Chinese eateries with the hope of eventually opening a restaurant with his cousin. The pair amassed kitchen equipment and began selling changfen, a Cantonese dim sum staple of steamed rice noodle rolls, along a busy avenue in Brooklyn, according to the cousin, Jimmy Wu.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Eventually, Liang wanted to return home to China to learn how to cook more dishes, then come back to save up money for a vehicle for the business, his cousin said.</p>\n\n\n\n<p class=\"wp-block-paragraph\">“When you come here, when you work hard, when you follow our rules — you deserve to be safe,” said Gov. Kathy Hochul.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A large photo of Liang, framed by flowers, was placed outside the Wan Shou Funeral Home, with a steady stream of family members and others at the memorial that included blessings from monks. A private family viewing will take place before Liang is buried on Staten Island, a family lawyer said.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Liang&#8217;s family has traveled from China for the funeral</h2>\n\n\n\n<p class=\"wp-block-paragraph\">The memorial unfolded inside and outside a funeral home in a pocket of the borough that has long been the landing spot for waves of immigrants to New York City and is now home to a fast-growing Chinese community.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Steve Mei, a Brooklyn resident, was among the crowd. He said he wanted to support Liang&#8217;s family.</p>\n\n\n\n<p class=\"wp-block-paragraph\">“I think as New Yorkers, it’s a hurtful, devastating attack,” he said. “Jacky being an immigrant, being in the service industry and using the subway, it’s just like a reflection of a lot of the pain and &#8230; this could have been any of us. How do we make sure that we support Jacky and his family, but also come together as New Yorkers.”</p>\n\n\n\n<p class=\"wp-block-paragraph\">People trickling into the funeral home early Friday were guided through a viewing room lined with wreaths of white and yellow flowers and toward Liang&#8217;s casket, with ushers instructing them to bow slowly three times before making way for others. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Liang was dressed in a black suit and tie with a white shirt. A black baseball cap was placed near his head along with other mementos sealed in plastic, including a gold watch. Two Buddhist monks in yellow robes tapped wooden percussion instruments known as wooden fish in a rite meant to guide him into the next life.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Following the public viewing and speakers in the morning, Liang’s family will hold a private funeral viewing and casket closing, including for relatives who traveled from China. Liang was from Enping, Guangdong province, in China, and the family arranged the funeral rites with the assistance of The New York Enping Association.</p>\n\n\n\n<h2 class=\"wp-block-heading\">The caught-on-camera attack has sparked protest as Asian Americans speak out</h2>\n\n\n\n<p class=\"wp-block-paragraph\">The Nov. 25 attack, captured by security cameras and bystander video, unfolded just before midnight as Liang was heading home on the train from work. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Two boys, a 17-year-old and a 13-year-old who was 12 at the time of the attack, are accused of chasing Liang off the train and pummeling him on a subway platform. The older boy has been charged with murder and has pleaded not guilty, while the younger boy is facing charges in family court. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A 15-year-old girl was also arrested. She is not accused of participating in the fatal beating, though city attorneys argue she escalated the confrontation. She was released from custody this week.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As footage and news of the fatal assault spread, many Asian Americans have attended rallies and recounted their own stories of harassment or feeling unsafe in public, as some worry about a return of the racism that followed the COVID-19 pandemic. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Russell Jeung, a professor of Asian American studies at San Francisco State University and a co-founder of Stop AAPI Hate, said it was understandable that many Asian Americans saw Liang’s death through the lens of race after experiencing anti-Asian racism during the pandemic.</p>\n\n\n\n<p class=\"wp-block-paragraph\">After last week’s protests, Jeung said Liang’s case “might become a symbol” of “public safety, immigrant dignity and our unity.”</p>\n\n\n\n<p class=\"wp-block-paragraph\">New York increased its National Guard and police presence in the subway following the attack, though the federal government has floated the idea of sending additional law enforcement to the city. State and city officials have been resistant to a federal surge.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>Associated Press journalists Dave Collins and Nancy Jiang contributed to this report.</em></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n<p><i>This story uses functionality that may not work in our app. <a href=\"https://www.nbcnewyork.com/brooklyn/mamdani-hochul-speak-brooklyn-funeral-subway-attack-victim-jacky-liang/6586242/\">Click here</a> to open the story in your web browser.</i></p>",
+    "published": "Fri, Dec 18 2026 05:00:00 AM"
+   }
+  },
+  {
+   "url": "https://www.nbcnewyork.com/new-york-city/jacky-liang-case-update-nyc-subway-beating-funeral/6585406/",
+   "fetched_at": "2026-12-18T23:28:18+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnewyork.com/new-york-city/jacky-liang-case-update-nyc-subway-beating-funeral/6585406/",
+   "content_type": "text/html",
+   "sha256": "d36aca05f8e71ebdd2b41b462ea5008dd6a95b567542d7d579f0e408220f9425",
+   "stored": true,
+   "kind": "article",
+   "outlet": "NBC New York",
+   "lean": "center",
+   "found_on": "https://www.nbcnewyork.com/news/local/feed/",
+   "feed_item": {
+    "title": "Is it enough? NYPD floods subways with 300 extra cops amid Jacky Liang death fallout",
+    "link": "https://www.nbcnewyork.com/new-york-city/jacky-liang-case-update-nyc-subway-beating-funeral/6585406/",
+    "summary": "<p class=\"wp-block-paragraph\">Outcry over safety in the country&#8217;s largest subway system continues to <a href=\"https://www.nbcnewyork.com/new-york-city/deadly-subway-attack-hochul-more-police-subway-mamdani-disagrees/6585206/\" target=\"_blank\" rel=\"noopener\">spawn calls for new protections </a><a href=\"https://www.nbcnewyork.com/brooklyn/why-jacky-liang-attack-nyc-subway-beating-death-brooklyn/6583373/\" target=\"_blank\" rel=\"noopener\">following the beating death of 42-year-old Brooklyn chef Jacky Liang</a>, video of which has not only shocked New York City but also reverberated around the globe.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The NYPD had announced late last month that it would push an additional 100 cops into the system &#8212; a number that rose Wednesday to 300 total, the head of the MTA said. Deployment has been accelerated as well: Rookie officers that were supposed to join the Transit Bureau in February will be getting a head start, as they will start patrolling stations in the days leading up to Christmas. </p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;These officers are being moved to their permanent assignment a month early to ensure that we are being responsive to the concerns that New Yorkers have put forward,&#8221; said Mayor Zohran Mamdani.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Already, the Transit Bureau has more than 2,500 officers assigned to the city&#8217;s 472-station subway system. Some leaders say while the additional police are welcome, it is not a permanent solution to address fears.</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;This is what happens after every tragedy. We saw this happen after Michelle Go. And then after a couple of months, it goes away. And then we’re seeing it again with Jacky Liang,&#8221; said Assemblymember Grace Lee.</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;Yes, more cops on the subway, fine. The governor and the mayor have delivered, but the MTA has to take its own actions to harden the subway system,&#8221; said State Sen. John Liu.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The <a href=\"https://www.nbcnewyork.com/new-york-city/deadly-subway-attack-hochul-more-police-subway-mamdani-disagrees/6585206/\" target=\"_blank\" rel=\"noopener\">numbers have become a point of disagreement between the state and city&#8217;s top leaders. </a>A day ago, Gov. Kathy Hochul held a press conference to announce the rollout of new, modernized subway gates to deter turnstile-hoppers, which allegedly include the three young people now facing charges in Liang&#8217;s killing. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The push for a law enforcement surge, or, as Hochul alternatively proposed, hiring more police to the force, comes even as city statistics show declining crime since the worst years of the COVID pandemic. </p>\n\n\n\n<p class=\"wp-block-paragraph\">MTA Chairman and CEO Janno Lieber acknowledged that recent high-profile incidents, including Liang&#8217;s death, and <a href=\"https://www.nbcnewyork.com/manhattan/hammer-suspect-attack-men-midtown-manhattan/6584919/\" target=\"_blank\" rel=\"noopener\">the hammer attack in the Rockefeller Center station this week</a> have shaken riders&#8217; confidence.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Speaking ahead of an unrelated board hearing Wednesday, Lieber said, &#8220;Everybody wants to see more cops in the system. The numbers don’t mean much when people don’t feel safe.&#8221;</p>\n\n\n\t\t\t<div class=\"recirc-module\">\n\t\t\t<h3 class=\"recirc__heading\">More coverage</h3>\n\t\t\t<p class=\"recirc__subheading\"></p>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"recirc__post\">\n\t\t\t\t\t<div class=\"post__wrap\">\n\t\t\t\t\t\t<div class=\"post__image-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"What happened on the subway? How the attack on Jie Cai ‘Jacky&apos; Liang unfolded\" href=\"https://www.nbcnewyork.com/brooklyn/why-jacky-liang-attack-nyc-subway-beating-death-brooklyn/6583373/\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img alt=\"\" class=\"post__image\" srcset=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=130&amp;h=73&amp;crop=1&amp;strip=all 130w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=170&amp;h=96&amp;crop=1&amp;strip=all 170w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=210&amp;h=118&amp;crop=1&amp;strip=all 210w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=250&amp;h=141&amp;crop=1&amp;strip=all 250w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=290&amp;h=163&amp;crop=1&amp;strip=all 290w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=330&amp;h=186&amp;crop=1&amp;strip=all 330w\" src=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-10-5.jpg?quality=85&amp;strip=all\" loading=\"lazy\" sizes=\"(min-width: 768px) 166px, 124px\" />\n\t\t\t\t\t\t\t\t</a>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"format-icon format-icon--video\"></span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div class=\"post__text\">\n\t\t\t\t\t\t\t<div class=\"post__meta\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Brooklyn\" class=\"post__tag\" href=\"https://www.nbcnewyork.com/tag/brooklyn/\">Brooklyn</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"post__date post__date--has-category\">\n\t\t\t\t\t\t\t\t\t\t<time class=\"entry-date published\" datetime=\"2026-12-10T15:09:40+00:00\">Dec 10</time>\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h3 class=\"post__title\">\n\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"What happened on the subway? How the attack on Jie Cai ‘Jacky&apos; Liang unfolded\" class=\"post__title--link\" href=\"https://www.nbcnewyork.com/brooklyn/why-jacky-liang-attack-nyc-subway-beating-death-brooklyn/6583373/\">\n\t\t\t\t\t\t\t\t\t\tWhat happened on the subway? How the attack on Jie Cai ‘Jacky&#039; Liang unfolded\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</h3>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"recirc__post\">\n\t\t\t\t\t<div class=\"post__wrap\">\n\t\t\t\t\t\t<div class=\"post__image-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"After deadly attack, Hochul wants more cops in subways. Mamdani says NYC has enough.\" href=\"https://www.nbcnewyork.com/new-york-city/deadly-subway-attack-hochul-more-police-subway-mamdani-disagrees/6585206/\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img alt=\"\" class=\"post__image\" srcset=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=130&amp;h=73&amp;crop=1&amp;strip=all 130w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=170&amp;h=96&amp;crop=1&amp;strip=all 170w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=210&amp;h=118&amp;crop=1&amp;strip=all 210w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=250&amp;h=141&amp;crop=1&amp;strip=all 250w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=290&amp;h=163&amp;crop=1&amp;strip=all 290w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=330&amp;h=186&amp;crop=1&amp;strip=all 330w\" src=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all\" loading=\"lazy\" sizes=\"(min-width: 768px) 166px, 124px\" />\n\t\t\t\t\t\t\t\t</a>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"format-icon format-icon--video\"></span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div class=\"post__text\">\n\t\t\t\t\t\t\t<div class=\"post__meta\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Transit\" class=\"post__tag\" href=\"https://www.nbcnewyork.com/tag/transit/\">Transit</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"post__date post__date--has-category\">\n\t\t\t\t\t\t\t\t\t\t<time class=\"entry-date published\" datetime=\"2026-12-15T23:51:00+00:00\">Dec 15</time>\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h3 class=\"post__title\">\n\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"After deadly attack, Hochul wants more cops in subways. Mamdani says NYC has enough.\" class=\"post__title--link\" href=\"https://www.nbcnewyork.com/new-york-city/deadly-subway-attack-hochul-more-police-subway-mamdani-disagrees/6585206/\">\n\t\t\t\t\t\t\t\t\t\tAfter deadly attack, Hochul wants more cops in subways. Mamdani says NYC has enough.\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</h3>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"recirc__post\">\n\t\t\t\t\t<div class=\"post__wrap\">\n\t\t\t\t\t\t<div class=\"post__image-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"17-year-old in Jacky Liang death pleads not guilty to murder, will be tried as an adult\" href=\"https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img alt=\"\" class=\"post__image\" srcset=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-11-4.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=130&amp;h=73&amp;crop=1&amp;strip=all 130w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-11-4.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=170&amp;h=96&amp;crop=1&amp;strip=all 170w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-11-4.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=210&amp;h=118&amp;crop=1&amp;strip=all 210w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-11-4.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=250&amp;h=141&amp;crop=1&amp;strip=all 250w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-11-4.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=290&amp;h=163&amp;crop=1&amp;strip=all 290w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-11-4.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=330&amp;h=186&amp;crop=1&amp;strip=all 330w\" src=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-11-4.jpg?quality=85&amp;strip=all\" loading=\"lazy\" sizes=\"(min-width: 768px) 166px, 124px\" />\n\t\t\t\t\t\t\t\t</a>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"format-icon format-icon--video\"></span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div class=\"post__text\">\n\t\t\t\t\t\t\t<div class=\"post__meta\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Crime and Courts\" class=\"post__tag\" href=\"https://www.nbcnewyork.com/tag/crime-and-courts/\">Crime and Courts</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"post__date post__date--has-category\">\n\t\t\t\t\t\t\t\t\t\t<time class=\"entry-date published\" datetime=\"2026-12-14T11:42:47+00:00\">Dec 14</time>\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h3 class=\"post__title\">\n\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"17-year-old in Jacky Liang death pleads not guilty to murder, will be tried as an adult\" class=\"post__title--link\" href=\"https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/\">\n\t\t\t\t\t\t\t\t\t\t17-year-old in Jacky Liang death pleads not guilty to murder, will be tried as an adult\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</h3>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\n\n\n<p class=\"wp-block-paragraph\">Patrolling the city&#8217;s subways is difficult given the system&#8217;s expansive layout, with hundreds of stations each containing multiple entrances. About 600 trains operate in the system each day, with more than 6,500 linked railcars hurtling through a network that carries millions of people daily and runs 24/7.</p>\n\n\n\n<p class=\"wp-block-paragraph\">President Donald Trump, a New York City native, and U.S. Attorney General Todd Blanche have pressed for more action. Blanche, in a letter to Mamdani, said the increased patrols were “insufficient” and offered to send federal law enforcement resources to the city. Both Mamdani and Hochul have resisted such federal interventions.</p>\n\n\n\n<p class=\"wp-block-paragraph\">To Hochul&#8217;s suggestion that the NYPD needs more cops on the force, Mamdani says the current size is &#8220;one that can deliver.&#8221; For now, some resources are being reallocated. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Meanwhile, Liang&#8217;s funeral is scheduled for Friday in Brooklyn. Thousands are expected to watch a livestream. Community members and elected leaders were set to hold a candlelight vigil to honor Liang Wednesday night, while calling on lawmakers to make changes in order to prevent similar tragedies from happening again.</p>\n\n\n<div data-react-component=\"VideoPlaylist\" data-props=\"{&quot;accountId&quot;:&quot;Yh1nAC&quot;,&quot;autoplay&quot;:false,&quot;placeholder&quot;:true,&quot;brand&quot;:&quot;nbc&quot;,&quot;host&quot;:&quot;nbcnewyork.com&quot;,&quot;twitter&quot;:&quot;nbcnewyork&quot;,&quot;callLetters&quot;:&quot;WNBC&quot;,&quot;station&quot;:&quot;NBC NEW YORK&quot;,&quot;excludeEndCard&quot;:false,&quot;islead&quot;:false,&quot;fastSchedule&quot;:[],&quot;videos&quot;:[{&quot;mediaId&quot;:&quot;uUUvWgr7Ws6t&quot;,&quot;poster&quot;:&quot;https:\\/\\/media.nbcnewyork.com\\/2026\\/12\\/53464225869-1080pnbcstations.jpg?quality=85&amp;strip=all&amp;resize=850%2C478&quot;,&quot;title&quot;:&quot;50 more NYC subway stations to get modern fare gates&quot;,&quot;url&quot;:&quot;https:\\/\\/www.nbcnewyork.com\\/video\\/on-air\\/as-seen-on\\/50-more-nyc-subway-stations-to-get-modern-fare-gates\\/6585253\\/&quot;,&quot;videoContentId&quot;:&quot;1:2:6585253&quot;,&quot;videoId&quot;:&quot;2524124739708&quot;,&quot;isLivestream&quot;:&quot;&quot;,&quot;isFast&quot;:&quot;&quot;,&quot;m3uPid&quot;:&quot;&quot;,&quot;mp4Url&quot;:&quot;https:\\/\\/prodamdlim.akamaized.net\\/NBCU_LM_VMS_WNBC\\/793\\/959\\/53464225869-1080pnbcnews6m.mp4&quot;,&quot;m3u8Url&quot;:&quot;&quot;,&quot;catNames&quot;:{&quot;1444&quot;:&quot;On Air&quot;,&quot;1445&quot;:&quot;As Seen On&quot;,&quot;931727&quot;:&quot;New York City news&quot;},&quot;tagNames&quot;:{&quot;659906&quot;:&quot;As seen on&quot;,&quot;1575&quot;:&quot;MTA&quot;,&quot;107&quot;:&quot;New York City&quot;,&quot;5573&quot;:&quot;Transit&quot;},&quot;contentSource&quot;:&quot;NBC&quot;,&quot;sentiment&quot;:&quot;Neutral&quot;,&quot;topic&quot;:&quot;&quot;,&quot;origination&quot;:&quot;WNBC&quot;,&quot;sponsorName&quot;:&quot;&quot;,&quot;datePublished&quot;:&quot;2026-12-15T20:33:07&quot;,&quot;duration&quot;:182,&quot;syndicated_id&quot;:&quot;&quot;,&quot;videoSport&quot;:&quot;&quot;,&quot;videoLeague&quot;:&quot;&quot;,&quot;videoTeam&quot;:&quot;&quot;,&quot;show&quot;:&quot;&quot;,&quot;event&quot;:&quot;&quot;,&quot;genre&quot;:&quot;&quot;,&quot;originCallLetters&quot;:&quot;WNBC&quot;,&quot;canonicalUrl&quot;:&quot;https:\\/\\/www.nbcnewyork.com\\/video\\/on-air\\/as-seen-on\\/50-more-nyc-subway-stations-to-get-modern-fare-gates\\/6585253\\/&quot;,&quot;sensitivity&quot;:[],&quot;no_external&quot;:false,&quot;disableEmbed&quot;:false}]}\"></div>\n\n\n<p class=\"wp-block-paragraph\">Two boys, a 17-year-old and a 13-year-old who was 12 at the time of the attack, are accused of chasing him off the train and beating him to death. The 17-year-old has been charged with murder and is being prosecuted as an adult. The younger boy is having his case handled in family court.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A 15-year-old girl was also arrested and is not accused of participating in the beating that caused Liang&#8217;s death, though city attorneys argue she escalated the confrontation.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Liang spent more than a week in the hospital before he died on Dec. 4. A GoFundMe campaign for his family has raised more than $12 million. </p>",
+    "published": "Wed, Dec 16 2026 11:06:16 AM"
+   }
+  },
+  {
+   "url": "https://www.nbcnewyork.com/news/local/crime-and-courts/suspect-rockefeller-center-subway-hammer-attack-federal-charges/6585633/",
+   "fetched_at": "2026-12-18T23:28:16+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnewyork.com/news/local/crime-and-courts/suspect-rockefeller-center-subway-hammer-attack-federal-charges/6585633/",
+   "content_type": "text/html",
+   "sha256": "da4cb257753058bbfbb77ad44dbf99f53f5b163a6595100ef159a9eda77f4baa",
+   "stored": true,
+   "kind": "article",
+   "outlet": "NBC New York",
+   "lean": "center",
+   "found_on": "https://www.nbcnewyork.com/news/local/feed/",
+   "feed_item": {
+    "title": "Suspect in Rockefeller Center subway station hammer attack faces federal charges",
+    "link": "https://www.nbcnewyork.com/news/local/crime-and-courts/suspect-rockefeller-center-subway-hammer-attack-federal-charges/6585633/",
+    "summary": "<p class=\"wp-block-paragraph\">The alleged <a href=\"https://www.nbcnewyork.com/manhattan/hammer-suspect-attack-men-midtown-manhattan/6584919/\">hammer-wielding suspect who attacked two people in midtown Manhattan</a> — one at the Rockefeller Center station, the other on a nearby street — was one of two people federally charged for violence in the subway system. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Prosecutors with the Southern District of New York slapped federal charges against Daniel Evans in connection with the alleged attack on a 29-year-old man on the mezzanine level of the station. The victim told NBC New York he was looking around the station for something his sister dropped when he said he was blindsided and suddenly felt what he described as a shock to his body.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Police said Evans, a repeat offender, hit the victim in the back of the head with a hammer. The blows left him with bruises and swelling on his hand, leg and face.</p>\n\n\n\t\t\t<div class=\"recirc-module\">\n\t\t\t<h3 class=\"recirc__heading\"></h3>\n\t\t\t<p class=\"recirc__subheading\"></p>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"recirc__post\">\n\t\t\t\t\t<div class=\"post__wrap\">\n\t\t\t\t\t\t<div class=\"post__image-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Hammer-wielding man arrested after alleged attacks at Rock Center subway, 46th Street\" href=\"https://www.nbcnewyork.com/manhattan/hammer-suspect-attack-men-midtown-manhattan/6584919/\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img alt=\"\" class=\"post__image\" srcset=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-12-2.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=130&amp;h=73&amp;crop=1&amp;strip=all 130w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-12-2.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=170&amp;h=96&amp;crop=1&amp;strip=all 170w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-12-2.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=210&amp;h=118&amp;crop=1&amp;strip=all 210w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-12-2.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=250&amp;h=141&amp;crop=1&amp;strip=all 250w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-12-2.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=290&amp;h=163&amp;crop=1&amp;strip=all 290w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-12-2.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=330&amp;h=186&amp;crop=1&amp;strip=all 330w\" src=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-12-2.jpg?quality=85&amp;strip=all\" loading=\"lazy\" sizes=\"(min-width: 768px) 166px, 124px\" />\n\t\t\t\t\t\t\t\t</a>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"format-icon format-icon--video\"></span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div class=\"post__text\">\n\t\t\t\t\t\t\t<div class=\"post__meta\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Manhattan\" class=\"post__tag\" href=\"https://www.nbcnewyork.com/tag/manhattan/\">Manhattan</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"post__date post__date--has-category\">\n\t\t\t\t\t\t\t\t\t\t<time class=\"entry-date published\" datetime=\"2026-12-15T04:22:00+00:00\">Dec 14</time>\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h3 class=\"post__title\">\n\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Hammer-wielding man arrested after alleged attacks at Rock Center subway, 46th Street\" class=\"post__title--link\" href=\"https://www.nbcnewyork.com/manhattan/hammer-suspect-attack-men-midtown-manhattan/6584919/\">\n\t\t\t\t\t\t\t\t\t\tHammer-wielding man arrested after alleged attacks at Rock Center subway, 46th Street\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</h3>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"recirc__post\">\n\t\t\t\t\t<div class=\"post__wrap\">\n\t\t\t\t\t\t<div class=\"post__image-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Is it enough? NYPD floods subways with 300 extra cops amid Jacky Liang death fallout\" href=\"https://www.nbcnewyork.com/new-york-city/jacky-liang-case-update-nyc-subway-beating-funeral/6585406/\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img alt=\"\" class=\"post__image\" srcset=\"https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=130&amp;h=73&amp;crop=1&amp;strip=all 130w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=170&amp;h=96&amp;crop=1&amp;strip=all 170w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=210&amp;h=118&amp;crop=1&amp;strip=all 210w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=250&amp;h=141&amp;crop=1&amp;strip=all 250w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=290&amp;h=163&amp;crop=1&amp;strip=all 290w, https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all&amp;fit=3000,2000&amp;w=330&amp;h=186&amp;crop=1&amp;strip=all 330w\" src=\"https://media.nbcnewyork.com/2026/12/GettyImages-2309039095.jpg?quality=85&amp;strip=all\" loading=\"lazy\" sizes=\"(min-width: 768px) 166px, 124px\" />\n\t\t\t\t\t\t\t\t</a>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"format-icon format-icon--video\"></span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div class=\"post__text\">\n\t\t\t\t\t\t\t<div class=\"post__meta\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"New York City\" class=\"post__tag\" href=\"https://www.nbcnewyork.com/tag/new-york-city/\">New York City</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"post__date post__date--has-category\">\n\t\t\t\t\t\t\t\t\t\t<time class=\"entry-date published\" datetime=\"2026-12-16T16:06:16+00:00\">Dec 16</time>\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h3 class=\"post__title\">\n\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Is it enough? NYPD floods subways with 300 extra cops amid Jacky Liang death fallout\" class=\"post__title--link\" href=\"https://www.nbcnewyork.com/new-york-city/jacky-liang-case-update-nyc-subway-beating-funeral/6585406/\">\n\t\t\t\t\t\t\t\t\t\tIs it enough? NYPD floods subways with 300 extra cops amid Jacky Liang death fallout\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</h3>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"recirc__post\">\n\t\t\t\t\t<div class=\"post__wrap\">\n\t\t\t\t\t\t<div class=\"post__image-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"After deadly attack, Hochul wants more cops in subways. Mamdani says NYC has enough.\" href=\"https://www.nbcnewyork.com/new-york-city/deadly-subway-attack-hochul-more-police-subway-mamdani-disagrees/6585206/\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img alt=\"\" class=\"post__image\" srcset=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=130&amp;h=73&amp;crop=1&amp;strip=all 130w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=170&amp;h=96&amp;crop=1&amp;strip=all 170w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=210&amp;h=118&amp;crop=1&amp;strip=all 210w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=250&amp;h=141&amp;crop=1&amp;strip=all 250w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=290&amp;h=163&amp;crop=1&amp;strip=all 290w, https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all&amp;fit=1200,675&amp;w=330&amp;h=186&amp;crop=1&amp;strip=all 330w\" src=\"https://media.nbcnewyork.com/2026/12/split-2-diagonal-1200x675-57-1.jpg?quality=85&amp;strip=all\" loading=\"lazy\" sizes=\"(min-width: 768px) 166px, 124px\" />\n\t\t\t\t\t\t\t\t</a>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"format-icon format-icon--video\"></span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t<div class=\"post__text\">\n\t\t\t\t\t\t\t<div class=\"post__meta\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"Transit\" class=\"post__tag\" href=\"https://www.nbcnewyork.com/tag/transit/\">Transit</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"post__date post__date--has-category\">\n\t\t\t\t\t\t\t\t\t\t<time class=\"entry-date published\" datetime=\"2026-12-15T23:51:00+00:00\">Dec 15</time>\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h3 class=\"post__title\">\n\t\t\t\t\t\t\t\t\t<a data-lpos=\"inline-recirc-module\" data-lid=\"After deadly attack, Hochul wants more cops in subways. Mamdani says NYC has enough.\" class=\"post__title--link\" href=\"https://www.nbcnewyork.com/new-york-city/deadly-subway-attack-hochul-more-police-subway-mamdani-disagrees/6585206/\">\n\t\t\t\t\t\t\t\t\t\tAfter deadly attack, Hochul wants more cops in subways. Mamdani says NYC has enough.\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</h3>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\n\n\n<p class=\"wp-block-paragraph\">Minutes after the Rockefeller Center subway station attack, Evans hit a 64-year-old man in the head with the hammer as he was walking on 46th Street between Sixth and Seventh Avenues near Times Square, according to police. Evans only faces federal charges in connection with the subway station attack, however.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The federal charges against Evans and Alvin Suber, who is accused of shooting a 25-year-old man in the leg during an attempted robbery at the Tremont Avenue subway station in the Bronx in November, were announced by U.S. prosecutors at a news conference in Manhattan on Wednesday. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The shooting victim survived, as did the hammer attack victims.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Both Evans and Suber were charged with violence on a mass transit system. If convicted, the two men could face up to 20 years in federal prison. </p>\n\n\n\n<p class=\"wp-block-paragraph\">An NYPD spokesperson says Evans has a documented arrest history dating back to 2007. His 15 arrests include a range of offenses, from burglary to assault on police officers, robbery, and criminal possession of stolen property. Two of the incidents happened in the transit system.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Prosecutors used an anti-terrorism law passed after the 9/11 attacks to bring charges against the two men, an unusual application of federal power that comes three weeks after a high-profile subway attack: the beating on a Brooklyn subway platform that claimed the life of Chinese immigrant Jacky Liang. </p>\n\n\n\n<p class=\"wp-block-paragraph\">“We are not going to allow serious violence to consume our subway system, and we will ensure that New Yorkers have confidence that they will be safe in their subways, and you are going to see us together upholding this commitment in the coming weeks and months,” said U.S. Attorney James M. McDonald, the top federal prosecutor in Manhattan.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Federal prosecutors typically only get involved in more serious or complex cases, such as ones involving deadly violence. In New York, for example, authorities used the law to charge Frank James, who shot 10 people on a subway train in Brooklyn in 2022, and Akayed Ullah, who detonated an explosives vest in a Manhattan station in 2017.</p>\n\n\n\n<p class=\"wp-block-paragraph\">New York Police Commissioner Jessica Tisch said the extra federal muscle is welcome because one of the challenges in fighting subway crime is dealing with repeat offenders.</p>\n\n\n\n<p class=\"wp-block-paragraph\">“The status quo is intolerable,” she said at the news conference. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A spokesperson for Gov. Kathy Hochul said in a statement that she “believes anyone who commits a violent crime must be prosecuted and held accountable to the fullest extent of the law” and she supports the coordination between federal and local authorities.</p>\n\n\n\n<p class=\"wp-block-paragraph\">An attorney for the shooting suspect could not immediately be reached for comment. The lawyer for the man accused in the hammer attack declined to comment. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Subway crime in the city is relatively low, but officials have been under pressure to boost safety following the killing of Liang, 42, who was beaten by two youths on a platform following an altercation that began on a train. A 17-year-old has been charged with murder in the case, while a 13-year-old who was 12 at the time of the killing faces charges in family court.</p>\n\n\n\n<p class=\"wp-block-paragraph\">New York has since expanded its National Guard presence throughout the subway system in response, seeking to calm concerns. The NYPD said Wednesday that it is accelerating the deployment of 200 additional officers to transit system patrols.</p>\n\n\n\n<p class=\"wp-block-paragraph\">But in a letter to Mayor Zohran Mamdani, U.S. Attorney General Todd Blanche pressed for more to be done, calling the increased patrols “insufficient” and offering to provide federal resources.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Last week Republican President Donald Trump pledged to address violent crime in a speech in which he employed especially graphic terms to decry Liang’s killing. </p>\n\n\n\n<p class=\"wp-block-paragraph\">“If they call me into New York, they wouldn’t have the problems they’ve had,” Trump said.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Mamdani’s office declined to comment Wednesday. </p>",
+    "published": "Wed, Dec 16 2026 09:17:00 PM"
+   }
+  },
+  {
+   "url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/",
+   "fetched_at": "2026-12-18T23:28:19+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/",
+   "content_type": "text/html",
+   "sha256": "6a315a09f2ce129b3cb6afb1482ac73aa0a75d8e39aa68a5d14200b202b031f7",
+   "stored": true,
+   "kind": "article",
+   "outlet": "NBC New York",
+   "lean": "center",
+   "found_on": "https://www.nbcnewyork.com/news/local/feed/",
+   "feed_item": {
+    "title": "17-year-old in Jacky Liang death pleads not guilty to murder, will be tried as an adult",
+    "link": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/",
+    "summary": "<p class=\"wp-block-paragraph\">A 17-year-old charged with murder in the <a href=\"https://www.nbcnewyork.com/brooklyn/why-jacky-liang-attack-nyc-subway-beating-death-brooklyn/6583373/\">deadly beating of a Chinese immigrant</a> in the New York City subway will be tried as an adult after a prosecutor described him Monday as the “primary antagonist” in a killing that has sparked protests and global outrage.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Naizaya Gaddist pleaded not guilty in state court in Brooklyn on Monday. He is one of two youths accused of chasing Jie Cai &#8220;Jacky&#8221; Liang off a train and pummeling him on a subway station platform on Nov. 25. The 42-year-old chef suffered severe head trauma and died in the hospital on Dec. 4, more than a week after the attack.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The teen was initially arrested on attempted murder and other charges; a Brooklyn grand jury indicted him on upgraded murder, manslaughter and assault charges after Liang&#8217;s death.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Judge Craig Walker said it was “very hard to watch” videos of Gaddist and the other youth, who was 12 years old at the time of the attack but is now 13, delivering “blow after blow, kick after kick.” Attorneys for Gaddist had argued it wasn&#8217;t clear which blow exactly caused Liang&#8217;s death.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As the video of the subway platform beating played in the courtroom, Gaddist folded his arms and lowered his head. He showed no emotion during the hearing and did not speak.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Based on the evidence that Liang suffered 10 severe blows, the judge said Gaddist&#8217;s case will proceed in the youth section of adult court. The judge said prosecutors met their burden in showing Liang suffered significant physical injury at the 17-year-old&#8217;s fists, which he said meant &#8220;this matter can not be moved to family court.&#8221;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The other minor faces charges in Brooklyn Family Court, which is reserved for children who are too young to be held criminally responsible for their actions. A hearing for the 13-year-old planned for Monday was rescheduled to a later date.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Gaddist will remain in custody until his next court date on Feb. 8. He faces 25 years to life in prison if convicted of the top charges. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The now-13-year-old, in contrast, faces an initial maximum punishment of 18 months in detention, if found responsible, though a judge could add several years to his sentence later. He remains detained as well.</p>\n\n\n\n<h2 class=\"wp-block-nbc-section-heading\">Prosecutors describe Gaddist as ‘center of everything’</h2>\n\n\n\n<p class=\"wp-block-paragraph\">Some of Liang&#8217;s relatives from China were in court as an assistant district attorney, Robert Schwartz, showed video of the attack. He argued that Gaddist started the chain of events that led to Liang&#8217;s death.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Two subway security cameras offered the most complete view yet of the encounter.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The footage showed Gaddist get on the train, run up to Liang — who was dangling by both hands from a bar over his seat — and pretend to deliver a series of punches to his exposed abdomen. Liang sits down and largely doesn&#8217;t react.</p>\n\n\n\n<p class=\"wp-block-paragraph\">“This was the ignition point, but this fuse burned longer,” Schwartz said.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The youths move to another part of the subway car for several minutes. Then Gaddist returns and performs a flip in front of Liang. A few seconds later, the youngest boy knocks Liang’s cap off his head, prompting Liang to stand up and cock his fist. The boy punches at Liang, who responds with a kick. As the train pulls into the station, Liang throws a punch at Gaddist, pushes a 15-year-old girl who was with him into the seats, and flees through the open doors.</p>\n\n\n\n<p class=\"wp-block-paragraph\">“They should have let him go, but they didn’t,” the prosecutor said. “Mr. Gaddist led the chase. He led the charge that killed Jacky Liang.”</p>\n\n\n\n<p class=\"wp-block-paragraph\">Another video taken by a bystander shows Gaddist and the younger boy hurl Liang to the floor and punch him repeatedly.</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;It was heartbreaking. I was sitting right in front of the family. They were sobbing,&#8221; said Brooklyn District Attorney Eric Gonzalez.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Liang, who had an 11-year-old son back in China, arrived in the U.S. in 2022. He worked long hours as a chef at various Chinese restaurants in Brooklyn in order to send money to his family, and even had dreams of opening his own eatery, according to his cousin.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As a member of Gaddist&#8217;s family arrived at the courthouse, she offered two middle fingers to the crowd that was there demanding justice for Liang. Shortly after, a woman yelled out at members of the family.</p>\n\n\n\n\n\n\n\n<h2 class=\"wp-block-nbc-section-heading\">Defense lawyer argued other teen landed fatal blow</h2>\n\n\n\n<p class=\"wp-block-paragraph\">Andrew Friedman, one of Gaddist’s lawyers, disputed the prosecution&#8217;s version of the events, suggesting the teens were being “lighthearted” on the subway and that Liang simply misunderstood their intentions and retaliated.</p>\n\n\n\n<p class=\"wp-block-paragraph\">He said the video wasn&#8217;t clear about how Liang landed on the ground. </p>\n\n\n\n<p class=\"wp-block-paragraph\">“Perhaps he slipped,” Friedman offered.</p>\n\n\n\n<p class=\"wp-block-paragraph\">He argued that the youngest defendant, not Gaddist, landed the fatal blow when he jumped in the air and stomped down on Liang&#8217;s neck while he was unconscious. The defense also argued Gaddist had &#8220;disengaged&#8221; at one point from the assault.  </p>\n\n\n\n<p class=\"wp-block-paragraph\">DA Gonzalez dismissed Friedman&#8217;s comments after the hearing.</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;I don’t think it’s lighthearted. I think it’s harassing behavior,” he said. “I don’t think he was confused. He thought he was going to be attacked and he got up to defend himself and wait until the car door opened so he could run away.&#8221;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The judge also disagreed with the defense, saying the 17-year-old continued to attack Liang, chasing after him when he tried to run away from the group, and even after the victim was on the ground &#8220;immobile and defenseless.&#8221;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Liang&#8217;s family didn&#8217;t comment as they left the courtroom. But their lawyer, Hugh Mo, stressed that they aren&#8217;t “seeking vengeance,” but want to see changes that address juvenile violence and improve public safety.</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;We want to send a message across America that Jacky’s death should not be in vain,&#8221; he said, standing beside Gonzalez. &#8220;We want unity. We don&#8217;t want to scapegoat. We don&#8217;t want to be partisan.&#8221;</p>\n\n\n\n<h2 class=\"wp-block-nbc-section-heading\">Teen girl also remains behind bars</h2>\n\n\n\n<p class=\"wp-block-paragraph\">A 15-year-old girl from Connecticut also arrested in the Thanksgiving Eve incident was denied release by a family court judge on Monday. The girl, who NBC News is not naming, will remain in custody at least until Thursday when all parties will return to reconsider her release.</p>\n\n\n\n<p class=\"wp-block-paragraph\">She is not accused of participating in the deadly beating, but city attorneys argued she escalated the confrontation that precipitated it. The teen faces charges of jumping a turnstile to board the train without paying, as well as menacing and attempted assault, all misdemeanors.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Her attorney, Robert Marinelli, blasted the prosecution of his client who he claims did nothing wrong. Marinelli said what is on the video is very different than what has been painted in court and in the public. He said her name has been all over and damaging not only to her, but other young people and he wants her to stop being vilified in the media and throughout the world, calling it &#8220;just not right.&#8221;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Marinelli said the claim that the teens were wilding children is not accurate, saying it was Liang who escalated the situation &#8220;time and time again.&#8221;</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;We really want her to go home today, she is charged with low level misdemeanors, she’s locked up for doing nothing wrong. Time to allow her to go home,&#8221; said Marinelli, adding that video of the incident from aboard the subway does not support the prosecution&#8217;s story.</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;It is indisputable the acts of aggression were not just the children,&#8221; he said.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\">Marinelli described the situation on the subway the night of the attack &nbsp;which he says begins with the 17-year-old doing a back flip indicating “it’s show time” which is being done a lot on subways, then the 13 year old (12 at the time of the attack) goes to shake Liang’s hand suggesting “we good”, Liang then pulls his hand towards him yanking it then the young man flips Liang’s hat. Then there is an encounter at which time the 15 year old girl comes over and she is thrown back into the chair. The grown man kicks him, throws a punch and shoves him. The video does not support their story, Marinelli argues. “It is indisputable the acts of aggression were not just the children.”&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n<div data-react-component=\"VideoPlaylist\" data-props=\"{&quot;accountId&quot;:&quot;Yh1nAC&quot;,&quot;autoplay&quot;:false,&quot;placeholder&quot;:true,&quot;brand&quot;:&quot;nbc&quot;,&quot;host&quot;:&quot;nbcnewyork.com&quot;,&quot;twitter&quot;:&quot;nbcnewyork&quot;,&quot;callLetters&quot;:&quot;WNBC&quot;,&quot;station&quot;:&quot;NBC NEW YORK&quot;,&quot;excludeEndCard&quot;:false,&quot;islead&quot;:false,&quot;fastSchedule&quot;:[],&quot;videos&quot;:[{&quot;mediaId&quot;:&quot;sIdFtkaj9EJ0&quot;,&quot;poster&quot;:&quot;https:\\/\\/media.nbcnewyork.com\\/2026\\/12\\/53391950835-1080pnbcstations.jpg?quality=85&amp;strip=all&amp;resize=850%2C478&quot;,&quot;title&quot;:&quot;Jacky Liang&apos;s family attends vigil at Brooklyn subway station&quot;,&quot;url&quot;:&quot;https:\\/\\/www.nbcnewyork.com\\/video\\/news\\/local\\/jacky-liangs-family-attends-vigil-at-brooklyn-subway-station\\/6584334\\/&quot;,&quot;videoContentId&quot;:&quot;1:2:6584334&quot;,&quot;videoId&quot;:&quot;2523847235510&quot;,&quot;isLivestream&quot;:&quot;&quot;,&quot;isFast&quot;:&quot;&quot;,&quot;m3uPid&quot;:&quot;&quot;,&quot;mp4Url&quot;:&quot;https:\\/\\/prodamdlim.akamaized.net\\/NBCU_LM_VMS_WNBC\\/529\\/294\\/53391950835-1080pnbcnews6m.mp4&quot;,&quot;m3u8Url&quot;:&quot;&quot;,&quot;catNames&quot;:{&quot;64&quot;:&quot;News&quot;,&quot;65&quot;:&quot;Local&quot;},&quot;tagNames&quot;:{&quot;659906&quot;:&quot;As seen on&quot;,&quot;151&quot;:&quot;Brooklyn&quot;,&quot;137065&quot;:&quot;Crime and Courts&quot;},&quot;contentSource&quot;:&quot;NBC&quot;,&quot;sentiment&quot;:&quot;Neutral&quot;,&quot;topic&quot;:&quot;&quot;,&quot;origination&quot;:&quot;WNBC&quot;,&quot;sponsorName&quot;:&quot;&quot;,&quot;datePublished&quot;:&quot;2026-12-12T23:29:26&quot;,&quot;duration&quot;:379,&quot;syndicated_id&quot;:&quot;&quot;,&quot;videoSport&quot;:&quot;&quot;,&quot;videoLeague&quot;:&quot;&quot;,&quot;videoTeam&quot;:&quot;&quot;,&quot;show&quot;:&quot;&quot;,&quot;event&quot;:&quot;&quot;,&quot;genre&quot;:&quot;&quot;,&quot;originCallLetters&quot;:&quot;WNBC&quot;,&quot;canonicalUrl&quot;:&quot;https:\\/\\/www.nbcnewyork.com\\/video\\/news\\/local\\/jacky-liangs-family-attends-vigil-at-brooklyn-subway-station\\/6584334\\/&quot;,&quot;sensitivity&quot;:[],&quot;no_external&quot;:false,&quot;disableEmbed&quot;:false}]}\"></div>\n\n\n<p class=\"wp-block-paragraph\">On Saturday, thousands of demonstrators turned out to rallies, marches and vigils held across the country in Liang’s honor. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Liang’s family, including his 11-year-old son, were granted emergency travel visas from China and attended a vigil at the Brooklyn subway station where he was attacked.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A funeral service for Liang is set for Friday in Brooklyn. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Liang grew up in southern China and arrived in the U.S. in 2022. He worked long hours as a chef at various Chinese restaurants in Brooklyn in order to send money back to his family in China, and even had dreams of opening his own eatery, his cousin told the AP. </p>\n\n\n\n<p class=\"wp-block-paragraph\">China’s government has demanded U.S. authorities “severely” punish the suspects.</p>\n\n\n\n<p class=\"wp-block-paragraph\">New York officials have expanded the police and National Guard presence in the city’s subway system, even as the city is on track to have its lowest yearly murder total since World War II.</p>\n<p><i>This story uses functionality that may not work in our app. <a href=\"https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/\">Click here</a> to open the story in your web browser.</i></p>",
+    "published": "Mon, Dec 14 2026 06:42:47 AM"
+   }
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
+   "fetched_at": "2026-12-18T23:27:58+00:00",
+   "status": 403,
+   "final_url": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
+   "content_type": "text/html",
+   "kind": "article",
+   "outlet": "New York Times N.Y. Region",
+   "lean": "center-left",
+   "found_on": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
+   "feed_item": {
+    "title": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
+    "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
+    "summary": "A makeshift memorial near the spot where Liang Jiecai was beaten on a Brooklyn subway platform.",
+    "published": "Fri, 18 Dec 2026 16:47:36 +0000"
+   }
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
+   "fetched_at": "2026-12-18T23:27:50+00:00",
+   "status": 403,
+   "final_url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
+   "content_type": "text/html",
+   "kind": "article",
+   "outlet": "New York Times N.Y. Region",
+   "lean": "center-left",
+   "found_on": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
+   "feed_item": {
+    "title": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects",
+    "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
+    "summary": "The killing of Mr. Liang, who was brutally beaten on the subway last month, has drawn an outpouring of emotion across the country and in New York, where his funeral was held.",
+    "published": "Fri, 18 Dec 2026 21:41:30 +0000"
+   }
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+   "fetched_at": "2026-12-18T23:27:48+00:00",
+   "status": 403,
+   "final_url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+   "content_type": "text/html",
+   "kind": "article",
+   "outlet": "New York Times N.Y. Region",
+   "lean": "center-left",
+   "found_on": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
+   "feed_item": {
+    "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
+    "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+    "summary": "Liang Jiecai, the man who died this month following a brutal subway attack, was laid to rest on Friday.",
+    "published": "Fri, 18 Dec 2026 21:22:35 +0000"
+   }
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
+   "fetched_at": "2026-12-18T23:27:54+00:00",
+   "status": 403,
+   "final_url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
+   "content_type": "text/html",
+   "kind": "article",
+   "outlet": "New York Times N.Y. Region",
+   "lean": "center-left",
+   "found_on": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
+   "feed_item": {
+    "title": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
+    "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
+    "summary": "A woman held a bouquet of flowers outside the funeral of Liang Jiecai, known as Jacky, on Friday in Brooklyn.",
+    "published": "Fri, 18 Dec 2026 16:26:21 +0000"
+   }
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html",
+   "fetched_at": "2026-12-18T23:27:52+00:00",
+   "status": 403,
+   "final_url": "https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html",
+   "content_type": "text/html",
+   "kind": "article",
+   "outlet": "New York Times N.Y. Region",
+   "lean": "center-left",
+   "found_on": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
+   "feed_item": {
+    "title": "At Jacky Liang Funeral, Mamdani Navigates Tense Political Moment",
+    "link": "https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html",
+    "summary": "Mayor Zohran Mamdani addresses mourners at the funeral of Liang Jiecai in Brooklyn on Friday.",
+    "published": "Fri, 18 Dec 2026 21:17:15 +0000"
+   }
+  },
+  {
+   "url": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral/jacky-liang-funeral-subway-attack",
+   "fetched_at": "2026-12-18T23:27:56+00:00",
+   "status": 403,
+   "final_url": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral/jacky-liang-funeral-subway-attack",
+   "content_type": "text/html",
+   "kind": "article",
+   "outlet": "New York Times N.Y. Region",
+   "lean": "center-left",
+   "found_on": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
+   "feed_item": {
+    "title": "Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul",
+    "link": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral/jacky-liang-funeral-subway-attack",
+    "summary": "Mr. Liang’s wife, son, brother and sister are also expected to attend the services in Brooklyn. The 42-year-old chef was fatally beaten on the subway last month.",
+    "published": "Fri, 18 Dec 2026 22:10:18 +0000"
+   }
+  },
+  {
+   "url": "https://www.washingtonexaminer.com/news/crime/4839569/mamdani-angers-socialist-base-jacky-liang-murder/",
+   "fetched_at": "2026-12-18T23:27:45+00:00",
+   "status": 200,
+   "final_url": "https://www.washingtonexaminer.com/news/crime/4839569/mamdani-angers-socialist-base-jacky-liang-murder/",
+   "content_type": "text/html",
+   "sha256": "eb27939b2f52223ffa90f18559333510eb5e23647d17eb590e095ccd2e240853",
+   "stored": true,
+   "kind": "article",
+   "outlet": "Washington Examiner",
+   "lean": "right",
+   "found_on": "https://www.washingtonexaminer.com/feed/",
+   "feed_item": {
+    "title": "Mamdani angers socialist base again by accepting federal help after Jacky Liang murder",
+    "link": "https://www.washingtonexaminer.com/news/crime/4839569/mamdani-angers-socialist-base-jacky-liang-murder/",
+    "summary": "The Democratic Socialists of America Communist Caucus accused New York City Mayor Zohran Mamdani of forsaking police “abolition” on Friday due to a partnership between the Trump administration and the city. The DSA faction is unhappy that recent violence on New York City’s public transit system, including Chinese immigrant Jacky Liang’s November murder, has prompted [&#8230;]",
+    "published": "Fri, 18 Dec 2026 21:35:41 +0000"
+   }
+  },
+  {
+   "url": "https://abc7ny.com/feed/",
+   "fetched_at": "2026-12-18T23:28:21+00:00",
+   "status": 200,
+   "final_url": "https://abc7ny.com/feed/",
+   "content_type": "application/xml",
+   "sha256": "5a5ef339c4a9f4665ec573516688ae43ac0e5972eabd9b4a8cc7312d89b4e299",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "ABC7 New York",
+   "lean": "center"
+  },
+  {
+   "url": "https://feeds.npr.org/1001/rss.xml",
+   "fetched_at": "2026-12-18T23:28:07+00:00",
+   "status": 200,
+   "final_url": "https://feeds.npr.org/1001/rss.xml",
+   "content_type": "text/xml",
+   "sha256": "c8ae47acf8b8dbccb7655f6767005bcdf266ba1f5b95eab33358f5096a6306a7",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "NPR",
+   "lean": "center-left"
+  },
+  {
+   "url": "https://gothamist.com/feed",
+   "fetched_at": "2026-12-18T23:28:00+00:00",
+   "status": 200,
+   "final_url": "https://gothamist.com/feed",
+   "content_type": "application/rss+xml",
+   "sha256": "d828afd156568b30153ac464c474e129712817977721f47a5b4089d19fe1ac3b",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "Gothamist",
+   "lean": "center-left"
+  },
+  {
+   "url": "https://moxie.foxnews.com/google-publisher/us.xml",
+   "fetched_at": "2026-12-18T23:27:34+00:00",
+   "status": 200,
+   "final_url": "https://moxie.foxnews.com/google-publisher/us.xml",
+   "content_type": "text/xml",
+   "sha256": "83ca5e7c50668b6c12df28c48897f5a30004a486f73597c10685b5e77eeb55ba",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "Fox News US",
+   "lean": "right"
+  },
+  {
+   "url": "https://nypost.com/feed/",
+   "fetched_at": "2026-12-18T23:27:24+00:00",
+   "status": 200,
+   "final_url": "https://nypost.com/feed/",
+   "content_type": "application/rss+xml",
+   "sha256": "5c164e7daeacce9fd8ba385f0944480bb80ee3d4df3ebf3676a3f188b0de32e1",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "New York Post",
+   "lean": "right"
+  },
+  {
+   "url": "https://nypost.com/metro/feed/",
+   "fetched_at": "2026-12-18T23:27:26+00:00",
+   "status": 200,
+   "final_url": "https://nypost.com/metro/feed/",
+   "content_type": "application/rss+xml",
+   "sha256": "a23e25d803de66f326e6dc9554175fc4973e80d31b4c6c10dfe76d34cf48f4e0",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "New York Post Metro",
+   "lean": "right"
+  },
+  {
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
+   "fetched_at": "2026-12-18T23:27:46+00:00",
+   "status": 200,
+   "final_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
+   "content_type": "application/xml",
+   "sha256": "1121f0537213ca5ae05b684b35c437c47b28c934983b79884c4cb45775b6538d",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "New York Times N.Y. Region",
+   "lean": "center-left"
+  },
+  {
+   "url": "https://www.amny.com/feed/",
+   "fetched_at": "2026-12-18T23:28:27+00:00",
+   "status": 200,
+   "final_url": "https://www.amny.com/feed/",
+   "content_type": "application/rss+xml",
+   "sha256": "6f052c8a3de634137f431d0595157991cc7117f5bb975f5c51ae56a4c627a836",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "amNY",
+   "lean": "center"
+  },
+  {
+   "url": "https://www.cbsnews.com/latest/rss/newyork",
+   "fetched_at": "2026-12-18T23:28:25+00:00",
+   "status": 200,
+   "final_url": "https://www.cbsnews.com/latest/rss/newyork",
+   "content_type": "text/xml",
+   "sha256": "cf319709d82b495a7ae7bc1661a6f3d3c52ef92da59b292778915ec1626e23b6",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "CBS New York",
+   "lean": "center"
+  },
+  {
+   "url": "https://www.dailywire.com/feeds/rss.xml",
+   "fetched_at": "2026-12-18T23:27:38+00:00",
+   "status": 200,
+   "final_url": "https://www.dailywire.com/feeds/rss.xml",
+   "content_type": "text/xml",
+   "sha256": "3a6d1cbd70ad84d3c992176ab8973f451080285d0fe947ead9c501e945d68ba6",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "Daily Wire",
+   "lean": "right"
+  },
+  {
+   "url": "https://www.nbcnewyork.com/news/local/feed/",
+   "fetched_at": "2026-12-18T23:28:09+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnewyork.com/news/local/feed/",
+   "content_type": "text/xml",
+   "sha256": "d3d529fd3b273ca2977c32bdfaae8cbf5d380232a391c1e9e19afc92c24fbca6",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "NBC New York",
+   "lean": "center"
+  },
+  {
+   "url": "https://www.singtaousa.com/feed/",
+   "fetched_at": "2026-12-18T23:28:31+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/feed/",
+   "content_type": "application/rss+xml",
+   "sha256": "845895ee1377180cbdb42056ebf00e7d4539c4c8708e4984a02278f2256b6aac",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "Sing Tao USA",
+   "lean": "center"
+  },
+  {
+   "url": "https://www.thecity.nyc/feed/",
+   "fetched_at": "2026-12-18T23:28:03+00:00",
+   "status": 200,
+   "final_url": "https://www.thecityreporter.nyc/feed/",
+   "content_type": "application/rss+xml",
+   "sha256": "08f73267528fe9342ea833526c282f35d682b1e970cc99d56c191bf0ace65efa",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "THE CITY",
+   "lean": "center-left"
+  },
+  {
+   "url": "https://www.washingtonexaminer.com/feed/",
+   "fetched_at": "2026-12-18T23:27:43+00:00",
+   "status": 200,
+   "final_url": "https://www.washingtonexaminer.com/feed/",
+   "content_type": "application/rss+xml",
+   "sha256": "894f57118ab14035d691b3d9097e25fa3022168d355bf061be9b32642401262f",
+   "stored": false,
+   "kind": "feed",
+   "outlet": "Washington Examiner",
+   "lean": "right"
+  },
+  {
+   "url": "https://advocate.nyc.gov/press/",
+   "fetched_at": "2026-12-18T23:27:01+00:00",
+   "status": 200,
+   "final_url": "https://advocate.nyc.gov/press",
+   "content_type": "text/html",
+   "sha256": "a5fdf9ce5b755ab4d553bbade6af4d62c3513950341c6d3d5a20d8828dc2dc8e",
+   "stored": false,
+   "kind": "press-index",
+   "official": "williams"
+  },
+  {
+   "url": "https://ag.ny.gov/press-releases",
+   "fetched_at": "2026-12-18T23:26:34+00:00",
+   "status": 200,
+   "final_url": "https://ag.ny.gov/press-releases",
+   "content_type": "text/html",
+   "sha256": "8e7ffed033784c7e85b2ffeb31e5eebd1a066c4c76824a7c1f99b67969e6884d",
+   "stored": false,
+   "kind": "press-index",
+   "official": "james"
+  },
+  {
+   "url": "https://comptroller.nyc.gov/newsroom/",
+   "fetched_at": "2026-12-18T23:26:56+00:00",
+   "status": 200,
+   "final_url": "https://comptroller.nyc.gov/newsroom/",
+   "content_type": "text/html",
+   "sha256": "70f7e1e677c2c6bafd5dfd85ee32d06bba1f62f612aea9024d5fb185c7c1570f",
+   "stored": false,
+   "kind": "press-index",
+   "official": "levine"
+  },
+  {
+   "url": "https://council.nyc.gov/press/",
+   "fetched_at": "2026-12-18T23:26:43+00:00",
+   "status": 200,
+   "final_url": "https://council.nyc.gov/press/",
+   "content_type": "text/html",
+   "sha256": "e58d03209619c8f4cd855beb4d6ccdbce2cf2b0acec556bf26e1d206ca152dc0",
+   "stored": false,
+   "kind": "press-index",
+   "official": "zhuang"
+  },
+  {
+   "url": "https://goldman.house.gov/media/press-releases",
+   "fetched_at": "2026-12-18T23:27:20+00:00",
+   "status": 200,
+   "final_url": "https://goldman.house.gov/media/press-releases",
+   "content_type": "text/html",
+   "sha256": "37a3d001839c723e123c32decad6a76aaba076b0e97c885541a88e766821b0a3",
+   "stored": false,
+   "kind": "press-index",
+   "official": "goldman"
+  },
+  {
+   "url": "https://jeffries.house.gov/category/press-release/",
+   "fetched_at": "2026-12-18T23:26:54+00:00",
+   "status": 200,
+   "final_url": "https://jeffries.house.gov/category/press-release/",
+   "content_type": "text/html",
+   "sha256": "ee19d90d1daa7d8ee3c6789766e1efad56b325a551846a25cebba8ae78e22063",
+   "stored": false,
+   "kind": "press-index",
+   "official": "jeffries"
+  },
+  {
+   "url": "https://malliotakis.house.gov/media/press-releases",
+   "fetched_at": "2026-12-18T23:26:36+00:00",
+   "status": 200,
+   "final_url": "https://malliotakis.house.gov/media/press-releases",
+   "content_type": "text/html",
+   "sha256": "45440f7431a17c260ba296d5250e0cff9547eb5e363399592ae50955bc9f42f4",
+   "stored": false,
+   "kind": "press-index",
+   "official": "malliotakis"
+  },
+  {
+   "url": "https://meng.house.gov/media-center/press-releases",
+   "fetched_at": "2026-12-18T23:26:46+00:00",
+   "status": 200,
+   "final_url": "https://meng.house.gov/media-center/press-releases",
+   "content_type": "text/html",
+   "sha256": "72529933d37c9dffbca3380309179ecaeaf776e05a6e3a8d682ebac263d45efb",
+   "stored": false,
+   "kind": "press-index",
+   "official": "meng"
+  },
+  {
+   "url": "https://ocasio-cortez.house.gov/media/press-releases",
+   "fetched_at": "2026-12-18T23:27:12+00:00",
+   "status": 200,
+   "final_url": "https://ocasio-cortez.house.gov/media/press-releases",
+   "content_type": "text/html",
+   "sha256": "7da05d46ca2e8607d4d69db577c3805d74fb2886d28a9274a8ebc901801f7db8",
+   "stored": false,
+   "kind": "press-index",
+   "official": "aoc"
+  },
+  {
+   "url": "https://velazquez.house.gov/media-center/press-releases",
+   "fetched_at": "2026-12-18T23:27:00+00:00",
+   "status": 200,
+   "final_url": "https://velazquez.house.gov/media-center/press-releases",
+   "content_type": "text/html",
+   "sha256": "e2bf00ae0302ae9cec373ddee16720b6519a88dad8bc48df6323bcc6c00a5c7f",
+   "stored": false,
+   "kind": "press-index",
+   "official": "velazquez"
+  },
+  {
+   "url": "https://www.boston.gov/news",
+   "fetched_at": "2026-12-18T23:26:51+00:00",
+   "status": 200,
+   "final_url": "https://www.boston.gov/news",
+   "content_type": "text/html",
+   "sha256": "729b516dc3b77da80af89dddd29338503ce08da0762729b99c910a69df52af8d",
+   "stored": false,
+   "kind": "press-index",
+   "official": "wu"
+  },
+  {
+   "url": "https://www.brooklynbp.nyc.gov/news/",
+   "fetched_at": "2026-12-18T23:27:05+00:00",
+   "status": 200,
+   "final_url": "https://www.brooklynbp.nyc.gov/newsroom/",
+   "content_type": "text/html",
+   "sha256": "680c2e7e02f0803d04e1d3cee65b45bf23738e5862b2c45354ce7ff6b5fb088a",
+   "stored": false,
+   "kind": "press-index",
+   "official": "reynoso"
+  },
+  {
+   "url": "https://www.brooklynda.org/press-releases/",
+   "fetched_at": "2026-12-18T23:26:28+00:00",
+   "status": 200,
+   "final_url": "https://www.brooklynda.org/press-releases/",
+   "content_type": "text/html",
+   "sha256": "50abf20738ce0caa6770ad91f95f9a723fe537dabfe96db7dcc5e29294d34e56",
+   "stored": false,
+   "kind": "press-index",
+   "official": "gonzalez"
+  },
+  {
+   "url": "https://www.gillibrand.senate.gov/press-releases/",
+   "fetched_at": "2026-12-18T23:27:17+00:00",
+   "status": 200,
+   "final_url": "https://www.gillibrand.senate.gov/press-releases/",
+   "content_type": "text/html",
+   "sha256": "de35bff10aacc4e29a46da84c85bdd7c1f95cc4dfa93bc45c2a92fd67e269007",
+   "stored": false,
+   "kind": "press-index",
+   "official": "gillibrand"
+  },
+  {
+   "url": "https://www.governor.ny.gov/news",
+   "fetched_at": "2026-12-18T23:26:31+00:00",
+   "status": 200,
+   "final_url": "https://www.governor.ny.gov/news",
+   "content_type": "text/html",
+   "sha256": "93985bea845b5da17db5108431d4062f933f0540b0ab0bd54ee993f8df6692e7",
+   "stored": false,
+   "kind": "press-index",
+   "official": "hochul"
+  },
+  {
+   "url": "https://www.nyc.gov/mayors-office/news",
+   "fetched_at": "2026-12-18T23:26:25+00:00",
+   "status": 200,
+   "final_url": "https://www.nyc.gov/mayors-office/news",
+   "content_type": "text/html",
+   "sha256": "4bbf57fe49b4e0a1816026aad70afdc6ba75c75eecbb3af6d933f83758c59417",
+   "stored": false,
+   "kind": "press-index",
+   "official": "mamdani"
+  },
+  {
+   "url": "https://www.nysenate.gov/senators/sam-sutton/newsroom",
+   "fetched_at": "2026-12-18T23:27:22+00:00",
+   "status": 200,
+   "final_url": "https://www.nysenate.gov/senators/sam-sutton/newsroom",
+   "content_type": "text/html",
+   "sha256": "bf72935ad54c4939a914e655be1463d7debf7d08762e84a3deb042bfb282ba31",
+   "stored": false,
+   "kind": "press-index",
+   "official": "sutton"
+  },
+  {
+   "url": "https://www.nysenate.gov/senators/stephen-t-chan/newsroom",
+   "fetched_at": "2026-12-18T23:27:19+00:00",
+   "status": 200,
+   "final_url": "https://www.nysenate.gov/senators/stephen-t-chan/newsroom",
+   "content_type": "text/html",
+   "sha256": "6bf915a8d8548d659ba6e89de5028ba2aea89cc4d1b783a8e17eb0ca69b6926f",
+   "stored": false,
+   "kind": "press-index",
+   "official": "chan"
+  },
+  {
+   "url": "https://www.schumer.senate.gov/newsroom/press-releases",
+   "fetched_at": "2026-12-18T23:27:10+00:00",
+   "status": 200,
+   "final_url": "https://www.schumer.senate.gov/newsroom/press-releases",
+   "content_type": "text/html",
+   "sha256": "b9f61ae3022e9b434048988aa13ba0ba6c0bc9fa925e346edbd7bf4aa22f1079",
+   "stored": false,
+   "kind": "press-index",
+   "official": "schumer"
+  },
+  {
+   "url": "https://www.whitehouse.gov/news/",
+   "fetched_at": "2026-12-18T23:26:41+00:00",
+   "status": 200,
+   "final_url": "https://www.whitehouse.gov/news/",
+   "content_type": "text/html",
+   "sha256": "5c2984eb689ea347fb3cc88729d41c6bcc492e17234b92a681da7045cb6e86b3",
+   "stored": false,
+   "kind": "press-index",
+   "official": "trump"
+  },
+  {
+   "url": "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang",
+   "fetched_at": "2026-12-18T23:27:04+00:00",
+   "status": 200,
+   "final_url": "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang",
+   "content_type": "text/html",
+   "sha256": "ef787eec5083d663c95a92ca294df9a5d649e2b43d7fda1546ef585118ae9002",
+   "stored": true,
+   "kind": "press-item",
+   "official": "williams",
+   "found_on": "https://advocate.nyc.gov/press/"
+  },
+  {
+   "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+   "fetched_at": "2026-12-18T23:26:39+00:00",
+   "status": 200,
+   "final_url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+   "content_type": "text/html",
+   "sha256": "cf816806f5b56ad74480bd4264ca04b74cd8f33f21b7621c62b0ef2729fc3a7b",
+   "stored": true,
+   "kind": "press-item",
+   "official": "malliotakis",
+   "found_on": "https://malliotakis.house.gov/media/press-releases"
+  },
+  {
+   "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
+   "fetched_at": "2026-12-18T23:26:38+00:00",
+   "status": 200,
+   "final_url": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
+   "content_type": "text/html",
+   "sha256": "59d3ed45bed77b13a3d78d8ba4e2b7f902575ceb3b0bd0bb47c92ede1a8b5f6f",
+   "stored": true,
+   "kind": "press-item",
+   "official": "malliotakis",
+   "found_on": "https://malliotakis.house.gov/media/press-releases"
+  },
+  {
+   "url": "https://meng.house.gov/media-center/press-releases/meng-joins-rev-al-sharpton-and-national-action-network-memorialize",
+   "fetched_at": "2026-12-18T23:26:47+00:00",
+   "status": 200,
+   "final_url": "https://meng.house.gov/media-center/press-releases/meng-joins-rev-al-sharpton-and-national-action-network-memorialize",
+   "content_type": "text/html",
+   "sha256": "a3cca7966d911d2b0f3eec570a6b8b30ca92a9ddd514683db37a1cb2ec647461",
+   "stored": true,
+   "kind": "press-item",
+   "official": "meng",
+   "found_on": "https://meng.house.gov/media-center/press-releases"
+  },
+  {
+   "url": "https://meng.house.gov/media-center/press-releases/meng-leads-moment-silence-house-floor-honoring-life-jacky-liang",
+   "fetched_at": "2026-12-18T23:26:49+00:00",
+   "status": 200,
+   "final_url": "https://meng.house.gov/media-center/press-releases/meng-leads-moment-silence-house-floor-honoring-life-jacky-liang",
+   "content_type": "text/html",
+   "sha256": "70f2d6af96b92d67d4e3fdbc26920a4f28f1affe5be0ec8533b49baa1140ac1f",
+   "stored": true,
+   "kind": "press-item",
+   "official": "meng",
+   "found_on": "https://meng.house.gov/media-center/press-releases"
+  },
+  {
+   "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+   "fetched_at": "2026-12-18T23:26:30+00:00",
+   "status": 200,
+   "final_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+   "content_type": "text/html",
+   "sha256": "8e746eb0aff94e5e1c98f6821dcf6c3e2a096e293e146ec5631e9f1ba678a7b6",
+   "stored": true,
+   "kind": "press-item",
+   "official": "gonzalez",
+   "found_on": "https://www.brooklynda.org/press-releases/"
+  },
+  {
+   "url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-attends-and-delivers-remarks-funeral",
+   "fetched_at": "2026-12-18T23:26:33+00:00",
+   "status": 200,
+   "final_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-attends-and-delivers-remarks-funeral",
+   "content_type": "text/html",
+   "sha256": "4f4eece025475d301cd7af9ef2eddf13d963c1c33542ae7f4e4a4d06c0a9c66a",
+   "stored": true,
+   "kind": "press-item",
+   "official": "hochul",
+   "found_on": "https://www.governor.ny.gov/news"
+  }
+ ]
+}

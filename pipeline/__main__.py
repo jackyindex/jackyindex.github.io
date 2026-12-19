@@ -3,9 +3,11 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
+from pathlib import Path
 
-from . import audit, collect, extract, review, score, store, timeline, validate, verify
+from . import audit, collect, draft, extract, inquiries, review, score, store, timeline, validate, verify
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -19,9 +21,16 @@ def main(argv: list[str] | None = None) -> int:
             p.add_argument("--offline", action="store_true", help="use cached model output only")
     sub.add_parser("score")
     sub.add_parser("validate")
-    sub.add_parser("timeline-check", help="check every timeline excerpt against its saved source")
-    p = sub.add_parser("save-source", help="save one page to the evidence store, for a timeline event")
-    p.add_argument("url")
+    sub.add_parser("timeline-check", help="check every timeline and inquiry excerpt against its saved source")
+    p = sub.add_parser("save-source", help="save pages or Bluesky posts to the evidence store")
+    p.add_argument("url", nargs="+")
+    p = sub.add_parser("save-x", help="store X posts read in a browser, from a JSON list, as transcripts")
+    p.add_argument("file")
+    p.add_argument("--by", required=True, help="who read them, and how")
+    p.add_argument("--date", default=None, help="day read, YYYY-MM-DD, New York time (default: today)")
+    p = sub.add_parser("draft", help="add hand-made drafts from a JSON file, each citing a saved source")
+    p.add_argument("file")
+    p.add_argument("--date", default=None, help="day found, YYYY-MM-DD, New York time (default: today)")
     sub.add_parser("pending")
 
     p = sub.add_parser("promote")
@@ -38,6 +47,13 @@ def main(argv: list[str] | None = None) -> int:
         "--legislative",
         help="legislature the bill, amendment or hearing is in, e.g. ny_state_legislature",
     )
+
+    p.add_argument("--ai", action="store_true", help="the reviewer is an AI; a person still has to sign off")
+
+    p = sub.add_parser("sign-off", help="list records no person has checked, or sign off the ones you read")
+    p.add_argument("record", nargs="*")
+    p.add_argument("--by", help="your name")
+    p.add_argument("--date", help="day checked, YYYY-MM-DD (default: today, New York time)")
 
     p = sub.add_parser(
         "confirm-search",
@@ -95,6 +111,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if errs else 0
     elif a.cmd == "timeline-check":
         errors, notes = timeline.check_excerpts()
+        errors += inquiries.check_excerpts()
         for n in notes:
             print("NOTE:", n)
         for p in errors:
@@ -102,14 +119,32 @@ def main(argv: list[str] | None = None) -> int:
         print("ok" if not errors else f"{len(errors)} problems")
         return 1 if errors else 0
     elif a.cmd == "save-source":
-        e = timeline.save_source(a.url)
-        print(e.get("status"), e.get("sha256", ""), a.url)
-        return 0 if e.get("status") == 200 else 1
+        watch = store.load(store.WATCH)
+        fetcher = collect.Fetcher(watch["user_agent"], watch["request_delay_seconds"])
+        failed = 0
+        for url in a.url:
+            e = timeline.save_source(url, fetcher)
+            failed += e.get("status") != 200
+            print(e.get("status"), e.get("sha256", ""), url)
+        return 1 if failed else 0
+    elif a.cmd == "save-x":
+        posts = json.loads(Path(a.file).read_text(encoding="utf-8"))
+        saved = timeline.save_transcripts(posts, a.by, date)
+        print(f"{len(saved)} X posts stored as transcripts")
+    elif a.cmd == "draft":
+        try:
+            r = draft.add(json.loads(Path(a.file).read_text(encoding="utf-8")), date)
+        except ValueError as e:
+            print(e, file=sys.stderr)
+            return 1
+        for s in r["skipped"]:
+            print("SKIPPED:", s)
+        print(f"{r['added']} drafts added for review, {r['officials']} officials proposed")
     elif a.cmd == "pending":
         for c in review.pending():
             v = c.get("verification") or {
                 "result": "unverified",
-                "problems": ["not verified yet: run verify"],
+                "problems": [*c.get("auto", []), "not verified yet: run verify"],
             }
             print(
                 f"{c['id']}  [{v['result'].upper()}]  {c['official']:<12} {c['kind']}  "
@@ -129,9 +164,22 @@ def main(argv: list[str] | None = None) -> int:
             override=a.override,
             powers=[x.strip() for x in a.powers.split(",") if x.strip()] if a.powers else None,
             legislative=a.legislative,
+            ai=a.ai,
         )
         score.write()
         print(f"added {rec['id']} ({rec['status']}); scores updated")
+    elif a.cmd == "sign-off":
+        if a.record:
+            if not a.by:
+                ap.error("sign-off needs --by with your name")
+            print(f"{review.sign_off(a.record, a.by, date)} signed off")
+            score.write()
+        else:
+            left = review.unsigned(store.load(store.CASE))
+            for r in left:
+                print(f"{r['id']}  {r['kind']}  {r['date']}  {r['summary']}")
+                print(f"    {r['excerpt']}\n    {r['source']}")
+            print(f"{len(left)} waiting for a person")
     elif a.cmd == "confirm-search":
         review.confirm_search(a.official, a.by, date, a.note)
         score.write()

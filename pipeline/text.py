@@ -24,9 +24,15 @@ def mentions(text: str, keywords: list[str]) -> bool:
 
 
 def document_to_text(body: bytes) -> tuple[str, str]:
-    """Return (title, text) for an HTML page or a PDF, told apart by the PDF magic bytes."""
+    """Return (title, text) for an HTML page, a PDF or a stored Bluesky post."""
     if body.lstrip()[:5] == b"%PDF-":
         return pdf_to_text(body)
+    if body.lstrip()[:1] == b"{":
+        from . import social  # only stored posts need it
+
+        p = social.parse(body)
+        if p:
+            return f"{p['name']} (@{p['handle']}), {p['date']}", p["text"]
     return html_to_text(body)
 
 
@@ -38,12 +44,16 @@ def pdf_to_text(pdf: bytes) -> tuple[str, str]:
 
 
 def html_to_text(html: bytes) -> tuple[str, str]:
-    """Return (title, main text). Prefers <article>/<main> when present."""
+    """Return (title, main text): the <article>, or the whole page body when the story is in several.
+
+    A live blog puts each update in its own <article>, so taking the first one would drop the rest.
+    """
     soup = BeautifulSoup(html, "html.parser")
     title = normalize(soup.title.get_text()) if soup.title else ""
     for tag in soup(DROP):
         tag.decompose()
-    main = soup.find("article") or soup.find("main") or soup.body or soup
+    articles = soup.find_all("article")
+    main = articles[0] if len(articles) == 1 else soup.find("main") or soup.body or soup
     lines = [normalize(x) for x in main.get_text("\n").split("\n")]
     return title, "\n".join(x for x in lines if x)
 

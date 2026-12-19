@@ -5,10 +5,24 @@ from types import SimpleNamespace
 
 import pytest
 
-from pipeline import audit, collect, extract, policy, review, score, store, timeline, validate, verify
+from pipeline import (
+    audit,
+    collect,
+    draft,
+    extract,
+    policy,
+    review,
+    score,
+    social,
+    store,
+    timeline,
+    validate,
+    verify,
+)
 from pipeline.text import contains_verbatim, document_to_text, html_to_text, mentions
 
 CASE = store.load(store.CASE)
+ASKED = store.load(store.INQUIRIES)["entries"]
 
 # v0.1 totals were locked from the page's JavaScript implementation, which the Python port replaced.
 # v0.2 adds +10 for the first official to raise the case: Zhuang, Dec 1 (47 -> 57).
@@ -16,18 +30,18 @@ CASE = store.load(store.CASE)
 # v0.4 applies the office multiplier to words and showing up too (executives x0.5, prosecutors x0.75).
 # No-action deductions start on day 14 and need a confirmed search, so these totals do not include them.
 GOLDEN = {
-    "zhuang": 57,
-    "mamdani": 18,
-    "gonzalez": 23,
-    "meng": 21,
+    "zhuang": 59,
+    "mamdani": 19,
+    "gonzalez": 24,
+    "meng": 23,
     "malliotakis": 24,
-    "james": 1,  # presence 3.75 (Dec 5) + 2.5 (Dec 12) = 6, words 5, no action -10
-    "menin": 24,
-    "hochul": 8,
+    "james": 3,  # presence 3.75 (Dec 5) + 2.5 (Dec 12) + 1.25 (Dec 18) = 8, words 5, no action -10
+    "menin": 26,
+    "hochul": 9,
     "trump": 11,
     "jeffries": 8,
-    "levine": 3,
-    "williams": 3,
+    "levine": 13,
+    "williams": 11,
     "aoc": 8,
     "marte": 10,
     "wu": 2,
@@ -35,15 +49,15 @@ GOLDEN = {
     "sairitupac": 5,
     "reynoso": 3,
     "schumer": 3,
-    "gillibrand": -5,
+    "gillibrand": 3,
     "goldman": -5,
     "sutton": 5,
     "eichenstein": 3,
-    "chang": 0,
+    "chang": 16,
     "mitaynes": -5,
     "wilson": 8,
-    "chan": 11,
-    "aviles": 0,  # words 5, no action -5
+    "chan": 27,
+    "aviles": 8,  # words 5, no action -5
     **dict.fromkeys(
         [
             "osse",
@@ -75,11 +89,133 @@ GOLDEN = {
         ],
         5,
     ),
+    # added Dec 19
+    "osse": 5,
+    "abreu": 5,
+    "nantasha-williams": 5,
+    "ung": 5,
+    "linda-lee": 5,
+    "wong": 18,
+    "won": 5,
+    "louis": 5,
+    "epstein": 5,
+    "maloney": 5,
+    "hanif": 5,
+    "hankerson": 5,
+    "gutierrez": 5,
+    "chris-banks": 5,
+    "krishnan": 5,
+    "gennaro": 5,
+    "brewer": 5,
+    "restler": 5,
+    "brooks-powers": 5,
+    "nadler": 5,
+    "hoylman-sigal": 5,
+    "kristen-gonzalez": 5,
+    "bottcher": 5,
+    "liu": 15,
+    "grace-lee": 5,
+    "simone": 5,
+    "al-green": 5,
+    "arest": 2,
+    "balch": 2,
+    "balint": 8,
+    "chu": 13,
+    "clarke": 8,
+    "colton": 19,
+    "david-chiu": 5,
+    "derek-tran": 8,
+    "driscoll": 5,
+    "el-sayed": 5,
+    "espaillat": 5,
+    "feliz": 5,
+    "fine": 8,
+    "fiona-ma": 5,
+    "haney": 5,
+    "haubert": 5,
+    "hochman": 3,
+    "jenkins": 2,
+    "joyce-xie": 24,
+    "kamlager-dove": 5,
+    "kaohly-her": 2,
+    "katherine-clark": 13,
+    "kim": 8,
+    "krishnamoorthi": 3,
+    "lanza": 4,
+    "larry-he": 26,
+    "lateefah-simon": 5,
+    "latimer": 8,
+    "lurie": 4,
+    "matsui": 5,
+    "mayer": 5,
+    "mcclain-delaney": 5,
+    "meeks": 5,
+    "paladino": 8,
+    "sherry-hu": 4,
+    "stanton": 5,
+    "stephanie-chang": 5,
+    "storer": 2,
+    "thanedar": 5,
+    "tokuda": 5,
+    "tong": 8,
+    "vernikov": -10,
+    "wiener": 10,
+    # from X posts read on Dec 19
+    "ansari": 5,
+    "calvert": 5,
+    "cortez-masto": 8,
+    "duckworth": 8,
+    "ferguson": 2,
+    "fry": 5,
+    "gillen": 5,
+    "gottheimer": 5,
+    "healey": 2,
+    "hirono": 8,
+    "jayapal": 8,
+    "jonathan-jackson": 8,
+    "lalota": 5,
+    "lamont": 2,
+    "lawler": 8,
+    "lieu": 8,
+    "luna": 5,
+    "mace": 5,
+    "mejia": 5,
+    "min": 10,
+    "newsom": 2,
+    "pallone": 5,
+    "pocan": 5,
+    "pressley": 8,
+    "raskin": 5,
+    "riley-moore": 5,
+    "rosen": 8,
+    "ryan": 8,
+    "scott-peters": 5,
+    "sherrill": 2,
+    "suozzi": 8,
+    "tenney": -2,
+    "torres": 8,
+    # from regional outlets and the finger-pointing rule (v0.8)
+    "alan-wong": 18,
+    "anwar": 10,
+    "cervania": 10,
+    "durazo": 10,
+    "fallon": -10,
+    "gooden": -10,
+    "hevesi": 5,
+    "mills": 4,
+    "moreno": -10,
+    "ortiz-jones": 4,
+    "patrick-martinez": 5,
+    "pelosi": 5,
+    "raga": 5,
+    "schulman": 10,
+    "timmons": 8,
+    "ya-liu": 10,
 }
 
 
 def test_scores_match_golden():
-    totals = {k: v["total"] for k, v in score.compute(CASE)["officials"].items()}
+    totals = {k: v["total"] for k, v in score.compute(CASE, asked=ASKED)["officials"].items()}
     assert totals == GOLDEN
 
 
@@ -282,13 +418,18 @@ def test_legislative_window_counts_a_bill_at_full_speed_and_clears_silence():
 
 
 def test_window_note_and_no_action_band():
-    out = score.compute(CASE, "2026-12-15")["officials"]
+    c = copy.deepcopy(CASE)
+    c["records"] = [r for r in c["records"] if (r["official"], r["kind"]) != ("aviles", "p")]
+    c["records"] = [r for r in c["records"] if r["id"] not in ("chan-2", "gillibrand-1")]
+    out = score.compute(c, "2026-12-15")["officials"]
     assert out["sutton"]["legislative_window"] == {"opens": "2027-01-06", "ends": "2027-01-20"}
     assert out["gillibrand"]["legislative_window"] is None  # Congress was in session
-    # Aviles posted (words 5) but took no action: 5 - 5 = 0 reads "no action", not "no response"
+    # Without her appearances, Aviles posted (words 5) but took no action: 5 - 5 = 0
+    # reads "no action", not "no response"
     assert (out["aviles"]["total"], out["aviles"]["band"]) == (0, "no_action")
     assert out["gillibrand"]["band"] == "none"
-    # v0.6: Fox says Chan "represents the victim's district"; read strictly, he is expected
+    # Without his vigil (v0.6): Fox says Chan "represents the victim's district"; read
+    # strictly, he is expected
     assert (out["chan"]["silence_status"], out["chan"]["silence_pending"]) == ("awaiting_check", -5)
 
 
@@ -309,14 +450,19 @@ def test_hand_computed_totals():
     # Mamdani, executive x0.33. Words day 2: 10 x 1 x .33 = 3.3 -> 3. Showed up: visit day 4
     # 10 x .75 x .33 = 2.475, roundtable day 9 10 x .5 x .33 = 1.65 -> 4.125 -> 4. Actions: visas day 6
     # 15 x .75 x .33 = 3.7125, NYPD day 8 25 x .5 x .33 = 4.125, roundtable 15 x .5 x .33 = 2.475,
-    # promise 5 x .5 x .33 = 0.825 -> 11.1375 -> 11.
-    assert out["mamdani"]["total"] == 3 + 4 + 11 == 18
+    # promise 5 x .5 x .33 = 0.825 -> 11.1375 -> 11. Funeral day 18: showed up 10 x .25 x .33 = 0.825
+    # -> 4.95 -> 5.
+    assert out["mamdani"]["total"] == 3 + 5 + 11 == 19
     # Gonzalez, prosecutor x0.5. Words day 4: 10 x .75 x .5 = 3.75 -> 4. Charges day 4 and day 7:
-    # 2 x 25 x .75 x .5 = 18.75 -> 19.
-    assert out["gonzalez"]["total"] == 4 + 19 == 23
+    # 2 x 25 x .75 x .5 = 18.75 -> 19. Funeral day 18: 10 x .25 x .5 = 1.25 -> 1.
+    assert out["gonzalez"]["total"] == 4 + 19 + 1 == 24
     # Zhuang, legislator x1, raised first (day 0). Words 10. March day 5: action 15 x .75 = 11.25,
-    # showed up 7.5; town hall day 9: action 7.5, showed up 5; NAN event day 12 showed up 5 -> 17.5 -> 18.
-    assert out["zhuang"]["total"] == 10 + 18 + 19 + 10 == 57
+    # showed up 7.5; town hall day 9: action 7.5, showed up 5; NAN event day 12 showed up 5,
+    # funeral day 18 2.5 -> 20.
+    assert out["zhuang"]["total"] == 10 + 20 + 19 + 10 == 59
+    # Chan, legislator x1. Words day 3: 10. Vigil day 12: action 15 x .5 = 7.5, showed up 5. Promise day
+    # 15: 5 x .25 = 1.25 -> 8.75 -> 9. Funeral day 18: 2.5 -> 7.5 -> 8.
+    assert out["chan"]["total"] == 10 + 9 + 8 == 27
 
 
 def test_officials_not_expected_are_never_penalized_for_silence():
@@ -478,6 +624,7 @@ def data(tmp_path, monkeypatch):
         ("TIMELINE", "timeline.json"),
         ("WATCH", "watch.json"),
         ("SCORES", "scores.json"),
+        ("INQUIRIES", "inquiries.json"),
         ("RAW", "raw"),
         ("RUNS", "runs"),
         ("SAVED", "sources/manifest.json"),
@@ -795,7 +942,7 @@ def test_audit_fetches_each_source_once(data):
 
 def test_floor_is_the_lowest_reachable_score():
     sc = CASE["scoring"]
-    assert score.floor_score(sc) == -30 - 15 == -45
+    assert score.floor_score(sc) == -30 - 10 - 5 - 15 == -60
     harmful_silent = _expected_checked(
         [{"kind": "h", "date": "2026-12-20"}], "executive", "mayor", "2026-12-20"
     )
@@ -848,7 +995,7 @@ def test_timeline_rules(data):
     assert "t-1: unknown category gossip" in errs
     assert "t-2: verified, so needs the reviewer's name" in errs
     assert "t-3: dated before the attack" in errs
-    assert "t-5: X post is not from the actor's own account" in errs
+    assert "t-5: post is not from the actor's own account" in errs
     assert "t-6: source outside policy" in errs
     assert "t-7: Chinese excerpt needs an English translation" in errs
     assert "t-9: needs at least one source" in errs
@@ -875,7 +1022,7 @@ def test_official_x_post_is_not_a_source_for_another_actor(data):
     url = f"https://x.com/{official['x']}/status/1"
     tl["events"].append(base | {"id": "t-x", "sources": [base["sources"][0] | {"url": url}]})
     store.save(store.TIMELINE, tl)
-    assert any("t-x: X post is not from the actor's own account" in e for e in validate.check())
+    assert any("t-x: post is not from the actor's own account" in e for e in validate.check())
 
 
 def test_timeline_check_separates_errors_from_language_gaps(data, monkeypatch):
@@ -930,3 +1077,226 @@ def test_timeline_check_notes_x_posts_for_a_hand_check(data, monkeypatch):
     errors, notes = timeline.check_excerpts()
     assert any("ev-aaf-march: X post, check the excerpt by hand" in n for n in notes)
     assert not any("AAFederation" in e for e in errors)
+
+
+POST_URL = "https://www.gillibrand.senate.gov/a"
+PAGE = "<article><p>Sen. Gillibrand: My prayers are with Liang Jie Cai\u2019s family.</p></article>".encode()
+
+
+def test_bluesky_is_read_through_its_api_and_x_is_never_fetched():
+    assert "at%3A%2F%2Fkim.senate.gov%2Fapp.bsky.feed.post%2F3n4" in social.api_url(
+        "https://bsky.app/profile/kim.senate.gov/post/3n4"
+    )
+    x = "https://x.com/gillibrandny/status/2128963080646426957"
+    assert social.api_url(x) is None and social.x_date(x) == "2026-12-04"
+    assert social.x_date("https://x.com/gillibrandny") is None
+    post = {"author": {"handle": "a.gov"}, "record": {"text": "x", "createdAt": "2026-12-09T03:30:00.000Z"}}
+    body = json.dumps({"thread": {"post": post}}).encode()
+    assert document_to_text(body) == ("a.gov (@a.gov), 2026-12-08", "x")  # New York day
+
+
+def _draft(**over):
+    return {
+        "official": "gillibrand",
+        "kind": "w",
+        "date": "2026-12-04",
+        "summary": "Posted her condolences.",
+        "excerpt": "My prayers are with Liang Jie Cai\u2019s family.",
+        "source": POST_URL,
+        "source_name": "Gillibrand official site",
+        "drafted_by": "Test",
+    } | over
+
+
+def _save_post(body=PAGE, url=POST_URL):
+    saved = store.load(store.SAVED) if store.SAVED.exists() else {"entries": []}
+    saved["entries"].append({"url": url, "status": 200, "sha256": store.put_raw(body), "stored": True})
+    store.save(store.SAVED, saved)
+
+
+def test_hand_drafts_need_a_saved_source_and_matching_quote_and_date(data):
+    with pytest.raises(ValueError, match="no saved copy"):
+        draft.add({"candidates": [_draft()]}, "2026-12-18")
+    _save_post()
+    for over, why in [
+        ({"excerpt": "I stand with his family."}, "not in the saved copy"),
+        ({"official": "nobody"}, "neither tracked nor proposed"),
+        ({"source": "https://en.wikipedia.org/wiki/X"}, "outside policy"),
+    ]:
+        with pytest.raises(ValueError, match=why):
+            draft.add({"candidates": [_draft(**over)]}, "2026-12-18")
+    assert not (store.CANDIDATES / "2026-12-18.json").exists()  # a bad batch writes nothing
+
+
+def test_proposed_official_is_tracked_only_once_promoted(data):
+    person = {
+        "id": "pat-example",
+        "name": "Pat Gillibrand",
+        "role": "Mayor of Example",
+        "occupation": "Mayor",
+        "place": {"level": "city", "state": "NY", "city": "Example"},
+        "party": "Independent",
+        "expected": False,
+        "x": "gillibrandny",
+        "tier": "executive",
+    }
+    _save_post()
+    batch = {"officials": [person], "candidates": [_draft(official="pat-example")]}
+    assert draft.add(batch, "2026-12-18") == {"added": 1, "officials": 1, "skipped": []}
+    assert draft.add(batch, "2026-12-18")["added"] == 0  # a second run adds nothing
+    assert len(store.load(store.CANDIDATES / "2026-12-18.json")["officials"]) == 1
+    score.write()
+    assert validate.check() == []
+    assert "pat-example" not in score.compute(store.load(store.CASE))["officials"]
+    cand = review.pending()[0]
+    assert cand["auto"] == []
+    rec = review.promote(cand["id"], "Reviewer A", override="Read the post.")
+    score.write()
+    assert rec["id"] == "pat-example-1" and validate.check() == []
+    assert score.compute(store.load(store.CASE))["officials"]["pat-example"]["words"] > 0
+
+
+def test_extract_rerun_keeps_hand_drafts(data):
+    _save_post()
+    draft.add({"candidates": [_draft()]}, "2026-12-15")
+    out = extract.run("2026-12-15", client=FakeClient(ITEMS))
+    assert any(c.get("drafted_by") == "Test" for c in out["candidates"])
+
+
+def test_inquiries_are_checked(data):
+    q = {
+        "id": "q-1",
+        "name": "Pat Example",
+        "role": "Mayor",
+        "in_office": True,
+        "type": "no_reply",
+        "asked_by": "Fox News Digital",
+        "asked_about": "the killing",
+        "date": "2026-12-08",
+        "source": "https://www.foxnews.com/politics/a",
+        "excerpt": "did not respond",
+        "spoke_checked": "2026-12-18",
+        "status": "draft",
+        "retrieved": "2026-12-18",
+    }
+    bad = q | {"id": "q-2", "status": "verified", "source": "https://x.com/a/status/1", "official": "nobody"}
+    store.save(store.INQUIRIES, {"entries": [q, bad]})
+    errs = " | ".join(validate.check())
+    assert "q-1" not in errs
+    assert "q-2: verified, so needs the reviewer's name" in errs
+    assert "q-2: unknown official" in errs and "q-2: needs a report by an accepted news outlet" in errs
+
+
+def test_posts_count_only_from_accounts_on_record():
+    o = {"x": "SenGillibrand", "x_also": ["gillibrandny"], "accounts": ["bsky.app/kim.senate.gov"]}
+    own = policy.handles(o)
+    assert policy.own_account("https://x.com/GillibrandNY/status/1", own)
+    assert policy.own_account("https://bsky.app/profile/kim.senate.gov/post/3n4", own)
+    assert policy.own_account("https://www.gillibrand.senate.gov/a", own)  # not a platform
+    for url in [
+        "https://bsky.app/profile/fan.bsky.social/post/3n4",
+        "https://www.facebook.com/someone/posts/1",
+        "https://www.youtube.com/watch?v=1",
+        "https://bsky.app/",
+    ]:
+        assert not policy.own_account(url, own), url
+
+
+def test_every_official_has_an_occupation_and_a_place(data):
+    case = store.load(store.CASE)
+    case["officials"][0]["place"] = {"level": "city", "state": "New York"}
+    case["officials"][1]["elect"] = True
+    del case["officials"][2]["occupation"]
+    store.save(store.CASE, case)
+    errs = " | ".join(validate.check())
+    assert "state must be a postal code, not New York" in errs and "needs the city" in errs
+    assert "elect does not match the role" in errs and "occupation" in errs
+
+
+def test_x_posts_are_stored_as_marked_transcripts(data):
+    url = "https://x.com/gillibrandny/status/2128963080646426957"
+    post = {"url": url, "ok": True, "name": "Sen. Gillibrand", "handle": "@gillibrandny", "text": "Prayers."}
+    timeline.save_transcripts([post], "a tester, in Chrome", "2026-12-19")
+    body = store.get_raw(timeline.saved_entry(url)["sha256"])
+    stored = json.loads(body)
+    assert stored["type"] == social.TRANSCRIPT and stored["read_by"] == "a tester, in Chrome"
+    assert social.parse(body)["date"] == "2026-12-04"  # from the post's own id, not the reader's clock
+    assert timeline.evidence_text(url) == "Prayers."
+    for bad in ({"ok": False}, {"text": " "}, {"handle": "@someone"}):
+        with pytest.raises(ValueError):
+            timeline.save_transcripts([post | bad], "a tester", "2026-12-19")
+
+
+def test_finger_pointing_costs_once_and_is_lifted_by_action():
+    blame = {"kind": "b", "date": "2026-12-07"}
+    only = _one([blame])
+    assert (only["total"], only["band"], only["first"], only["first_bonus"]) == (-10, "blame", None, 0)
+    assert _one([blame, blame | {"date": "2026-12-09"}])["blame"] == -10
+    # Sympathy in another statement still earns its words; the blame still costs.
+    both = _one([blame, {"kind": "w", "date": "2026-12-12"}])
+    assert (both["words"], both["blame"], both["total"] - both["first_bonus"]) == (5, -10, 5 - 10)
+    # A promise is not action; a formal step is.
+    assert _one([blame, {"kind": "c", "date": "2026-12-09"}])["blame"] == -10
+    assert _one([blame, {"kind": "f", "date": "2026-12-09"}])["blame"] == 0
+
+
+def test_a_question_left_unanswered_costs_once():
+    c = copy.deepcopy(CASE)
+    q = {"official": "lee", "type": "no_reply", "in_office": True, "status": "verified", "date": "2026-12-07"}
+    who = next(o["id"] for o in c["officials"] if not o["expected"])
+    q |= {"id": "q-1", "official": who}
+
+    def cost(*asked):
+        return score.compute(c, asked=list(asked))["officials"][who]["no_reply"]
+
+    assert cost(q) == -5 and cost(q, q | {"id": "q-2", "date": "2026-12-09"}) == -5
+    for free in (
+        {"answered": "Her office pointed to her statement."},
+        {"not_counted": "The report does not say what it asked."},
+        {"status": "draft"},
+        {"type": "called_out"},
+        {"in_office": False},
+    ):
+        assert cost(q | free) == 0
+
+
+def test_history_ends_at_the_published_score():
+    out = score.current()
+    for i, o in out["officials"].items():
+        dates = [d for d, _, _ in o["history"]]
+        assert dates == sorted(set(dates)) and all("2026-11-30" <= d <= out["as_of"] for d in dates)
+        assert (o["history"][-1][1] if o["history"] else 0) == o["total"], i
+        last = 0
+        for d, total, changes in o["history"]:  # what the chart says moved the score explains all of it
+            assert sum(changes.values()) == total - last, (i, d)
+            last = total
+    assert out["officials"]["zhuang"]["history"][0][2] == {"words": 10, "first_bonus": 10}
+
+
+def test_live_blogs_are_read_whole():
+    page = b"<body><article>First update</article><article>Second update</article></body>"
+    assert "Second update" in document_to_text(page)[1]
+    one = b"<body><p>Menu</p><article>The story</article></body>"
+    assert document_to_text(one)[1] == "The story"
+
+
+def test_person_sign_off(data):
+    case = store.load(store.CASE)
+    rec = next(r for r in case["records"] if r["status"] == "verified")
+    rec["review"] = {"by": "An AI", "model_check": False, "second": "another AI"}
+    store.save(store.CASE, case)
+    assert rec["id"] in [r["id"] for r in review.unsigned(case)]
+    assert review.sign_off([rec["id"]], "A Person", "2026-12-20") == 1
+    after = store.load(store.CASE)
+    assert rec["id"] not in [r["id"] for r in review.unsigned(after)]
+    with pytest.raises(ValueError, match="not waiting"):
+        review.sign_off([rec["id"]], "A Person", "2026-12-20")
+
+
+def test_deductions_need_a_second_check(data):
+    case = store.load(store.CASE)
+    rec = next(r for r in case["records"] if r["status"] == "verified")
+    rec["kind"] = "b"
+    rec.pop("review", None)
+    store.save(store.CASE, case)
+    assert any(rec["id"] in e and "second check" in e for e in validate.check())

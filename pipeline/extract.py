@@ -27,7 +27,9 @@ acted go in other_officials.
 - kind is one of:
 {kinds}
 - Pick the most specific kind. Leading a march or convening a public meeting is "m", not "p". A statement \
-of intent with a concrete promise is "c". Charging decisions, deployments and funding that happened are "o".
+of intent with a concrete promise is "c". A statement that blames an opponent, a party or other officials \
+and neither speaks for the victim nor asks that the attackers answer for it is "b"; if it does either, it \
+is "w". Charging decisions, deployments and funding that happened are "o".
 - date is the day the official did it (YYYY-MM-DD). Set date_basis to "stated" if the document gives that \
 day, "relative" if you resolved a phrase like "on Tuesday" against the document's own date, or "unknown" \
 with date null. Never use the publication date as the action date unless the text says it happened that day.
@@ -37,7 +39,7 @@ It is checked automatically against the document; paraphrases are rejected.
 - An official's own claim of credit for something others did is still reported, with claimed_credit true.
 - If the document reports nothing a tracked official did about this incident, return an empty items list."""
 
-KINDS_ORDER = ["w", "p", "m", "o", "f", "c", "h"]
+KINDS_ORDER = ["w", "p", "m", "o", "f", "c", "h", "b"]
 
 
 def _schema(official_ids: list[str]) -> dict:
@@ -234,13 +236,18 @@ def run(date: str, client=None, offline: bool = False) -> dict:
         "model": cfg["model"],
         "effort": cfg["effort"],
         "prompt_version": PROMPT_VERSION,
+        "officials": [],  # proposed by hand drafts
         "candidates": sorted(candidates, key=lambda c: (c["official"], c["date"] or "", c["id"])),
         "other_officials": others,
         "skipped": sorted(skipped, key=lambda s: (s["url"], s["reason"])),
     }
     path = store.CANDIDATES / f"{date}.json"
-    if path.exists():  # keep review decisions made on a rerun of the same day
-        prior = {c["id"]: c for c in store.load(path)["candidates"]}
+    if path.exists():  # keep review decisions and hand-made drafts on a rerun of the same day
+        before = store.load(path)
+        prior = {c["id"]: c for c in before["candidates"]}
+        ids = {c["id"] for c in result["candidates"]}
+        result["candidates"] += [c for c in prior.values() if c.get("drafted_by") and c["id"] not in ids]
+        result["officials"] = before.get("officials", [])
         for c in result["candidates"]:
             if c["id"] in prior and prior[c["id"]]["status"] != "new":
                 c.update({k: prior[c["id"]][k] for k in ("status", "review") if k in prior[c["id"]]})

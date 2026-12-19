@@ -1,0 +1,2638 @@
+{
+ "date": "2026-12-18",
+ "candidates": [
+  {
+   "id": "cand-c1933f1c69",
+   "official": "al-green",
+   "kind": "w",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Posted in honor of Liang on National Jacky Liang Day and called people to Houston's rally.",
+   "excerpt": "we honor a hardworking father and immigrant fatally assaulted while returning home from work",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/algreen.house.gov/post/3n4iepvrf4c2n",
+   "source_name": "@algreen.house.gov on Bluesky",
+   "lean": null,
+   "raw_sha256": "452ad4add07b679e7312823cca342e75272c131d112e4b537e8e256a8b034d9f",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "al-green-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-13d2fe1a13",
+   "official": "arest",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended and spoke at the Scarsdale vigil.",
+   "excerpt": "包括威郡郡長 Ken Jenkins、斯卡斯代村長 Justin Arest、美國國會議員 George Latimer、紐約州參議員多數黨領袖 Shelley Mayer等威郡地區的民選官員基本全體親臨現場並發表講話",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/14/news/usa/westchester-judicial-reform/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "988c2a74462e3c627e57ebd2d935b0aa2af33415c22a354cf0cff5a7a073f1a1",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "arest-1",
+    "note": "A second agent confirmed it, with another source: https://scarsdale10583.com/section-table/122-scarsdale-worships/12557-scarsdale-vigil-for-jacky-liang-draws-calls-for-unity-and-justice.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-7c8c5facad",
+   "official": "aviles",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the candlelight vigil at the Fort Hamilton Parkway station.",
+   "excerpt": "以及新科州眾議員謝曉瓊(Joyce Xie)、市議員莊文怡(Susan Zhuang)和阿維萊斯(Alexa Avilés)皆參與晚會",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "38101fbe1923c98b99fc5a59f8191580a6c21ab0951514d03420a8639b18de4d",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "aviles-2",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-d910f188fb",
+   "official": "aviles",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "aviles-3",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-e74b988c91",
+   "official": "balch",
+   "kind": "p",
+   "date": "2026-12-13",
+   "date_basis": "stated",
+   "summary": "Spoke at the Dublin gathering.",
+   "excerpt": "布利桑頓市長巴爾赫(Jack Balch)鼓勵居民守望相助",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121472/9940389",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "b2a5515a107400b46d21284dbf4e4b6eb5d9fab0e4cd4b1712c2d7c8fed5d90a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "balch-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-ce842dc46f",
+   "official": "balint",
+   "kind": "w",
+   "date": "2026-12-06",
+   "date_basis": "stated",
+   "summary": "Said she was shocked and saddened by the killing and stood with Asian American neighbors.",
+   "excerpt": "I’m shocked and saddened at Liang Jie Cai’s brutal killing in the NYC subway.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/balint.house.gov/post/3n3zd3csozs2m",
+   "source_name": "@balint.house.gov on Bluesky",
+   "lean": null,
+   "raw_sha256": "880146a31dc70065d15fc9a25120bf3818c0492bcde7f2b29ea956f313a08cbd",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "balint-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-0af76e8430",
+   "official": "chan",
+   "kind": "m",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Co-organized the candlelight vigil at the Fort Hamilton Parkway station.",
+   "excerpt": "協辦該活動的州參議員陳學理(Steve Chan)與現任州眾議員鄭永佳(Lester Chang)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "38101fbe1923c98b99fc5a59f8191580a6c21ab0951514d03420a8639b18de4d",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "A news report after the event, which TODO.md asked for; if promoted, remove the unverified chan-2.",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "chan-2",
+    "note": "Confirmed the existing unverified record instead of adding a second one."
+   }
+  },
+  {
+   "id": "cand-8b1f7052c8",
+   "official": "chan",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names this official in Chinese only here.",
+   "auto": [
+    "the name Chan does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "chan-4",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-741e5f02c4",
+   "official": "chang",
+   "kind": "m",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Co-organized the candlelight vigil at the Fort Hamilton Parkway station.",
+   "excerpt": "協辦該活動的州參議員陳學理(Steve Chan)與現任州眾議員鄭永佳(Lester Chang)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "38101fbe1923c98b99fc5a59f8191580a6c21ab0951514d03420a8639b18de4d",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "A news report after the event, which TODO.md asked for; if promoted, remove the unverified chang-1.",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "chang-1",
+    "note": "Confirmed the existing unverified record instead of adding a second one."
+   }
+  },
+  {
+   "id": "cand-343349839f",
+   "official": "chang",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names this official in Chinese only here.",
+   "auto": [
+    "the name Chang does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "chang-2",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-71ff492d7b",
+   "official": "chu",
+   "kind": "w",
+   "date": "2026-12-07",
+   "date_basis": "stated",
+   "summary": "Said she was horrified and heartbroken by the killing.",
+   "excerpt": "I am horrified and heartbroken by the senseless killing of Jie Cai",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
+   "source_name": "Rep. Chu official site",
+   "lean": null,
+   "raw_sha256": "212f426f0807e3b559f674838a38384884ef45468eafb14e2852bba4bd71ea03",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "chu-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-68fc4a8390",
+   "official": "chu",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Spoke at the Los Angeles rally and called for a full investigation.",
+   "excerpt": "國會議員趙美心帶領大家高喊「Justice for Jacky!」",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121359/9937112",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "6fcdf254cc21208f6bc75b2bee9ca89f19dbc54ab1f95c9d40fe2e0685852d0f",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names her in Chinese only (趙美心 is Judy Chu).",
+   "auto": [
+    "the name Chu does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "chu-2",
+    "note": "A second agent confirmed it, with another source: https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-rally/3982231/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-209048d252",
+   "official": "clarke",
+   "kind": "w",
+   "date": "2026-12-08",
+   "date_basis": "stated",
+   "summary": "Issued a joint Tri-Caucus statement calling for a full investigation, justice and accountability.",
+   "excerpt": "we stand united with the Asian American community and call for a full investigation, justice, and accountability",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3262",
+   "source_name": "Congressional Black Caucus",
+   "lean": null,
+   "raw_sha256": "3535cf4658f3fd3ed592508b623c51adb5dbf0374054dd6154dc5e726c283e06",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "Also joined the House moment of silence that evening; whether that counts as showing up is open in TODO.md (Jeffries).",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "clarke-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-bc12226e30",
+   "official": "colton",
+   "kind": "m",
+   "date": "2026-12-05",
+   "date_basis": "stated",
+   "summary": "Helped organize the march across the Brooklyn Bridge to City Hall.",
+   "excerpt": "由莊文怡、州眾議員寇頓(William Colton)、候任州參議員賀立寧(Larry He)、候任州眾議員謝曉瓊(Joyce Xie)及布碌崙社區人士等牽頭籌辦",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9922750",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "474442c907ecf515de9d880f8a19df4c4ec474968482ca95727927f1ca7f3ea0",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "colton-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-bfba6be1c5",
+   "official": "david-chiu",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the rally in San Francisco Chinatown.",
+   "excerpt": "候任加州副州長、現任州財長馬世雲,三藩市市長羅偉,候任聯邦眾議員、現任州參議員威善高,州眾議員楊馳馬、市府律師邱信福及多名市參事均到場聲援",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/13/news/usa/bay-area-chinese-justice-for-jacky/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "1a4cedd5c80bbfde3fd2621542d370aafb71bcd85ca9537186ff52a0b549774a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names officials in Chinese only; confirm the name.",
+   "auto": [
+    "the name Chiu does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "david-chiu-1",
+    "note": "A second agent confirmed it, with another source: https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-0541e2aae6",
+   "official": "derek-tran",
+   "kind": "w",
+   "date": "2026-12-06",
+   "date_basis": "stated",
+   "summary": "Posted condolences to Liang's family.",
+   "excerpt": "My heart goes out to the family of Jacky Jie Cai Liang",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/derektranforcongress.com/post/3n427oioapk27",
+   "source_name": "@derektranforcongress.com on Bluesky",
+   "lean": null,
+   "raw_sha256": "937c12b19cc4a5632198580dbc8b25895eaa5c48cbd124f821aa203c1ac1d1f8",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "derek-tran-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-dfffb8d989",
+   "official": "driscoll",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the memorial rally on Boston Common.",
+   "excerpt": "麻州副州長德里斯科爾(Kim Driscoll)及聯邦眾議員克拉克(Katherine Clark)也到場聲援",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/124996/9937025",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "0dc1f57a56aa771648bdf676f1e180968989a1211999d133f72db678ce1dd5ae",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "driscoll-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-49c1dd3c29",
+   "official": "el-sayed",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "relative",
+   "summary": "Spoke at the Detroit rally.",
+   "excerpt": "Senator-elect Abdul El-Sayed says he stands in solidarity with the community.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.cbsnews.com/detroit/news/detroit-rallying-over-jacky-liang-death-nationwide/",
+   "source_name": "CBS Detroit",
+   "lean": null,
+   "raw_sha256": "050d7daf77354039c636a53f748b9fb4b17c7479e844220671e1e5c24a578102",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "Published December 12, as part of the national day of rallies; the article does not state the day.",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "el-sayed-1",
+    "note": "The article gives no date; the rally was part of the December 12 national day of rallies. A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-edf699aa2c",
+   "official": "espaillat",
+   "kind": "w",
+   "date": "2026-12-08",
+   "date_basis": "stated",
+   "summary": "Issued a joint Tri-Caucus statement calling for a full investigation, justice and accountability.",
+   "excerpt": "we stand united with the Asian American community and call for a full investigation, justice, and accountability",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3262",
+   "source_name": "Congressional Black Caucus",
+   "lean": null,
+   "raw_sha256": "3535cf4658f3fd3ed592508b623c51adb5dbf0374054dd6154dc5e726c283e06",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "Also joined the House moment of silence that evening; whether that counts as showing up is open in TODO.md (Jeffries).",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "espaillat-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-ed4dfca067",
+   "official": "feliz",
+   "kind": "f",
+   "date": "2026-12-10",
+   "date_basis": "stated",
+   "summary": "Chaired the Public Safety side of a joint Council hearing on subway safety after Liang's killing.",
+   "excerpt": "Council Member Oswald Feliz (D-Bronx), who chairs the council committee on public safety, questioned police leadership",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.amny.com/news/city-council-hearing-on-subway-safety/",
+   "source_name": "amNY",
+   "lean": null,
+   "raw_sha256": "f85e6ad677b4e4bddfafb1c31665f81fbf72b6ff57a82df255217e8d12e288a0",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "A joint hearing: find the Transportation chair on Legistar and credit both (TODO.md).",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "feliz-1",
+    "note": "Not a formal step: the Council had scheduled this hearing on street takeovers and drag racing, and subway safety came up in it. Feliz said fuller hearings on subway safety would follow. A second agent confirmed the quote; the hearing topic was checked afterwards.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-eed59dd1a0",
+   "official": "fine",
+   "kind": "w",
+   "date": null,
+   "date_basis": "unknown",
+   "summary": "Told Fox News Digital that the killing showed the failure of Democrats' criminal justice policies.",
+   "excerpt": "\"Well, the problem is this is where their worldview falls apart,\" Fine told Fox News Digital.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+   "source_name": "Fox News",
+   "lean": null,
+   "raw_sha256": "306526e566130f23472dbc442193268726624851e85b16721502c610d1394ca5",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "Published December 7; the article does not say when the remark was made. Set the date with --date. Remarks mostly criticize Democrats: decide whether this is a response to the case.",
+   "auto": [
+    "no date"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "fine-1",
+    "note": "The article gives no date for the remark, so it is dated by publication. A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-2a41641e82",
+   "official": "fiona-ma",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the rally in San Francisco Chinatown.",
+   "excerpt": "候任加州副州長、現任州財長馬世雲,三藩市市長羅偉,候任聯邦眾議員、現任州參議員威善高,州眾議員楊馳馬、市府律師邱信福及多名市參事均到場聲援",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/13/news/usa/bay-area-chinese-justice-for-jacky/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "1a4cedd5c80bbfde3fd2621542d370aafb71bcd85ca9537186ff52a0b549774a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names officials in Chinese only; confirm the name.",
+   "auto": [
+    "the name Ma does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "fiona-ma-1",
+    "note": "A second agent confirmed it, with another source: https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-c0828ff42f",
+   "official": "gonzalez",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "gonzalez-5",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-a4b83ebde7",
+   "official": "haney",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the rally in San Francisco Chinatown.",
+   "excerpt": "候任加州副州長、現任州財長馬世雲,三藩市市長羅偉,候任聯邦眾議員、現任州參議員威善高,州眾議員楊馳馬、市府律師邱信福及多名市參事均到場聲援",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/13/news/usa/bay-area-chinese-justice-for-jacky/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "1a4cedd5c80bbfde3fd2621542d370aafb71bcd85ca9537186ff52a0b549774a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names officials in Chinese only; confirm the name.",
+   "auto": [
+    "the name Haney does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "haney-1",
+    "note": "The article gives only the Chinese name 楊馳馬, which Sing Tao uses for Matt Haney in other reports. A second agent could not match the name; a further search settled it.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-886feaad02",
+   "official": "haubert",
+   "kind": "p",
+   "date": "2026-12-13",
+   "date_basis": "stated",
+   "summary": "Spoke at the Dublin gathering and asked lawmakers to review accountability for violent crime.",
+   "excerpt": "出席集會的阿拉米達縣議員哈伯特(David Haubert)呼籲紐約州及加州立法者檢視暴力犯罪的追責規定",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121472/9940389",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "b2a5515a107400b46d21284dbf4e4b6eb5d9fab0e4cd4b1712c2d7c8fed5d90a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "haubert-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-1089bb7295",
+   "official": "hochman",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Spoke at the Los Angeles rally.",
+   "excerpt": "洛杉磯地區檢察長霍克曼也在現場說:「我們都是Jacky。」",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121359/9937112",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "6fcdf254cc21208f6bc75b2bee9ca89f19dbc54ab1f95c9d40fe2e0685852d0f",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names him in Chinese only; confirm the name.",
+   "auto": [
+    "the name Hochman does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "hochman-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-cd92cd03fe",
+   "official": "hochul",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended and spoke at Liang's funeral.",
+   "excerpt": "Governor Hochul Attends and Delivers Remarks at the Funeral Service for Jacky Liang",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-attends-and-delivers-remarks-funeral",
+   "source_name": "Governor of New York",
+   "lean": null,
+   "raw_sha256": "4f4eece025475d301cd7af9ef2eddf13d963c1c33542ae7f4e4a4d06c0a9c66a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "hochul-4",
+    "note": "A second agent confirmed it, with another source: https://www.worldjournal.com/wj/story/121470/9949680.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-3535ee4595",
+   "official": "james",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended and spoke at Liang's funeral.",
+   "excerpt": "首位開場者為紐約州長霍楚(Kathy Hochul),接下來則為紐約市長曼達尼(Zohran Mamdani)、紐約州檢察總長詹樂霞(Letitia James)、康州檢察長湯偉麟(William Tong)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "james-4",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-26fbee97db",
+   "official": "jenkins",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended and spoke at the Scarsdale vigil.",
+   "excerpt": "包括威郡郡長 Ken Jenkins、斯卡斯代村長 Justin Arest、美國國會議員 George Latimer、紐約州參議員多數黨領袖 Shelley Mayer等威郡地區的民選官員基本全體親臨現場並發表講話",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/14/news/usa/westchester-judicial-reform/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "988c2a74462e3c627e57ebd2d935b0aa2af33415c22a354cf0cff5a7a073f1a1",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "jenkins-1",
+    "note": "A second agent confirmed it, with another source: https://scarsdale10583.com/section-table/122-scarsdale-worships/12557-scarsdale-vigil-for-jacky-liang-draws-calls-for-unity-and-justice.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-7ba84bd3b6",
+   "official": "joyce-xie",
+   "kind": "m",
+   "date": "2026-12-05",
+   "date_basis": "stated",
+   "summary": "Helped organize the march across the Brooklyn Bridge to City Hall.",
+   "excerpt": "由莊文怡、州眾議員寇頓(William Colton)、候任州參議員賀立寧(Larry He)、候任州眾議員謝曉瓊(Joyce Xie)及布碌崙社區人士等牽頭籌辦",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9922750",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "474442c907ecf515de9d880f8a19df4c4ec474968482ca95727927f1ca7f3ea0",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "joyce-xie-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-5924f34a4f",
+   "official": "joyce-xie",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the candlelight vigil at the Fort Hamilton Parkway station.",
+   "excerpt": "以及新科州眾議員謝曉瓊(Joyce Xie)、市議員莊文怡(Susan Zhuang)和阿維萊斯(Alexa Avilés)皆參與晚會",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "38101fbe1923c98b99fc5a59f8191580a6c21ab0951514d03420a8639b18de4d",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "joyce-xie-2",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-ed5812e48c",
+   "official": "kamlager-dove",
+   "kind": "w",
+   "date": "2026-12-09",
+   "date_basis": "stated",
+   "summary": "Posted about joining the House moment of silence for Liang.",
+   "excerpt": "led a moment of silence honoring the life of Jie Cai “Jacky” Liang",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/kamlager-dove.house.gov/post/3n4bcn6kyec24",
+   "source_name": "@kamlager-dove.house.gov on Bluesky",
+   "lean": null,
+   "raw_sha256": "dbd507327b7382bf9b910767baeff3c4c1d665fa516f05644f8793c2ab309220",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "kamlager-dove-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-0529e19aeb",
+   "official": "kaohly-her",
+   "kind": "p",
+   "date": null,
+   "date_basis": "unknown",
+   "summary": "Attended the rally at the Minnesota State Capitol and expressed grief over the killing.",
+   "excerpt": "聖保羅市首位苗裔女性市長賀高麗(Kaohly Her)當天也出席集會,對梁傑財的不幸身亡表達悲痛",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/124997/9943646",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "28648525fa24f20083536c4d7d1adc5cf1eaf6b64d34b2e1afdf825e1042ccf9",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article, published December 16, gives no date for the rally. Find it, then set it with --date.",
+   "auto": [
+    "no date"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "kaohly-her-1",
+    "note": "World Journal gives no date; GSM Global News dates the rally December 12 and says the mayor attended (https://gsmglobalnews.com/article/d20261212-liangstpaul1.html). A second agent confirmed it, with another source: https://www.startribune.com/minnesota-asian-community-gathers-at-state-capitol-to-demand-justice-for-slain-chef/601941246.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-4b5c65e418",
+   "official": "katherine-clark",
+   "kind": "w",
+   "date": "2026-12-07",
+   "date_basis": "stated",
+   "summary": "Said she was horrified by the killing and called for justice.",
+   "excerpt": "I am horrified by the brutal killing of Jacky Jie Cai Liang.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/whipkclark.bsky.social/post/3n43l3vddkk2w",
+   "source_name": "@whipkclark.bsky.social on Bluesky",
+   "lean": null,
+   "raw_sha256": "884f543055a436cd6388ab6be44b3e6be083591da83d51214a4b07714dd67e0f",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "katherine-clark-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-2d9dc310bd",
+   "official": "katherine-clark",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the memorial rally on Boston Common.",
+   "excerpt": "麻州副州長德里斯科爾(Kim Driscoll)及聯邦眾議員克拉克(Katherine Clark)也到場聲援",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/124996/9937025",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "0dc1f57a56aa771648bdf676f1e180968989a1211999d133f72db678ce1dd5ae",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "katherine-clark-2",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-5512c61c95",
+   "official": "kim",
+   "kind": "w",
+   "date": "2026-12-08",
+   "date_basis": "stated",
+   "summary": "Honored Liang and said he stands with Asian American communities.",
+   "excerpt": "I honor Jacky Liang and his family",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/kim.senate.gov/post/3n46fnzzhdc2a",
+   "source_name": "@kim.senate.gov on Bluesky",
+   "lean": null,
+   "raw_sha256": "a5d71188c3059c8b264593572ce7fb66b798239582a2e628769854919d453586",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "kim-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-1dcfd676d0",
+   "official": "krishnamoorthi",
+   "kind": "w",
+   "date": "2026-12-17",
+   "date_basis": "stated",
+   "summary": "Cited the killing at a House committee hearing and condemned anti-Asian hate.",
+   "excerpt": "Citing the killing of Jacky Liang in New York City, Krishnamoorthi reaffirmed",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-calls-accountability-chip-smuggling-condemns-anti-asian-hate",
+   "source_name": "Rep. Krishnamoorthi official site",
+   "lean": null,
+   "raw_sha256": "f7825f38f578982366905cca85d9eae136d62e54306f0493ec4eba89d94cd17f",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The release is dated December 17 and says \"today\"; another tracker dates the hearing December 16. Check the committee calendar.",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "krishnamoorthi-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-2db25baab2",
+   "official": "lanza",
+   "kind": "w",
+   "date": "2026-12-16",
+   "date_basis": "stated",
+   "summary": "Said violent offenders, including young people, must be held accountable.",
+   "excerpt": "蘭札(Andrew J. Lanza)16日發表聲明,宣布提出以梁傑財命名的「梁傑財法案」(Jacky's Law)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9947458",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "3699b307fa28050678794752ed80cb9cee16322a63dc51fca27aac006ea2e841",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "lanza-1",
+    "note": "A second agent confirmed it, with another source: https://www.cbsnews.com/newyork/news/jackys-law-jacky-liang-subway-attack/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-382fdbca9b",
+   "official": "lanza",
+   "kind": "c",
+   "date": "2026-12-16",
+   "date_basis": "relative",
+   "summary": "Announced Jacky's Law, to try anyone 12 or older accused of homicide or other violent crimes in adult court.",
+   "excerpt": "He says he will push for passage of the bill in the upcoming Senate session.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.cbsnews.com/newyork/news/jackys-law-jacky-liang-subway-attack/",
+   "source_name": "CBS New York",
+   "lean": null,
+   "raw_sha256": "69c400344add3391cf371267595f7fd1f924974f864b16dd261a3571f0c7c24c",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "Announced, not yet filed, so a commitment. Pre-filing it would make it a formal step in the legislative window. Date: the day of his statement (World Journal) and of this report.",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "lanza-2",
+    "note": "A commitment until the bill is filed; then it becomes a formal step. A second agent confirmed it, with another source: https://www.cbsnews.com/newyork/news/jackys-law-jacky-liang-subway-attack/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-001652ef25",
+   "official": "larry-he",
+   "kind": "m",
+   "date": "2026-12-05",
+   "date_basis": "stated",
+   "summary": "Helped organize the march across the Brooklyn Bridge to City Hall.",
+   "excerpt": "由莊文怡、州眾議員寇頓(William Colton)、候任州參議員賀立寧(Larry He)、候任州眾議員謝曉瓊(Joyce Xie)及布碌崙社區人士等牽頭籌辦",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9922750",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "474442c907ecf515de9d880f8a19df4c4ec474968482ca95727927f1ca7f3ea0",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "larry-he-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-13cf8196c0",
+   "official": "larry-he",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the Scarsdale vigil.",
+   "excerpt": "紐約市的候任參議員賀立寧也到場聲援",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/14/news/usa/westchester-judicial-reform/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "988c2a74462e3c627e57ebd2d935b0aa2af33415c22a354cf0cff5a7a073f1a1",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "Named in Chinese only here.",
+   "auto": [
+    "the name He does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "larry-he-2",
+    "note": "A second agent confirmed it, with another source: https://scarsdale10583.com/section-table/122-scarsdale-worships/12557-scarsdale-vigil-for-jacky-liang-draws-calls-for-unity-and-justice.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-bd35c12f99",
+   "official": "larry-he",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names this official in Chinese only here.",
+   "auto": [
+    "the name He does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "larry-he-3",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-6de3517cdf",
+   "official": "lateefah-simon",
+   "kind": "w",
+   "date": "2026-12-09",
+   "date_basis": "stated",
+   "summary": "Called the violence unacceptable and promised to keep working against it.",
+   "excerpt": "Jacky’s life was sacred. This violence again is unacceptable.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/replsimon.bsky.social/post/3n4bpiuwn6s2y",
+   "source_name": "@replsimon.bsky.social on Bluesky",
+   "lean": null,
+   "raw_sha256": "982a458e1cc5d339b4c4c7d305b2041aa184e65f9d71927462648dcd090ad663",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "lateefah-simon-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-86f138381c",
+   "official": "latimer",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended and spoke at the Scarsdale vigil.",
+   "excerpt": "包括威郡郡長 Ken Jenkins、斯卡斯代村長 Justin Arest、美國國會議員 George Latimer、紐約州參議員多數黨領袖 Shelley Mayer等威郡地區的民選官員基本全體親臨現場並發表講話",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/14/news/usa/westchester-judicial-reform/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "988c2a74462e3c627e57ebd2d935b0aa2af33415c22a354cf0cff5a7a073f1a1",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "latimer-1",
+    "note": "A second agent confirmed it, with another source: https://scarsdale10583.com/section-table/122-scarsdale-worships/12557-scarsdale-vigil-for-jacky-liang-draws-calls-for-unity-and-justice.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-d6565d7936",
+   "official": "levine",
+   "kind": "p",
+   "date": "2026-12-05",
+   "date_basis": "stated",
+   "summary": "Attended the rally and march across the Brooklyn Bridge.",
+   "excerpt": "出席集會的還包括聯邦眾議員孟昭文(Grace Meng)、州參議員劉醇逸(John Liu)、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、市公益維護人威廉姆斯(Jumaane Williams)等",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9922750",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "474442c907ecf515de9d880f8a19df4c4ec474968482ca95727927f1ca7f3ea0",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "levine-2",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-69b1ac7241",
+   "official": "levine",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "levine-3",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-523af4e9a0",
+   "official": "liu",
+   "kind": "p",
+   "date": "2026-12-05",
+   "date_basis": "stated",
+   "summary": "Attended the rally and march across the Brooklyn Bridge.",
+   "excerpt": "出席集會的還包括聯邦眾議員孟昭文(Grace Meng)、州參議員劉醇逸(John Liu)、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、市公益維護人威廉姆斯(Jumaane Williams)等",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9922750",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "474442c907ecf515de9d880f8a19df4c4ec474968482ca95727927f1ca7f3ea0",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "liu-2",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-79c3f3f9ba",
+   "official": "liu",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names this official in Chinese only here.",
+   "auto": [
+    "the name Liu does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "liu-3",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-7178e749be",
+   "official": "lurie",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the rally in San Francisco Chinatown.",
+   "excerpt": "候任加州副州長、現任州財長馬世雲,三藩市市長羅偉,候任聯邦眾議員、現任州參議員威善高,州眾議員楊馳馬、市府律師邱信福及多名市參事均到場聲援",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/13/news/usa/bay-area-chinese-justice-for-jacky/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "1a4cedd5c80bbfde3fd2621542d370aafb71bcd85ca9537186ff52a0b549774a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names officials in Chinese only; confirm the name.",
+   "auto": [
+    "the name Lurie does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "lurie-1",
+    "note": "Sing Tao places him at the Chinatown rally; the San Francisco Standard shows him at the City Hall march the same day. A second agent confirmed it, with another source: https://sfstandard.com/2026/12/12/every-one-can-see-someone-know-jacky-sf-rallies-slain-chef/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-ec0eb4bf9c",
+   "official": "lurie",
+   "kind": "w",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Said anti-Asian hate has no place in San Francisco and that the city stands with Liang's family.",
+   "excerpt": "仇視亞裔在三藩市沒有容身之地",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "595950b6fd7c3f799e870ae22082951a719f941b8b92870649b1f8cbc27e7fd0",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names him in Chinese only (羅偉).",
+   "auto": [
+    "the name Lurie does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "lurie-2",
+    "note": "A second agent confirmed it, with another source: https://abc7news.com/story/thousands-march-san-francisco-demanding-justice-brooklyn-new-york-chef-jacky-liang/20154343/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-1c5186a864",
+   "official": "mamdani",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended and spoke at Liang's funeral.",
+   "excerpt": "首位開場者為紐約州長霍楚(Kathy Hochul),接下來則為紐約市長曼達尼(Zohran Mamdani)、紐約州檢察總長詹樂霞(Letitia James)、康州檢察長湯偉麟(William Tong)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "mamdani-7",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-61ea2e669e",
+   "official": "matsui",
+   "kind": "w",
+   "date": "2026-12-09",
+   "date_basis": "stated",
+   "summary": "Said the killing must be a call to action.",
+   "excerpt": "The heartbreaking and brutal killing of Jie Cai “Jacky” Liang must be a call to action.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+   "source_name": "@dorismatsui.bsky.social on Bluesky",
+   "lean": null,
+   "raw_sha256": "77bae4929a3d56d0a3835f6ea0d90915e21dd3c5c13035dc6aa43ecec8743028",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "matsui-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-3837803c4f",
+   "official": "mayer",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended and spoke at the Scarsdale vigil.",
+   "excerpt": "包括威郡郡長 Ken Jenkins、斯卡斯代村長 Justin Arest、美國國會議員 George Latimer、紐約州參議員多數黨領袖 Shelley Mayer等威郡地區的民選官員基本全體親臨現場並發表講話",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/14/news/usa/westchester-judicial-reform/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "988c2a74462e3c627e57ebd2d935b0aa2af33415c22a354cf0cff5a7a073f1a1",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article calls Mayer the Senate majority leader; that title looks wrong.",
+   "auto": [
+    "the name Mayer does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "mayer-1",
+    "note": "A second agent confirmed it, with another source: https://scarsdale10583.com/section-table/122-scarsdale-worships/12557-scarsdale-vigil-for-jacky-liang-draws-calls-for-unity-and-justice.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-3b810ceb31",
+   "official": "mcclain-delaney",
+   "kind": "w",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Denounced the murder and the rise in violence against Asian Americans.",
+   "excerpt": "I stand with my colleagues in denouncing the murder of Jie Cai “Jacky” Liang.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/repaprildelaney.bsky.social/post/3n4ib25a5pk2z",
+   "source_name": "@repaprildelaney.bsky.social on Bluesky",
+   "lean": null,
+   "raw_sha256": "6e0a8960bb4364cedc66e88487f0294c3529fc73fd518b0de84b2959bca7467e",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "mcclain-delaney-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-64c89e852a",
+   "official": "meeks",
+   "kind": "w",
+   "date": "2026-12-08",
+   "date_basis": "stated",
+   "summary": "Condemned the attack and honored Liang.",
+   "excerpt": "We stand united in calling out the violent and unnecessary attack against Jie Cai “Jacky” Liang.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/meeks.house.gov/post/3n47c5t6jic2a",
+   "source_name": "@meeks.house.gov on Bluesky",
+   "lean": null,
+   "raw_sha256": "cef59c49d29d3a3eaa72e4ac69451f45dff48e28de4dd3afa311d839440f6533",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "meeks-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-6dc34d5384",
+   "official": "meng",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "meng-5",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-c7725ae912",
+   "official": "menin",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "menin-6",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-c886831592",
+   "official": "paladino",
+   "kind": "w",
+   "date": null,
+   "date_basis": "unknown",
+   "summary": "Told Fox News Digital that Democratic officials wanted Liang's murder to go unnoticed.",
+   "excerpt": "New York City Councilwoman Vickie Paladino claimed that Democratic officials wanted the murder of the Chinese migrant \"to go under the rug.\"",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+   "source_name": "Fox News",
+   "lean": null,
+   "raw_sha256": "306526e566130f23472dbc442193268726624851e85b16721502c610d1394ca5",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "Published December 7; the article does not say when the remark was made. Set the date with --date. Remarks mostly criticize Democrats: decide whether this is a response to the case.",
+   "auto": [
+    "no date"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "paladino-1",
+    "note": "The article gives no date for the remark, so it is dated by publication. A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-865a94da07",
+   "official": "sherry-hu",
+   "kind": "m",
+   "date": "2026-12-13",
+   "date_basis": "stated",
+   "summary": "Co-organized the memorial gathering in Dublin, California, and spoke there.",
+   "excerpt": "集會由都布林市長胡欣(Sherry Hu)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121472/9940389",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "b2a5515a107400b46d21284dbf4e4b6eb5d9fab0e4cd4b1712c2d7c8fed5d90a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "sherry-hu-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-e888d8c57e",
+   "official": "stanton",
+   "kind": "w",
+   "date": "2026-12-08",
+   "date_basis": "stated",
+   "summary": "Posted about joining the House moment of silence and called for justice and accountability.",
+   "excerpt": "There must be justice & accountability.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/repgregstanton.bsky.social/post/3n47bqwlx2u24",
+   "source_name": "@repgregstanton.bsky.social on Bluesky",
+   "lean": null,
+   "raw_sha256": "cfa31363dc71231e7c2df35b17371319152676fb0f247b243ba7612768800fde",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "stanton-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-753d471ebd",
+   "official": "stephanie-chang",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "relative",
+   "summary": "Spoke at the Detroit rally.",
+   "excerpt": "Michigan's 3rd District State Senator Stephanie Chang said",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.cbsnews.com/detroit/news/detroit-rallying-over-jacky-liang-death-nationwide/",
+   "source_name": "CBS Detroit",
+   "lean": null,
+   "raw_sha256": "050d7daf77354039c636a53f748b9fb4b17c7479e844220671e1e5c24a578102",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "Published December 12, as part of the national day of rallies; the article does not state the day.",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "stephanie-chang-1",
+    "note": "The article gives no date; the rally was part of the December 12 national day of rallies. A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-736c93f90d",
+   "official": "storer",
+   "kind": "p",
+   "date": "2026-12-13",
+   "date_basis": "stated",
+   "summary": "Spoke at the Dublin gathering.",
+   "excerpt": "丹維爾市長史多爾(Robert Storer)則向受暴力影響的家庭表達支持",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121472/9940389",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "b2a5515a107400b46d21284dbf4e4b6eb5d9fab0e4cd4b1712c2d7c8fed5d90a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "storer-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-996d5a6e92",
+   "official": "thanedar",
+   "kind": "w",
+   "date": "2026-12-10",
+   "date_basis": "stated",
+   "summary": "Said he was heartbroken by the murder.",
+   "excerpt": "I am heartbroken by the senseless murder of Jacky Liang.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
+   "source_name": "@thanedar.house.gov on Bluesky",
+   "lean": null,
+   "raw_sha256": "4b8f43245fb6ae5abe9365332694dab3b32dda5857973cb9864956fd6ea9caba",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "thanedar-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-68a79f23ea",
+   "official": "tokuda",
+   "kind": "w",
+   "date": "2026-12-10",
+   "date_basis": "stated",
+   "summary": "Spoke on the House floor in memory of Liang.",
+   "excerpt": "(Ms. TOKUDA asked and was given permission to address the House for 1",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6850-4.htm",
+   "source_name": "Congressional Record",
+   "lean": null,
+   "raw_sha256": "4a3269d4c525fa01318efeb17546706a55a3b09a0415e8b421c0d73322b4d883",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "tokuda-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-269917ac17",
+   "official": "tong",
+   "kind": "w",
+   "date": "2026-12-05",
+   "date_basis": "stated",
+   "summary": "Called the attack horrifying and unconscionable and said the Asian American community is still being targeted.",
+   "excerpt": "The brutal and senseless attack in Brooklyn that claimed the life of Jacky Jie Cai Liang is horrifying and unconscionable.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-william-tong-statement-following-fatal-attack-on-jacky-jie-cai-liang",
+   "source_name": "Connecticut Attorney General",
+   "lean": null,
+   "raw_sha256": "585a28ed9082c0bc1d0c3a66c9bc603ee81fdd778855b12c352f300869246c64",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "tong-1",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-f8bdfd5f65",
+   "official": "tong",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended and spoke at Liang's funeral.",
+   "excerpt": "首位開場者為紐約州長霍楚(Kathy Hochul),接下來則為紐約市長曼達尼(Zohran Mamdani)、紐約州檢察總長詹樂霞(Letitia James)、康州檢察長湯偉麟(William Tong)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "tong-2",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-4a66b00154",
+   "official": "vernikov",
+   "kind": "w",
+   "date": null,
+   "date_basis": "unknown",
+   "summary": "Told Fox News Digital that left-wing activists apply a double standard on race to such cases.",
+   "excerpt": "New York City Councilwoman Inna Vernikov told Fox News Digital",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+   "source_name": "Fox News",
+   "lean": null,
+   "raw_sha256": "306526e566130f23472dbc442193268726624851e85b16721502c610d1394ca5",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "Published December 7; the article does not say when the remark was made. Set the date with --date. Remarks mostly criticize Democrats: decide whether this is a response to the case.",
+   "auto": [
+    "no date"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "vernikov-1",
+    "note": "The article gives no date for the remark, so it is dated by publication. A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-63117cfd48",
+   "official": "wiener",
+   "kind": "w",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Said the killing resonated in San Francisco, where Asian residents have faced years of harassment.",
+   "excerpt": "這宗命案在三藩市引起很大共鳴",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "595950b6fd7c3f799e870ae22082951a719f941b8b92870649b1f8cbc27e7fd0",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names him in Chinese only (威善高).",
+   "auto": [
+    "the name Wiener does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "wiener-1",
+    "note": "A second agent confirmed it, with another source: https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-695d004207",
+   "official": "wiener",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "stated",
+   "summary": "Attended the rally in San Francisco Chinatown.",
+   "excerpt": "候任加州副州長、現任州財長馬世雲,三藩市市長羅偉,候任聯邦眾議員、現任州參議員威善高,州眾議員楊馳馬、市府律師邱信福及多名市參事均到場聲援",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/13/news/usa/bay-area-chinese-justice-for-jacky/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "1a4cedd5c80bbfde3fd2621542d370aafb71bcd85ca9537186ff52a0b549774a",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names officials in Chinese only; confirm the name.",
+   "auto": [
+    "the name Wiener does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "wiener-2",
+    "note": "A second agent confirmed it, with another source: https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-8f2afb3754",
+   "official": "williams",
+   "kind": "p",
+   "date": "2026-12-05",
+   "date_basis": "stated",
+   "summary": "Attended the rally and march across the Brooklyn Bridge.",
+   "excerpt": "出席集會的還包括聯邦眾議員孟昭文(Grace Meng)、州參議員劉醇逸(John Liu)、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、市公益維護人威廉姆斯(Jumaane Williams)等",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9922750",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "474442c907ecf515de9d880f8a19df4c4ec474968482ca95727927f1ca7f3ea0",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "williams-2",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-d85faf47af",
+   "official": "wong",
+   "kind": "p",
+   "date": null,
+   "date_basis": "unknown",
+   "summary": "Attended the Jackson Heights candlelight vigil and called for more police.",
+   "excerpt": "市議員黃友興(Phil Wong)當晚也到場聲援,呼籲市府增加街頭及地鐵警力",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121382/9939104",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "324353ece5cd88416972c5af8690fe175cd465cca3a76872f8ee039e18e8633f",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article says only \"recently, in the evening\". Find the date, then set it with --date.",
+   "auto": [
+    "no date"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "wong-2",
+    "note": "World Journal says only \"recently\"; QNS dates the vigil December 10 and lists Wong as a speaker (https://qns.com/2026/12/jacky-liang-jackson-heights-vigil/). A second agent confirmed it, with another source: https://qns.com/2026/12/jacky-liang-jackson-heights-vigil/.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-f20bab4949",
+   "official": "wong",
+   "kind": "p",
+   "date": "2026-12-05",
+   "date_basis": "relative",
+   "summary": "Spoke outside City Hall at the December 5 march.",
+   "excerpt": "Outside City Hall, Council Member Phil Wong challenged the mayor's public safety messaging, telling the crowd, \"Nobody feels safe.\"",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.foxnews.com/politics/aoc-finally-responds-nyc-chefs-murder-12-days-after-attack-following-daniel-penny-callout",
+   "source_name": "Fox News",
+   "lean": null,
+   "raw_sha256": "d99542e2b8b8beede47a3d7ea9c14e47e7d651aa70d9c9ec684c48876f671861",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "wong-3",
+    "note": "A second agent confirmed it, with another source: https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.print.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  },
+  {
+   "id": "cand-4f394ef9c6",
+   "official": "zhuang",
+   "kind": "p",
+   "date": "2026-12-18",
+   "date_basis": "stated",
+   "summary": "Attended Liang's funeral.",
+   "excerpt": "當日親赴現場的民意代表包含紐約州聯邦眾議員孟昭文(Grace Meng)、現任州參議員陳學理、劉醇逸、候任州參議員賀立寧、現任州眾議員鄭永佳、市議員阿維萊斯(Alexa Avilés)、莊文怡、市議長朱曼寧(Julie Menin)、市主計長李文(Mark Levine)、布碌崙地區檢察官蔣沙樂(Eric Gonzalez)",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "source_name": "World Journal",
+   "lean": null,
+   "raw_sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "draft_note": "The article names this official in Chinese only here.",
+   "auto": [
+    "the name Zhuang does not appear in the source"
+   ],
+   "found": "2026-12-18",
+   "status": "accepted",
+   "review": {
+    "by": "Claude, at the project owner's request",
+    "record": "zhuang-8",
+    "note": "A second agent confirmed it against the saved source; no independent source found.",
+    "override": "no API key, so the model check did not run; the quote was matched to the saved page and read in context."
+   }
+  }
+ ],
+ "officials": [
+  {
+   "id": "al-green",
+   "name": "Al Green",
+   "role": "U.S. Representative, TX-9",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "TX",
+    "district": "9"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/algreen.house.gov"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "arest",
+   "name": "Justin Arest",
+   "role": "Mayor of Scarsdale, New York",
+   "occupation": "Mayor",
+   "place": {
+    "level": "city",
+    "state": "NY",
+    "county": "Westchester County",
+    "city": "Scarsdale"
+   },
+   "party": "Nonpartisan office",
+   "expected": false,
+   "tier": "executive"
+  },
+  {
+   "id": "balch",
+   "name": "Jack Balch",
+   "role": "Mayor of Pleasanton, California",
+   "occupation": "Mayor",
+   "place": {
+    "level": "city",
+    "state": "CA",
+    "county": "Alameda County",
+    "city": "Pleasanton"
+   },
+   "party": "Nonpartisan office",
+   "expected": false,
+   "tier": "executive"
+  },
+  {
+   "id": "balint",
+   "name": "Becca Balint",
+   "role": "U.S. Representative, VT-AL",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "VT",
+    "district": "AL"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/balint.house.gov"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "chu",
+   "name": "Judy Chu",
+   "role": "U.S. Representative, CA-28",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "CA",
+    "district": "28"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "clarke",
+   "name": "Yvette Clarke",
+   "role": "U.S. Representative, NY-9",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "NY",
+    "district": "9"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "colton",
+   "name": "William Colton",
+   "role": "NY Assembly Member, District 47",
+   "occupation": "State Assembly Member",
+   "place": {
+    "level": "state",
+    "state": "NY",
+    "district": "47"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "office": "assembly_member"
+  },
+  {
+   "id": "david-chiu",
+   "name": "David Chiu",
+   "role": "San Francisco City Attorney",
+   "occupation": "City Attorney",
+   "place": {
+    "level": "city",
+    "state": "CA",
+    "city": "San Francisco"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "derek-tran",
+   "name": "Derek Tran",
+   "role": "U.S. Representative, CA-45",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "CA",
+    "district": "45"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/derektranforcongress.com"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "driscoll",
+   "name": "Kim Driscoll",
+   "role": "Lieutenant Governor of Massachusetts",
+   "occupation": "Lieutenant Governor",
+   "place": {
+    "level": "state",
+    "state": "MA"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "el-sayed",
+   "name": "Abdul El-Sayed",
+   "role": "U.S. Senator-elect, Michigan",
+   "occupation": "U.S. Senator",
+   "elect": true,
+   "place": {
+    "level": "federal",
+    "state": "MI"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "espaillat",
+   "name": "Adriano Espaillat",
+   "role": "U.S. Representative, NY-13",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "NY",
+    "district": "13"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "feliz",
+   "name": "Oswald Feliz",
+   "role": "NYC Council member, District 15",
+   "occupation": "City Council Member",
+   "place": {
+    "level": "city",
+    "state": "NY",
+    "city": "New York City",
+    "district": "15"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "fine",
+   "name": "Randy Fine",
+   "role": "U.S. Representative, FL-6",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "FL",
+    "district": "6"
+   },
+   "party": "Republican",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "fiona-ma",
+   "name": "Fiona Ma",
+   "role": "California State Treasurer, Lieutenant Governor-elect",
+   "occupation": "State Treasurer",
+   "place": {
+    "level": "state",
+    "state": "CA"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "haney",
+   "name": "Matt Haney",
+   "role": "California Assembly member, District 17",
+   "occupation": "State Assembly Member",
+   "place": {
+    "level": "state",
+    "state": "CA",
+    "district": "17"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "haubert",
+   "name": "David Haubert",
+   "role": "Alameda County Supervisor, District 1, California",
+   "occupation": "County Supervisor",
+   "place": {
+    "level": "county",
+    "state": "CA",
+    "county": "Alameda County",
+    "district": "1"
+   },
+   "party": "Nonpartisan office",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "hochman",
+   "name": "Nathan Hochman",
+   "role": "Los Angeles County District Attorney",
+   "occupation": "District Attorney",
+   "place": {
+    "level": "county",
+    "state": "CA",
+    "county": "Los Angeles County"
+   },
+   "party": "No party preference",
+   "expected": false,
+   "tier": "prosecutor"
+  },
+  {
+   "id": "jenkins",
+   "name": "Ken Jenkins",
+   "role": "Westchester County Executive",
+   "occupation": "County Executive",
+   "place": {
+    "level": "county",
+    "state": "NY",
+    "county": "Westchester County"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "executive"
+  },
+  {
+   "id": "joyce-xie",
+   "name": "Joyce Xie",
+   "role": "NY Assembly member-elect, District 49",
+   "occupation": "State Assembly Member",
+   "elect": true,
+   "place": {
+    "level": "state",
+    "state": "NY",
+    "district": "49"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "office": "assembly_member"
+  },
+  {
+   "id": "kamlager-dove",
+   "name": "Sydney Kamlager-Dove",
+   "role": "U.S. Representative, CA-37",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "CA",
+    "district": "37"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/kamlager-dove.house.gov"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "kaohly-her",
+   "name": "Kaohly Her",
+   "role": "Mayor of Saint Paul, Minnesota",
+   "occupation": "Mayor",
+   "place": {
+    "level": "city",
+    "state": "MN",
+    "city": "Saint Paul"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "executive"
+  },
+  {
+   "id": "katherine-clark",
+   "name": "Katherine Clark",
+   "role": "U.S. Representative, MA-5",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "MA",
+    "district": "5"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "accounts": [
+    "bsky.app/whipkclark.bsky.social"
+   ]
+  },
+  {
+   "id": "kim",
+   "name": "Andy Kim",
+   "role": "U.S. Senator, New Jersey",
+   "occupation": "U.S. Senator",
+   "place": {
+    "level": "federal",
+    "state": "NJ"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/kim.senate.gov"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "krishnamoorthi",
+   "name": "Raja Krishnamoorthi",
+   "role": "U.S. Representative, IL-8",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "IL",
+    "district": "8"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "lanza",
+   "name": "Andrew Lanza",
+   "role": "NY State Senator, District 24",
+   "occupation": "State Senator",
+   "place": {
+    "level": "state",
+    "state": "NY",
+    "district": "24"
+   },
+   "party": "Republican",
+   "expected": false,
+   "tier": "legislator",
+   "office": "state_senator"
+  },
+  {
+   "id": "larry-he",
+   "name": "Larry He",
+   "role": "NY State Senator-elect, District 17",
+   "occupation": "State Senator",
+   "elect": true,
+   "place": {
+    "level": "state",
+    "state": "NY",
+    "district": "17"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "office": "state_senator"
+  },
+  {
+   "id": "lateefah-simon",
+   "name": "Lateefah Simon",
+   "role": "U.S. Representative, CA-12",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "CA",
+    "district": "12"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/replsimon.bsky.social"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "latimer",
+   "name": "George Latimer",
+   "role": "U.S. Representative, NY-16",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "NY",
+    "district": "16"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "lurie",
+   "name": "Daniel Lurie",
+   "role": "Mayor of San Francisco",
+   "occupation": "Mayor",
+   "place": {
+    "level": "city",
+    "state": "CA",
+    "city": "San Francisco"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "executive"
+  },
+  {
+   "id": "matsui",
+   "name": "Doris Matsui",
+   "role": "U.S. Representative, CA-7",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "CA",
+    "district": "7"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/dorismatsui.bsky.social"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "mayer",
+   "name": "Shelley Mayer",
+   "role": "NY State Senator, District 37, and Majority Leader-elect",
+   "occupation": "State Senator",
+   "place": {
+    "level": "state",
+    "state": "NY",
+    "district": "37"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "office": "state_senator"
+  },
+  {
+   "id": "mcclain-delaney",
+   "name": "April McClain Delaney",
+   "role": "U.S. Representative, MD-6",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "MD",
+    "district": "6"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/repaprildelaney.bsky.social"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "meeks",
+   "name": "Gregory Meeks",
+   "role": "U.S. Representative, NY-5",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "NY",
+    "district": "5"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/meeks.house.gov"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "paladino",
+   "name": "Vickie Paladino",
+   "role": "NYC Council member, District 19",
+   "occupation": "City Council Member",
+   "place": {
+    "level": "city",
+    "state": "NY",
+    "city": "New York City",
+    "district": "19"
+   },
+   "party": "Republican",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "sherry-hu",
+   "name": "Sherry Hu",
+   "role": "Mayor of Dublin, California",
+   "occupation": "Mayor",
+   "place": {
+    "level": "city",
+    "state": "CA",
+    "county": "Alameda County",
+    "city": "Dublin"
+   },
+   "party": "Nonpartisan office",
+   "expected": false,
+   "tier": "executive"
+  },
+  {
+   "id": "stanton",
+   "name": "Greg Stanton",
+   "role": "U.S. Representative, AZ-4",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "AZ",
+    "district": "4"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/repgregstanton.bsky.social"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "stephanie-chang",
+   "name": "Stephanie Chang",
+   "role": "Michigan State Senator, District 3",
+   "occupation": "State Senator",
+   "place": {
+    "level": "state",
+    "state": "MI",
+    "district": "3"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "storer",
+   "name": "Robert Storer",
+   "role": "Mayor of Danville, California",
+   "occupation": "Mayor",
+   "place": {
+    "level": "city",
+    "state": "CA",
+    "county": "Contra Costa County",
+    "city": "Danville"
+   },
+   "party": "Nonpartisan office",
+   "expected": false,
+   "tier": "executive"
+  },
+  {
+   "id": "thanedar",
+   "name": "Shri Thanedar",
+   "role": "U.S. Representative, MI-13",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "MI",
+    "district": "13"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "accounts": [
+    "bsky.app/thanedar.house.gov"
+   ],
+   "tier": "legislator"
+  },
+  {
+   "id": "tokuda",
+   "name": "Jill Tokuda",
+   "role": "U.S. Representative, HI-2",
+   "occupation": "U.S. Representative",
+   "place": {
+    "level": "federal",
+    "state": "HI",
+    "district": "2"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "tong",
+   "name": "William Tong",
+   "role": "Connecticut Attorney General",
+   "occupation": "Attorney General",
+   "place": {
+    "level": "state",
+    "state": "CT"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "prosecutor"
+  },
+  {
+   "id": "vernikov",
+   "name": "Inna Vernikov",
+   "role": "NYC Council member, District 48",
+   "occupation": "City Council Member",
+   "place": {
+    "level": "city",
+    "state": "NY",
+    "city": "New York City",
+    "district": "48"
+   },
+   "party": "Republican",
+   "expected": false,
+   "tier": "legislator"
+  },
+  {
+   "id": "wiener",
+   "name": "Scott Wiener",
+   "role": "California State Senator, U.S. Representative-elect",
+   "occupation": "State Senator",
+   "place": {
+    "level": "state",
+    "state": "CA",
+    "district": "11"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
+  }
+ ]
+}

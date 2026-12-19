@@ -22,7 +22,7 @@ def matches(h: str, entry: str) -> bool:
     return h == entry or h.endswith("." + entry)
 
 
-def allowed(url: str, policy: dict, groups: tuple[str, ...] = ("official", "news")) -> bool:
+def allowed(url: str, policy: dict, groups: tuple[str, ...] = ("official", "news", "regional")) -> bool:
     h = host(url)
     if not h:
         return False
@@ -48,16 +48,36 @@ def is_opinion(url: str) -> bool:
 
 
 X_HOSTS = {"x.com", "twitter.com", "mobile.twitter.com"}
+# Other platforms where an official's own account counts, and where the account name sits in the path.
+SOCIAL_HOSTS = {
+    "bsky.app": 1,  # /profile/<handle>/post/...
+    "facebook.com": 0,
+    "instagram.com": 0,
+    "threads.net": 0,
+    "threads.com": 0,
+    "youtube.com": 0,
+}
 
 
 def handles(official: dict) -> list[str]:
-    """Every X account of an official: the main one and any others on record."""
-    return [h for h in [official.get("x"), *(official.get("x_also") or [])] if h]
+    """Every account of an official: X handles as they are, others as "host/handle"."""
+    own = [official.get("x"), *(official.get("x_also") or []), *(official.get("accounts") or [])]
+    return [h for h in own if h]
+
+
+def account(url: str) -> str | None:
+    """The account a post belongs to, in the form `handles` uses; None when the URL is not on a platform."""
+    h = host(url)
+    parts = [p for p in urlsplit(url).path.split("/") if p]
+    if h in X_HOSTS:
+        return parts[0] if parts else ""
+    if h in SOCIAL_HOSTS:
+        at = SOCIAL_HOSTS[h]
+        return f"{h}/{parts[at]}" if len(parts) > at else f"{h}/"
+    return None
 
 
 def own_account(url: str, accounts: list[str]) -> bool:
-    """An X post counts only from one of the official's own accounts. Other URLs are not X posts: True."""
-    if host(url) not in X_HOSTS:
-        return True
-    parts = [p for p in urlsplit(url).path.split("/") if p]
-    return bool(parts) and parts[0].casefold() in {a.casefold() for a in accounts}
+    """A post counts only from one of the official's own accounts. A URL that is not a post: True."""
+    a = account(url)
+    return a is None or a.casefold() in {x.casefold() for x in accounts}
