@@ -207,6 +207,1557 @@
    "content_type": "text/html",
    "sha256": "fb5df052e3355594d4677e95c370d1705d5505c9250a420e51badc97059a0c5e",
    "stored": true
+  },
+  {
+   "url": "https://abc7ny.com/live-updates/jacky-liang-case-teen-suspect-due-court-thursday-ahead-funeral/20169442/",
+   "fetched_at": "2026-12-18T23:30:13+00:00",
+   "status": 200,
+   "final_url": "https://abc7ny.com/live-updates/jacky-liang-case-teen-suspect-due-court-thursday-ahead-funeral/20169442/",
+   "content_type": "text/html",
+   "sha256": "e7c872f737ea946784b215c61018199e42109d64b00049ff4151a25f2c67e886",
+   "stored": true
+  },
+  {
+   "url": "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
+   "fetched_at": "2026-12-18T23:30:15+00:00",
+   "status": 200,
+   "final_url": "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
+   "content_type": "text/html",
+   "sha256": "04c27221a4977c870d9428d2cc076f8e425707f70cecb28505c0f0cf3e0a3ed9",
+   "stored": true
+  },
+  {
+   "url": "https://bsky.app/profile/algreen.house.gov/post/3n4iepvrf4c2n",
+   "fetched_at": "2026-12-18T23:30:17+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/algreen.house.gov/post/3n4iepvrf4c2n",
+   "content_type": "application/json",
+   "sha256": "452ad4add07b679e7312823cca342e75272c131d112e4b537e8e256a8b034d9f",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Falgreen.house.gov%2Fapp.bsky.feed.post%2F3n4iepvrf4c2n"
+  },
+  {
+   "url": "https://bsky.app/profile/balint.house.gov/post/3n3zd3csozs2m",
+   "fetched_at": "2026-12-18T23:30:19+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/balint.house.gov/post/3n3zd3csozs2m",
+   "content_type": "application/json",
+   "sha256": "880146a31dc70065d15fc9a25120bf3818c0492bcde7f2b29ea956f313a08cbd",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fbalint.house.gov%2Fapp.bsky.feed.post%2F3n3zd3csozs2m"
+  },
+  {
+   "url": "https://bsky.app/profile/chu.house.gov/post/3n465lbkacc2x",
+   "fetched_at": "2026-12-18T23:30:20+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/chu.house.gov/post/3n465lbkacc2x",
+   "content_type": "application/json",
+   "sha256": "6043e5c2c576d0892fb02647644de9bc1e049bb705a3da435816e4daa6825cc1",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fchu.house.gov%2Fapp.bsky.feed.post%2F3n465lbkacc2x"
+  },
+  {
+   "url": "https://bsky.app/profile/derektranforcongress.com/post/3n427oioapk27",
+   "fetched_at": "2026-12-18T23:30:22+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/derektranforcongress.com/post/3n427oioapk27",
+   "content_type": "application/json",
+   "sha256": "937c12b19cc4a5632198580dbc8b25895eaa5c48cbd124f821aa203c1ac1d1f8",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fderektranforcongress.com%2Fapp.bsky.feed.post%2F3n427oioapk27"
+  },
+  {
+   "url": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+   "fetched_at": "2026-12-18T23:30:23+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+   "content_type": "application/json",
+   "sha256": "77bae4929a3d56d0a3835f6ea0d90915e21dd3c5c13035dc6aa43ecec8743028",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fdorismatsui.bsky.social%2Fapp.bsky.feed.post%2F3n4bp3mnmds2v"
+  },
+  {
+   "url": "https://bsky.app/profile/kamlager-dove.house.gov/post/3n4bcn6kyec24",
+   "fetched_at": "2026-12-18T23:30:24+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/kamlager-dove.house.gov/post/3n4bcn6kyec24",
+   "content_type": "application/json",
+   "sha256": "dbd507327b7382bf9b910767baeff3c4c1d665fa516f05644f8793c2ab309220",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fkamlager-dove.house.gov%2Fapp.bsky.feed.post%2F3n4bcn6kyec24"
+  },
+  {
+   "url": "https://bsky.app/profile/kim.senate.gov/post/3n46fnzzhdc2a",
+   "fetched_at": "2026-12-18T23:30:26+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/kim.senate.gov/post/3n46fnzzhdc2a",
+   "content_type": "application/json",
+   "sha256": "a5d71188c3059c8b264593572ce7fb66b798239582a2e628769854919d453586",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fkim.senate.gov%2Fapp.bsky.feed.post%2F3n46fnzzhdc2a"
+  },
+  {
+   "url": "https://bsky.app/profile/meeks.house.gov/post/3n47c5t6jic2a",
+   "fetched_at": "2026-12-18T23:30:27+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/meeks.house.gov/post/3n47c5t6jic2a",
+   "content_type": "application/json",
+   "sha256": "cef59c49d29d3a3eaa72e4ac69451f45dff48e28de4dd3afa311d839440f6533",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fmeeks.house.gov%2Fapp.bsky.feed.post%2F3n47c5t6jic2a"
+  },
+  {
+   "url": "https://bsky.app/profile/meng.house.gov/post/3n47b6ankbs2t",
+   "fetched_at": "2026-12-18T23:30:29+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/meng.house.gov/post/3n47b6ankbs2t",
+   "content_type": "application/json",
+   "sha256": "8a22bc37c13c2e4aa41a252a78c50e083f69fd8f027ff2a843b06fbf9955ee2a",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fmeng.house.gov%2Fapp.bsky.feed.post%2F3n47b6ankbs2t"
+  },
+  {
+   "url": "https://bsky.app/profile/repaprildelaney.bsky.social/post/3n4ib25a5pk2z",
+   "fetched_at": "2026-12-18T23:30:30+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/repaprildelaney.bsky.social/post/3n4ib25a5pk2z",
+   "content_type": "application/json",
+   "sha256": "6e0a8960bb4364cedc66e88487f0294c3529fc73fd518b0de84b2959bca7467e",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Frepaprildelaney.bsky.social%2Fapp.bsky.feed.post%2F3n4ib25a5pk2z"
+  },
+  {
+   "url": "https://bsky.app/profile/repgregstanton.bsky.social/post/3n47bqwlx2u24",
+   "fetched_at": "2026-12-18T23:30:31+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/repgregstanton.bsky.social/post/3n47bqwlx2u24",
+   "content_type": "application/json",
+   "sha256": "cfa31363dc71231e7c2df35b17371319152676fb0f247b243ba7612768800fde",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Frepgregstanton.bsky.social%2Fapp.bsky.feed.post%2F3n47bqwlx2u24"
+  },
+  {
+   "url": "https://bsky.app/profile/replsimon.bsky.social/post/3n4bpiuwn6s2y",
+   "fetched_at": "2026-12-18T23:30:33+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/replsimon.bsky.social/post/3n4bpiuwn6s2y",
+   "content_type": "application/json",
+   "sha256": "982a458e1cc5d339b4c4c7d305b2041aa184e65f9d71927462648dcd090ad663",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Freplsimon.bsky.social%2Fapp.bsky.feed.post%2F3n4bpiuwn6s2y"
+  },
+  {
+   "url": "https://bsky.app/profile/sliccardo.bsky.social/post/3n4bareu4sk2h",
+   "fetched_at": "2026-12-18T23:30:34+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/sliccardo.bsky.social/post/3n4bareu4sk2h",
+   "content_type": "application/json",
+   "sha256": "27ec8decfac1ca173c521915c18f41bda1884d66de7423594aac32ea05d95cb9",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fsliccardo.bsky.social%2Fapp.bsky.feed.post%2F3n4bareu4sk2h"
+  },
+  {
+   "url": "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
+   "fetched_at": "2026-12-18T23:30:36+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
+   "content_type": "application/json",
+   "sha256": "4b8f43245fb6ae5abe9365332694dab3b32dda5857973cb9864956fd6ea9caba",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fthanedar.house.gov%2Fapp.bsky.feed.post%2F3n4ds44fn2c2u"
+  },
+  {
+   "url": "https://bsky.app/profile/tokuda.house.gov/post/3n4g7kgdy2s2a",
+   "fetched_at": "2026-12-18T23:30:37+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/tokuda.house.gov/post/3n4g7kgdy2s2a",
+   "content_type": "application/json",
+   "sha256": "5a14f7cb1608625ad60fbb55c13ca7dce77f3d6aaee759c8a8d3ba74a33489ac",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Ftokuda.house.gov%2Fapp.bsky.feed.post%2F3n4g7kgdy2s2a"
+  },
+  {
+   "url": "https://bsky.app/profile/whipkclark.bsky.social/post/3n43l3vddkk2w",
+   "fetched_at": "2026-12-18T23:30:39+00:00",
+   "status": 200,
+   "final_url": "https://bsky.app/profile/whipkclark.bsky.social/post/3n43l3vddkk2w",
+   "content_type": "application/json",
+   "sha256": "884f543055a436cd6388ab6be44b3e6be083591da83d51214a4b07714dd67e0f",
+   "stored": true,
+   "via": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?depth=0&parentHeight=0&uri=at%3A%2F%2Fwhipkclark.bsky.social%2Fapp.bsky.feed.post%2F3n43l3vddkk2w"
+  },
+  {
+   "url": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+   "fetched_at": "2026-12-18T23:30:40+00:00",
+   "status": 200,
+   "final_url": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+   "content_type": "text/html",
+   "sha256": "45a89f2da36ee534074ce9425b0d94fa02482622a9dca96699c1452023c274d4",
+   "stored": true
+  },
+  {
+   "url": "https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3262",
+   "fetched_at": "2026-12-18T23:30:42+00:00",
+   "status": 200,
+   "final_url": "https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3262",
+   "content_type": "text/html",
+   "sha256": "3535cf4658f3fd3ed592508b623c51adb5dbf0374054dd6154dc5e726c283e06",
+   "stored": true
+  },
+  {
+   "url": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
+   "fetched_at": "2026-12-18T23:30:44+00:00",
+   "status": 200,
+   "final_url": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
+   "content_type": "text/html",
+   "sha256": "212f426f0807e3b559f674838a38384884ef45468eafb14e2852bba4bd71ea03",
+   "stored": true
+  },
+  {
+   "url": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-calls-accountability-chip-smuggling-condemns-anti-asian-hate",
+   "fetched_at": "2026-12-18T23:30:45+00:00",
+   "status": 200,
+   "final_url": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-calls-accountability-chip-smuggling-condemns-anti-asian-hate",
+   "content_type": "text/html",
+   "sha256": "f7825f38f578982366905cca85d9eae136d62e54306f0493ec4eba89d94cd17f",
+   "stored": true
+  },
+  {
+   "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+   "fetched_at": "2026-12-18T23:30:47+00:00",
+   "status": 200,
+   "final_url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+   "content_type": "text/html",
+   "sha256": "cf816806f5b56ad74480bd4264ca04b74cd8f33f21b7621c62b0ef2729fc3a7b",
+   "stored": true
+  },
+  {
+   "url": "https://nypost.com/2026/12/14/us-news/hakeem-jeffries-on-heinous-jacky-liang-nyc-subway-slaying-prosecute-alleged-teen-killers-to-full-extent-of-the-law/",
+   "fetched_at": "2026-12-18T23:30:50+00:00",
+   "status": 200,
+   "final_url": "https://nypost.com/2026/12/14/us-news/hakeem-jeffries-on-heinous-jacky-liang-nyc-subway-slaying-prosecute-alleged-teen-killers-to-full-extent-of-the-law/",
+   "content_type": "text/html",
+   "sha256": "d9b730d660a50e8783d1ae33fa38691eb1ff54bef9b8e108de6aab8ac73b47a2",
+   "stored": true
+  },
+  {
+   "url": "https://www.amny.com/news/funeral-murdered-chef-jacky-liang-brooklyn/",
+   "fetched_at": "2026-12-18T23:30:53+00:00",
+   "status": 200,
+   "final_url": "https://www.amny.com/news/funeral-murdered-chef-jacky-liang-brooklyn/",
+   "content_type": "text/html",
+   "sha256": "2af10460f014fbe67a91a50377ff49ea59f343068ede137f158548b140c9f4d7",
+   "stored": true
+  },
+  {
+   "url": "https://www.cbsnews.com/newyork/news/jackys-law-jacky-liang-subway-attack/",
+   "fetched_at": "2026-12-18T23:30:55+00:00",
+   "status": 200,
+   "final_url": "https://www.cbsnews.com/newyork/news/jackys-law-jacky-liang-subway-attack/",
+   "content_type": "text/html",
+   "sha256": "69c400344add3391cf371267595f7fd1f924974f864b16dd261a3571f0c7c24c",
+   "stored": true
+  },
+  {
+   "url": "https://www.cbsnews.com/philadelphia/news/jie-cai-jacky-liang-nyc-subway-attack-philadelphia-vigil/",
+   "fetched_at": "2026-12-18T23:30:57+00:00",
+   "status": 200,
+   "final_url": "https://www.cbsnews.com/philadelphia/news/jie-cai-jacky-liang-nyc-subway-attack-philadelphia-vigil/",
+   "content_type": "text/html",
+   "sha256": "32a5376eef081e8c5f4668a2ce3e8b1c5447acf07ca28838dbede4b898345c3f",
+   "stored": true
+  },
+  {
+   "url": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "fetched_at": "2026-12-18T23:30:59+00:00",
+   "status": 200,
+   "final_url": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "content_type": "text/html",
+   "sha256": "cfd2ed80979ee6f048f1aec5ffc956487b8534518fc91cd239373f8a395f48a7",
+   "stored": true
+  },
+  {
+   "url": "https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf",
+   "fetched_at": "2026-12-18T23:31:02+00:00",
+   "status": 200,
+   "final_url": "https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf",
+   "content_type": "text/html",
+   "sha256": "5fb694a1079195901fcaf6149a4ef5df9ad8c5ed4aeb97f6b8c4bbd813328b05",
+   "stored": true
+  },
+  {
+   "url": "https://www.foxnews.com/politics/obama-quick-comment-george-floyd-silent-jacky-liang-killing",
+   "fetched_at": "2026-12-18T23:31:04+00:00",
+   "status": 200,
+   "final_url": "https://www.foxnews.com/politics/obama-quick-comment-george-floyd-silent-jacky-liang-killing",
+   "content_type": "text/html",
+   "sha256": "095fcf739372ca20e25c6109915eeeae321eee66fd7c957619039476f99e0958",
+   "stored": true
+  },
+  {
+   "url": "https://www.foxnews.com/us/daniel-penny-accuses-aoc-hiding-like-rat-after-chefs-fatal-nyc-subway-beating",
+   "fetched_at": "2026-12-18T23:31:05+00:00",
+   "status": 200,
+   "final_url": "https://www.foxnews.com/us/daniel-penny-accuses-aoc-hiding-like-rat-after-chefs-fatal-nyc-subway-beating",
+   "content_type": "text/html",
+   "sha256": "41d451a953f50b958fee6a841dd8cf7e307bb7484b4223bf133e8bd17f9f6d10",
+   "stored": true
+  },
+  {
+   "url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+   "fetched_at": "2026-12-18T23:31:06+00:00",
+   "status": 200,
+   "final_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+   "content_type": "text/html",
+   "sha256": "fb6d626572e7ae67c5ac6b008a9e0ad1a1ae99d03497ec55df778fff7e1ce8f0",
+   "stored": true
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6595-2.htm",
+   "fetched_at": "2026-12-18T23:31:08+00:00",
+   "status": 200,
+   "final_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6595-2.htm",
+   "content_type": "text/html",
+   "sha256": "6433aae008fabf63aec9a835198f689fa8692222fd2650932424b99811739c56",
+   "stored": true
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6611.htm",
+   "fetched_at": "2026-12-18T23:31:09+00:00",
+   "status": 200,
+   "final_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6611.htm",
+   "content_type": "text/html",
+   "sha256": "07697fd1afbbde14077512c9775b98f2f3bae47aacd7251b134c03ac0d241245",
+   "stored": true
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6850-4.htm",
+   "fetched_at": "2026-12-18T23:31:11+00:00",
+   "status": 200,
+   "final_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6850-4.htm",
+   "content_type": "text/html",
+   "sha256": "4a3269d4c525fa01318efeb17546706a55a3b09a0415e8b421c0d73322b4d883",
+   "stored": true
+  },
+  {
+   "url": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
+   "fetched_at": "2026-12-18T23:31:12+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
+   "content_type": "text/html",
+   "sha256": "e3e3041b875d7f47d8e848d3e40333280f4b70740b5c52188c6cf4b55df2d252",
+   "stored": true
+  },
+  {
+   "url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
+   "fetched_at": "2026-12-18T23:31:15+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
+   "content_type": "text/html",
+   "sha256": "813399d97662aadd8e87e7d94bca72e0d16ae5e4bf54abb7b7a883d8337a6f96",
+   "stored": true
+  },
+  {
+   "url": "https://www.scmp.com/news/us/article/3378669/father-and-brother-family-prepares-bid-farewell-jacky-liang-jiecai",
+   "fetched_at": "2026-12-18T23:33:23+00:00",
+   "status": 200,
+   "final_url": "https://www.scmp.com/news/us/article/3378669/father-and-brother-family-prepares-bid-farewell-jacky-liang-jiecai",
+   "content_type": "text/html",
+   "sha256": "9082c979b453c6033fa616f15510341ebcb33b8c1439f824cf0178cfc1fad92d",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/14/news/usa/westchester-judicial-reform/",
+   "fetched_at": "2026-12-18T23:33:25+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/14/news/usa/westchester-judicial-reform/",
+   "content_type": "text/html",
+   "sha256": "988c2a74462e3c627e57ebd2d935b0aa2af33415c22a354cf0cff5a7a073f1a1",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+   "fetched_at": "2026-12-18T23:33:59+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121172/9923124",
+   "content_type": "text/html",
+   "sha256": "dc00b8a29b431bab5ef75e309030feb5a095a96a257651b598ed98965edaf3f4",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121390/9933891",
+   "fetched_at": "2026-12-18T23:34:01+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121390/9933891",
+   "content_type": "text/html",
+   "sha256": "e11e8cd70c75f68f54d37ee7e3b2e028e370d93d7b3787fa878e3f7802edffd1",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121390/9935716",
+   "fetched_at": "2026-12-18T23:34:02+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121390/9935716",
+   "content_type": "text/html",
+   "sha256": "7b58c6276c3e144d31b785f5f008bfb52f89cdf64a4d404a849eb5eee022e37d",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9947458",
+   "fetched_at": "2026-12-18T23:34:04+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9947458",
+   "content_type": "text/html",
+   "sha256": "3699b307fa28050678794752ed80cb9cee16322a63dc51fca27aac006ea2e841",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/124997/9943646",
+   "fetched_at": "2026-12-18T23:34:06+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/124997/9943646",
+   "content_type": "text/html",
+   "sha256": "28648525fa24f20083536c4d7d1adc5cf1eaf6b64d34b2e1afdf825e1042ccf9",
+   "stored": true
+  },
+  {
+   "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-william-tong-statement-following-fatal-attack-on-jacky-jie-cai-liang",
+   "fetched_at": "2026-12-18T23:34:12+00:00",
+   "status": 200,
+   "final_url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-william-tong-statement-following-fatal-attack-on-jacky-jie-cai-liang",
+   "content_type": "text/html",
+   "sha256": "585a28ed9082c0bc1d0c3a66c9bc603ee81fdd778855b12c352f300869246c64",
+   "stored": true
+  },
+  {
+   "url": "https://rosemeadca.gov/news_detail_T31_R110.php",
+   "fetched_at": "2026-12-18T23:34:14+00:00",
+   "status": 200,
+   "final_url": "https://rosemeadca.gov/news_detail_T31_R110.php",
+   "content_type": "text/html",
+   "sha256": "574e9a2a05112859785616c4b4e43b0529a99882ba154183344aec72374146a7",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121469/9926029",
+   "fetched_at": "2026-12-18T23:34:17+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121469/9926029",
+   "content_type": "text/html",
+   "sha256": "d88b7cf5d8fec5b92840804945e607728830a2bc8648569b21e78502eacd9dcf",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121172/9926741",
+   "fetched_at": "2026-12-18T23:34:19+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121172/9926741",
+   "content_type": "text/html",
+   "sha256": "17c218606e93843f1a8fb21db6b5c9c2cdd70b51c17e8dec15e2272fda5ae97f",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/124996/9937025",
+   "fetched_at": "2026-12-18T23:34:21+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/124996/9937025",
+   "content_type": "text/html",
+   "sha256": "0dc1f57a56aa771648bdf676f1e180968989a1211999d133f72db678ce1dd5ae",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121172/9938856",
+   "fetched_at": "2026-12-18T23:34:22+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121172/9938856",
+   "content_type": "text/html",
+   "sha256": "c0752bb794f8b67156a66d753739e753ff8701ec42d01a5f6d90b6c7e66753f4",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121368/9941064",
+   "fetched_at": "2026-12-18T23:34:24+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121368/9941064",
+   "content_type": "text/html",
+   "sha256": "129d793eadfa6356753554e1704ca24426aa6d3823d7cacd33d08acc5d3dcacb",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "fetched_at": "2026-12-18T23:34:26+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9949680",
+   "content_type": "text/html",
+   "sha256": "500eb910502034281b1bffe58961e69cfc520826f74ce881ff956f91395645b3",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "fetched_at": "2026-12-18T23:34:27+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "content_type": "text/html",
+   "sha256": "38101fbe1923c98b99fc5a59f8191580a6c21ab0951514d03420a8639b18de4d",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/18/news/usa/jacky-liang-funeral/",
+   "fetched_at": "2026-12-18T23:34:29+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/18/news/usa/jacky-liang-funeral/",
+   "content_type": "text/html",
+   "sha256": "48d8df904b58284bd17dce0cfece04928e4f5f7cc200227885b72b526e7a8e5f",
+   "stored": true
+  },
+  {
+   "url": "https://singtaousa.com/2026/12/18/news/usa/news-nyc-subway-attack-chinese-chef-liang-jiecai-funeral",
+   "fetched_at": "2026-12-18T23:34:32+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/18/news/usa/news-nyc-subway-attack-chinese-chef-liang-jiecai-funeral/",
+   "content_type": "text/html",
+   "sha256": "f32567385cd103cfc6eea66920b5968d6df63454fbb0d58876de96d3af3be383",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/13/news/usa/bay-area-chinese-justice-for-jacky/",
+   "fetched_at": "2026-12-18T23:34:36+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/13/news/usa/bay-area-chinese-justice-for-jacky/",
+   "content_type": "text/html",
+   "sha256": "1a4cedd5c80bbfde3fd2621542d370aafb71bcd85ca9537186ff52a0b549774a",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/18/news/china/funeral-new-york-chinese-immigrant/",
+   "fetched_at": "2026-12-18T23:34:39+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/18/news/china/funeral-new-york-chinese-immigrant/",
+   "content_type": "text/html",
+   "sha256": "bb31367a80f181db57bee738471378cae12f2666fc54b6ef36fc1b804a490ce3",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/13/news/usa/liang-jie-cai-memorial-ceremony/",
+   "fetched_at": "2026-12-18T23:34:40+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/13/news/usa/liang-jie-cai-memorial-ceremony/",
+   "content_type": "text/html",
+   "sha256": "08196104405df36e56a62c9853d11be412c43a0db19a8d5d8ce7edb89241716e",
+   "stored": true
+  },
+  {
+   "url": "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+   "fetched_at": "2026-12-18T23:34:43+00:00",
+   "status": 200,
+   "final_url": "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+   "content_type": "text/html",
+   "sha256": "3c3f60b4fe470653131d9be41f7411f9a392fb747e4484b75b7d5245258f7353",
+   "stored": true
+  },
+  {
+   "url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
+   "fetched_at": "2026-12-18T23:35:16+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
+   "content_type": "text/html",
+   "sha256": "673126a3db1f17c673f8590e22630c88c5b6e8e31b1073ed102f9726dc69cf59",
+   "stored": true
+  },
+  {
+   "url": "https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
+   "fetched_at": "2026-12-18T23:35:19+00:00",
+   "status": 200,
+   "final_url": "https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
+   "content_type": "text/html",
+   "sha256": "5fb41cd92e4a1eefa3cd44ddf757a011332edd2af4d902678b1f60a8ec09d1bd",
+   "stored": true
+  },
+  {
+   "url": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+   "fetched_at": "2026-12-18T23:35:21+00:00",
+   "status": 200,
+   "final_url": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+   "content_type": "text/html",
+   "sha256": "306526e566130f23472dbc442193268726624851e85b16721502c610d1394ca5",
+   "stored": true
+  },
+  {
+   "url": "https://www.dailywire.com/news/new-surveillance-video-shows-harassment-leading-up-to-jacky-liangs-murder",
+   "fetched_at": "2026-12-18T23:35:23+00:00",
+   "status": 200,
+   "final_url": "https://www.dailywire.com/news/new-surveillance-video-shows-harassment-leading-up-to-jacky-liangs-murder",
+   "content_type": "text/html",
+   "sha256": "eeb68e835db1092b9b22a62fa7f00139f8e70067608ee141c164b43c7ea8e4cd",
+   "stored": true
+  },
+  {
+   "url": "https://www.foxnews.com/politics/aoc-finally-responds-nyc-chefs-murder-12-days-after-attack-following-daniel-penny-callout",
+   "fetched_at": "2026-12-18T23:35:28+00:00",
+   "status": 200,
+   "final_url": "https://www.foxnews.com/politics/aoc-finally-responds-nyc-chefs-murder-12-days-after-attack-following-daniel-penny-callout",
+   "content_type": "text/html",
+   "sha256": "d99542e2b8b8beede47a3d7ea9c14e47e7d651aa70d9c9ec684c48876f671861",
+   "stored": true
+  },
+  {
+   "url": "https://www.washingtonexaminer.com/news/crime/4826605/aoc-condemn-killing-immigrant-chef-12-day-silence-subway-attack/",
+   "fetched_at": "2026-12-18T23:35:30+00:00",
+   "status": 200,
+   "final_url": "https://www.washingtonexaminer.com/news/crime/4826605/aoc-condemn-killing-immigrant-chef-12-day-silence-subway-attack/",
+   "content_type": "text/html",
+   "sha256": "092451d4e919ffd9184347d12b70b6cf68a68d68d87dee2cc17a9cc87e8cfd42",
+   "stored": true
+  },
+  {
+   "url": "https://www.cbsnews.com/detroit/news/detroit-rallying-over-jacky-liang-death-nationwide/",
+   "fetched_at": "2026-12-18T23:35:32+00:00",
+   "status": 200,
+   "final_url": "https://www.cbsnews.com/detroit/news/detroit-rallying-over-jacky-liang-death-nationwide/",
+   "content_type": "text/html",
+   "sha256": "050d7daf77354039c636a53f748b9fb4b17c7479e844220671e1e5c24a578102",
+   "stored": true
+  },
+  {
+   "url": "https://scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral",
+   "fetched_at": "2026-12-18T23:35:34+00:00",
+   "status": 200,
+   "final_url": "https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral",
+   "content_type": "text/html",
+   "sha256": "5c9503f14f97f0933f10df2306a998a2768e2137afa03d623bf7b6fd771b975d",
+   "stored": true
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death",
+   "fetched_at": "2026-12-18T23:35:37+00:00",
+   "status": 200,
+   "final_url": "https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death",
+   "content_type": "text/html",
+   "sha256": "9f3345d7ae551473924588f4b7be4dcf6b7f2773a565c08290795d87aad7e969",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+   "fetched_at": "2026-12-18T23:35:39+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "3564175d20edd4ffd03905dbe66dc668525bb2ebdc01fd4337515e7349725d10",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/12/news/usa/rallies-across-us-honor-jacky-liang-brooklyn-chef-killed-in-subway-attack-as-his-family-arrives-from-china/",
+   "fetched_at": "2026-12-18T23:35:42+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/12/news/usa/rallies-across-us-honor-jacky-liang-brooklyn-chef-killed-in-subway-attack-as-his-family-arrives-from-china/",
+   "content_type": "text/html",
+   "sha256": "23e6b7093472ada67c2d9ef85850592e767ed6b2e9125c7cc15e2c904cb3ff4d",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121472/9940389",
+   "fetched_at": "2026-12-18T23:35:44+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121472/9940389",
+   "content_type": "text/html",
+   "sha256": "b2a5515a107400b46d21284dbf4e4b6eb5d9fab0e4cd4b1712c2d7c8fed5d90a",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121359/9937112",
+   "fetched_at": "2026-12-18T23:35:46+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121359/9937112",
+   "content_type": "text/html",
+   "sha256": "6fcdf254cc21208f6bc75b2bee9ca89f19dbc54ab1f95c9d40fe2e0685852d0f",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121470/9922750",
+   "fetched_at": "2026-12-18T23:35:47+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121470/9922750",
+   "content_type": "text/html",
+   "sha256": "474442c907ecf515de9d880f8a19df4c4ec474968482ca95727927f1ca7f3ea0",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121382/9939104",
+   "fetched_at": "2026-12-18T23:35:49+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121382/9939104",
+   "content_type": "text/html",
+   "sha256": "324353ece5cd88416972c5af8690fe175cd465cca3a76872f8ee039e18e8633f",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121172/9937075",
+   "fetched_at": "2026-12-18T23:35:51+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121172/9937075",
+   "content_type": "text/html",
+   "sha256": "751da1f3b36814578a5561d4ec7b32e1dc236fff68bb6366f12badad27be68cb",
+   "stored": true
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121382/9945425",
+   "fetched_at": "2026-12-18T23:35:52+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121382/9945425",
+   "content_type": "text/html",
+   "sha256": "25c10330311cbc9e2d544132da4f50601dd095df082aae1b42da2e5e57d2152a",
+   "stored": true
+  },
+  {
+   "url": "https://www.amny.com/news/mamdani-federal-subway-crime-crackdown-jacky-liang/",
+   "fetched_at": "2026-12-18T23:35:54+00:00",
+   "status": 200,
+   "final_url": "https://www.amny.com/news/mamdani-federal-subway-crime-crackdown-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "be17fe236d72db45ca5448a7d972f71fbab996d4ef6c56f75284aba452110df8",
+   "stored": true
+  },
+  {
+   "url": "https://www.amny.com/news/city-council-hearing-on-subway-safety/",
+   "fetched_at": "2026-12-18T23:35:56+00:00",
+   "status": 200,
+   "final_url": "https://www.amny.com/news/city-council-hearing-on-subway-safety/",
+   "content_type": "text/html",
+   "sha256": "f85e6ad677b4e4bddfafb1c31665f81fbf72b6ff57a82df255217e8d12e288a0",
+   "stored": true
+  },
+  {
+   "url": "https://gothamist.com/news/before-subway-attack-red-flags-raised-about-youngest-suspect-in-liang-killing",
+   "fetched_at": "2026-12-18T23:35:58+00:00",
+   "status": 200,
+   "final_url": "https://gothamist.com/news/before-subway-attack-red-flags-raised-about-youngest-suspect-in-liang-killing",
+   "content_type": "text/html",
+   "sha256": "caf1320925f92d7d346defeef3afb9c0cc0b29e2e5c538ed99d78d2781c17f79",
+   "stored": true
+  },
+  {
+   "url": "https://abc7ny.com/live-updates/jacky-liang-case-teen-suspect-due-court-thursday-ahead-funeral/20169442/entry/20175357/",
+   "fetched_at": "2026-12-18T23:36:00+00:00",
+   "status": 200,
+   "final_url": "https://abc7ny.com/live-updates/jacky-liang-case-teen-suspect-due-court-thursday-ahead-funeral/20169442/entry/20175357/",
+   "content_type": "text/html",
+   "sha256": "7a1b62be7bc1d993085f5e585d007f5507f9422ad16f07f0f4656c9a9a9309c1",
+   "stored": true
+  },
+  {
+   "url": "https://www.foxnews.com/live-news/jacky-liang-suspect-pleads-not-guilty-case-to-be-tried-in-adult-court",
+   "fetched_at": "2026-12-18T23:36:02+00:00",
+   "status": 200,
+   "final_url": "https://www.foxnews.com/live-news/jacky-liang-suspect-pleads-not-guilty-case-to-be-tried-in-adult-court",
+   "content_type": "text/html",
+   "sha256": "4a129fb604731d3595ee98ddad3deae3a71953cf3a7cba90590ef290d39de809",
+   "stored": true
+  },
+  {
+   "url": "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang",
+   "fetched_at": "2026-12-18T23:36:05+00:00",
+   "status": 200,
+   "final_url": "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang",
+   "content_type": "text/html",
+   "sha256": "ef787eec5083d663c95a92ca294df9a5d649e2b43d7fda1546ef585118ae9002",
+   "stored": true
+  },
+  {
+   "url": "https://qns.com/2026/12/jacky-liang-jackson-heights-vigil/",
+   "fetched_at": "2026-12-18T23:57:12+00:00",
+   "status": 200,
+   "final_url": "https://qns.com/2026/12/jacky-liang-jackson-heights-vigil/",
+   "content_type": "text/html",
+   "sha256": "71ecbb4a9a37806a4e3237b4c092cea08e2f875027e8d5d7e3fe1315e0863162",
+   "stored": true
+  },
+  {
+   "url": "https://gsmglobalnews.com/article/d20261212-liangstpaul1.html",
+   "fetched_at": "2026-12-18T23:57:14+00:00",
+   "status": 200,
+   "final_url": "https://gsmglobalnews.com/article/d20261212-liangstpaul1.html",
+   "content_type": "text/html",
+   "sha256": "c5aa37c6d6a9971368214e88610e40524d53d069978e19219d7ae32958375287",
+   "stored": true
+  },
+  {
+   "url": "https://hearinghearings.nyc/hearings/committee-on-public-safety-dangerous-misuse-of-public-space-teen-takeovers-car-meetups-and-drag-2026-12-10/",
+   "fetched_at": "2026-12-18T23:57:16+00:00",
+   "status": 200,
+   "final_url": "https://hearinghearings.nyc/hearings/committee-on-public-safety-dangerous-misuse-of-public-space-teen-takeovers-car-meetups-and-drag-2026-12-10/",
+   "content_type": "text/html",
+   "sha256": "b82ddf92723d6e7257143c4b4e66d85ffaac01201b63552b3fa4163280969a51",
+   "stored": true
+  },
+  {
+   "url": "https://x.com/gillibrandny/status/2128963080646426957",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/gillibrandny/status/2128963080646426957",
+   "content_type": "application/json",
+   "sha256": "3aeeffafc6dff6e0ab5a6855591ddb22275ea4a6c12ea54f1b1502e38ebf6e09",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepAlGreen/status/2132145983341666370",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepAlGreen/status/2132145983341666370",
+   "content_type": "application/json",
+   "sha256": "8a41eac8d7936848881e8710a2228db25ac98fa3829b293b73b016131dcdaef1",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepAnalilia/status/2130391959839633806",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepAnalilia/status/2130391959839633806",
+   "content_type": "application/json",
+   "sha256": "5b7566e51991c2f51e201c0bf287548355cd2bd9e2a700cd91a2208ccba239d6",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/SenatorAndyKim/status/2128991014891450671",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/SenatorAndyKim/status/2128991014891450671",
+   "content_type": "application/json",
+   "sha256": "05b7aad9452d385bb1b68333579c89540001d76c8c37f76faa26cd32d9d51e30",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/AndyKimNJ/status/2129591686107926759",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/AndyKimNJ/status/2129591686107926759",
+   "content_type": "application/json",
+   "sha256": "aff19e72fa46d04c40debd6afbfc190e2f52f2f2a7be42694adf497205d040cf",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepLuna/status/2130492055785017462",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepLuna/status/2130492055785017462",
+   "content_type": "application/json",
+   "sha256": "b09a6ed8a4daa7e005d9f724e5a8cae82e38a5ced0291031d5377b545a26bf5e",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepPressley/status/2130128757751005500",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepPressley/status/2130128757751005500",
+   "content_type": "application/json",
+   "sha256": "46949c15c809f0f2c16e2c4fb4db4ef154d767aacded958103435b4e71554963",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/berniemoreno/status/2130299096254619650",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/berniemoreno/status/2130299096254619650",
+   "content_type": "application/json",
+   "sha256": "83ffb6811bf669bdac1fb8724c02241dcfb6ae373d378e36ef745afb91e8b961",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/GovBobFerguson/status/2131813337705103360",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/GovBobFerguson/status/2131813337705103360",
+   "content_type": "application/json",
+   "sha256": "3341c50c645cc8b1949b1777cac31332b7d84b5bbd2a76dfb8de852578e9678d",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/SenCortezMasto/status/2130117397923115256",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/SenCortezMasto/status/2130117397923115256",
+   "content_type": "application/json",
+   "sha256": "90cbec2f2051c30980b049b06e96e3118bb4e58acf5bee7b6c5d3ada8e61d2d5",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepTenney/status/2128895280737050896",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepTenney/status/2128895280737050896",
+   "content_type": "application/json",
+   "sha256": "10400538882f149164ec708189d5dddaa1fe1176cadd5cfa0f2aa8b84fefca26",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepTenney/status/2132842926392725641",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepTenney/status/2132842926392725641",
+   "content_type": "application/json",
+   "sha256": "59b49c1e3626c5d573aa18923b69b4a9468f6fc07f670292740fe3da4ef89d1a",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/CongressMin/status/2130457866125373919",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/CongressMin/status/2130457866125373919",
+   "content_type": "application/json",
+   "sha256": "947fa9732f83952f08b1d6d22920aaaba87cb1908d42af25db4585c38ce4b352",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/CongressMin/status/2132191177395024234",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/CongressMin/status/2132191177395024234",
+   "content_type": "application/json",
+   "sha256": "d5dd872f4fa978df02e3530e5127e8baaf34dccc7a5de19f477a5a63d2139b98",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/FrankPallone/status/2130773104624390522",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/FrankPallone/status/2130773104624390522",
+   "content_type": "application/json",
+   "sha256": "c0f82239310cae93bf4a4ca39f8f6b291b16c8f75126c5306d505bd9affdf20b",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/CAgovernor/status/2130349543925686439",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/CAgovernor/status/2130349543925686439",
+   "content_type": "application/json",
+   "sha256": "dbceb4d241730d24f45fac49e6268c1ccbbd147a2ecba34cfbb66a59c1d17861",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepGLatimer/status/2132903658241360156",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepGLatimer/status/2132903658241360156",
+   "content_type": "application/json",
+   "sha256": "f02f9aa47ce15cd46edb0d13bbbe9032da6ad0eb9918cb40a133660613c32785",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepGregStanton/status/2130463594697662644",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepGregStanton/status/2130463594697662644",
+   "content_type": "application/json",
+   "sha256": "44a4393a161dc47c897fd3d49c03be1046010f604f3e8b0cc917e34c9cb44567",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/SenJackyRosen/status/2130070055241081283",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/SenJackyRosen/status/2130070055241081283",
+   "content_type": "application/json",
+   "sha256": "e773440a3c0d03426c4d3a98d83abab75cc18891fdc6b4484e2f3746fcc8aa98",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepRaskin/status/2131750755228934209",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepRaskin/status/2131750755228934209",
+   "content_type": "application/json",
+   "sha256": "b6bf02a0578254ed1a69687d6cf34a4b89390a9e87b0f07d137ef00a117e205e",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepJerryNadler/status/2130675128023347476",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepJerryNadler/status/2130675128023347476",
+   "content_type": "application/json",
+   "sha256": "ee6b5c8fcabdbe4ed3e29d68347e3ed783f7d83afa95aa9b71cb39e60068840e",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/rep_jackson/status/2129662652553302284",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/rep_jackson/status/2129662652553302284",
+   "content_type": "application/json",
+   "sha256": "3b94bb44a78325a41f47cb8eec45baea85da14b2f309b803739814f846e7a9b9",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/rep_jackson/status/2130483479515217955",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/rep_jackson/status/2130483479515217955",
+   "content_type": "application/json",
+   "sha256": "f1490cc43263ab8b008b273c1f061e61483ea92efebb2393e51011e98f016db1",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepJoshG/status/2131149772535030221",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepJoshG/status/2131149772535030221",
+   "content_type": "application/json",
+   "sha256": "2b53e9a68432d2908f1c378fee1d64908f04898f82c0385e0312bc20be520163",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepJoshG/status/2133245780781621423",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepJoshG/status/2133245780781621423",
+   "content_type": "application/json",
+   "sha256": "e709caf85d559c5b75fd4a3fbff4a1c3a49cc553275d77d9ac79a0730cfc6cec",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/KenCalvert/status/2130812464363450657",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/KenCalvert/status/2130812464363450657",
+   "content_type": "application/json",
+   "sha256": "a4ad27c3c9732a89a2e9882d218fe7f6450c3e97b33518ce0c6c10a7346bd7c9",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/Lancegooden/status/2130711777256321383",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/Lancegooden/status/2130711777256321383",
+   "content_type": "application/json",
+   "sha256": "6a5b77bfca9cef2162830d3cb073a9e57defa510b7ba026b2370cbaaa0ccc85c",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepLauraGillen/status/2130702803492593772",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepLauraGillen/status/2130702803492593772",
+   "content_type": "application/json",
+   "sha256": "f5a556ceb2e4ed8db21cb22a4e3477d92fb08950eccc2096c7624cd0f3061392",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepMarkPocan/status/2131127315945980351",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepMarkPocan/status/2131127315945980351",
+   "content_type": "application/json",
+   "sha256": "87b7ecef6c0f5d5db49b2b8a94732c8c1e527fc6e280d83a1cdd87278145d0a9",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/MassGovernor/status/2131826015206850870",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/MassGovernor/status/2131826015206850870",
+   "content_type": "application/json",
+   "sha256": "18f0bb885303496cb185a9c0fb4de5564394a6d5cbee8386e9d602aa0973c661",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/maziehirono/status/2130025529470259651",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/maziehirono/status/2130025529470259651",
+   "content_type": "application/json",
+   "sha256": "f7b298b3416961b47a853f58293f837b07b4e2325af886edae5ad46171d4d8af",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/lawler4ny/status/2130068544012374075",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/lawler4ny/status/2130068544012374075",
+   "content_type": "application/json",
+   "sha256": "bf290fd683093a6177f01e2f9132f9ada0fc61bd50a56cdc0a3263c0bf210487",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepMikeLawler/status/2132515337060991145",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepMikeLawler/status/2132515337060991145",
+   "content_type": "application/json",
+   "sha256": "154da4b4bcaecfeef2ee4629129601366a8cf06a83f4615df1b504ca65b70314",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/GovSherrillNJ/status/2131792159183388947",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/GovSherrillNJ/status/2131792159183388947",
+   "content_type": "application/json",
+   "sha256": "d8fc5e3dcc403da9891ae8a1b29140380ecc2df979e6157c09a92639b4a7a8ea",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepNancyMace/status/2131109195068129591",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepNancyMace/status/2131109195068129591",
+   "content_type": "application/json",
+   "sha256": "9afbdbad6d3adb838ed61a9bd0ad77e6f4ca496171f001666de619a705f4d097",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepNancyMace/status/2131501779984797896",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepNancyMace/status/2131501779984797896",
+   "content_type": "application/json",
+   "sha256": "61e420294e3b54e26522c61c82cc251b8e6464b9146c604817791f7ad4a3b1af",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/GovNedLamont/status/2131828285571268934",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/GovNedLamont/status/2131828285571268934",
+   "content_type": "application/json",
+   "sha256": "6a184043a8f7fa8d5df3508132e6a0626deb257c8669c26ab0dae8681fccddac",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepLaLota/status/2130739303286194260",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepLaLota/status/2130739303286194260",
+   "content_type": "application/json",
+   "sha256": "8924620c8149b64d630158b085ccf459094c462e98080c281053e859a3a377db",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepNicole/status/2131869371450744947",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepNicole/status/2131869371450744947",
+   "content_type": "application/json",
+   "sha256": "47cdb7a795e02089bd86927f0d865d144fac983b4593b44f7c7a3646936308f0",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepPatFallon/status/2130001960774611165",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepPatFallon/status/2130001960774611165",
+   "content_type": "application/json",
+   "sha256": "1b539770c108aead2ecaaa1a1bad3639829c66e5edbdd357c438932a701325c4",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/PatRyanUC/status/2129026728773255514",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/PatRyanUC/status/2129026728773255514",
+   "content_type": "application/json",
+   "sha256": "e5a4b719b7a593b2146e025d54a49fdc168759b92628e7f123cad69addf91880",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepJayapal/status/2129995278765703308",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepJayapal/status/2129995278765703308",
+   "content_type": "application/json",
+   "sha256": "6499ffcd3b376a72d316e1b278b7c1fa3a7f876bc58c16b110b3ca5075c7ddee",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepRileyMoore/status/2131875485781012906",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepRileyMoore/status/2131875485781012906",
+   "content_type": "application/json",
+   "sha256": "4e4481fb6823f4823810a0aa591f33a5ab40d8e8d0762c20e491cb7d7ec9d6c0",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RitchieTorres/status/2129222738979991568",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RitchieTorres/status/2129222738979991568",
+   "content_type": "application/json",
+   "sha256": "4b7bbab4329bf4215c1aa88bab98be4d472373b22058b0a58f3f59e7d1107682",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepRussellFry/status/2130790341762744482",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepRussellFry/status/2130790341762744482",
+   "content_type": "application/json",
+   "sha256": "14df9b6aea4c4c90c58c0d2af289e980b5b665fbd8d44a517a1b4a1873e822cc",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepScottPeters/status/2131867539403845985",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepScottPeters/status/2131867539403845985",
+   "content_type": "application/json",
+   "sha256": "90f683f0975d2d9cf048f124ab17c98254a73f45cdff3491592e0753797834d7",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepShriThanedar/status/2131134825549414613",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepShriThanedar/status/2131134825549414613",
+   "content_type": "application/json",
+   "sha256": "0e837a367c980c89bdd31bcca692c5476c20c09533e9aac3047b550969506b57",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/SenDuckworth/status/2129218660300730525",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/SenDuckworth/status/2129218660300730525",
+   "content_type": "application/json",
+   "sha256": "4b3ac93f663873d8fc8f6377c537a2e9b9057b7a9050370aca4dd16571f32589",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/tedlieu/status/2129616194768707812",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/tedlieu/status/2129616194768707812",
+   "content_type": "application/json",
+   "sha256": "230f463f2769e2c5fad5dbfaf9a915576e91b99e6de1d737a5c0b6e0362335c4",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/tedlieu/status/2132147965234217054",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/tedlieu/status/2132147965234217054",
+   "content_type": "application/json",
+   "sha256": "684aac33ee23ac0077fed8f25557a3bbf60b42875e082c1f4a3c6fe23a7562e9",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepTomSuozzi/status/2130011073977680280",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepTomSuozzi/status/2130011073977680280",
+   "content_type": "application/json",
+   "sha256": "1d7823dac7f717bac67819e91605aa82890c276a2236b1ce8a13fc55761a4da0",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepTimmons/status/2129361078824095909",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepTimmons/status/2129361078824095909",
+   "content_type": "application/json",
+   "sha256": "c4bf374c315a592d7b50792b087881393bfc1b6daa47abccba551d8c48b5b093",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepTimmons/status/2130048522221215792",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepTimmons/status/2130048522221215792",
+   "content_type": "application/json",
+   "sha256": "629542928ec144f683235f9772f97dc17bf4ea65b66bd58ef9b8b5b5faff7ae5",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepYassamin/status/2130347758242746496",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepYassamin/status/2130347758242746496",
+   "content_type": "application/json",
+   "sha256": "0f112f18230549477495cc39b5658c8e65fba43beb3500d099b194ba3d5be9c6",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/RepYvetteClarke/status/2129310228638486658",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/RepYvetteClarke/status/2129310228638486658",
+   "content_type": "application/json",
+   "sha256": "e43f442d992da312e5fa71ebdf4000eb8670c509eaa6708c5b48bd5be08cfc69",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/AAFederation/status/2129076908298314234",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/AAFederation/status/2129076908298314234",
+   "content_type": "application/json",
+   "sha256": "3107c71731c1b6c9969f55cfa0440cb2f642e7f82adb683e711f7a3a3d7e7a32",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/AAFederation/status/2129733456267809202",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/AAFederation/status/2129733456267809202",
+   "content_type": "application/json",
+   "sha256": "2e515174b03aa60f1656d851a4139804e46e25ea3ae3669059df3be9421c0b60",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/AsianLawCaucus/status/2130404628714148170",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/AsianLawCaucus/status/2130404628714148170",
+   "content_type": "application/json",
+   "sha256": "dae23fb8c1c5603463e0210a1c899a3ed12f29a3c70e57e5ae86a885407b2ac3",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://x.com/taaforg/status/2132601563457687727",
+   "fetched_at": "2026-12-19",
+   "status": 200,
+   "final_url": "https://x.com/taaforg/status/2132601563457687727",
+   "content_type": "application/json",
+   "sha256": "85db2981873b0e9f5a172b98c2a0776def6bedf6da6dadb125fcf95dce245d38",
+   "stored": true,
+   "via": "read in a browser by Claude, in the project owner's Chrome, at their request"
+  },
+  {
+   "url": "https://foxsanantonio.com/newsletter-daily/san-antonio-vigil-remembers-jacky-liang",
+   "fetched_at": "2026-12-19T00:30:03+00:00",
+   "status": 200,
+   "final_url": "https://foxsanantonio.com/newsletter-daily/san-antonio-vigil-remembers-jacky-liang",
+   "content_type": "text/html",
+   "sha256": "621c4137560867785ab60011b0e22e66f2b1ef87bfabe15cfe7f1088ec7b0ee9",
+   "stored": true
+  },
+  {
+   "url": "https://www.wmtw.com/article/maine-community-gathers-to-honor-chef-who-died-in-nyc-subway-attack/74685966",
+   "fetched_at": "2026-12-19T00:30:05+00:00",
+   "status": 200,
+   "final_url": "https://www.wmtw.com/article/maine-community-gathers-to-honor-chef-who-died-in-nyc-subway-attack/74685966",
+   "content_type": "text/html",
+   "sha256": "c81c9b4c9c0d285faf8e5477cfdd72109bffd0238f47c56d202b20ae22341b19",
+   "stored": true
+  },
+  {
+   "url": "https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-rally/3982231/",
+   "fetched_at": "2026-12-19T00:30:08+00:00",
+   "status": 200,
+   "final_url": "https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-rally/3982231/",
+   "content_type": "text/html",
+   "sha256": "9e971d230de923d26ee7c5cee0a8e5be34e907f15bd255d08229d74e03d9a8f3",
+   "stored": true
+  },
+  {
+   "url": "https://laist.com/brief/news/nationwide-rallies-to-honor-jacky-liang-chinese-chef-killed-in-the-new-york-subway",
+   "fetched_at": "2026-12-19T00:30:11+00:00",
+   "status": 200,
+   "final_url": "https://laist.com/brief/news/nationwide-rallies-to-honor-jacky-liang-chinese-chef-killed-in-the-new-york-subway",
+   "content_type": "text/html",
+   "sha256": "a4729ee97c4d240640b30e8bda4f32d3d20e66adfd6e3be65ec12641b517bf90",
+   "stored": true
+  },
+  {
+   "url": "https://ctnewsjunkie.com/2026/12/12/hartford-protesters-demand-justice-for-chinese-chef-jacky-liang/",
+   "fetched_at": "2026-12-19T00:30:13+00:00",
+   "status": 200,
+   "final_url": "https://ctnewsjunkie.com/2026/12/12/hartford-protesters-demand-justice-for-chinese-chef-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "5a331bb13fdf563deba3b75e57c2274a308c2ddbd24dd004b89d9e0c287eecac",
+   "stored": true
+  },
+  {
+   "url": "https://www.sfpublicpress.org/why-san-franciscans-took-to-the-streets-for-jacky-liang/",
+   "fetched_at": "2026-12-19T00:30:17+00:00",
+   "status": 200,
+   "final_url": "https://www.sfpublicpress.org/why-san-franciscans-took-to-the-streets-for-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "98ce41dd010749e660ff89c61352562e3262d9cd2c7a53f7dc3b603a3c252630",
+   "stored": true
+  },
+  {
+   "url": "https://qns.com/2026/12/forest-hills-vigil-jacky-liang/",
+   "fetched_at": "2026-12-19T00:30:19+00:00",
+   "status": 200,
+   "final_url": "https://qns.com/2026/12/forest-hills-vigil-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "122142910d50189c1b9cf7f339090799d071b4fd4e745df049bc43d20c3de43b",
+   "stored": true
+  },
+  {
+   "url": "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
+   "fetched_at": "2026-12-19T00:30:21+00:00",
+   "status": 200,
+   "final_url": "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "194b6b1faebaf8f3d795b0b78f36e9f8ab8355f0771faa543d58f58ae53bf334",
+   "stored": true
+  },
+  {
+   "url": "https://sfstandard.com/2026/12/12/every-one-can-see-someone-know-jacky-sf-rallies-slain-chef/",
+   "fetched_at": "2026-12-19T00:30:24+00:00",
+   "status": 200,
+   "final_url": "https://sfstandard.com/2026/12/12/every-one-can-see-someone-know-jacky-sf-rallies-slain-chef/",
+   "content_type": "text/html",
+   "sha256": "a7836087afe32b4f7c6c51d06047ce325c7f8d632d618226e34371a15ad4b70f",
+   "stored": true
+  },
+  {
+   "url": "https://abc7news.com/story/thousands-march-san-francisco-demanding-justice-brooklyn-new-york-chef-jacky-liang/20154343/",
+   "fetched_at": "2026-12-19T00:30:26+00:00",
+   "status": 200,
+   "final_url": "https://abc7news.com/story/thousands-march-san-francisco-demanding-justice-brooklyn-new-york-chef-jacky-liang/20154343/",
+   "content_type": "text/html",
+   "sha256": "7465ac4eb7301f39037cf7259cec87a4ddc31cd1ac9c105622d0655835691aa9",
+   "stored": true
+  },
+  {
+   "url": "https://www.bostonglobe.com/2026/12/12/metro/boston-common-memorial-jacky-liang/",
+   "fetched_at": "2026-12-19T00:32:13+00:00",
+   "status": 200,
+   "final_url": "https://www.bostonglobe.com/2026/12/12/metro/boston-common-memorial-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "87de7e2d6455b48b2d77fe464eab3a80e6fac6fa3d4e553f3cfe032b998048aa",
+   "stored": true
+  },
+  {
+   "url": "https://www.boston25news.com/news/local/heartbreaking-sickening-boston-community-mourns-chinese-chef-killed-subway-attack/QJIZYSILDRCHVDKVGWSSI3JTOI/",
+   "fetched_at": "2026-12-19T00:32:17+00:00",
+   "status": 200,
+   "final_url": "https://www.boston25news.com/news/local/heartbreaking-sickening-boston-community-mourns-chinese-chef-killed-subway-attack/QJIZYSILDRCHVDKVGWSSI3JTOI/",
+   "content_type": "text/html",
+   "sha256": "ec4da3912d24abc695251515f43a9f23ec337eab61c43d5148d6a85d323cfce0",
+   "stored": true
+  },
+  {
+   "url": "https://www.cityandstateny.com/policy/2026/12/mamdani-faces-pressure-further-boost-subway-cops-after-liang-killing/417684/",
+   "fetched_at": "2026-12-19T00:32:20+00:00",
+   "status": 200,
+   "final_url": "https://www.cityandstateny.com/policy/2026/12/mamdani-faces-pressure-further-boost-subway-cops-after-liang-killing/417684/",
+   "content_type": "text/html",
+   "sha256": "6d7de09c31f957ac38f1ba6292960eda711e099e13ab9c87275aef20455e4e6a",
+   "stored": true
+  },
+  {
+   "url": "https://billypenn.com/2026/12/12/philadelphia-vigil-jacky-liang-anti-asian-violence/",
+   "fetched_at": "2026-12-19T00:32:23+00:00",
+   "status": 200,
+   "final_url": "https://billypenn.com/2026/12/12/philadelphia-vigil-jacky-liang-anti-asian-violence/",
+   "content_type": "text/html",
+   "sha256": "9c2001ecca89881c20262392ef3cd90e47e467f5eac63f15820c973c46c2a5f0",
+   "stored": true
+  },
+  {
+   "url": "https://www.news5cleveland.com/news/in-your-community/cleveland-community-honors-nyc-chef-jacky-liang-during-nationwide-day-of-remembrance",
+   "fetched_at": "2026-12-19T00:32:26+00:00",
+   "status": 200,
+   "final_url": "https://www.news5cleveland.com/news/in-your-community/cleveland-community-honors-nyc-chef-jacky-liang-during-nationwide-day-of-remembrance",
+   "content_type": "text/html",
+   "sha256": "dcacd283d113161f16ececb1389cb4348f07247b45bb0b6c6240dd8ae887c534",
+   "stored": true
+  },
+  {
+   "url": "https://news3lv.com/news/local/las-vegas-community-rallies-for-justice-following-death-of-jacky-liang",
+   "fetched_at": "2026-12-19T00:32:28+00:00",
+   "status": 200,
+   "final_url": "https://news3lv.com/news/local/las-vegas-community-rallies-for-justice-following-death-of-jacky-liang",
+   "content_type": "text/html",
+   "sha256": "da5e28fc955fa46a3a1797c513ce802c14d7fdfd1b7e76f40840e9096e78e5cb",
+   "stored": true
+  },
+  {
+   "url": "https://www.wfae.org/2026-12-13/jacky-liang-rally-raleigh-vigil-cary",
+   "fetched_at": "2026-12-19T00:32:30+00:00",
+   "status": 200,
+   "final_url": "https://www.wfae.org/2026-12-13/jacky-liang-rally-raleigh-vigil-cary",
+   "content_type": "text/html",
+   "sha256": "be33f2e8db4c11072e7dd1557e20247dc0d8f4bb633fe0669c4a1aacb4905727",
+   "stored": true
+  },
+  {
+   "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+   "fetched_at": "2026-12-19T00:32:32+00:00",
+   "status": 200,
+   "final_url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+   "content_type": "application/pdf",
+   "sha256": "0750322b6ba7cfdc2d57ee139295fb533c88720a7f37f740e3399e97da5db3d5",
+   "stored": true
+  },
+  {
+   "url": "https://www.cbsnews.com/newyork/news/mayor-zohran-mamdani-nypd-jacky-liang/",
+   "fetched_at": "2026-12-19T04:21:58+00:00",
+   "status": 200,
+   "final_url": "https://www.cbsnews.com/newyork/news/mayor-zohran-mamdani-nypd-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "310fd31c52c277fdf178753bef7235d370cd06a949fd9e6308dd7e2207b890fb",
+   "stored": true
+  },
+  {
+   "url": "https://www.nbcnewyork.com/new-york-city/deadly-subway-attack-hochul-more-police-subway-mamdani-disagrees/6585206/",
+   "fetched_at": "2026-12-19T04:22:02+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnewyork.com/new-york-city/deadly-subway-attack-hochul-more-police-subway-mamdani-disagrees/6585206/",
+   "content_type": "text/html",
+   "sha256": "2267597e12d8fe0519967dbe59ca4339188403095082ad30e0969e6caedc1dd9",
+   "stored": true
   }
  ]
 }

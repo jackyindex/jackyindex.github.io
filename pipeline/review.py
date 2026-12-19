@@ -8,7 +8,7 @@ from __future__ import annotations
 from datetime import date as Date
 from pathlib import Path
 
-from . import store
+from . import draft, store
 
 
 def _find(cand_id: str) -> tuple[str, dict, dict]:
@@ -32,6 +32,7 @@ def promote(
     override: str | None = None,
     powers: list[str] | None = None,
     legislative: str | None = None,
+    ai: bool = False,
 ) -> dict:
     """Checks are advisory, but a flagged or unchecked draft needs the reviewer's written reason."""
     path, data, c = _find(cand_id)
@@ -50,6 +51,8 @@ def promote(
         )
     checks = "Checks passed." if v and v["result"] == "pass" else f"Checks overridden: {override}"
     case = store.load(store.CASE)
+    if not any(o["id"] == c["official"] for o in case["officials"]):
+        case["officials"].append(draft.all_proposed()[c["official"]])  # first reviewed record: now tracked
     # Check overrides before anything is written, so a typo never leaves a broken record file.
     final_kind = kind or c["kind"]
     if final_kind not in case["kinds"]:
@@ -99,6 +102,8 @@ def promote(
             "review_note": " ".join(
                 filter(None, [f"From pipeline candidate {cand_id}, reviewed by {reviewer}.", checks, note])
             ),
+            "review": {"by": reviewer, "model_check": bool(v and v["result"] == "pass")}
+            | ({} if ai else {"person": reviewer, "person_date": store.today_ny()}),
         }
         | ({"powers": powers} if powers else {})
         | ({"legislative": legislative} if legislative else {})
@@ -113,6 +118,26 @@ def promote(
     )
     store.save(Path(path), data)
     return record
+
+
+def unsigned(case: dict) -> list[dict]:
+    """Scored records that no person has signed off yet, deductions first."""
+    left = [r for r in case["records"] if r["status"] == "verified" and r.get("review")]
+    left = [r for r in left if not r["review"].get("person")]
+    return sorted(left, key=lambda r: (r["kind"] not in ("b", "h"), r["official"], r["id"]))
+
+
+def sign_off(record_ids: list[str], person: str, date: str) -> int:
+    """Record that a person read each source and agrees with the record."""
+    case = store.load(store.CASE)
+    todo = {r["id"]: r for r in unsigned(case)}
+    unknown = [i for i in record_ids if i not in todo]
+    if unknown:
+        raise ValueError(f"not waiting for sign-off: {', '.join(unknown)}")
+    for i in record_ids:
+        todo[i]["review"] |= {"person": person, "person_date": date}
+    store.save(store.CASE, case)
+    return len(record_ids)
 
 
 def reject(cand_id: str, reviewer: str, reason: str) -> None:

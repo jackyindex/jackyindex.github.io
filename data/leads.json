@@ -1,0 +1,350 @@
+{
+ "note": "Officials who may have responded, found by hand, that could not be drafted from an accepted saved source. Nothing here is verified or scored.",
+ "entries": [
+  {
+   "name": "Adriano Espaillat",
+   "role": "Representative, NY-13",
+   "date": "2026-12-08",
+   "url": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+   "why_not_drafted": "a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed"
+  },
+  {
+   "name": "Al Green",
+   "role": "Representative, TX-9",
+   "date": "2026-12-13",
+   "url": "https://x.com/RepAlGreen/status/2132145983341666370",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Andy Kim",
+   "role": "Senator, NJ",
+   "date": "2026-12-06",
+   "url": "https://x.com/AndyKimNJ/status/2129591686107926759",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Ashley Moody",
+   "role": "Senator, FL",
+   "date": null,
+   "url": "https://www.foxnews.com/us/daniel-penny-accuses-aoc-hiding-like-rat-after-chefs-fatal-nyc-subway-beating",
+   "why_not_drafted": "accepted source, but her quote does not mention the case",
+   "found_via": "web search",
+   "status": "open"
+  },
+  {
+   "name": "Bilal Mahmood",
+   "role": "San Francisco Supervisor",
+   "date": null,
+   "url": "https://sfstandard.com/2026/12/12/every-one-can-see-someone-know-jacky-sf-rallies-slain-chef/",
+   "why_not_drafted": "spoke at a City Hall vigil, but the page gives no date",
+   "found_via": "read while checking regional outlets",
+   "status": "open"
+  },
+  {
+   "name": "Connie Chan, Chyanne Chen",
+   "role": "San Francisco Supervisors",
+   "date": "2026-12-12",
+   "url": "https://www.8asians.com/2026/12/14/jacky-liang-day-in-san-francisco/",
+   "why_not_drafted": "only a blog names them; Wong is recorded from other outlets",
+   "found_via": "web search",
+   "status": "open"
+  },
+  {
+   "name": "Debbie Dingell",
+   "role": "Representative, MI-6",
+   "date": "2026-12-12",
+   "url": "https://www.youtube.com/watch?v=L1uRVJCX9Z4",
+   "why_not_drafted": "outlet or site outside the source policy",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "open"
+  },
+  {
+   "name": "Edward J. Markey",
+   "role": "Senator, MA",
+   "date": "2026-12-12",
+   "url": "https://necaa.net/2026/12/statement-from-u-s-senator-ed-markey/",
+   "why_not_drafted": "outlet or site outside the source policy",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "open"
+  },
+  {
+   "name": "Elizabeth Warren",
+   "role": "Senator, MA",
+   "date": "2026-12-12",
+   "url": "https://necaa.net/2026/12/statement-from-u-s-senator-elizabeth-warren/",
+   "why_not_drafted": "outlet or site outside the source policy",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "open"
+  },
+  {
+   "name": "Grace Meng",
+   "role": "Representative, NY-6",
+   "date": "2026-12-05",
+   "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+   "why_not_drafted": "a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed"
+  },
+  {
+   "name": "Grace Meng",
+   "role": "Representative, NY-6",
+   "date": "2026-12-08",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6595-2.htm",
+   "why_not_drafted": "a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed"
+  },
+  {
+   "name": "Grace Meng",
+   "role": "Representative, NY-6",
+   "date": "2026-12-08",
+   "url": "https://bsky.app/profile/meng.house.gov/post/3n47b6ankbs2t",
+   "why_not_drafted": "a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed"
+  },
+  {
+   "name": "Greg Stanton",
+   "role": "Representative, AZ-4",
+   "date": "2026-12-08",
+   "url": "https://x.com/RepGregStanton/status/2130463594697662644",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Hakeem S. Jeffries",
+   "role": "Representative, NY-8",
+   "date": "2026-12-14",
+   "url": "https://nypost.com/2026/12/14/us-news/hakeem-jeffries-on-heinous-jacky-liang-nyc-subway-slaying-prosecute-alleged-teen-killers-to-full-extent-of-the-law/",
+   "why_not_drafted": "a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed"
+  },
+  {
+   "name": "Jill N. Tokuda",
+   "role": "Representative, HI-2",
+   "date": "2026-12-11",
+   "url": "https://bsky.app/profile/tokuda.house.gov/post/3n4g7kgdy2s2a",
+   "why_not_drafted": "a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed"
+  },
+  {
+   "name": "Joe Wilson",
+   "role": "Representative, SC-2",
+   "date": "2026-12-12",
+   "url": "https://www.52hrtt.com/klln/n/w/info/A1796864818930",
+   "why_not_drafted": "outlet or site outside the source policy",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "open"
+  },
+  {
+   "name": "Jonathan L. Jackson",
+   "role": "Representative, IL-1",
+   "date": "2026-12-08",
+   "url": "https://x.com/rep_jackson/status/2130483479515217955",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Josh Gottheimer",
+   "role": "Representative, NJ-5",
+   "date": "2026-12-16",
+   "url": "https://x.com/RepJoshG/status/2133245780781621423",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Judy Chu",
+   "role": "Representative, CA-28",
+   "date": "2026-12-08",
+   "url": "https://bsky.app/profile/chu.house.gov/post/3n465lbkacc2x",
+   "why_not_drafted": "a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed"
+  },
+  {
+   "name": "Karen Bass",
+   "role": "Mayor, Los Angeles, CA",
+   "date": "2026-12-12",
+   "url": "https://laist.com/brief/news/nationwide-rallies-to-honor-jacky-liang-chinese-chef-killed-in-the-new-york-subway",
+   "why_not_drafted": "the saved page says nothing about her and this case",
+   "found_via": "web search",
+   "status": "open"
+  },
+  {
+   "name": "Mark Takano",
+   "role": "Representative, CA-39",
+   "date": "2026-12-07",
+   "url": "https://www.facebook.com/RepMarkTakano/posts/the-murder-of-jacky-liang-jie-cai-was-a-horrific-act-of-violence-that-demands-ju/1724636389021757/",
+   "why_not_drafted": "their own Facebook page counts, but the post has to be opened in a browser",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "open"
+  },
+  {
+   "name": "Mayor of Rosemead (name not given)",
+   "role": "Mayor, Rosemead, CA",
+   "date": "2026-12-15",
+   "url": "https://rosemeadca.gov/news_detail_T31_R110.php",
+   "why_not_drafted": "accepted source, but the page does not name the mayor",
+   "found_via": "web search",
+   "status": "open"
+  },
+  {
+   "name": "Michael Lawler",
+   "role": "Representative, NY-17",
+   "date": "2026-12-14",
+   "url": "https://x.com/RepMikeLawler/status/2132515337060991145",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Nancy Mace",
+   "role": "Representative, SC-1",
+   "date": "2026-12-08",
+   "url": "https://www.tmz.com/2026/12/08/nancy-mace-wants-death-penalty-for-nyc-subway-murder/",
+   "why_not_drafted": "outlet or site outside the source policy",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "open"
+  },
+  {
+   "name": "Nancy Mace",
+   "role": "Representative, SC-1",
+   "date": "2026-12-11",
+   "url": "https://x.com/RepNancyMace/status/2131501779984797896",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Nick LaLota",
+   "role": "Representative, NY-1",
+   "date": "2026-12-09",
+   "url": "https://www.facebook.com/replalota/posts/last-night-i-joined-colleagues-on-the-house-floor-to-honor-jacky-liang-a-hardwor/1173379962315826/",
+   "why_not_drafted": "their own Facebook page counts, but the post has to be opened in a browser",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "open"
+  },
+  {
+   "name": "Nicole Malliotakis",
+   "role": "Representative, NY-11",
+   "date": "2026-12-09",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6611.htm",
+   "why_not_drafted": "a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed"
+  },
+  {
+   "name": "Nicole Malliotakis",
+   "role": "Representative, NY-11",
+   "date": "2026-12-12",
+   "url": "https://x.com/RepNicole/status/2131869371450744947",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Sam T. Liccardo",
+   "role": "Representative, CA-16",
+   "date": "2026-12-09",
+   "url": "https://bsky.app/profile/sliccardo.bsky.social/post/3n4bareu4sk2h",
+   "why_not_drafted": "the post does not mention the case by name",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed"
+  },
+  {
+   "name": "Shri Thanedar",
+   "role": "Representative, MI-13",
+   "date": "2026-12-10",
+   "url": "https://x.com/RepShriThanedar/status/2131134825549414613",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Stephen Sherrill, Fielder, Sauter, Dorsey, Walton, Mahmood, Mandelman",
+   "role": "San Francisco Supervisors",
+   "date": null,
+   "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+   "why_not_drafted": "listed as co-sponsors of the Wong resolution; no date for when each joined",
+   "found_via": "read while checking regional outlets",
+   "status": "open"
+  },
+  {
+   "name": "Ted Lieu",
+   "role": "Representative, CA-36",
+   "date": "2026-12-13",
+   "url": "https://x.com/tedlieu/status/2132147965234217054",
+   "why_not_drafted": "read: a later statement that adds nothing to the score",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Thomas R. Suozzi",
+   "role": "Representative, NY-3",
+   "date": "2026-12-07",
+   "url": "https://x.com/Tom_Suozzi/status/2130012131361788242",
+   "why_not_drafted": "read in part; repeats a statement already recorded",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  },
+  {
+   "name": "Timothy M. Kennedy",
+   "role": "Representative, NY-26",
+   "date": "2026-12-12",
+   "url": "https://1drv.ms/a/c/1fe78964a24952db/IgBy-A-PlhqBSqtSczl7kFlHAaN4DRZuI5xQZ5tpwaEg1Xs",
+   "why_not_drafted": "outlet or site outside the source policy",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "open"
+  },
+  {
+   "name": "Wesley Bell",
+   "role": "Representative, MO-1",
+   "date": "2026-12-12",
+   "url": "https://www.ksdk.com/article/news/community/richmond-heights-community-gathers-for-vigil-of-chinese-immigrant-killed-in-new-york-city-subway-attack/63-16e3a324-7b31-43cf-983d-e802e7f94696",
+   "why_not_drafted": "accepted regional outlet, but the page refuses automated reading (403); open it in a browser",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "open"
+  },
+  {
+   "name": "William Go",
+   "role": "Irvine City Council Member, CA",
+   "date": null,
+   "url": "https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-rally/3982231/",
+   "why_not_drafted": "the page dates the Irvine rally Sunday but was published Saturday night, and other reports say Saturday",
+   "found_via": "read while checking regional outlets",
+   "status": "open"
+  },
+  {
+   "name": "William R. Timmons IV",
+   "role": "Representative, SC-4",
+   "date": "2026-12-07",
+   "url": "https://x.com/RepTimmons/status/2130048522221215792",
+   "why_not_drafted": "read: a second finger-pointing post, which costs nothing more",
+   "found_via": "justoy.github.io/jacky-liang-tracker",
+   "status": "closed",
+   "read_on": "2026-12-19"
+  }
+ ]
+}

@@ -28,6 +28,16 @@ Decided Dec 16: unelected officials are included (not scored); NGOs and public f
    X search can miss posts; check their websites before treating any of them as silent.
 5. [ ] Later, as its own methodology: a scored accountability view for NGOs (where funds go, what they did), suggested by @tweetShanghai.
 
+## Officials nationwide (added Dec 18, reviewed Dec 19)
+
+The 73 drafts and 7 no-reply entries were reviewed on December 19 by Claude and checked by a second agent; the findings are in the evidence repo, `reviews/2026-12-19/`.
+
+- [x] X posts: all 56 read on December 19 in Chrome; transcripts are in the evidence repo.
+- [ ] The office multiplier for mayors and attorneys general elsewhere follows the same tiers as New York; confirm that is intended.
+- [ ] Open leads are in `data/leads.json`, among them San Francisco Supervisor Bilal Mahmood, Irvine Council Member William Go and Rep. Wesley Bell; also check San Francisco District Attorney Brooke Jenkins and Shaun Abreu's condolences at the Dec 10 hearing.
+- [ ] In January 2027, remove `elect` for Sairitupac, El-Sayed, Xie, He and Patrick Martinez once sworn in; the page then drops its "not yet in office" note.
+- [ ] In January 2027 update offices: He and Xie replace Chan and Chang; Wiener, El-Sayed, Ma and Sairitupac take office; Mayer becomes Majority Leader; Green and Thanedar leave.
+
 ## Decisions waiting
 
 - [ ] `gonzalez`: on Dec 14 the 17-year-old was arraigned on a murder indictment and the judge kept the case in adult court ([Brooklyn DA](https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/)).
@@ -35,9 +45,6 @@ Decided Dec 16: unelected officials are included (not scored); NGOs and public f
   Options: the indictment goes on the timeline only; or it scores once more, as f (about 27) or o (about 29, Adequate), with nothing further until conviction or sentencing.
 - [ ] `mamdani`: NYPD's extra subway deployment rose from 100 to 300 officers (NBC, Dec 16); decide whether the increase is a second outcome.
   NBC attributes the figure to MTA Chair Lieber, and Commissioner Tisch appeared with federal officials that day without Mamdani: first confirm the increase was ordered by the mayor's office, beyond the Dec 9 rollout in `mamdani-5`.
-- [ ] Add Council Member Oswald Feliz (D-Bronx, Public Safety chair).
-  On December 10 he chaired a joint Council hearing on subway safety that cited Liang's killing ([amNY](https://www.amny.com/news/city-council-hearing-on-subway-safety/)); that is a formal step.
-  Before adding, check the Legistar notice for the Transportation co-chair (possibly Brooks-Powers), so a joint hearing credits both chairs, and whether the agenda names Liang (amNY reports it as a response, which meets the bar).
 - [ ] Accept News 12 (news12.com) as a news source.
   It is the only accepted-outlet candidate placing Williams, and NAN's own post placing Levine, Liu and Menin, at the December 12 National Action Network rally.
 - [ ] Mark Chang as expected if an accepted source confirms Liang lived in Assembly District 49.
@@ -49,7 +56,6 @@ Decided Dec 16: unelected officials are included (not scored); NGOs and public f
 - [ ] Through January 20, 2027: any state legislator's bill (pre-filed included), amendment or hearing in the NY Legislature counts in full under methodology 0.5.
   Promote it with `--legislative ny_state_legislature`.
   Chan has said he will amend S9938; that bill dies with the 2025-2026 session, so look for a new 2027 bill number.
-- [ ] Liang's funeral, Friday, December 18, 2026: expect officials to attend.
 - [ ] `hochul-3`: upgrade to an outcome when the $350M is added to the MTA capital plan.
 - [ ] `menin-3`: upgrade to an outcome when the Liang-named AAPI funding amount is published.
 - [ ] `mamdani-6`: re-check in March 2027 whether the quarterly meetings with Asian American leaders happened.
@@ -58,7 +64,6 @@ Decided Dec 16: unelected officials are included (not scored); NGOs and public f
 ## Records to check
 
 - [ ] `zhuang-5` (claim): score only if independent reporting agrees that the march led to the NYPD and National Guard deployments.
-- [ ] `chan-2`, `chang-1`: confirm the December 12 vigil and their part in it from a news report after the event.
 - [ ] Chang's "Jacky's Safety Bill": find the bill and an accepted source.
 - [ ] `meng`: find the source for her Dec 5 remarks on federal cuts; policy criticism is not harm.
 - [ ] Re-check nyc.gov for a mayor's statement between November 25 and December 7; the news archive did not render.
@@ -86,7 +91,13 @@ Decided Dec 16: unelected officials are included (not scored); NGOs and public f
 ## Site and photos
 
 - [ ] Priority: get the family's permission for the memorial portrait (`img/jacky-liang.jpg`); the site is live.
-- [ ] Photos still missing: Sairitupac, Eichenstein, Chang.
+- [ ] Photos still missing: Sairitupac, Xie, He and Patrick Martinez (not sworn in until January 2027, so no official portrait yet), and Arest (no individual portrait on the village site).
+- [ ] A better photo of Stephanie Chang; the free one shows her in profile.
 - [ ] Malliotakis's official photo includes her dog; swap for a formal portrait if preferred.
 - [ ] A Chinese version of the page: most engagement on X is in Chinese.
 - [ ] A per-official "why this score" line in plain words.
+
+## From the outside review (Dec 19)
+
+- [ ] A person signs off the 139 records reviewed by AI: `python -m pipeline sign-off` lists them, deductions first.
+- [ ] Regional outlets with no working feed are not read daily: KQED, NBC Los Angeles, Boston Globe, Boston 25, WFAE and others.

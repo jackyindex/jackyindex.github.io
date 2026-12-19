@@ -6,7 +6,7 @@ from datetime import date
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from . import policy, score, store, timeline
+from . import draft, inquiries, policy, score, store, timeline
 
 
 class Strict(BaseModel):
@@ -21,19 +21,47 @@ class Photo(Strict):
     author: str | None = None
 
 
+LEVELS = ("federal", "state", "county", "city")
+
+
+class Place(Strict):
+    """Where the office is, from the widest area to the narrowest; only what applies is filled in."""
+
+    level: str
+    state: str | None = None  # postal code; None only for the president
+    county: str | None = None
+    city: str | None = None
+    district: str | None = None
+
+
 class Official(Strict):
     id: str
     name: str
-    role: str
+    role: str  # shown on the page
+    occupation: str  # the office held, without the place
+    elect: bool = False  # elected, not yet sworn in
+    place: Place
     party: str
     expected: bool
     expected_why: str | None = None
     x: str | None = None
     x_also: list[str] = []
+    accounts: list[str] = []  # own accounts elsewhere, as "host/handle", e.g. bsky.app/kim.senate.gov
     tier: str
     office: str | None = None
     photo: Photo | None = None
     note: str | None = None
+
+
+class Review(Strict):
+    """Who checked a record, kept apart from the free-text note so it can be counted and shown."""
+
+    by: str  # the first reviewer
+    model_check: bool  # whether the pipeline's second model checked the draft and passed it
+    second: str | None = None  # a second, separate check, when there was one
+    independent_source: str | None = None  # another outlet that reports the same thing
+    person: str | None = None  # the person who read the source and signed off
+    person_date: str | None = None
 
 
 class Record(Strict):
@@ -43,14 +71,31 @@ class Record(Strict):
     date: str | None
     summary: str
     excerpt: str | None = None
+    context: str | None = None  # what the excerpt leaves out: who is named, or what it replies to
     source: str
     source_name: str
     also: list[str] = []
     status: str
     retrieved: str
     review_note: str | None = None
+    review: Review | None = None  # absent on records from before December 18, 2026
     powers: list[str] = []
     legislative: str | None = None
+
+
+def place_errors(o: Official) -> list[str]:
+    p, out = o.place, []
+    if p.level not in LEVELS:
+        out.append(f"official {o.id}: unknown level {p.level}")
+    if not p.state and o.occupation != "President":
+        out.append(f"official {o.id}: needs a state")
+    if p.state and not (len(p.state) == 2 and p.state.isupper()):
+        out.append(f"official {o.id}: state must be a postal code, not {p.state}")
+    if p.level in ("city", "county") and not getattr(p, p.level):
+        out.append(f"official {o.id}: needs the {p.level}")
+    if o.elect != ("-elect" in o.role and "," not in o.role.split("-elect")[0]):
+        out.append(f"official {o.id}: elect does not match the role")
+    return out
 
 
 def _iso(s: str | None) -> date | None:
@@ -73,6 +118,7 @@ def check() -> list[str]:
         except ValidationError as e:
             errs.append(f"official {o.get('id')}: {e}")
     for o in officials.values():
+        errs += place_errors(o)
         if o.expected and not o.expected_why:
             errs.append(f"official {o.id}: expected, but expected_why does not say whose district it is")
         if o.tier not in case["tiers"]:
@@ -116,6 +162,9 @@ def check() -> list[str]:
                 errs.append(f"{where}: {owner.id} ({owner.office}) does not sit in {rec.legislative}")
             if rec.kind != "f":
                 errs.append(f"{where}: only a formal step (a bill, amendment or hearing) can be legislative")
+        if rec.kind in ("b", "h") and rec.status == "verified":
+            if not rec.excerpt or not rec.review or not rec.review.second:
+                errs.append(f"{where}: costs points, so needs an excerpt and a second check")
         if rec.status not in case["status"]:
             errs.append(f"{where}: unknown status {rec.status}")
         try:
@@ -133,8 +182,8 @@ def check() -> list[str]:
                 errs.append(f"{where}: source outside policy: {u}")
             elif policy.is_opinion(u):
                 errs.append(f"{where}: opinion piece is not evidence: {u}")
-            elif owner and not policy.own_account(u, [h for h in [owner.x, *owner.x_also] if h]):
-                errs.append(f"{where}: X post is not from {owner.name}'s accounts ({owner.x}): {u}")
+            elif owner and not policy.own_account(u, policy.handles(owner.model_dump())):
+                errs.append(f"{where}: post is not from an account on record for {owner.name}: {u}")
 
     for i, chk in enumerate(case.get("silence_checks", [])):
         where = f"silence check {i + 1}"
@@ -152,9 +201,20 @@ def check() -> list[str]:
         except (ValueError, TypeError):
             errs.append(f"{where}: bad date {chk.get('date')}")
 
+    proposals = draft.all_proposed()
     for p in sorted(store.CANDIDATES.glob("*.json")):
-        for c in store.load(p)["candidates"]:
-            if c["official"] not in officials:
+        data = store.load(p)
+        for o in data.get("officials", []):
+            try:
+                prop = Official.model_validate(o)
+            except ValidationError as e:
+                errs.append(f"{p.name} proposed official {o.get('id')}: {e}")
+                continue
+            errs += place_errors(prop)
+            if prop.tier not in case["tiers"]:
+                errs.append(f"{p.name} proposed official {prop.id}: unknown tier {prop.tier}")
+        for c in data["candidates"]:
+            if c["official"] not in officials and c["official"] not in proposals:
                 errs.append(f"{p.name} {c['id']}: unknown official {c['official']}")
             if c["status"] not in ("new", "accepted", "rejected"):
                 errs.append(f"{p.name} {c['id']}: bad status {c['status']}")
@@ -162,6 +222,7 @@ def check() -> list[str]:
                 errs.append(f"{p.name} {c['id']}: accepted into missing record {c['review']['record']}")
 
     errs += timeline.check(case)
+    errs += inquiries.check(case, set(officials) | set(proposals))
 
     if not score.is_current():
         errs.append("data/scores.json is stale: run `python -m pipeline score`")

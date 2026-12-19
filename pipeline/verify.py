@@ -50,7 +50,7 @@ List every problem in issues, one plain sentence each.
 Kinds:
 {kinds}"""
 
-KINDS_ORDER = ["w", "p", "m", "o", "f", "c", "h"]
+KINDS_ORDER = ["w", "p", "m", "o", "f", "c", "h", "b"]
 
 
 def _schema() -> dict:
@@ -139,7 +139,7 @@ def auto_checks(claim: dict, official: dict, doc: dict, case: dict, latest: str 
         if latest and d > latest:
             flags.append(f"dated {d}, after the source was fetched ({latest})")
     if not policy.own_account(doc["url"], policy.handles(official)):
-        flags.append("X post is not from the official's own account")
+        flags.append("the post is not from an account on record for the official")
     return flags
 
 
@@ -198,9 +198,9 @@ def run(date: str, client=None, offline: bool = False) -> dict:
     """Verify the day's new candidates. Earlier verifications are kept."""
     case, watch = store.load(store.CASE), store.load(store.WATCH)
     cfg = config(watch)
-    officials = {o["id"]: o for o in case["officials"]}
     path = store.CANDIDATES / f"{date}.json"
     data = store.load(path)
+    officials = {o["id"]: o for o in [*data.get("officials", []), *case["officials"]]}
     done = 0
     for c in data["candidates"]:
         if c["status"] != "new" or "verification" in c:

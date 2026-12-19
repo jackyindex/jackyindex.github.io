@@ -1,17 +1,17 @@
 {
- "methodology_version": "0.6",
+ "methodology_version": "0.8",
  "incident": "jacky-liang",
- "as_of": "2026-12-16",
- "day": 16,
+ "as_of": "2026-12-19",
+ "day": 19,
  "adequate_bar": 27,
  "range": [
-  -45,
+  -60,
   100
  ],
- "inputs_sha256": "93db91b18fdbc1059e45016460b59610b0217c5341d06b67e11c804dccaa4d89",
+ "inputs_sha256": "b27844978487f3ef17532ea95630662a8768b991c896b9f6d0a200f0e137b733",
  "officials": {
   "mamdani": {
-   "total": 18,
+   "total": 19,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
@@ -24,18 +24,66 @@
    "powers_total": 6,
    "legislative_window": null,
    "act": 11,
-   "pres": 4,
+   "pres": 5,
    "words": 3,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 4,
    "first": 2,
    "office": 0.33,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-02",
+     3,
+     {
+      "words": 3
+     }
+    ],
+    [
+     "2026-12-04",
+     5,
+     {
+      "pres": 2
+     }
+    ],
+    [
+     "2026-12-06",
+     9,
+     {
+      "act": 4
+     }
+    ],
+    [
+     "2026-12-08",
+     13,
+     {
+      "act": 4
+     }
+    ],
+    [
+     "2026-12-09",
+     18,
+     {
+      "act": 3,
+      "pres": 2
+     }
+    ],
+    [
+     "2026-12-18",
+     19,
+     {
+      "pres": 1
+     }
+    ]
+   ]
   },
   "gonzalez": {
-   "total": 23,
+   "total": 24,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
@@ -46,18 +94,45 @@
    "powers_total": 4,
    "legislative_window": null,
    "act": 19,
-   "pres": 0,
+   "pres": 1,
    "words": 4,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 2,
    "first": 4,
    "office": 0.5,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     13,
+     {
+      "act": 9,
+      "words": 4
+     }
+    ],
+    [
+     "2026-12-07",
+     23,
+     {
+      "act": 10
+     }
+    ],
+    [
+     "2026-12-18",
+     24,
+     {
+      "pres": 1
+     }
+    ]
+   ]
   },
   "hochul": {
-   "total": 8,
+   "total": 9,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
@@ -68,15 +143,48 @@
    "powers_total": 5,
    "legislative_window": null,
    "act": 5,
-   "pres": 0,
+   "pres": 1,
    "words": 3,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 2,
    "first": 2,
    "office": 0.33,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-02",
+     3,
+     {
+      "words": 3
+     }
+    ],
+    [
+     "2026-12-08",
+     7,
+     {
+      "act": 4
+     }
+    ],
+    [
+     "2026-12-15",
+     8,
+     {
+      "act": 1
+     }
+    ],
+    [
+     "2026-12-18",
+     9,
+     {
+      "pres": 1
+     }
+    ]
+   ]
   },
   "malliotakis": {
    "total": 24,
@@ -93,12 +201,32 @@
    "pres": 5,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 1,
    "first": 7,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     19,
+     {
+      "act": 11,
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-12",
+     24,
+     {
+      "pres": 5
+     }
+    ]
+   ]
   },
   "trump": {
    "total": 11,
@@ -113,15 +241,41 @@
    "pres": 0,
    "words": 2,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 2,
    "first": 6,
    "office": 0.33,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-06",
+     6,
+     {
+      "act": 6
+     }
+    ],
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 2
+     }
+    ],
+    [
+     "2026-12-10",
+     11,
+     {
+      "act": 3
+     }
+    ]
+   ]
   },
   "zhuang": {
-   "total": 57,
+   "total": 59,
    "band": "adequate",
    "silence": 0,
    "silence_pending": 0,
@@ -132,18 +286,61 @@
    "powers_total": 5,
    "legislative_window": null,
    "act": 19,
-   "pres": 18,
+   "pres": 20,
    "words": 10,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 10,
    "acts": 2,
    "first": 0,
    "office": 1,
    "any": true,
-   "other": true
+   "other": true,
+   "history": [
+    [
+     "2026-11-30",
+     20,
+     {
+      "words": 10,
+      "first_bonus": 10
+     }
+    ],
+    [
+     "2026-12-05",
+     39,
+     {
+      "act": 11,
+      "pres": 8
+     }
+    ],
+    [
+     "2026-12-09",
+     52,
+     {
+      "act": 8,
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-12",
+     57,
+     {
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-18",
+     59,
+     {
+      "pres": 2
+     }
+    ]
+   ]
   },
   "meng": {
-   "total": 21,
+   "total": 23,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
@@ -152,18 +349,51 @@
    "powers_total": 0,
    "legislative_window": null,
    "act": 0,
-   "pres": 13,
+   "pres": 15,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 4,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-05",
+     16,
+     {
+      "pres": 8
+     }
+    ],
+    [
+     "2026-12-12",
+     21,
+     {
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-18",
+     23,
+     {
+      "pres": 2
+     }
+    ]
+   ]
   },
   "james": {
-   "total": 1,
+   "total": 3,
    "band": "minimal",
    "silence": -10,
    "silence_pending": 0,
@@ -172,15 +402,55 @@
    "powers_total": 3,
    "legislative_window": null,
    "act": 0,
-   "pres": 6,
+   "pres": 8,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 2,
    "office": 0.5,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-02",
+     5,
+     {
+      "words": 5
+     }
+    ],
+    [
+     "2026-12-05",
+     9,
+     {
+      "pres": 4
+     }
+    ],
+    [
+     "2026-12-12",
+     11,
+     {
+      "pres": 2
+     }
+    ],
+    [
+     "2026-12-14",
+     1,
+     {
+      "silence": -10
+     }
+    ],
+    [
+     "2026-12-18",
+     3,
+     {
+      "pres": 2
+     }
+    ]
+   ]
   },
   "marte": {
    "total": 10,
@@ -195,12 +465,31 @@
    "pres": 5,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ],
+    [
+     "2026-12-12",
+     10,
+     {
+      "pres": 5
+     }
+    ]
+   ]
   },
   "wu": {
    "total": 2,
@@ -215,12 +504,24 @@
    "pres": 2,
    "words": 0,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 12,
    "office": 0.33,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     2,
+     {
+      "pres": 2
+     }
+    ]
+   ]
   },
   "jeffries": {
    "total": 8,
@@ -235,15 +536,27 @@
    "pres": 0,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 4,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
   },
   "levine": {
-   "total": 3,
+   "total": 13,
    "band": "minimal",
    "silence": -5,
    "silence_pending": 0,
@@ -252,15 +565,48 @@
    "powers_total": 3,
    "legislative_window": null,
    "act": 0,
-   "pres": 0,
+   "pres": 10,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 4,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-05",
+     16,
+     {
+      "pres": 8
+     }
+    ],
+    [
+     "2026-12-14",
+     11,
+     {
+      "silence": -5
+     }
+    ],
+    [
+     "2026-12-18",
+     13,
+     {
+      "pres": 2
+     }
+    ]
+   ]
   },
   "velazquez": {
    "total": 5,
@@ -275,12 +621,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 8,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "sairitupac": {
    "total": 5,
@@ -298,15 +656,27 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 10,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-10",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "williams": {
-   "total": 3,
+   "total": 11,
    "band": "minimal",
    "silence": -5,
    "silence_pending": 0,
@@ -315,15 +685,41 @@
    "powers_total": 4,
    "legislative_window": null,
    "act": 0,
-   "pres": 0,
+   "pres": 8,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 4,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-05",
+     16,
+     {
+      "pres": 8
+     }
+    ],
+    [
+     "2026-12-14",
+     11,
+     {
+      "silence": -5
+     }
+    ]
+   ]
   },
   "reynoso": {
    "total": 3,
@@ -338,12 +734,31 @@
    "pres": 0,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 4,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-14",
+     3,
+     {
+      "silence": -5
+     }
+    ]
+   ]
   },
   "schumer": {
    "total": 3,
@@ -358,16 +773,35 @@
    "pres": 0,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 4,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-14",
+     3,
+     {
+      "silence": -5
+     }
+    ]
+   ]
   },
   "gillibrand": {
-   "total": -5,
-   "band": "none",
+   "total": 3,
+   "band": "minimal",
    "silence": -5,
    "silence_pending": 0,
    "silence_status": "applied",
@@ -376,14 +810,33 @@
    "legislative_window": null,
    "act": 0,
    "pres": 0,
-   "words": 0,
+   "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
-   "first": null,
+   "first": 4,
    "office": 1,
-   "any": false,
-   "other": false
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-14",
+     3,
+     {
+      "silence": -5
+     }
+    ]
+   ]
   },
   "aoc": {
    "total": 8,
@@ -398,15 +851,27 @@
    "pres": 0,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 7,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
   },
   "menin": {
-   "total": 24,
+   "total": 26,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
@@ -415,15 +880,49 @@
    "powers_total": 0,
    "legislative_window": null,
    "act": 3,
-   "pres": 13,
+   "pres": 15,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 1,
    "first": 4,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-05",
+     16,
+     {
+      "pres": 8
+     }
+    ],
+    [
+     "2026-12-09",
+     24,
+     {
+      "act": 3,
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-18",
+     26,
+     {
+      "pres": 2
+     }
+    ]
+   ]
   },
   "wilson": {
    "total": 8,
@@ -438,12 +937,24 @@
    "pres": 0,
    "words": 0,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 1,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     8,
+     {
+      "act": 8
+     }
+    ]
+   ]
   },
   "osse": {
    "total": 5,
@@ -458,12 +969,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "abreu": {
    "total": 5,
@@ -478,12 +1001,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "nantasha-williams": {
    "total": 5,
@@ -498,12 +1033,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "ung": {
    "total": 5,
@@ -518,12 +1065,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 9,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "linda-lee": {
    "total": 5,
@@ -538,15 +1097,27 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 9,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "wong": {
-   "total": 5,
+   "total": 18,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
@@ -555,15 +1126,41 @@
    "powers_total": 0,
    "legislative_window": null,
    "act": 0,
-   "pres": 0,
+   "pres": 13,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
-   "first": 9,
+   "first": 5,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     8,
+     {
+      "pres": 8
+     }
+    ],
+    [
+     "2026-12-09",
+     13,
+     {
+      "words": 5
+     }
+    ],
+    [
+     "2026-12-10",
+     18,
+     {
+      "pres": 5
+     }
+    ]
+   ]
   },
   "won": {
    "total": 5,
@@ -578,12 +1175,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "louis": {
    "total": 5,
@@ -598,12 +1207,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "epstein": {
    "total": 5,
@@ -618,12 +1239,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "maloney": {
    "total": 5,
@@ -638,16 +1271,28 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "aviles": {
-   "total": 0,
-   "band": "no_action",
+   "total": 8,
+   "band": "minimal",
    "silence": -5,
    "silence_pending": 0,
    "silence_status": "applied",
@@ -655,15 +1300,48 @@
    "powers_total": 5,
    "legislative_window": null,
    "act": 0,
-   "pres": 0,
+   "pres": 8,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ],
+    [
+     "2026-12-12",
+     10,
+     {
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-14",
+     5,
+     {
+      "silence": -5
+     }
+    ],
+    [
+     "2026-12-18",
+     8,
+     {
+      "pres": 3
+     }
+    ]
+   ]
   },
   "hanif": {
    "total": 5,
@@ -678,12 +1356,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "hankerson": {
    "total": 5,
@@ -698,12 +1388,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "gutierrez": {
    "total": 5,
@@ -718,12 +1420,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "chris-banks": {
    "total": 5,
@@ -738,12 +1452,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "krishnan": {
    "total": 5,
@@ -758,12 +1484,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "gennaro": {
    "total": 5,
@@ -778,12 +1516,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "brewer": {
    "total": 5,
@@ -798,12 +1548,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "restler": {
    "total": 5,
@@ -818,12 +1580,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "brooks-powers": {
    "total": 5,
@@ -838,12 +1612,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "nadler": {
    "total": 5,
@@ -858,12 +1644,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
-   "first": 11,
+   "first": 9,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "hoylman-sigal": {
    "total": 5,
@@ -878,12 +1676,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "kristen-gonzalez": {
    "total": 5,
@@ -901,12 +1711,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "bottcher": {
    "total": 5,
@@ -924,15 +1746,27 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "liu": {
-   "total": 5,
+   "total": 15,
    "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
@@ -944,15 +1778,41 @@
     "ends": "2027-01-20"
    },
    "act": 0,
-   "pres": 0,
+   "pres": 10,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
-   "first": 11,
+   "first": 5,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     8,
+     {
+      "pres": 8
+     }
+    ],
+    [
+     "2026-12-11",
+     13,
+     {
+      "words": 5
+     }
+    ],
+    [
+     "2026-12-18",
+     15,
+     {
+      "pres": 2
+     }
+    ]
+   ]
   },
   "grace-lee": {
    "total": 5,
@@ -970,12 +1830,24 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "simone": {
    "total": 5,
@@ -993,35 +1865,81 @@
    "pres": 0,
    "words": 5,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 11,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-11",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
   },
   "chan": {
-   "total": 11,
-   "band": "minimal",
+   "total": 27,
+   "band": "adequate",
    "silence": 0,
-   "silence_pending": -5,
-   "silence_status": "awaiting_check",
+   "silence_pending": 0,
+   "silence_status": "acted",
    "powers_used": [],
    "powers_total": 4,
    "legislative_window": {
     "opens": "2027-01-06",
     "ends": "2027-01-20"
    },
-   "act": 1,
-   "pres": 0,
+   "act": 9,
+   "pres": 8,
    "words": 10,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
-   "acts": 1,
+   "acts": 2,
    "first": 3,
    "office": 1,
    "any": true,
-   "other": true
+   "other": false,
+   "history": [
+    [
+     "2026-12-03",
+     10,
+     {
+      "words": 10
+     }
+    ],
+    [
+     "2026-12-12",
+     23,
+     {
+      "act": 8,
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-15",
+     24,
+     {
+      "act": 1
+     }
+    ],
+    [
+     "2026-12-18",
+     27,
+     {
+      "pres": 3
+     }
+    ]
+   ]
   },
   "goldman": {
    "total": -5,
@@ -1036,12 +1954,24 @@
    "pres": 0,
    "words": 0,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": null,
    "office": 1,
    "any": false,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-14",
+     -5,
+     {
+      "silence": -5
+     }
+    ]
+   ]
   },
   "sutton": {
    "total": 5,
@@ -1059,12 +1989,31 @@
    "pres": 0,
    "words": 10,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 1,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-01",
+     10,
+     {
+      "words": 10
+     }
+    ],
+    [
+     "2026-12-14",
+     5,
+     {
+      "silence": -5
+     }
+    ]
+   ]
   },
   "mitaynes": {
    "total": -5,
@@ -1082,12 +2031,24 @@
    "pres": 0,
    "words": 0,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": null,
    "office": 1,
    "any": false,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-14",
+     -5,
+     {
+      "silence": -5
+     }
+    ]
+   ]
   },
   "eichenstein": {
    "total": 3,
@@ -1105,16 +2066,1129 @@
    "pres": 0,
    "words": 8,
    "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": 5,
    "office": 1,
    "any": true,
-   "other": false
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-14",
+     3,
+     {
+      "silence": -5
+     }
+    ]
+   ]
   },
   "chang": {
-   "total": 0,
-   "band": "none",
+   "total": 16,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 4,
+   "legislative_window": {
+    "opens": "2027-01-06",
+    "ends": "2027-01-20"
+   },
+   "act": 8,
+   "pres": 8,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     13,
+     {
+      "act": 8,
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-18",
+     16,
+     {
+      "pres": 3
+     }
+    ]
+   ]
+  },
+  "al-green": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "arest": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 2,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     2,
+     {
+      "pres": 2
+     }
+    ]
+   ]
+  },
+  "balch": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 2,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 13,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-13",
+     2,
+     {
+      "pres": 2
+     }
+    ]
+   ]
+  },
+  "balint": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 6,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-06",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "chu": {
+   "total": 13,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-12",
+     13,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "clarke": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 5,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "colton": {
+   "total": 19,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 4,
+   "legislative_window": {
+    "opens": "2027-01-06",
+    "ends": "2027-01-20"
+   },
+   "act": 11,
+   "pres": 8,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 5,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     19,
+     {
+      "act": 11,
+      "pres": 8
+     }
+    ]
+   ]
+  },
+  "david-chiu": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "derek-tran": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 6,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-06",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "driscoll": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "el-sayed": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "espaillat": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 8,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "feliz": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 10,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-10",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "fine": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "fiona-ma": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "haney": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "haubert": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 13,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-13",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "hochman": {
+   "total": 3,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 3,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.5,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     3,
+     {
+      "pres": 3
+     }
+    ]
+   ]
+  },
+  "jenkins": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 2,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     2,
+     {
+      "pres": 2
+     }
+    ]
+   ]
+  },
+  "joyce-xie": {
+   "total": 24,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 4,
+   "legislative_window": {
+    "opens": "2027-01-06",
+    "ends": "2027-01-20"
+   },
+   "act": 11,
+   "pres": 13,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 5,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     19,
+     {
+      "act": 11,
+      "pres": 8
+     }
+    ],
+    [
+     "2026-12-12",
+     24,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "kamlager-dove": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "kaohly-her": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 2,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     2,
+     {
+      "pres": 2
+     }
+    ]
+   ]
+  },
+  "katherine-clark": {
+   "total": 13,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-12",
+     13,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "kim": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "krishnamoorthi": {
+   "total": 3,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 3,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 17,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-17",
+     3,
+     {
+      "words": 3
+     }
+    ]
+   ]
+  },
+  "lanza": {
+   "total": 4,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 4,
+   "legislative_window": {
+    "opens": "2027-01-06",
+    "ends": "2027-01-20"
+   },
+   "act": 1,
+   "pres": 0,
+   "words": 3,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 16,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-16",
+     4,
+     {
+      "act": 1,
+      "words": 3
+     }
+    ]
+   ]
+  },
+  "larry-he": {
+   "total": 26,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 4,
+   "legislative_window": {
+    "opens": "2027-01-06",
+    "ends": "2027-01-20"
+   },
+   "act": 11,
+   "pres": 15,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 5,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     19,
+     {
+      "act": 11,
+      "pres": 8
+     }
+    ],
+    [
+     "2026-12-12",
+     24,
+     {
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-18",
+     26,
+     {
+      "pres": 2
+     }
+    ]
+   ]
+  },
+  "lateefah-simon": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "latimer": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 3,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-15",
+     8,
+     {
+      "words": 3
+     }
+    ]
+   ]
+  },
+  "lurie": {
+   "total": 4,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 2,
+   "words": 2,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     4,
+     {
+      "pres": 2,
+      "words": 2
+     }
+    ]
+   ]
+  },
+  "matsui": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "mayer": {
+   "total": 5,
+   "band": "minimal",
    "silence": 0,
    "silence_pending": 0,
    "silence_status": "not_expected",
@@ -1125,15 +3199,2030 @@
     "ends": "2027-01-20"
    },
    "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "mcclain-delaney": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "meeks": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 8,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "paladino": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "sherry-hu": {
+   "total": 4,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 2,
+   "pres": 2,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 13,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-13",
+     4,
+     {
+      "act": 2,
+      "pres": 2
+     }
+    ]
+   ]
+  },
+  "stanton": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 8,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "stephanie-chang": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "storer": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 2,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 13,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-13",
+     2,
+     {
+      "pres": 2
+     }
+    ]
+   ]
+  },
+  "thanedar": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 10,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-10",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "tokuda": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 10,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-10",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "tong": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 4,
+   "words": 4,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 5,
+   "office": 0.5,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     4,
+     {
+      "words": 4
+     }
+    ],
+    [
+     "2026-12-12",
+     7,
+     {
+      "pres": 3
+     }
+    ],
+    [
+     "2026-12-18",
+     8,
+     {
+      "pres": 1
+     }
+    ]
+   ]
+  },
+  "vernikov": {
+   "total": -10,
+   "band": "blame",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
    "pres": 0,
    "words": 0,
    "harm": 0,
+   "blame": -10,
+   "no_reply": 0,
+   "no_reply_date": null,
    "first_bonus": 0,
    "acts": 0,
    "first": null,
    "office": 1,
-   "any": false,
-   "other": true
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     -10,
+     {
+      "blame": -10
+     }
+    ]
+   ]
+  },
+  "wiener": {
+   "total": 10,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     10,
+     {
+      "pres": 5,
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "ansari": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 8,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "calvert": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "cortez-masto": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "duckworth": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 5,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "ferguson": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 2,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     2,
+     {
+      "words": 2
+     }
+    ]
+   ]
+  },
+  "fry": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "gillen": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "gottheimer": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 10,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-10",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "healey": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 2,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     2,
+     {
+      "words": 2
+     }
+    ]
+   ]
+  },
+  "hirono": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "jayapal": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "jonathan-jackson": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 6,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-06",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "lalota": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "lamont": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 2,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     2,
+     {
+      "words": 2
+     }
+    ]
+   ]
+  },
+  "lawler": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "lieu": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 6,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-06",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "luna": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 8,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "mace": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 10,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-10",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "mejia": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 8,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "min": {
+   "total": 10,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 8,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     5,
+     {
+      "words": 5
+     }
+    ],
+    [
+     "2026-12-12",
+     10,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "newsom": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 2,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 8,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     2,
+     {
+      "words": 2
+     }
+    ]
+   ]
+  },
+  "pallone": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 9,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "pocan": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 10,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-10",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "pressley": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "raskin": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "riley-moore": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "rosen": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "ryan": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "scott-peters": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "sherrill": {
+   "total": 2,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 2,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     2,
+     {
+      "words": 2
+     }
+    ]
+   ]
+  },
+  "suozzi": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 7,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "tenney": {
+   "total": -2,
+   "band": "blame",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": -10,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-15",
+     -2,
+     {
+      "blame": -10
+     }
+    ]
+   ]
+  },
+  "torres": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 5,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "alan-wong": {
+   "total": 18,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 8,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 8,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     8,
+     {
+      "act": 8
+     }
+    ],
+    [
+     "2026-12-12",
+     18,
+     {
+      "pres": 5,
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "anwar": {
+   "total": 10,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     10,
+     {
+      "pres": 5,
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "cervania": {
+   "total": 10,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     10,
+     {
+      "pres": 5,
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "durazo": {
+   "total": 10,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     10,
+     {
+      "pres": 5,
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "fallon": {
+   "total": -10,
+   "band": "blame",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 0,
+   "harm": 0,
+   "blame": -10,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": null,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-07",
+     -10,
+     {
+      "blame": -10
+     }
+    ]
+   ]
+  },
+  "gooden": {
+   "total": -10,
+   "band": "blame",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 0,
+   "harm": 0,
+   "blame": -10,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": null,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-09",
+     -10,
+     {
+      "blame": -10
+     }
+    ]
+   ]
+  },
+  "hevesi": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "mills": {
+   "total": 4,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 2,
+   "words": 2,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     4,
+     {
+      "pres": 2,
+      "words": 2
+     }
+    ]
+   ]
+  },
+  "moreno": {
+   "total": -10,
+   "band": "blame",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 0,
+   "harm": 0,
+   "blame": -10,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": null,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-08",
+     -10,
+     {
+      "blame": -10
+     }
+    ]
+   ]
+  },
+  "ortiz-jones": {
+   "total": 4,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 2,
+   "words": 2,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 0.33,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     4,
+     {
+      "pres": 2,
+      "words": 2
+     }
+    ]
+   ]
+  },
+  "patrick-martinez": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "pelosi": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 13,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-13",
+     5,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "raga": {
+   "total": 5,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "schulman": {
+   "total": 10,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     5,
+     {
+      "pres": 5
+     }
+    ],
+    [
+     "2026-12-13",
+     10,
+     {
+      "words": 5
+     }
+    ]
+   ]
+  },
+  "timmons": {
+   "total": 8,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 0,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 5,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-05",
+     8,
+     {
+      "words": 8
+     }
+    ]
+   ]
+  },
+  "ya-liu": {
+   "total": 10,
+   "band": "minimal",
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     10,
+     {
+      "pres": 5,
+      "words": 5
+     }
+    ]
+   ]
   }
  },
  "records": {
@@ -1178,6 +5267,12 @@
    "office": 0.33,
    "action": 0.8250000000000001
   },
+  "mamdani-7": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 0.8250000000000001,
+   "office": 0.33
+  },
   "gonzalez-1": {
    "day": 4,
    "speed": 0.75,
@@ -1204,6 +5299,12 @@
    "office": 0.5,
    "action": 9.375
   },
+  "gonzalez-5": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 1.25,
+   "office": 0.5
+  },
   "hochul-1": {
    "day": 5,
    "speed": 0.75,
@@ -1229,6 +5330,12 @@
    "action_base": 5,
    "office": 0.33,
    "action": 0.41250000000000003
+  },
+  "hochul-4": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 0.8250000000000001,
+   "office": 0.33
   },
   "malliotakis-1": {
    "day": 7,
@@ -1321,6 +5428,12 @@
    "words": 10,
    "office": 1
   },
+  "zhuang-8": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 2.5,
+   "office": 1
+  },
   "meng-1": {
    "day": 4,
    "speed": 0.75,
@@ -1345,6 +5458,12 @@
    "presence": 5.0,
    "office": 1
   },
+  "meng-5": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 2.5,
+   "office": 1
+  },
   "james-1": {
    "day": 2,
    "speed": 1,
@@ -1361,6 +5480,12 @@
    "day": 12,
    "speed": 0.5,
    "presence": 2.5,
+   "office": 0.5
+  },
+  "james-4": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 1.25,
    "office": 0.5
   },
   "marte-1": {
@@ -1393,6 +5518,18 @@
    "words": 8,
    "office": 1
   },
+  "levine-2": {
+   "day": 5,
+   "speed": 0.75,
+   "presence": 7.5,
+   "office": 1
+  },
+  "levine-3": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 2.5,
+   "office": 1
+  },
   "velazquez-1": {
    "day": 8,
    "speed": 0.5,
@@ -1411,6 +5548,12 @@
    "words": 8,
    "office": 1
   },
+  "williams-2": {
+   "day": 5,
+   "speed": 0.75,
+   "presence": 7.5,
+   "office": 1
+  },
   "reynoso-1": {
    "day": 4,
    "speed": 0.75,
@@ -1418,6 +5561,12 @@
    "office": 1
   },
   "schumer-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "gillibrand-1": {
    "day": 4,
    "speed": 0.75,
    "words": 8,
@@ -1458,6 +5607,12 @@
    "day": 5,
    "speed": 0.75,
    "presence": 7.5,
+   "office": 1
+  },
+  "menin-6": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 2.5,
    "office": 1
   },
   "wilson-1": {
@@ -1521,6 +5676,18 @@
    "words": 5,
    "office": 1
   },
+  "wong-2": {
+   "day": 10,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "wong-3": {
+   "day": 5,
+   "speed": 0.75,
+   "presence": 7.5,
+   "office": 1
+  },
   "won-1": {
    "day": 11,
    "speed": 0.5,
@@ -1549,6 +5716,18 @@
    "day": 11,
    "speed": 0.5,
    "words": 5,
+   "office": 1
+  },
+  "aviles-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "aviles-3": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 2.5,
    "office": 1
   },
   "hanif-1": {
@@ -1608,6 +5787,12 @@
   "nadler-1": {
    "day": 11,
    "speed": 0.5,
+   "words": 0,
+   "office": 1
+  },
+  "nadler-2": {
+   "day": 9,
+   "speed": 0.5,
    "words": 5,
    "office": 1
   },
@@ -1635,6 +5820,18 @@
    "words": 5,
    "office": 1
   },
+  "liu-2": {
+   "day": 5,
+   "speed": 0.75,
+   "presence": 7.5,
+   "office": 1
+  },
+  "liu-3": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 2.5,
+   "office": 1
+  },
   "grace-lee-1": {
    "day": 11,
    "speed": 0.5,
@@ -1653,12 +5850,26 @@
    "words": 10,
    "office": 1
   },
+  "chan-2": {
+   "day": 12,
+   "speed": 0.5,
+   "action_base": 15,
+   "office": 1,
+   "action": 7.5,
+   "presence": 5.0
+  },
   "chan-3": {
    "day": 15,
    "speed": 0.25,
    "action_base": 5,
    "office": 1,
    "action": 1.25
+  },
+  "chan-4": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 2.5,
+   "office": 1
   },
   "sutton-1": {
    "day": 1,
@@ -1670,6 +5881,727 @@
    "day": 5,
    "speed": 0.75,
    "words": 8,
+   "office": 1
+  },
+  "chang-1": {
+   "day": 12,
+   "speed": 0.5,
+   "action_base": 15,
+   "office": 1,
+   "action": 7.5,
+   "presence": 5.0
+  },
+  "chang-2": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 2.5,
+   "office": 1
+  },
+  "al-green-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "arest-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 1.6500000000000001,
+   "office": 0.33
+  },
+  "balch-1": {
+   "day": 13,
+   "speed": 0.5,
+   "presence": 1.6500000000000001,
+   "office": 0.33
+  },
+  "balint-1": {
+   "day": 6,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "chu-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "chu-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "clarke-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 0,
+   "office": 1
+  },
+  "clarke-2": {
+   "day": 5,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "colton-1": {
+   "day": 5,
+   "speed": 0.75,
+   "action_base": 15,
+   "office": 1,
+   "action": 11.25,
+   "presence": 7.5
+  },
+  "david-chiu-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "derek-tran-1": {
+   "day": 6,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "driscoll-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "el-sayed-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "espaillat-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "feliz-1": {
+   "day": 10,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "fine-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "fiona-ma-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "haney-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "haubert-1": {
+   "day": 13,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "hochman-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 2.5,
+   "office": 0.5
+  },
+  "jenkins-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 1.6500000000000001,
+   "office": 0.33
+  },
+  "joyce-xie-1": {
+   "day": 5,
+   "speed": 0.75,
+   "action_base": 15,
+   "office": 1,
+   "action": 11.25,
+   "presence": 7.5
+  },
+  "joyce-xie-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "kamlager-dove-1": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "kaohly-her-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 1.6500000000000001,
+   "office": 0.33
+  },
+  "katherine-clark-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "katherine-clark-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "kim-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 0,
+   "office": 1
+  },
+  "kim-2": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "krishnamoorthi-1": {
+   "day": 17,
+   "speed": 0.25,
+   "words": 3,
+   "office": 1
+  },
+  "lanza-1": {
+   "day": 16,
+   "speed": 0.25,
+   "words": 3,
+   "office": 1
+  },
+  "lanza-2": {
+   "day": 16,
+   "speed": 0.25,
+   "action_base": 5,
+   "office": 1,
+   "action": 1.25
+  },
+  "larry-he-1": {
+   "day": 5,
+   "speed": 0.75,
+   "action_base": 15,
+   "office": 1,
+   "action": 11.25,
+   "presence": 7.5
+  },
+  "larry-he-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "larry-he-3": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 2.5,
+   "office": 1
+  },
+  "lateefah-simon-1": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "latimer-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "latimer-2": {
+   "day": 15,
+   "speed": 0.25,
+   "words": 3,
+   "office": 1
+  },
+  "lurie-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 1.6500000000000001,
+   "office": 0.33
+  },
+  "lurie-2": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 2,
+   "office": 0.33
+  },
+  "matsui-1": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "mayer-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "mcclain-delaney-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "meeks-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "paladino-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "sherry-hu-1": {
+   "day": 13,
+   "speed": 0.5,
+   "action_base": 15,
+   "office": 0.33,
+   "action": 2.475,
+   "presence": 1.6500000000000001
+  },
+  "stanton-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "stephanie-chang-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "storer-1": {
+   "day": 13,
+   "speed": 0.5,
+   "presence": 1.6500000000000001,
+   "office": 0.33
+  },
+  "thanedar-1": {
+   "day": 10,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "tokuda-1": {
+   "day": 10,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "tong-1": {
+   "day": 5,
+   "speed": 0.75,
+   "words": 4,
+   "office": 0.5
+  },
+  "tong-2": {
+   "day": 18,
+   "speed": 0.25,
+   "presence": 1.25,
+   "office": 0.5
+  },
+  "tong-3": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 2.5,
+   "office": 0.5
+  },
+  "vernikov-1": {
+   "day": 7,
+   "speed": 0.75,
+   "blame": -10
+  },
+  "wiener-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "wiener-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "ansari-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "calvert-1": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "cortez-masto-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "duckworth-1": {
+   "day": 5,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "ferguson-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 2,
+   "office": 0.33
+  },
+  "fry-1": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "gillen-1": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "gottheimer-1": {
+   "day": 10,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "healey-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 2,
+   "office": 0.33
+  },
+  "hirono-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "jayapal-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "jonathan-jackson-1": {
+   "day": 6,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "lalota-1": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "lamont-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 2,
+   "office": 0.33
+  },
+  "lawler-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "lieu-1": {
+   "day": 6,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "luna-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "mace-1": {
+   "day": 10,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "mejia-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "min-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "min-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "newsom-1": {
+   "day": 8,
+   "speed": 0.5,
+   "words": 2,
+   "office": 0.33
+  },
+  "pallone-1": {
+   "day": 9,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "pocan-1": {
+   "day": 10,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "pressley-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "raskin-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "riley-moore-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "rosen-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "ryan-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "scott-peters-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "sherrill-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 2,
+   "office": 0.33
+  },
+  "suozzi-1": {
+   "day": 7,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "tenney-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "tenney-2": {
+   "day": 15,
+   "speed": 0.25,
+   "blame": -10
+  },
+  "torres-1": {
+   "day": 5,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "alan-wong-1": {
+   "day": 8,
+   "speed": 0.5,
+   "action_base": 15,
+   "office": 1,
+   "action": 7.5
+  },
+  "alan-wong-2": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "alan-wong-3": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "anwar-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "anwar-2": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "cervania-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "cervania-2": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "durazo-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "durazo-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "fallon-1": {
+   "day": 7,
+   "speed": 0.75,
+   "blame": -10
+  },
+  "gooden-1": {
+   "day": 9,
+   "speed": 0.5,
+   "blame": -10
+  },
+  "hevesi-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "mills-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 2,
+   "office": 0.33
+  },
+  "mills-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 1.6500000000000001,
+   "office": 0.33
+  },
+  "moreno-1": {
+   "day": 8,
+   "speed": 0.5,
+   "blame": -10
+  },
+  "ortiz-jones-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 2,
+   "office": 0.33
+  },
+  "ortiz-jones-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 1.6500000000000001,
+   "office": 0.33
+  },
+  "patrick-martinez-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "pelosi-1": {
+   "day": 13,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "raga-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "schulman-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "schulman-2": {
+   "day": 13,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "timmons-1": {
+   "day": 5,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "ya-liu-1": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
+  },
+  "ya-liu-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
    "office": 1
   }
  }

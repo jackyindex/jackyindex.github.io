@@ -57,8 +57,25 @@ def counted(r: dict) -> bool:
 
 
 def responded(r: dict) -> bool:
-    """A counted record that is a response to the case; harm is never a response."""
-    return counted(r) and r.get("kind") != "h"
+    """A counted record that is a response to the case; harm and finger-pointing never are."""
+    return counted(r) and r.get("kind") not in ("h", "b")
+
+
+def unanswered(asked: list[dict], official: str) -> list[dict]:
+    """Reviewed requests for comment on the case that the official left unanswered, oldest first."""
+    return sorted(
+        (
+            q
+            for q in asked
+            if q.get("official") == official
+            and q["type"] == "no_reply"
+            and q["in_office"]
+            and q["status"] == "verified"
+            and not q.get("answered")
+            and not q.get("not_counted")
+        ),
+        key=lambda q: (q["date"], q["id"]),
+    )
 
 
 def last_run() -> str | None:
@@ -114,8 +131,10 @@ def no_action(o: dict, ev: list[dict], case: dict, day_now: int | None) -> tuple
 
 
 def floor_score(sc: dict) -> int:
-    """The lowest reachable score: harm plus the largest no-action deduction. Never a chosen number."""
-    return sc["harm_points"] + min(sc["silence"]["points"].values())
+    """The lowest reachable score: every deduction at its largest. Never a chosen number."""
+    return (
+        sc["harm_points"] + sc["blame_points"] + sc["no_reply_points"] + min(sc["silence"]["points"].values())
+    )
 
 
 def adequate_bar(case: dict) -> int:
@@ -133,13 +152,17 @@ def adequate_bar(case: dict) -> int:
     return words + pres + act
 
 
-def band(total: int, bar: int, o: dict, status: str, responded_any: bool, harm: int = 0) -> str:
+def band(
+    total: int, bar: int, o: dict, status: str, responded_any: bool, harm: int = 0, blame: int = 0
+) -> str:
     if total >= bar:
         return "adequate"
     if total > 0:
         return "minimal"
-    # Responded, but the no-action deduction took the score to 0 or below: not "no response".
-    if responded_any and not harm and status in ("applied", "late_applied"):
+    if blame and not harm:
+        return "blame"
+    # Responded, but the deductions took the score to 0 or below: not "no response".
+    if responded_any and not harm:
         return "no_action"
     # Silence is only a verdict once a reviewer has confirmed the search.
     if o["expected"] and not responded_any and status in ("pending", "awaiting_check"):
@@ -147,7 +170,51 @@ def band(total: int, bar: int, o: dict, status: str, responded_any: bool, harm: 
     return "none"
 
 
-def compute(case: dict, checked_through: str | None = None) -> dict:
+PARTS = ("act", "pres", "words", "first_bonus", "harm", "silence", "blame", "no_reply")
+
+
+def compute(case: dict, checked_through: str | None = None, asked: list[dict] | None = None) -> dict:
+    """Every score as of the last day checked, and how each official's total got there day by day."""
+    asked = asked or []
+    pub = case["incident"]["public"]
+    retrieved = [r["retrieved"] for r in case["records"] if counted(r) and r.get("retrieved")]
+    as_of = max([d for d in [*retrieved, checked_through] if d], default=None)
+    day_now = max(0, days(pub, as_of)) if as_of else None
+    officials_out, records_out = tally(case, asked, as_of)
+
+    # The chart's line: the same scoring run on what had happened by the end of each day.
+    # Each entry is [day, total, what changed]; the changes always add up to the move in the total.
+    history: dict[str, list[list]] = {i: [] for i in officials_out}
+    before = {i: dict.fromkeys((*PARTS, "limit"), 0) for i in officials_out}
+    for n in range((day_now or 0) + 1 if as_of else 0):
+        day = (date.fromisoformat(pub) + timedelta(days=n)).isoformat()
+        so_far = case | {"records": [r for r in case["records"] if r.get("date") and r["date"] <= day]}
+        out, _ = tally(so_far, [q for q in asked if q["date"] <= day], day)
+        for i, o in out.items():
+            parts = {k: o[k] for k in PARTS}
+            parts["limit"] = o["total"] - sum(parts.values())  # held at the highest or lowest score
+            changes = {k: v - before[i][k] for k, v in parts.items() if v != before[i][k]}
+            if changes:
+                history[i].append([day, o["total"], changes])
+            before[i] = parts
+    for i, o in officials_out.items():
+        o["history"] = history[i]
+
+    return {
+        "methodology_version": case["methodology_version"],
+        "incident": case["incident"]["id"],
+        "as_of": as_of,
+        "day": day_now,
+        "adequate_bar": adequate_bar(case),
+        "range": [floor_score(case["scoring"]), case["scoring"]["caps"]["total"]],
+        "inputs_sha256": store.sha256(store.dumps({"case": case, "inquiries": asked})),
+        "officials": officials_out,
+        "records": records_out,
+    }
+
+
+def tally(case: dict, asked: list[dict], as_of: str | None) -> tuple[dict, dict]:
+    """(officials, records) scored on the records and requests given, as of one day."""
     sc = case["scoring"]
     pub = case["incident"]["public"]
     tiers = case.get("tiers", {})
@@ -158,8 +225,6 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
     # First to raise it: the earliest verified public record about the incident, by anyone.
     earliest = min((r["date"] for r in case["records"] if responded(r)), default=None)
 
-    retrieved = [r["retrieved"] for r in case["records"] if counted(r) and r.get("retrieved")]
-    as_of = max([d for d in [*retrieved, checked_through] if d], default=None)
     day_now = max(0, days(pub, as_of)) if as_of else None
 
     bar = adequate_bar(case)
@@ -204,6 +269,15 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
         for r in ev:
             if r["kind"] == "h":
                 records_out[r["id"]]["harm"] = sc["harm_points"]
+        # Finger-pointing costs points once, and nothing if the official also acted on the case.
+        pointed = sorted((r for r in ev if r["kind"] == "b"), key=lambda r: r["date"])
+        acted = any(r["kind"] in sc["silence"]["cleared_by"] for r in ev)
+        blame = sc["blame_points"] if pointed and not acted else 0
+        for i, r in enumerate(pointed):
+            records_out[r["id"]] |= {"blame": blame if i == 0 else 0} | ({"lifted": True} if acted else {})
+        # Asked about the case and did not answer: once, however many outlets asked.
+        open_questions = unanswered(asked, o["id"])
+        no_reply = sc["no_reply_points"] if open_questions else 0
         first = min((r["date"] for r in ev if responded(r)), default=None)
         first_bonus = sc["first_points"] if first is not None and first == earliest else 0
 
@@ -213,11 +287,11 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
         window = None
         if leg and as_of and as_of <= window_end(leg, sc):
             window = {"opens": leg["first_session_day"], "ends": window_end(leg, sc)}
-        raw = words + pres + act + harm + first_bonus + silence
+        raw = words + pres + act + harm + first_bonus + silence + blame + no_reply
         total = max(lowest, min(sc["caps"]["total"], raw))
         officials_out[o["id"]] = {
             "total": total,
-            "band": band(total, bar, o, status, any(responded(r) for r in ev), harm),
+            "band": band(total, bar, o, status, any(responded(r) for r in ev), harm, blame),
             "silence": silence,
             "silence_pending": owed if owed and not silence else 0,
             "silence_status": status,
@@ -228,6 +302,9 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
             "pres": pres,
             "words": words,
             "harm": harm,
+            "blame": blame,
+            "no_reply": no_reply,
+            "no_reply_date": open_questions[0]["date"] if open_questions else None,
             "first_bonus": first_bonus,
             "acts": acts,
             "first": max(0, days(pub, first)) if first else None,
@@ -236,21 +313,17 @@ def compute(case: dict, checked_through: str | None = None) -> dict:
             "other": len(all_recs) > len(ev),
         }
 
-    return {
-        "methodology_version": case["methodology_version"],
-        "incident": case["incident"]["id"],
-        "as_of": as_of,
-        "day": day_now,
-        "adequate_bar": bar,
-        "range": [lowest, sc["caps"]["total"]],
-        "inputs_sha256": store.sha256(store.dumps(case)),
-        "officials": officials_out,
-        "records": records_out,
-    }
+    return officials_out, records_out
+
+
+def current() -> dict:
+    """The scores the saved data gives today."""
+    asked = store.load(store.INQUIRIES)["entries"] if store.INQUIRIES.exists() else []
+    return compute(store.load(store.CASE), last_run(), asked)
 
 
 def write() -> dict:
-    out = compute(store.load(store.CASE), last_run())
+    out = current()
     store.save(store.SCORES, out)
     return out
 
@@ -258,4 +331,4 @@ def write() -> dict:
 def is_current() -> bool:
     if not store.SCORES.exists():
         return False
-    return store.load(store.SCORES) == compute(store.load(store.CASE), last_run())
+    return store.load(store.SCORES) == current()

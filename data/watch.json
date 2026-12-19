@@ -149,6 +149,56 @@
    "name": "Sing Tao USA",
    "lean": "center",
    "url": "https://www.singtaousa.com/feed/"
+  },
+  {
+   "name": "Mission Local",
+   "lean": "regional",
+   "url": "https://missionlocal.org/feed/"
+  },
+  {
+   "name": "The San Francisco Standard",
+   "lean": "regional",
+   "url": "https://sfstandard.com/feed/"
+  },
+  {
+   "name": "LAist",
+   "lean": "regional",
+   "url": "https://laist.com/index.rss"
+  },
+  {
+   "name": "QNS",
+   "lean": "regional",
+   "url": "https://qns.com/feed/"
+  },
+  {
+   "name": "CT News Junkie",
+   "lean": "regional",
+   "url": "https://ctnewsjunkie.com/feed/"
+  },
+  {
+   "name": "City & State New York",
+   "lean": "regional",
+   "url": "https://www.cityandstateny.com/rss/all/"
+  },
+  {
+   "name": "Billy Penn",
+   "lean": "regional",
+   "url": "https://billypenn.com/feed/"
+  },
+  {
+   "name": "San Francisco Public Press",
+   "lean": "regional",
+   "url": "https://www.sfpublicpress.org/feed/"
+  },
+  {
+   "name": "ABC7 San Francisco",
+   "lean": "regional",
+   "url": "https://abc7news.com/feed/"
+  },
+  {
+   "name": "Los Angeles Times",
+   "lean": "regional",
+   "url": "https://www.latimes.com/local/rss2.0.xml"
   }
  ],
  "feed_notes": "Each outlet's own RSS feed. Google News RSS is not used: its terms allow personal use only. Daily News and The Guardian block automated feed reads (403); World Journal has no public feed. Those still come in through review."

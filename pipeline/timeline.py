@@ -152,14 +152,14 @@ def check(case: dict) -> list[str]:
                 errs.append(f"{where}: opinion piece is not evidence: {u}")
             elif not (policy.allowed(u, pol) or _own(u, actor)):
                 errs.append(f"{where}: source outside policy: {u}")
-            elif policy.host(u) in policy.X_HOSTS and not _own(u, actor):
-                errs.append(f"{where}: X post is not from the actor's own account: {u}")
+            elif policy.account(u) is not None and not _own(u, actor):
+                errs.append(f"{where}: post is not from the actor's own account: {u}")
     return errs
 
 
-def evidence_text(url: str) -> str | None:
-    """The fullest saved copy of a source, as text, from the daily runs' manifests and data/sources."""
-    best = None
+def saved_entry(url: str) -> dict | None:
+    """The fullest saved copy of a source, as its manifest entry, from the daily runs and data/sources."""
+    best, size = None, -1
     manifests = sorted(store.RUNS.glob("*/manifest.json")) + ([store.SAVED] if store.SAVED.exists() else [])
     for m in manifests:
         for entry in json.loads(m.read_text(encoding="utf-8"))["entries"]:
@@ -172,9 +172,15 @@ def evidence_text(url: str) -> str | None:
                     text = document_to_text(store.get_raw(entry["sha256"]))[1]
                 except FileNotFoundError:
                     continue
-                if best is None or len(text) > len(best):  # a feed item is shorter than its article
-                    best = text
+                if len(text) > size:  # a feed item is shorter than its article
+                    best, size = entry, len(text)
     return best
+
+
+def evidence_text(url: str) -> str | None:
+    """The text of the fullest saved copy of a source."""
+    entry = saved_entry(url)
+    return document_to_text(store.get_raw(entry["sha256"]))[1] if entry else None
 
 
 def check_excerpts() -> tuple[list[str], list[str]]:
@@ -186,7 +192,7 @@ def check_excerpts() -> tuple[list[str], list[str]]:
     errors, notes = [], []
     for e in load().get("events", []):
         for src in e["sources"]:
-            if policy.host(src["url"]) in policy.X_HOSTS:  # X cannot be fetched automatically, as for records
+            if policy.host(src["url"]) in policy.X_HOSTS and not saved_entry(src["url"]):
                 notes.append(f"{e['id']}: X post, check the excerpt by hand: {src['url']}")
                 continue
             text = evidence_text(src["url"])
@@ -201,21 +207,53 @@ def check_excerpts() -> tuple[list[str], list[str]]:
     return errors, notes
 
 
-def save_source(url: str) -> dict:
+def save_source(url: str, fetcher=None) -> dict:
     """Fetch one page into the evidence store and record it in data/sources/manifest.json."""
+    from . import social
     from .collect import Fetcher  # collect pulls in httpx; only this command needs it
 
     watch = store.load(store.WATCH)
-    entry = Fetcher(watch["user_agent"], watch["request_delay_seconds"]).get(url, keep=True)
+    fetcher = fetcher or Fetcher(watch["user_agent"], watch["request_delay_seconds"])
+    entry = social.fetch(fetcher, url, keep=True)
     entry.pop("_body", None)
     if entry.get("status") != 200:
         return entry  # a failed fetch is reported, not recorded
+    _record(entry)
+    return entry
+
+
+def save_transcripts(posts: list[dict], read_by: str, read_on: str) -> list[str]:
+    """Store X posts read in a browser. Nothing is saved if any of them fails its checks."""
+    from . import social
+
+    bodies = [(p["url"], social.transcript(p, read_by, read_on)) for p in posts]
+    for url, body in bodies:
+        _record(
+            {
+                "url": url,
+                "fetched_at": read_on,
+                "status": 200,
+                "final_url": url,
+                "content_type": "application/json",
+                "sha256": store.put_raw(body),
+                "stored": True,
+                "via": f"read in a browser by {read_by}",
+            }
+        )
+    return [url for url, _ in bodies]
+
+
+def _record(entry: dict) -> None:
     path = store.SAVED
     manifest = (
         store.load(path)
         if path.exists()
-        else {"note": "Pages saved by hand for the timeline.", "entries": []}
+        else {
+            "note": "Pages and posts saved by hand, for timeline events, drafts and unanswered requests.",
+            "entries": [],
+        }
     )
-    manifest["entries"] = [x for x in manifest["entries"] if x["url"] != url] + [entry]  # newest copy wins
+    manifest["entries"] = [x for x in manifest["entries"] if x["url"] != entry["url"]] + [
+        entry
+    ]  # newest copy wins
     store.save(path, manifest)
-    return entry
