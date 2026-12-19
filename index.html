@@ -85,7 +85,7 @@ th[aria-sort=ascending],th[aria-sort=descending]{color:var(--ink)}
 .big{text-align:end}
 .big b{font-size:60px;line-height:1;font-weight:900;display:block}
 .big span{font-size:13px;color:var(--mute)}
-.band{font-weight:700}.b-adequate{color:var(--good)}.b-none,.b-no_action,.b-blame{color:var(--bad)}
+.band{font-weight:700}.b-none,.b-no_action,.b-blame{color:var(--bad)}
 .parts{display:grid;gap:8px;margin:18px 0}
 .pt{display:grid;grid-template-columns:7em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px}
 .pt .bar{height:10px;background:var(--na);border-radius:5px;overflow:hidden}
@@ -120,7 +120,7 @@ button.key{cursor:pointer}button.key:hover{background:var(--panel)}
 .cctl{--s0:light-dark(#257de0,#338ced);--s1:light-dark(#f47230,#e76624);--s2:light-dark(#00b894,#00a888)}
 .plot svg{display:block;width:100%;touch-action:pan-y;cursor:crosshair}
 .plot text{font-size:12px;fill:var(--mute)}.plot text.end{font-size:13px;font-weight:700;fill:var(--ink)}
-.plot .grid{stroke:var(--line)}.plot .zero{stroke:var(--mute)}.plot .adq{stroke:var(--mute);stroke-dasharray:4 4}
+.plot .grid{stroke:var(--line)}.plot .zero{stroke:var(--mute)}
 .plot path{fill:none;stroke-linejoin:round}.plot .bgl{stroke:var(--mute);stroke-width:1;opacity:.4}
 .plot .hl{stroke:var(--c);stroke-width:2}.plot .halo{stroke:var(--bg);stroke-width:5}.plot circle{fill:var(--c);stroke:var(--bg);stroke-width:2}
 .plot .cross{stroke:var(--ink);stroke-width:1}
@@ -179,6 +179,8 @@ section.method ul{padding-left:1.2em;margin:0}
 .wt .bar i{display:block;height:100%}
 .scroll{overflow-x:auto}
 @media(max-width:600px){#board tbody tr[aria-selected=true]{box-shadow:-8px 0 0 var(--panel),-12px 0 0 var(--accent)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute)}.stack td.c{text-align:start}.stack td:empty{display:none}}
+.dh .big{flex:none;white-space:nowrap}.dh>div:first-child{min-width:0}
+@media(max-width:600px){.dh .big b{font-size:44px}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const th=c.closest('table').rows[0].cells[i],sp=th?.querySelector(document.documentElement.lang.startsWith('zh')?'.zh':'.en');c.dataset.l=(sp||th)?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
 <header><div class="wrap">
@@ -239,7 +241,7 @@ section.method ul{padding-left:1.2em;margin:0}
     <p>Action + Showed up + Words + Raised first − Harm − No action − Finger-pointing − Asked, no reply, from −60 to 100 for each incident. 70 points can only be earned by doing something.</p>
     <div class="wt"></div>
     <p>Action, showing up and words are multiplied by speed (Raised first and Harm are not): within 3 days of the victim being first named publicly ×1, within a week ×0.75, within two weeks ×0.5, later ×0.25. A legislator's bill, amendment or hearing counts at ×1 when filed (or pre-filed) by the end of the first two weeks of the next legislative session, since a legislature out of session cannot act sooner.</p>
-    <p>Bands: <b>Adequate</b> is the score of a minimum response, a statement, an appearance and one formal step within the first week by an official with factor 1 (<span class="barv"></span> points). <b>Minimal</b> is anything above 0 but below that. <b>No action</b> means they responded, but deductions took the score to 0 or below. <b>Finger-pointing</b> means 0 or below after only blaming others. <b>No response</b> means nothing verified, or harm. An expected official with no verified response is <b>not yet checked</b> until a reviewer confirms the search.</p>
+    <p>Labels: a score above 0 has none, because no amount is called enough. <b>No action</b> means they responded, but deductions took the score to 0 or below. <b>Finger-pointing</b> means 0 or below after only blaming others. <b>No response</b> means nothing verified, or harm. An expected official with no verified response is <b>not yet checked</b> until a reviewer confirms the search.</p>
     <p>Action, showing up and words are also multiplied by office power: mayor, governor or president ×0.33, district attorney or attorney general ×0.5, everyone else ×1. Bigger levers must do more for the same points.</p>
     <p><b>No action</b>: an official expected to respond who has taken no verified action by day 14 loses 15 points (mayor, governor, president), 10 (district attorney, attorney general) or 5 (everyone else). Statements and appearances do not count. An action after day 14 lifts half of it. It applies only after a reviewer has searched the official's website, X account and news, so a gap in our collection is not counted against them.</p></div>
   <div class="en"><h3>What counts as action</h3>
@@ -267,13 +269,13 @@ section.method ul{padding-left:1.2em;margin:0}
   <div class="en"><h3>Sources and review</h3>
     <p>Only the official's own government website, their own managed social media accounts (X, Bluesky, Facebook, Instagram, Threads, YouTube), and news outlets with their own newsrooms: major ones, left-leaning, right-leaning and center alike, including major Chinese-language papers, and regional ones. Only news reporting of what an official did counts, not opinion pieces. No Wikipedia or blogs.</p>
     <p>Only verified, dated records are scored. An official's own claim of credit is not scored unless an independent source agrees. Each record says who checked it: an AI reviewer, a second separate AI check, and a person once one has signed it off. A deduction needs two checks that agree. Officials may reply, and every change is logged.</p>
-    <p class="note">Methodology version 0.8, Dec 19, 2026. Version 0.8 deducts points for finger-pointing and for leaving a question about the case unanswered, and accepts regional news outlets. Version 0.7 accepts an official's own account on platforms other than X, and covers officials outside New York who respond; they are never penalized for silence. Version 0.6 reads unclear sources strictly when deciding who is expected to respond. Version 0.5 times a legislator's bill, amendment or hearing from the start of the next legislative session. Version 0.4 applied the office multiplier to showing up and words as well as actions, and deducts points from expected officials who take no action by day 14, after a reviewer confirms the search.</p></div>
+    <p class="note">Methodology version 0.9, Dec 19, 2026. Version 0.9 drops the Adequate and Minimal labels; no score changes. Version 0.8 deducts points for finger-pointing and for leaving a question about the case unanswered, and accepts regional news outlets. Version 0.7 accepts an official's own account on platforms other than X, and covers officials outside New York who respond; they are never penalized for silence. Version 0.6 reads unclear sources strictly when deciding who is expected to respond. Version 0.5 times a legislator's bill, amendment or hearing from the start of the next legislative session. Version 0.4 applied the office multiplier to showing up and words as well as actions, and deducts points from expected officials who take no action by day 14, after a reviewer confirms the search.</p></div>
 
   <div class="zh" lang="zh"><h3>评分</h3>
     <p>行动 + 到场 + 发言 + 率先发声 − 有害言论 − 未采取行动 − 互相指责 − 被问未答，每个事件得分为 −60 到 100。其中 70 分只能通过实际行动获得。</p>
     <div class="wt"></div>
     <p>行动、到场和发言乘以速度系数（率先发声和有害言论不乘）：受害者首次被公开报道姓名后 3 天内 ×1，一周内 ×0.75，两周内 ×0.5，之后 ×0.25。议员的法案、修正案或听证会，若在下一个立法会期头两周结束前提交（或预先提交），按 ×1 计算，因为休会中的立法机构无法更早行动。</p>
-    <p>等级：<b>合格</b>是基本达标回应的分数，即职务系数为 1 的官员在第一周内发表声明、到场一次并采取一项正式程序（<span class="barv"></span> 分）。<b>最低限度</b>指高于 0 但低于该分数。<b>未采取行动</b>指有所回应，但扣分使总分降到 0 或以下。<b>互相指责</b>指因只指责他人而使得分为 0 或以下。<b>无回应</b>指没有经核实的回应，或有有害言论。应回应的官员若没有经核实的回应，在审核人确认搜索之前显示为<b>尚未核查</b>。</p>
+    <p>标签：高于 0 的得分不加标签，因为没有所谓“足够”的分数。<b>未采取行动</b>指有所回应，但扣分使总分降到 0 或以下。<b>互相指责</b>指因只指责他人而使得分为 0 或以下。<b>无回应</b>指没有经核实的回应，或有有害言论。应回应的官员若没有经核实的回应，在审核人确认搜索之前显示为<b>尚未核查</b>。</p>
     <p>行动、到场和发言还要乘以职务权力系数：市长、州长或总统 ×0.33，地区检察官或州总检察长 ×0.5，其他所有人 ×1。权力越大，得到同样的分数需要做得越多。</p>
     <p><b>未采取行动</b>：应回应的官员若到第 14 天仍无经核实的行动，扣 15 分（市长、州长、总统）、10 分（地区检察官、州总检察长）或 5 分（其他人）。声明和到场不算行动。第 14 天之后的行动可抵消一半扣分。只有在审核人搜索过该官员的网站、X 账号和新闻之后才会扣分，因此我们收集上的遗漏不会算到官员头上。</p></div>
   <div class="zh" lang="zh"><h3>什么算行动</h3>
@@ -301,7 +303,7 @@ section.method ul{padding-left:1.2em;margin:0}
   <div class="zh" lang="zh"><h3>来源与审核</h3>
     <p>只采用官员本人的政府网站、由本人或其办公室管理的社交媒体账号（X、Bluesky、Facebook、Instagram、Threads、YouTube），以及拥有自己新闻编辑部的新闻机构：主要媒体（左倾、右倾和中间立场一视同仁，包括主要中文报纸）和地区媒体。只计算对官员所作所为的新闻报道，不计评论文章。不采用维基百科或博客。</p>
     <p>只有经核实、有日期的记录才计分。官员自称的功劳，除非有独立来源证实，否则不计分。每条记录都注明由谁核查：AI 审核、另一次独立的 AI 核查，以及人工签核（签核后注明）。扣分须两次核查意见一致。官员可以回应，每次修改都有记录。</p>
-    <p class="note">方法论版本 0.8，2026 年 12 月 19 日。0.8 版对互相指责和被问未答扣分，并认可地区新闻媒体。0.7 版认可官员在 X 以外平台上的本人账号，并纳入纽约以外作出回应的官员，他们不会因沉默被扣分。0.6 版在判断谁应回应时，对不明确的来源采用严格解读。0.5 版自下一个立法会期开始起计算议员的法案、修正案或听证会时间。0.4 版将职务系数同时用于到场和发言，并在审核人确认搜索后，对到第 14 天仍未采取行动的应回应官员扣分。</p></div>
+    <p class="note">方法论版本 0.9，2026 年 12 月 19 日。0.9 版取消“合格”和“最低限度”标签，得分不变。0.8 版对互相指责和被问未答扣分，并认可地区新闻媒体。0.7 版认可官员在 X 以外平台上的本人账号，并纳入纽约以外作出回应的官员，他们不会因沉默被扣分。0.6 版在判断谁应回应时，对不明确的来源采用严格解读。0.5 版自下一个立法会期开始起计算议员的法案、修正案或听证会时间。0.4 版将职务系数同时用于到场和发言，并在审核人确认搜索后，对到第 14 天仍未采取行动的应回应官员扣分。</p></div>
 </div></section>
 
 <script>
@@ -350,7 +352,7 @@ const stkLabel=s=>[L('Action','行动')+' '+s.act,L('showed up','到场')+' '+s.
 const stkTitle=s=>[s.harm?L('Harm','有害言论')+' '+minus(s.harm):'',s.silence?L('No action','未采取行动')+' '+minus(s.silence):'',...extra(s),L('Total','总分')+' '+signed(s.total)].filter(Boolean).join(L('. ','。'))+L('.','。');
 const PARTY_ZH={Democrat:'民主党',Republican:'共和党',Independent:'无党派','No party preference':'无政党倾向','Nonpartisan office':'无党派职位'};
 const partyName=p=>zh()&&PARTY_ZH[p.party]?PARTY_ZH[p.party]:p.party;
-const BANDS_EN={adequate:'Adequate',minimal:'Minimal',no_action:'No action',blame:'Finger-pointing',none:'No response',unchecked:'Not yet checked'},BANDS_ZH={adequate:'合格',minimal:'最低限度',no_action:'未采取行动',blame:'互相指责',none:'无回应',unchecked:'尚未核查'};
+const BANDS_EN={no_action:'No action',blame:'Finger-pointing',none:'No response',unchecked:'Not yet checked'},BANDS_ZH={no_action:'未采取行动',blame:'互相指责',none:'无回应',unchecked:'尚未核查'};
 const band=b=>(zh()?BANDS_ZH:BANDS_EN)[b];
 const winText=s=>s.legislative_window?L(` Their legislature was out of session: it opens ${fmt(s.legislative_window.opens)}, and a bill, amendment or hearing filed by ${fmt(s.legislative_window.ends)} counts at full speed and lifts this deduction in full.`,`其所在立法机构正在休会：将于${fmt(s.legislative_window.opens)}开会，${fmt(s.legislative_window.ends)}前提交的法案、修正案或听证会按全速计算，并可全额抵消此扣分。`):'';
 const pendingText=s=>s.silence_status==='awaiting_check'?L(`${minus(s.silence_pending)} once a reviewer confirms the search`,`审核人确认搜索后扣 ${Math.abs(s.silence_pending)} 分`):L(`${minus(s.silence_pending)} from ${silDate()} unless they act`,`若仍不行动，自${silDate()}起扣 ${Math.abs(s.silence_pending)} 分`);
@@ -403,7 +405,7 @@ function renderDetail(){
   const ev=recs(p.id).sort((a,b)=>(a.date||'9').localeCompare(b.date||'9'));
   const bar=(l,v,max,c)=>`<div class="pt"><span>${l}</span><div class="bar"><i class="${c}" style="width:${v/max*100}%"></i></div><span>${v} / ${max}</span></div>`;
   $('#detail').innerHTML=`<div class="dh"><div>${av(p)}<div><h2>${esc(p.name)}</h2><span class="sub">${esc(role(p))}${party?' · '+esc(partyName(p)):''}</span></div></div>
-    <div class="big"><b>${signed(s.total)}</b><span class="band b-${s.band}">${band(s.band)}</span></div></div>
+    <div class="big"><b>${signed(s.total)}</b>${s.band?`<span class="band b-${s.band}">${band(s.band)}</span>`:''}</div></div>
   <div class="parts">${bar(L('Action','行动'),s.act,70,'ia')}${bar(L('Showed up','到场'),s.pres,20,'ip')}${bar(L('Words','发言'),s.words,10,'iw')}${s.first_bonus?bar(L('Raised first','率先发声'),s.first_bonus,10,'if'):''}${s.harm?`<div class="pt harm"><span>${L('Harm','有害言论')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${minus(s.harm)}</span></div>`:''}${s.silence?`<div class="pt harm"><span>${L('No action','未采取行动')}</span><div class="bar"><i class="ih" style="width:${-s.silence/15*100}%"></i></div><span>${minus(s.silence)}</span></div>`:''}${s.blame?`<div class="pt harm"><span>${L('Finger-pointing','互相指责')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${minus(s.blame)}</span></div>`:''}${s.no_reply?`<div class="pt harm"><span>${L('No reply','被问未答')}</span><div class="bar"><i class="ih" style="width:100%"></i></div><span>${minus(s.no_reply)}</span></div>`:''}</div>
   ${s.silence?`<p class="note">${s.silence_status==='late_applied'?L(`First verified action came after day ${sil().after_days}, so half the no-action deduction applies.`,`首个经核实的行动发生在第 ${sil().after_days} 天之后，因此扣除一半的“未采取行动”分数。`):L(`No verified action by day ${sil().after_days}: expected to respond, but no verified outcome, formal step or organized event. Words and appearances do not count.`,`到第 ${sil().after_days} 天仍无经核实的行动：应作出回应，但没有经核实的成果、正式程序或组织活动。发言和到场不算。`)} ${L('A reviewer searched their website, X account and news before it was applied.','扣分前，审核人已搜索其网站、X 账号和新闻。')}${winText(s)}</p>`:s.silence_pending?`<p class="note">${L(`No verified action by day ${sil().after_days}. ${pendingText(s)}.`,`到第 ${sil().after_days} 天仍无经核实的行动。${pendingText(s)}。`)}${winText(s)}</p>`:''}
   ${tier(p)!==1?`<p class="note">${L(`Office multiplier ×${tier(p)} on actions, showing up and words: ${esc(D.tiers[p.tier].note)}`,`行动、到场和发言乘以职务系数 ×${tier(p)}：${TIER_ZH[p.tier]||esc(D.tiers[p.tier].note)}`)}</p>`:''}${p.expected_why?`<p class="note">${L('Expected to respond.','应作出回应。')} ${enOnly(esc(p.expected_why))}</p>`:''}${p.elect?`<p class="note"><b>${L('Elected, not yet in office.','已当选，尚未就任。')}</b> ${L('They take office in January 2027. Until then they do not hold the powers of the office; they are scored on what they do now.','将于 2027 年 1 月就任。在此之前尚无该职位的职权；得分依据其目前的作为。')}${p.photo?'':' '+L('An official photo will be added once they are sworn in.','就职后将补上官方照片。')}</p>`:''}${p.note?`<p class="note">${enOnly(esc(p.note))}</p>`:''}
@@ -467,7 +469,7 @@ function renderChart(){
     +`<select id="cAdd" aria-label="${L('Compare an official','比较官员')}"${free?'':' disabled'}><option value="">${free?L('Compare an official…','比较官员…'):L('Remove one to add another','移除一位后可再添加')}</option>${free?D.officials.filter(p=>!CH.pins.includes(p.id)&&score(p).history.length).sort((a,b)=>a.name.localeCompare(b.name)).map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join(''):''}</select>`;
   const W=Math.max(280,box.clientWidth),narrow=W<600,H=narrow?320:400,m={t:14,r:narrow?34:132,b:30,l:34};
   const all=D.officials.flatMap(p=>score(p).history.map(h=>h[1]));
-  const lo=Math.floor(Math.min(0,...all)/10)*10,hi=Math.ceil(Math.max(S.adequate_bar,...all)/10)*10;
+  const lo=Math.floor(Math.min(0,...all)/10)*10,hi=Math.ceil(Math.max(10,...all)/10)*10;
   const x=n=>m.l+n/Math.max(1,last)*(W-m.l-m.r),y=v=>m.t+(hi-v)/(hi-lo)*(H-m.t-m.b);
   const path=s=>{let d=`M${x(0)} ${y(0)}`;for(const[dt,t]of s.history)d+=`H${x(days(D.incident.public,dt)).toFixed(1)}V${y(t).toFixed(1)}`;return d+`H${x(last)}`};
   const on=new Set(lines.map(l=>l.p.id)),yt=[],xt=[];
@@ -480,7 +482,6 @@ function renderChart(){
     ${yt.map(v=>`<line class="${v?'grid':'zero'}" x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${signed(v)}</text>`).join('')}
     ${xt.map(n=>`<text x="${x(n)}" y="${H-8}" text-anchor="${n||narrow?'middle':'start'}">${fmt(dateAt(n))}</text>`).join('')}
     <path class="bgl" d="${D.officials.filter(p=>!on.has(p.id)&&score(p).history.length).map(p=>path(score(p))).join('')}"/>
-    <line class="adq" x1="${m.l}" x2="${W-m.r}" y1="${y(S.adequate_bar)}" y2="${y(S.adequate_bar)}"/><text x="${m.l+6}" y="${y(S.adequate_bar)-6}">${L('Adequate','合格')} (${S.adequate_bar})</text>
     <line class="cross" id="cCross" y1="${m.t}" y2="${H-m.b}" visibility="hidden"/>
     ${lines.slice().reverse().map(l=>`<g style="--c:${l.c}"><path class="halo" d="${path(score(l.p))}"/><path class="hl" d="${path(score(l.p))}"/>${[...Array(last+1).keys()].filter(n=>dayEvents(l.p,dateAt(n)).length).map(n=>`<circle cx="${x(n)}" cy="${y(totalAt(score(l.p),dateAt(n)))}" r="5"/>`).join('')}</g>`).join('')}
     ${ends.map(e=>`<text class="end" x="${W-m.r+10}" y="${e.y+4}">${narrow?signed(e.v):`${esc(surname(e.l.p))} ${signed(e.v)}`}</text>`).join('')}</svg><div class="pop" id="cPop" role="status" hidden></div>`;
@@ -597,8 +598,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if
 setLang(LANG,false);
 window.showVisits=function(){const n=window.VISITS;if(n>0)$('#visits').textContent=L(`${n.toLocaleString('en-US')} visits so far (updated hourly). `,`目前已有 ${n.toLocaleString('en-US')} 次访问（每小时更新）。`)};
 const showVisits=window.showVisits;
-const get=f=>fetch(f).then(r=>{if(!r.ok)throw new Error(f+': '+r.status);return r.json()});
-Promise.all([get('data/jacky-liang.json'),get('data/scores.json'),get('data/inquiries.json').catch(()=>null)]).then(([d,s,q])=>{D=d;S=s;Q=q;renderCase();render();renderStamp();document.querySelectorAll('.barv').forEach(e=>e.textContent=S.adequate_bar);const a=$('#suggest-any');if(SUGGEST){a.href=suggestUrl();a.hidden=false}renderTimeline();get('data/timeline.json').then(t=>{TL.T=t;renderTimeline()}).catch(()=>{});if(location.hash==='#timeline')$('#timeline').scrollIntoView()}).catch(err=>{$('#boardTitle').textContent=L('Could not load data','数据加载失败');$('#silent').innerHTML='<p class="note">'+L('The record file did not load (','记录文件未能加载（')+esc(err.message)+L('). Open this page through a web server, not as a local file.','）。请通过网页服务器打开本页，不要直接打开本地文件。')+'</p>'});
+// Browsers may keep data files for 10 minutes. Always ask for the current ones, so a new page never runs on old data.
+const get=f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(f+': '+r.status);return r.json()});
+Promise.all([get('data/jacky-liang.json'),get('data/scores.json'),get('data/inquiries.json').catch(()=>null)]).then(([d,s,q])=>{D=d;S=s;Q=q;renderCase();render();renderStamp();const a=$('#suggest-any');if(SUGGEST){a.href=suggestUrl();a.hidden=false}renderTimeline();get('data/timeline.json').then(t=>{TL.T=t;renderTimeline()}).catch(()=>{});if(location.hash==='#timeline')$('#timeline').scrollIntoView()}).catch(err=>{$('#boardTitle').textContent=L('Could not load data','数据加载失败');$('#silent').innerHTML='<p class="note">'+L('The record file did not load (','记录文件未能加载（')+esc(err.message)+L('). Open this page through a web server, not as a local file.','）。请通过网页服务器打开本页，不要直接打开本地文件。')+'</p>'});
 }
 </script>
 <script>

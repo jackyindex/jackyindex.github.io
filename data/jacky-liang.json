@@ -7224,7 +7224,7 @@
    "wmtw.com"
   ]
  },
- "methodology_version": "0.8",
+ "methodology_version": "0.9",
  "scoring": {
   "action_points": {
    "o": 25,
@@ -7277,13 +7277,6 @@
     "legislator": -5
    },
    "late_share": 0.5
-  },
-  "bands": {
-   "adequate": {
-    "day": 7,
-    "action": "f",
-    "note": "A statement, an appearance and one formal step, each by day 7, by an office with factor 1."
-   }
   },
   "legislative_window": {
    "days": 14,

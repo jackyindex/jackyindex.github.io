@@ -36,7 +36,7 @@ Thanks also to [@mressen](https://x.com/mressen) (艾森 Essen) for sharing the 
 
 Score = Action + Showed up + Words + Raised first − Harm − No action − Finger-pointing − Asked, no reply, from −60 to 100.
 Action, showing up and words are multiplied by speed and by office power (mayor or governor ×0.33, prosecutor ×0.5, others ×1).
-Each score gets a band; "Adequate" (27 or more) is the score of a written minimum response, computed by the same rules.
+A score of 0 or below is labeled with the reason; a score above 0 has no label.
 
 | Part | Up to | Earned by |
 |---|---|---|
