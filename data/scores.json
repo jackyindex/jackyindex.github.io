@@ -1,13 +1,13 @@
 {
  "methodology_version": "0.9",
  "incident": "jacky-liang",
- "as_of": "2026-12-19",
- "day": 19,
+ "as_of": "2026-12-22",
+ "day": 22,
  "range": [
   -60,
   100
  ],
- "inputs_sha256": "3a4b862f7f78664b0225904f06e8439bb645dcb8722eae98485559195f79ac04",
+ "inputs_sha256": "6e3bce5d55e83a21fc52db6e68f98792ccdac3ed5fd874842faa680bae27b338",
  "officials": {
   "mamdani": {
    "total": 19,
@@ -1884,7 +1884,7 @@
    ]
   },
   "chan": {
-   "total": 27,
+   "total": 41,
    "band": null,
    "silence": 0,
    "silence_pending": 0,
@@ -1895,7 +1895,7 @@
     "opens": "2027-01-06",
     "ends": "2027-01-20"
    },
-   "act": 9,
+   "act": 23,
    "pres": 8,
    "words": 10,
    "harm": 0,
@@ -1925,15 +1925,15 @@
      }
     ],
     [
-     "2026-12-15",
-     24,
+     "2026-12-16",
+     38,
      {
-      "act": 1
+      "act": 15
      }
     ],
     [
      "2026-12-18",
-     27,
+     41,
      {
       "pres": 3
      }
@@ -5222,6 +5222,45 @@
      }
     ]
    ]
+  },
+  "lander": {
+   "total": 16,
+   "band": null,
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 4,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 8,
+   "words": 8,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 4,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-04",
+     8,
+     {
+      "words": 8
+     }
+    ],
+    [
+     "2026-12-05",
+     16,
+     {
+      "pres": 8
+     }
+    ]
+   ]
   }
  },
  "records": {
@@ -5858,11 +5897,12 @@
    "presence": 5.0
   },
   "chan-3": {
-   "day": 15,
-   "speed": 0.25,
-   "action_base": 5,
+   "day": 16,
+   "speed": 1,
+   "window": true,
+   "action_base": 15,
    "office": 1,
-   "action": 1.25
+   "action": 15
   },
   "chan-4": {
    "day": 18,
@@ -6601,6 +6641,18 @@
    "day": 12,
    "speed": 0.5,
    "presence": 5.0,
+   "office": 1
+  },
+  "lander-1": {
+   "day": 4,
+   "speed": 0.75,
+   "words": 8,
+   "office": 1
+  },
+  "lander-2": {
+   "day": 5,
+   "speed": 0.75,
+   "presence": 7.5,
    "office": 1
   }
  }

@@ -3193,6 +3193,23 @@
     "license": "Public domain",
     "author": "North Carolina General Assembly"
    }
+  },
+  {
+   "id": "lander",
+   "name": "Brad Lander",
+   "role": "U.S. Representative-elect, NY-10",
+   "occupation": "U.S. Representative",
+   "elect": true,
+   "place": {
+    "level": "federal",
+    "state": "NY",
+    "district": "10"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "x": "bradlander",
+   "office": "us_representative"
   }
  ],
  "kinds": {
@@ -4439,15 +4456,24 @@
   {
    "id": "chan-3",
    "official": "chan",
-   "kind": "c",
-   "date": "2026-12-15",
+   "kind": "f",
+   "date": "2026-12-16",
    "status": "verified",
-   "summary": "Said he is amending his transit-crime bill S9938 to remove juvenile and youthful-offender protections for anyone under 19 convicted of a Class B violent felony.",
-   "excerpt": "Chan said he is amending his transit-crime bill, S9938, to strip juvenile- and youthful-offender protections",
-   "source": "https://www.foxnews.com/politics/mamdani-blames-ny-law-shielding-12-year-old-subway-beating-suspect-law-fellow-dems-could-change",
-   "source_name": "Fox News",
-   "retrieved": "2026-12-15",
-   "review_note": "A commitment until the amendment is filed; then it becomes a formal step. S9938 itself was introduced April 16, 2026, before the attack (https://www.nysenate.gov/legislation/bills/2025/S9938). Approved by the project owner on Dec 15; the AI checks did not run (no API key)."
+   "summary": "Amended his transit-crime bill S9938 into S9938A, \"Jacky's Law\", which also removes youthful-offender eligibility for Class B felonies or higher committed in the transit system.",
+   "excerpt": "Jacky's Law seeks to honor Jacky lie Cai Liang's memory",
+   "source": "https://www.nysenate.gov/legislation/bills/2025/S9938/amendment/A",
+   "source_name": "NY State Senate",
+   "retrieved": "2026-12-22",
+   "review_note": "Upgraded on Dec 22 from a Dec 15 commitment (Fox News, under also: he said he was amending S9938) to the formal step he delivered: the Senate's actions list 'amend (t) and recommit to codes' and 'print number 9938a' on Dec 16, 2026. The quote is from the S9938A sponsor memo, typo as in the source. S9938 itself was introduced April 16, 2026, before the attack. The commitment was approved by the project owner on Dec 15; the upgrade was checked by Claude and confirmed by a second AI agent; the model check did not run (no API key).",
+   "legislative": "ny_state_legislature",
+   "also": [
+    "https://www.foxnews.com/politics/mamdani-blames-ny-law-shielding-12-year-old-subway-beating-suspect-law-fellow-dems-could-change"
+   ],
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   }
   },
   {
    "id": "chang-1",
@@ -6993,6 +7019,42 @@
     "model_check": false,
     "second": "second AI agent",
     "independent_source": "https://gsmglobalnews.com/article/d20261213-sub12395-raleighliang1.html"
+   }
+  },
+  {
+   "id": "lander-1",
+   "official": "lander",
+   "kind": "w",
+   "date": "2026-12-04",
+   "summary": "Posted that his heart breaks for Liang's family and called for safer, hate-free subways and streets.",
+   "excerpt": "Our hearts break for his family upon learning the tragic news today that the Brooklyn chef and father was killed by the reprehensible attack on the D train last week.",
+   "source": "https://x.com/bradlander/status/2128972618980274393",
+   "source_name": "Brad Lander on X",
+   "status": "verified",
+   "retrieved": "2026-12-22",
+   "review_note": "From pipeline candidate cand-c866eb36ba, reviewed by Claude (AI). Checks overridden: no API key, so the model check did not run; the post was read in Chrome on the official's own account, saved as a transcript with screenshots, and the quote matched A second AI agent confirmed it against the saved post.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   }
+  },
+  {
+   "id": "lander-2",
+   "official": "lander",
+   "kind": "p",
+   "date": "2026-12-05",
+   "summary": "Joined the Dec 5 march and rally for Liang, per his own posts: he invited people to join on Dec 4 and posted photos from the march that day.",
+   "excerpt": "Grateful to @susanzhuangnyc @RepGraceMeng @LiuNewYork & the thousands of AAPI neighbors & allies who attended today’s march and rally.",
+   "source": "https://x.com/bradlander/status/2129335712495370519",
+   "source_name": "Brad Lander on X",
+   "status": "verified",
+   "retrieved": "2026-12-22",
+   "review_note": "From pipeline candidate cand-17a463e479, reviewed by Claude (AI). Checks overridden: no API key, so the model check did not run; the post was read in Chrome on the official's own account, saved as a transcript with screenshots, and the quote matched Presence is inferred from his own posts: the Dec 4 invitation to join, and same-day photos from inside the crowd. No news report names him. A Dec 4 flyer lists him among organizers; that alone is not scored as organizing. A second AI agent confirmed it against the saved post.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
    }
   }
  ],

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 from datetime import date
+from pathlib import Path
 from typing import Annotated
 
 from pydantic import BaseModel, ConfigDict, StringConstraints, ValidationError
@@ -243,6 +244,33 @@ def save_transcripts(posts: list[dict], read_by: str, read_on: str) -> list[str]
     return [url for url, _ in bodies]
 
 
+IMAGE_TYPES = {b"\x89PNG\r\n\x1a\n": "image/png", b"\xff\xd8\xff": "image/jpeg"}
+
+
+def save_screenshots(url: str, files: list[Path], taken_by: str, taken_on: str) -> list[str]:
+    """Keep screenshots of a source as it looked, beside its saved copy; none if one is not an image."""
+    shots = []
+    for f in files:
+        body = Path(f).read_bytes()
+        kind = next((t for magic, t in IMAGE_TYPES.items() if body.startswith(magic)), None)
+        if kind is None:
+            raise ValueError(f"{f} is not a PNG or JPEG image")
+        shots.append(
+            {"sha256": store.sha256(body), "content_type": kind, "taken_on": taken_on, "by": taken_by}
+        )
+    entry = saved_entry(url)
+    if entry is None:
+        raise ValueError(f"no saved copy of {url}: save the page or post first, then its screenshots")
+    entry = dict(entry)
+    have = {s["sha256"] for s in entry.get("screenshots", [])}
+    for f, shot in zip(files, shots, strict=True):
+        store.put_raw(Path(f).read_bytes())
+        if shot["sha256"] not in have:
+            entry.setdefault("screenshots", []).append(shot)
+    _record(entry)
+    return [s["sha256"] for s in shots]
+
+
 def _record(entry: dict) -> None:
     path = store.SAVED
     manifest = (
@@ -253,6 +281,11 @@ def _record(entry: dict) -> None:
             "entries": [],
         }
     )
+    old = [x for x in manifest["entries"] if x["url"] == entry["url"]]
+    shots = [s for x in old for s in x.get("screenshots", [])]
+    shots += [s for s in entry.get("screenshots", []) if s["sha256"] not in {t["sha256"] for t in shots}]
+    if shots:  # a fresher copy of the page keeps the screenshots of how it looked before
+        entry = entry | {"screenshots": shots}
     manifest["entries"] = [x for x in manifest["entries"] if x["url"] != entry["url"]] + [
         entry
     ]  # newest copy wins

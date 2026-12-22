@@ -1758,6 +1758,201 @@
    "content_type": "text/html",
    "sha256": "2267597e12d8fe0519967dbe59ca4339188403095082ad30e0969e6caedc1dd9",
    "stored": true
+  },
+  {
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S9938/amendment/A",
+   "fetched_at": "2026-12-22T02:27:12+00:00",
+   "status": 200,
+   "final_url": "https://www.nysenate.gov/legislation/bills/2025/S9938/amendment/A",
+   "content_type": "text/html",
+   "sha256": "32e727da2f6bad1ae108b5f7fc10e6d791e343f13835998b28e769daee593326",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "401e519f106b5ed68bf59706565be23ee278bb74ea2880f225d348900bda0fe7",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "1c229c32b782f6db4d9c33d5533db30dd3feb190f2912c88bfe3ff17fbc4c121",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "34e9a4c9fa141b51719c1b9366d7226e2a3d31c8dd4ada5c8a548779bc8b13b0",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "cb818c7968c78b5b4d3f7cb623aa1384889db729850332ab7c098bb153f6beb0",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "aee8bc9f2ea7693c695e97714dc8d875e3ad39370da169525b122ddd8e59ae8f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "549225cf4a7b5a9d85d7301c8220559e5c6a31df7a96b2a93aaf9822e3a6c17f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "f70c2166f7fd7b01cd9ba38ecd8fcb12526848edc6d99ac3a507894ae7ade166",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    }
+   ]
+  },
+  {
+   "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11222&term=2025&Summary=Y&Actions=Y&Memo=Y",
+   "fetched_at": "2026-12-22T02:27:14+00:00",
+   "status": 200,
+   "final_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11222&term=2025&Summary=Y&Actions=Y&Memo=Y",
+   "content_type": "text/html",
+   "sha256": "f05d251f03725523a846e0a08b974104ee055ad9d9caf5ec680f2c8045bc4859",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "160e063ed2bf7e96303a49c00b87503f56983dd0d178402c430fb952722d8bf5",
+     "content_type": "image/png",
+     "taken_on": "2026-12-21",
+     "by": "Claude, headless Chrome, full page"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/bradlander/status/2128972618980274393",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/bradlander/status/2128972618980274393",
+   "content_type": "application/json",
+   "sha256": "25b03a31b16a8cf6dc03e59b5615c4e674917c1dc210df9bc20218c66a34222b",
+   "stored": true,
+   "via": "read in a browser by Claude, in Chrome signed in as the project owner",
+   "screenshots": [
+    {
+     "sha256": "5d31366fbab1f09dbe1915f88272224addf2e2a5671ccb9fd98af783a2fd2761",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    },
+    {
+     "sha256": "09c84eb822ccdffab88dcb94916c17c47a918cfe04f3095a0964acb83f904143",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/bradlander/status/2129335712495370519",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/bradlander/status/2129335712495370519",
+   "content_type": "application/json",
+   "sha256": "d18e63789cc67f45762357cdf2ac81b970ecb418276b2d137c4f8a15eda6c2ee",
+   "stored": true,
+   "via": "read in a browser by Claude, in Chrome signed in as the project owner",
+   "screenshots": [
+    {
+     "sha256": "9b0480f8e442f69e55bf79e6d3a0e1d4df4aff5cf0588c88c510c9296e8e0aab",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/DrCatuzl/status/2135050133205360884",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/DrCatuzl/status/2135050133205360884",
+   "content_type": "application/json",
+   "sha256": "f642cd77466babdd7c5f8e1c6085f7f7357793ad87e95851e4091571d4dcf1b2",
+   "stored": true,
+   "via": "read in a browser by Claude, in Chrome signed in as the project owner",
+   "screenshots": [
+    {
+     "sha256": "e9a8a64839525b4a9c07c0c5161856382b8002952563bd12f45033ec39762c26",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    },
+    {
+     "sha256": "d8602226168aae1c4ccbd78e8d4e69750da34e07a4d173e4b9c446548e75214f",
+     "content_type": "image/png",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    },
+    {
+     "sha256": "d5f1f698af2c17bba00b5988cac265ad82b3da17dd68b11246c77930a8802092",
+     "content_type": "image/png",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    },
+    {
+     "sha256": "db9c6744ed2b60d518f77333deb83ab9bbfab604b3f0d55bcabfec117c8cda00",
+     "content_type": "image/png",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    },
+    {
+     "sha256": "ee9c476f6d7714aee2b02598699316d5d26f82fc9d43ff30b3b0cb2b2bed0365",
+     "content_type": "image/png",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    },
+    {
+     "sha256": "97f6dfd3b07b07f91911dd29feb5e46da0719cdf288f784b3e806c0cd7767f43",
+     "content_type": "image/png",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/withwind991/status/2134466030080819508",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/withwind991/status/2134466030080819508",
+   "content_type": "application/json",
+   "sha256": "785828ac91329b3aaabfb6f074d7a42d86027fb88b1b621d0e38f09c6ab786a1",
+   "stored": true,
+   "via": "read in a browser by Claude, in Chrome signed in as the project owner",
+   "screenshots": [
+    {
+     "sha256": "61d7847372fb6f59fa265c233b116eb4ad3a575d63dcb116ef806cb37a63466c",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://web.archive.org/web/20261214060337id_/https://www.nysenate.gov/legislation/bills/2025/S9938",
+   "fetched_at": "2026-12-22T02:45:07+00:00",
+   "status": 200,
+   "final_url": "https://web.archive.org/web/20261214060337id_/https://www.nysenate.gov/legislation/bills/2025/S9938",
+   "content_type": "text/html",
+   "sha256": "91e0794e5f57695ae57d1fa90d21a1c0ac4053b6999c49ab431b87a8b2540209",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "25991464cdcb87c4c45125c85eddf6ea599d89964ec3871cb536655275a9b547",
+     "content_type": "image/png",
+     "taken_on": "2026-12-21",
+     "by": "Claude, headless Chrome, Wayback Machine view"
+    }
+   ]
   }
  ]
 }
