@@ -3225,6 +3225,38 @@
    "expected": false,
    "tier": "executive",
    "x": "NassauExec"
+  },
+  {
+   "id": "blumencranz",
+   "name": "Jake Blumencranz",
+   "role": "NY Assembly member, District 15, and State Senator-elect, District 7",
+   "occupation": "Assembly member",
+   "place": {
+    "level": "state",
+    "state": "NY",
+    "district": "15"
+   },
+   "party": "Republican",
+   "expected": false,
+   "tier": "legislator",
+   "office": "assembly_member",
+   "x": "BlumencranzJake"
+  },
+  {
+   "id": "juleigh-chin",
+   "name": "Juleigh Chin",
+   "role": "Nassau County Legislator-elect, District 9",
+   "occupation": "County Legislator",
+   "elect": true,
+   "place": {
+    "level": "county",
+    "state": "NY",
+    "county": "Nassau County",
+    "district": "9"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator"
   }
  ],
  "kinds": {
@@ -7107,6 +7139,78 @@
     "model_check": false,
     "second": "second AI agent"
    }
+  },
+  {
+   "id": "blumencranz-1",
+   "official": "blumencranz",
+   "kind": "c",
+   "date": "2026-12-12",
+   "summary": "Announced at the Mineola rally that his first bill as a state senator will be the Justice for Jacky Act, on accountability for violent offenders.",
+   "excerpt": "“That is why I’m here today to announce that the very first bill that I have filed as your next senator will be the Justice for Jackie Act,” Blumencranz said.",
+   "source": "https://www.longislandpress.com/2026/12/16/nassau-demand-justice-for-jacky-liang/",
+   "source_name": "Long Island Press",
+   "status": "verified",
+   "retrieved": "2026-12-22",
+   "review_note": "From pipeline candidate cand-d958826bd6, reviewed by Claude (AI). Checks overridden: Long Island Press is an accepted regional outlet; the excerpt was matched to the saved page. The pipeline's model check could not run (invalid API key); a second AI agent reviewed it. His Dec 12 post (https://x.com/BlumencranzJake/status/2131798866450063838) says he is prefiling the Justice for Jacky Act for the 2027 session; no bill is on nysenate.gov yet. Upgrade to a formal step when it is filed. His X account is not yet on record as his, so the post is not counted as a source.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   }
+  },
+  {
+   "id": "blumencranz-2",
+   "official": "blumencranz",
+   "kind": "p",
+   "date": "2026-12-12",
+   "summary": "Spoke at the Mineola rally for Liang.",
+   "excerpt": "One of the final speakers was Sen.-elect Jake Blumencranz",
+   "source": "https://www.longislandpress.com/2026/12/16/nassau-demand-justice-for-jacky-liang/",
+   "source_name": "Long Island Press",
+   "status": "verified",
+   "retrieved": "2026-12-22",
+   "review_note": "From pipeline candidate cand-611997e244, reviewed by Claude (AI). Checks overridden: Long Island Press is an accepted regional outlet; the excerpt was matched to the saved page. The pipeline's model check could not run (invalid API key); a second AI agent reviewed it. His own post from the rally: https://x.com/BlumencranzJake/status/2131871936389189942 (not counted as a source; his X account is not yet on record as his).",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   }
+  },
+  {
+   "id": "juleigh-chin-1",
+   "official": "juleigh-chin",
+   "kind": "p",
+   "date": "2026-12-12",
+   "summary": "Spoke at the Great Neck rally for Liang.",
+   "excerpt": "Nassau County Legis.-elect Juleigh Chin, who recently became the first Asian American lawmaker elected to the county legislature, said at the Great Neck rally.",
+   "source": "https://www.longislandpress.com/2026/12/16/nassau-demand-justice-for-jacky-liang/",
+   "source_name": "Long Island Press",
+   "status": "verified",
+   "retrieved": "2026-12-22",
+   "review_note": "From pipeline candidate cand-c831822e3d, reviewed by Claude (AI). Checks overridden: Long Island Press is an accepted regional outlet; the excerpt was matched to the saved page. The pipeline's model check could not run (invalid API key); a second AI agent reviewed it. Her election: Long Island Press, Dec 8 (https://www.longislandpress.com/2026/12/08/recount-confirms-chin-unseats-strauss/), certified after a recount.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   }
+  },
+  {
+   "id": "juleigh-chin-2",
+   "official": "juleigh-chin",
+   "kind": "w",
+   "date": "2026-12-12",
+   "summary": "At the Great Neck rally, spoke of the community's grief over Liang's killing.",
+   "excerpt": "we are all processing what has happened to Jacky Liang in different ways",
+   "source": "https://www.longislandpress.com/2026/12/16/nassau-demand-justice-for-jacky-liang/",
+   "source_name": "Long Island Press",
+   "status": "verified",
+   "retrieved": "2026-12-22",
+   "review_note": "From pipeline candidate cand-310a5dc936, reviewed by Claude (AI). Checks overridden: Long Island Press is an accepted regional outlet; the excerpt was matched to the saved page. The pipeline's model check could not run (invalid API key); a second AI agent reviewed it.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   }
   }
  ],
  "searches": [
@@ -7327,6 +7431,7 @@
    "ksdk.com",
    "laist.com",
    "latimes.com",
+   "longislandpress.com",
    "missionlocal.org",
    "nbclosangeles.com",
    "qns.com",

@@ -176,6 +176,8 @@ GOLDEN = {
     "lalota": 5,
     "lander": 16,
     "blakeman": 6,
+    "blumencranz": 8,
+    "juleigh-chin": 10,
     "lamont": 2,
     "lawler": 8,
     "lieu": 8,
