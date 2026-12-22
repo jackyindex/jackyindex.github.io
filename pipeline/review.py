@@ -49,7 +49,10 @@ def promote(
         raise ValueError(
             f"{cand_id} was flagged ({problems}); check the source, then pass --override with why"
         )
-    checks = "Checks passed." if v and v["result"] == "pass" else f"Checks overridden: {override}"
+    reason = (override or "").strip()
+    if reason and reason[-1] not in ".!?":
+        reason += "."  # the reviewer's note follows, so the reason must end as a sentence
+    checks = "Checks passed." if v and v["result"] == "pass" else f"Checks overridden: {reason}"
     case = store.load(store.CASE)
     if not any(o["id"] == c["official"] for o in case["officials"]):
         case["officials"].append(draft.all_proposed()[c["official"]])  # first reviewed record: now tracked
