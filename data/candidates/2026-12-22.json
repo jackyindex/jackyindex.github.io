@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-22",
+ "candidates": [
+  {
+   "id": "cand-2d08950fa3",
+   "official": "chan",
+   "kind": "f",
+   "date": "2026-12-16",
+   "date_basis": "stated",
+   "summary": "Amended his transit-crime bill S9938 into S9938A, \"Jacky's Law\".",
+   "excerpt": "Enacts \"Jacky's law\" to impose certain sentences of imprisonment for offenses committed while using public transportation",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.nysenate.gov/legislation/bills/2025/S9938/amendment/A",
+   "source_name": "NY State Senate",
+   "lean": null,
+   "raw_sha256": "32e727da2f6bad1ae108b5f7fc10e6d791e343f13835998b28e769daee593326",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-22",
+   "status": "rejected",
+   "review": {
+    "by": "Claude (AI)",
+    "reason": "Merged into chan-3: the Dec 15 promise to amend S9938 was delivered on Dec 16, so chan-3 is upgraded to a formal step rather than adding a second record."
+   }
+  },
+  {
+   "id": "cand-c866eb36ba",
+   "official": "lander",
+   "kind": "w",
+   "date": "2026-12-04",
+   "date_basis": "post id",
+   "summary": "Posted that his heart breaks for Liang's family and called for safer, hate-free subways and streets.",
+   "excerpt": "Our hearts break for his family upon learning the tragic news today that the Brooklyn chef and father was killed by the reprehensible attack on the D train last week.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://x.com/bradlander/status/2128972618980274393",
+   "source_name": "Brad Lander on X",
+   "lean": null,
+   "raw_sha256": "25b03a31b16a8cf6dc03e59b5615c4e674917c1dc210df9bc20218c66a34222b",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-22",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "lander-1",
+    "note": "A second AI agent confirmed it against the saved post.",
+    "override": "no API key, so the model check did not run; the post was read in Chrome on the official's own account, saved as a transcript with screenshots, and the quote matched"
+   }
+  },
+  {
+   "id": "cand-17a463e479",
+   "official": "lander",
+   "kind": "p",
+   "date": "2026-12-05",
+   "date_basis": "post id",
+   "summary": "Joined the Dec 5 march and rally for Liang, per his own posts: he invited people to join on Dec 4 and posted photos from the march that day.",
+   "excerpt": "Grateful to @susanzhuangnyc @RepGraceMeng @LiuNewYork & the thousands of AAPI neighbors & allies who attended today’s march and rally.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://x.com/bradlander/status/2129335712495370519",
+   "source_name": "Brad Lander on X",
+   "lean": null,
+   "raw_sha256": "d18e63789cc67f45762357cdf2ac81b970ecb418276b2d137c4f8a15eda6c2ee",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-22",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "lander-2",
+    "note": "Presence is inferred from his own posts: the Dec 4 invitation to join, and same-day photos from inside the crowd. No news report names him. A Dec 4 flyer lists him among organizers; that alone is not scored as organizing. A second AI agent confirmed it against the saved post.",
+    "override": "no API key, so the model check did not run; the post was read in Chrome on the official's own account, saved as a transcript with screenshots, and the quote matched"
+   }
+  }
+ ],
+ "officials": [
+  {
+   "id": "lander",
+   "name": "Brad Lander",
+   "role": "U.S. Representative-elect, NY-10",
+   "occupation": "U.S. Representative",
+   "elect": true,
+   "place": {
+    "level": "federal",
+    "state": "NY",
+    "district": "10"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "x": "bradlander",
+   "office": "us_representative"
+  }
+ ]
+}

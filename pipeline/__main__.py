@@ -28,6 +28,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("file")
     p.add_argument("--by", required=True, help="who read them, and how")
     p.add_argument("--date", default=None, help="day read, YYYY-MM-DD, New York time (default: today)")
+    p = sub.add_parser("save-screenshot", help="keep screenshots of a saved page or post, as it looked")
+    p.add_argument("url")
+    p.add_argument("files", nargs="+")
+    p.add_argument("--by", required=True, help="who took them, and how")
+    p.add_argument("--date", default=None, help="day taken, YYYY-MM-DD, New York time (default: today)")
     p = sub.add_parser("draft", help="add hand-made drafts from a JSON file, each citing a saved source")
     p.add_argument("file")
     p.add_argument("--date", default=None, help="day found, YYYY-MM-DD, New York time (default: today)")
@@ -131,6 +136,13 @@ def main(argv: list[str] | None = None) -> int:
         posts = json.loads(Path(a.file).read_text(encoding="utf-8"))
         saved = timeline.save_transcripts(posts, a.by, date)
         print(f"{len(saved)} X posts stored as transcripts")
+    elif a.cmd == "save-screenshot":
+        try:
+            shots = timeline.save_screenshots(a.url, [Path(f) for f in a.files], a.by, date)
+        except ValueError as e:
+            print(e, file=sys.stderr)
+            return 1
+        print(f"{len(shots)} screenshots kept for {a.url}")
     elif a.cmd == "draft":
         try:
             r = draft.add(json.loads(Path(a.file).read_text(encoding="utf-8")), date)

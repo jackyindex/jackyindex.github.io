@@ -56,7 +56,7 @@ GOLDEN = {
     "chang": 16,
     "mitaynes": -5,
     "wilson": 8,
-    "chan": 27,
+    "chan": 41,
     "aviles": 8,  # words 5, no action -5
     **dict.fromkeys(
         [
@@ -174,6 +174,7 @@ GOLDEN = {
     "jayapal": 8,
     "jonathan-jackson": 8,
     "lalota": 5,
+    "lander": 16,
     "lamont": 2,
     "lawler": 8,
     "lieu": 8,
@@ -420,7 +421,7 @@ def test_legislative_window_counts_a_bill_at_full_speed_and_clears_silence():
 def test_window_note_and_no_action_band():
     c = copy.deepcopy(CASE)
     c["records"] = [r for r in c["records"] if (r["official"], r["kind"]) != ("aviles", "p")]
-    c["records"] = [r for r in c["records"] if r["id"] not in ("chan-2", "gillibrand-1")]
+    c["records"] = [r for r in c["records"] if r["id"] not in ("chan-2", "chan-3", "gillibrand-1")]
     out = score.compute(c, "2026-12-15")["officials"]
     assert out["sutton"]["legislative_window"] == {"opens": "2027-01-06", "ends": "2027-01-20"}
     assert out["gillibrand"]["legislative_window"] is None  # Congress was in session
@@ -460,9 +461,9 @@ def test_hand_computed_totals():
     # showed up 7.5; town hall day 9: action 7.5, showed up 5; NAN event day 12 showed up 5,
     # funeral day 18 2.5 -> 20.
     assert out["zhuang"]["total"] == 10 + 20 + 19 + 10 == 59
-    # Chan, legislator x1. Words day 3: 10. Vigil day 12: action 15 x .5 = 7.5, showed up 5. Promise day
-    # 15: 5 x .25 = 1.25 -> 8.75 -> 9. Funeral day 18: 2.5 -> 7.5 -> 8.
-    assert out["chan"]["total"] == 10 + 9 + 8 == 27
+    # Chan, legislator x1. Words day 3: 10. Vigil day 12: action 15 x .5 = 7.5, showed up 5. Bill amended
+    # day 16, inside the legislative window: 15 x 1 -> 22.5 -> 23. Funeral day 18: 2.5 -> 7.5 -> 8.
+    assert out["chan"]["total"] == 10 + 23 + 8 == 41
 
 
 def test_officials_not_expected_are_never_penalized_for_silence():
@@ -1216,6 +1217,27 @@ def test_x_posts_are_stored_as_marked_transcripts(data):
     for bad in ({"ok": False}, {"text": " "}, {"handle": "@someone"}):
         with pytest.raises(ValueError):
             timeline.save_transcripts([post | bad], "a tester", "2026-12-19")
+
+
+def test_screenshots_are_kept_beside_the_saved_copy(data, tmp_path):
+    url = "https://x.com/gillibrandny/status/2128963080646426957"
+    post = {"url": url, "ok": True, "name": "Sen. Gillibrand", "handle": "@gillibrandny", "text": "Prayers."}
+    shot, junk = tmp_path / "a.png", tmp_path / "a.txt"
+    shot.write_bytes(b"\x89PNG\r\n\x1a\n" + b"pixels")
+    junk.write_text("not an image")
+    with pytest.raises(ValueError, match="no saved copy"):
+        timeline.save_screenshots(url, [shot], "a tester", "2026-12-22")
+    timeline.save_transcripts([post], "a tester, in Chrome", "2026-12-19")
+    with pytest.raises(ValueError, match="not a PNG"):
+        timeline.save_screenshots(url, [shot, junk], "a tester", "2026-12-22")
+    assert "screenshots" not in timeline.saved_entry(url)
+    (digest,) = timeline.save_screenshots(url, [shot], "a tester", "2026-12-22")
+    timeline.save_screenshots(url, [shot], "a tester", "2026-12-22")  # the same image is kept once
+    assert store.get_raw(digest) == shot.read_bytes()
+    timeline.save_transcripts([post | {"text": "Prayers, updated."}], "a tester", "2026-12-23")
+    entry = timeline.saved_entry(url)  # a fresher copy keeps the older screenshots
+    assert [s["sha256"] for s in entry["screenshots"]] == [digest]
+    assert entry["screenshots"][0]["content_type"] == "image/png"
 
 
 def test_finger_pointing_costs_once_and_is_lifted_by_action():
