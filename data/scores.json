@@ -7,7 +7,7 @@
   -60,
   100
  ],
- "inputs_sha256": "70ae6c3f332348f211d2d0e23b8a56d91c97cbc0259e6ba1f35d121d6ce24e28",
+ "inputs_sha256": "9841ed5a8d420973851a8b99b9e5b2f0e32404b41915bd711345b893c87668f6",
  "officials": {
   "mamdani": {
    "total": 19,
@@ -5301,6 +5301,75 @@
      }
     ]
    ]
+  },
+  "blumencranz": {
+   "total": 8,
+   "band": null,
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 4,
+   "legislative_window": {
+    "opens": "2027-01-06",
+    "ends": "2027-01-20"
+   },
+   "act": 3,
+   "pres": 5,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     8,
+     {
+      "act": 3,
+      "pres": 5
+     }
+    ]
+   ]
+  },
+  "juleigh-chin": {
+   "total": 10,
+   "band": null,
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 0,
+   "legislative_window": null,
+   "act": 0,
+   "pres": 5,
+   "words": 5,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 0,
+   "first": 12,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-12",
+     10,
+     {
+      "pres": 5,
+      "words": 5
+     }
+    ]
+   ]
   }
  },
  "records": {
@@ -6708,6 +6777,31 @@
    "office": 0.33,
    "action": 2.475,
    "presence": 1.6500000000000001
+  },
+  "blumencranz-1": {
+   "day": 12,
+   "speed": 0.5,
+   "action_base": 5,
+   "office": 1,
+   "action": 2.5
+  },
+  "blumencranz-2": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "juleigh-chin-1": {
+   "day": 12,
+   "speed": 0.5,
+   "presence": 5.0,
+   "office": 1
+  },
+  "juleigh-chin-2": {
+   "day": 12,
+   "speed": 0.5,
+   "words": 5,
+   "office": 1
   }
  }
 }

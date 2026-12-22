@@ -2119,6 +2119,65 @@
      "by": "Claude (AI)"
     }
    ]
+  },
+  {
+   "url": "https://x.com/BlumencranzJake/status/2131798866450063838",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/BlumencranzJake/status/2131798866450063838",
+   "content_type": "application/json",
+   "sha256": "1a646eb811a3bb2ad3cd1c3ade3d11d5d01dc3042ca43d2cc7a613490cc365b2",
+   "stored": true,
+   "via": "read in a browser by Claude (AI)",
+   "screenshots": [
+    {
+     "sha256": "038ff309a96c69badae65e697256e097672b8d0620f0f4a3b2080e89102b0e55",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-22",
+     "by": "Claude (AI)"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/BlumencranzJake/status/2131871936389189942",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/BlumencranzJake/status/2131871936389189942",
+   "content_type": "application/json",
+   "sha256": "3817da0ba05aab930d9fd9335ccc88c0ee56c3f4bf59a42a7487df764e004605",
+   "stored": true,
+   "via": "read in a browser by Claude (AI)",
+   "screenshots": [
+    {
+     "sha256": "f08032d6e512b5bfd337c72003ad47c79dcce0a79440db10009ec16d3512081a",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-22",
+     "by": "Claude (AI)"
+    }
+   ]
+  },
+  {
+   "url": "https://www.longislandpress.com/2026/12/08/recount-confirms-chin-unseats-strauss/",
+   "fetched_at": "2026-12-22T04:34:59+00:00",
+   "status": 200,
+   "final_url": "https://www.longislandpress.com/2026/12/08/recount-confirms-chin-unseats-strauss/",
+   "content_type": "text/html",
+   "sha256": "19c6abb6035be9b59cf6d46a0adb6ec489d74380833d4af9705eaa0d148772b7",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "1c4170d19049b2c712db93f7c08422448a1b1940923eec9b4c2574fc4289c6f3",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-22",
+     "by": "Claude (AI)"
+    },
+    {
+     "sha256": "5bb4a19d0c648c2879e14d5274dde441cf3635652e6d4fd46a3db764a4c24070",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-22",
+     "by": "Claude (AI)"
+    }
+   ]
   }
  ]
 }
