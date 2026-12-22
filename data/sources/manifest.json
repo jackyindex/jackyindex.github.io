@@ -1953,6 +1953,172 @@
      "by": "Claude, headless Chrome, Wayback Machine view"
     }
    ]
+  },
+  {
+   "url": "https://x.com/miaow1394752/status/2134847825813086534",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/miaow1394752/status/2134847825813086534",
+   "content_type": "application/json",
+   "sha256": "052d9cae376a6bf8f78b1130586102e0a927d7f354ccfd76df4348b0bed5c1a9",
+   "stored": true,
+   "via": "read in a browser by Claude, in Chrome signed in as the project owner",
+   "screenshots": [
+    {
+     "sha256": "f5e51bce80fe4fe11f57d85baa2edbb262ce31faa08fe4c962582046e676020f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/NassauExec/status/2130647062572376130",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/NassauExec/status/2130647062572376130",
+   "content_type": "application/json",
+   "sha256": "7a30af3013bb4bc54c139044e6a62338c3738bc5d4f52de7efa3d2012ae06432",
+   "stored": true,
+   "via": "read in a browser by Claude, in Chrome signed in as the project owner",
+   "screenshots": [
+    {
+     "sha256": "c30c98bc3de1c28c80d14f3c391f1ae62e26e2e4291399b7f5f69d291bf22e8f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (post, the @NassauExec profile, and the county's County Executive page linking to it)"
+    },
+    {
+     "sha256": "7d39b9359acea24ab75eb9785153f15c90be0c1c9ec0335f26b865b1bea4a475",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (post, the @NassauExec profile, and the county's County Executive page linking to it)"
+    },
+    {
+     "sha256": "6ba5dcef2a28db2f246f441421b463d47e16b4692fd4ccf9fdcd338576016be4",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (post, the @NassauExec profile, and the county's County Executive page linking to it)"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/NassauExec/status/2130647442169196738",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/NassauExec/status/2130647442169196738",
+   "content_type": "application/json",
+   "sha256": "d32867753b4f61ca36a79fcea479531ff41617e336c2447d61d88971c63ed812",
+   "stored": true,
+   "via": "read in a browser by Claude, in Chrome signed in as the project owner",
+   "screenshots": [
+    {
+     "sha256": "2afc798f09670acceacfde59e8bf6fb4231f92e815937f1f63e3cdc271be9a62",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/NassauExec/status/2131858148541759671",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/NassauExec/status/2131858148541759671",
+   "content_type": "application/json",
+   "sha256": "7658e0faff944dbc14f536d21e70b085f04a70daf40c823b7c6f3e9c7f540c17",
+   "stored": true,
+   "via": "read in a browser by Claude, in Chrome signed in as the project owner",
+   "screenshots": [
+    {
+     "sha256": "e96a378a2c67f0f5a7a81e582a6516b029716298958c60eac9bfab46bfa70c8f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/DrCatuzl/status/2135217534261686412",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/DrCatuzl/status/2135217534261686412",
+   "content_type": "application/json",
+   "sha256": "3730e7afefc67dd8e33714a19089006479e0394dae36aba5640c7d5c330138e9",
+   "stored": true,
+   "via": "read in a browser by Claude, in Chrome signed in as the project owner",
+   "screenshots": [
+    {
+     "sha256": "8a5b98ee1a39e0abc02029a260668c87cac3b91ed3f7947cf42fba6688f1ea31",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://www.longislandpress.com/2026/12/16/nassau-demand-justice-for-jacky-liang/",
+   "fetched_at": "2026-12-22T03:43:52+00:00",
+   "status": 200,
+   "final_url": "https://www.longislandpress.com/2026/12/16/nassau-demand-justice-for-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "acc1ae14ccf0f87ac2bb773057e089678759deb4b613d5c204b09f8a5c34481d",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "4d0fe5776aaa8385feb0ddb3ae8725357fa7dad45d07dcd802acdf9e2085cec6",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    },
+    {
+     "sha256": "239754cdc7c9c931290dff18b4723cdd2e7de23360112caffe39e722042a8e31",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://x.com/DrCatuzl/status/2135222103129428231",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/DrCatuzl/status/2135222103129428231",
+   "content_type": "application/json",
+   "sha256": "0c74b8ce98db535a16a107b365a7fb973406bbd394f086ddffb82b1d4893ecf1",
+   "stored": true,
+   "via": "read in a browser by Claude (AI)",
+   "screenshots": [
+    {
+     "sha256": "613be943b2bb17889378f8c98292359b661310db60099a7444b813f585e660f9",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-22",
+     "by": "Claude (AI)"
+    }
+   ]
+  },
+  {
+   "url": "https://pix11.com/news/morning/trump-offers-national-guard-to-nyc-following-deadly-subway-attacks/",
+   "fetched_at": "2026-12-22T03:57:49+00:00",
+   "status": 200,
+   "final_url": "https://pix11.com/news/morning/trump-offers-national-guard-to-nyc-following-deadly-subway-attacks/",
+   "content_type": "text/html",
+   "sha256": "40515095379e3842298d83ccef46c26116df37a6f3ecde4e0c77e074c6d2aba7",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "0e337bfc8db374f975c22b3b8f98942c9bec3997817f188bcd4cad58cc884716",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-22",
+     "by": "Claude (AI)"
+    },
+    {
+     "sha256": "7c1fc88627fa018815f18420776794771d67fe1068e0220056a48b0655ba6349",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-22",
+     "by": "Claude (AI)"
+    }
+   ]
   }
  ]
 }

@@ -2,6 +2,82 @@
  "date": "2026-12-22",
  "candidates": [
   {
+   "id": "cand-13f3fcb8c3",
+   "official": "blakeman",
+   "kind": "m",
+   "date": "2026-12-09",
+   "date_basis": "post id",
+   "summary": "Announced a county rally in Liang's memory, held Dec 12 outside the Nassau County executive building in Mineola.",
+   "excerpt": "Nassau County will be holding a rally to honor Jacky on the front steps of the Theodore Roosevelt Executive and Legislative Building in Mineola on Saturday, December 12th, at noon.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://x.com/NassauExec/status/2130647442169196738",
+   "source_name": "Bruce Blakeman on X",
+   "lean": null,
+   "raw_sha256": "d32867753b4f61ca36a79fcea479531ff41617e336c2447d61d88971c63ed812",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-22",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "blakeman-2",
+    "note": "Announced by Blakeman on Dec 9 and held Dec 12, with a flyer under his name and the county seal. His Dec 12 post (https://x.com/NassauExec/status/2131858148541759671) says he joined it; Long Island Press reported him speaking. Dated to the rally day, like other organized events; it was announced Dec 9.",
+    "override": "Official account confirmed by the Nassau County Executive page"
+   }
+  },
+  {
+   "id": "cand-a4b8db9491",
+   "official": "blakeman",
+   "kind": "w",
+   "date": "2026-12-09",
+   "date_basis": "post id",
+   "summary": "Posted that he was outraged and deeply saddened by Liang's death.",
+   "excerpt": "I am outraged and deeply saddened by the death of Jie Cai (Jacky) Liang, who was fatally assaulted by several teenagers at the Fort Hamilton subway station in Brooklyn on November 25th.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://x.com/NassauExec/status/2130647062572376130",
+   "source_name": "Bruce Blakeman on X",
+   "lean": null,
+   "raw_sha256": "7a30af3013bb4bc54c139044e6a62338c3738bc5d4f52de7efa3d2012ae06432",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-22",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "blakeman-1",
+    "note": "Account @NassauExec is linked from https://www.nassaucountyny.gov/481/County-Executive (link target checked live on Dec 22 by Claude and by a second AI agent).",
+    "override": "Official account confirmed by the Nassau County Executive page"
+   }
+  },
+  {
+   "id": "cand-3fe0191883",
+   "official": "blakeman",
+   "kind": "p",
+   "date": "2026-12-12",
+   "date_basis": "post id",
+   "summary": "Spoke at the Mineola rally for Liang.",
+   "excerpt": "Today, I joined thousands of our Asian American community members and allies to demand justice for Jacky Liang!",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://x.com/NassauExec/status/2131858148541759671",
+   "source_name": "Bruce Blakeman on X",
+   "lean": null,
+   "raw_sha256": "7658e0faff944dbc14f536d21e70b085f04a70daf40c823b7c6f3e9c7f540c17",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-22",
+   "status": "rejected",
+   "review": {
+    "by": "Claude (AI)",
+    "reason": "Duplicate: organizing (m) already counts as showing up; the Dec 12 post is cited in the m record's note."
+   }
+  },
+  {
    "id": "cand-2d08950fa3",
    "official": "chan",
    "kind": "f",
@@ -79,6 +155,21 @@
   }
  ],
  "officials": [
+  {
+   "id": "blakeman",
+   "name": "Bruce Blakeman",
+   "role": "Nassau County Executive",
+   "occupation": "County Executive",
+   "place": {
+    "level": "county",
+    "state": "NY",
+    "county": "Nassau County"
+   },
+   "party": "Republican",
+   "expected": false,
+   "tier": "executive",
+   "x": "NassauExec"
+  },
   {
    "id": "lander",
    "name": "Brad Lander",

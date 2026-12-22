@@ -175,6 +175,7 @@ GOLDEN = {
     "jonathan-jackson": 8,
     "lalota": 5,
     "lander": 16,
+    "blakeman": 6,
     "lamont": 2,
     "lawler": 8,
     "lieu": 8,
@@ -1142,9 +1143,10 @@ def test_proposed_official_is_tracked_only_once_promoted(data):
     assert "pat-example" not in score.compute(store.load(store.CASE))["officials"]
     cand = review.pending()[0]
     assert cand["auto"] == []
-    rec = review.promote(cand["id"], "Reviewer A", override="Read the post.")
+    rec = review.promote(cand["id"], "Reviewer A", override="Read the post", note="Account is on record.")
     score.write()
     assert rec["id"] == "pat-example-1" and validate.check() == []
+    assert "Checks overridden: Read the post. Account is on record." in rec["review_note"]
     assert score.compute(store.load(store.CASE))["officials"]["pat-example"]["words"] > 0
 
 
