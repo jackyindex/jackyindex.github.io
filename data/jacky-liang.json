@@ -3257,6 +3257,22 @@
    "party": "Democrat",
    "expected": false,
    "tier": "legislator"
+  },
+  {
+   "id": "richards",
+   "name": "Donovan Richards Jr.",
+   "role": "Queens Borough President",
+   "occupation": "Borough President",
+   "place": {
+    "level": "city",
+    "state": "NY",
+    "city": "New York City",
+    "district": "Queens"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "office": "borough_president"
   }
  ],
  "kinds": {
@@ -7211,6 +7227,65 @@
     "model_check": false,
     "second": "second AI agent"
    }
+  },
+  {
+   "id": "meng-6",
+   "official": "meng",
+   "kind": "c",
+   "date": "2026-12-23",
+   "summary": "Announced a \"Get Home Safe\" federal agenda after Liang's killing, and committed to pursue it in the new Congress: youth violence prevention, hate crime funding, transit safety staff and equipment, and named bills.",
+   "excerpt": "Meng laid out a framework she crafted to detail meaningful solutions that aim to help avert more tragedies, an initiative she plans to pursue when the new Congress gets underway next month",
+   "source": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
+   "source_name": "Rep. Grace Meng",
+   "status": "verified",
+   "retrieved": "2026-12-24",
+   "review_note": "From pipeline candidate cand-06f8238fad, reviewed by Claude (AI). Checks overridden: The pipeline's model check could not run (invalid API key); the excerpt was matched to the saved page, and a second AI agent reviewed it. Nothing filed yet; upgrade to a formal step when a bill is introduced. Also reported by amNY (https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/).",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent",
+    "independent_source": "https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/"
+   },
+   "also": [
+    "https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/",
+    "https://www.singtaousa.com/2026/12/23/news/usa/news-nyc-officials-pledge-safe-passage-liang-frimpong/"
+   ]
+  },
+  {
+   "id": "liu-4",
+   "official": "liu",
+   "kind": "m",
+   "date": "2026-12-20",
+   "summary": "Co-hosted a remembrance for Liang at Queens Borough Hall.",
+   "excerpt": "Queens Borough President Donovan Richards Jr. and state Sen. John Liu (D-Queens) hosted the remembrance at Queens Borough Hall",
+   "source": "https://www.nbcnewyork.com/news/local/jacky-liang-remembered-at-queens-vigil-nearly-a-month-after-deadly-subway-attack/6586954/",
+   "source_name": "NBC New York",
+   "status": "verified",
+   "retrieved": "2026-12-24",
+   "review_note": "From pipeline candidate cand-f2d28bcd9f, reviewed by Claude (AI). Checks overridden: The pipeline's model check could not run (invalid API key); the excerpt was matched to the saved page, and a second AI agent reviewed it. NBC says the story was converted from broadcast with AI tools and edited by a journalist; no second source found yet.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   }
+  },
+  {
+   "id": "richards-1",
+   "official": "richards",
+   "kind": "m",
+   "date": "2026-12-20",
+   "summary": "Co-hosted a remembrance for Liang at Queens Borough Hall.",
+   "excerpt": "Queens Borough President Donovan Richards Jr. and state Sen. John Liu (D-Queens) hosted the remembrance at Queens Borough Hall",
+   "source": "https://www.nbcnewyork.com/news/local/jacky-liang-remembered-at-queens-vigil-nearly-a-month-after-deadly-subway-attack/6586954/",
+   "source_name": "NBC New York",
+   "status": "verified",
+   "retrieved": "2026-12-24",
+   "review_note": "From pipeline candidate cand-c4f73f5043, reviewed by Claude (AI). Checks overridden: The pipeline's model check could not run (invalid API key); the excerpt was matched to the saved page, and a second AI agent reviewed it. NBC says the story was converted from broadcast with AI tools and edited by a journalist; no second source found yet.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   }
   }
  ],
  "searches": [
@@ -7442,7 +7517,7 @@
    "wmtw.com"
   ]
  },
- "methodology_version": "0.9",
+ "methodology_version": "0.10",
  "scoring": {
   "action_points": {
    "o": 25,

@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-24",
+ "candidates": [
+  {
+   "id": "cand-f2d28bcd9f",
+   "official": "liu",
+   "kind": "m",
+   "date": "2026-12-20",
+   "date_basis": "event date in the article (Sunday, Dec 20)",
+   "summary": "Co-hosted a remembrance for Liang at Queens Borough Hall.",
+   "excerpt": "Queens Borough President Donovan Richards Jr. and state Sen. John Liu (D-Queens) hosted the remembrance at Queens Borough Hall",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.nbcnewyork.com/news/local/jacky-liang-remembered-at-queens-vigil-nearly-a-month-after-deadly-subway-attack/6586954/",
+   "source_name": "NBC New York",
+   "lean": null,
+   "raw_sha256": "dd814b02363331269688b3a17585631e102e88a8a0b2aa1cab57994870cf850d",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-24",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "liu-4",
+    "note": "NBC says the story was converted from broadcast with AI tools and edited by a journalist; no second source found yet.",
+    "override": "The pipeline's model check could not run (invalid API key); the excerpt was matched to the saved page, and a second AI agent reviewed it"
+   }
+  },
+  {
+   "id": "cand-1de2b8ee9e",
+   "official": "mamdani",
+   "kind": "p",
+   "date": "2026-12-23",
+   "date_basis": "event date in the article",
+   "summary": "Joined Rep. Meng in Flushing to announce the \"Get Home Safe\" agenda after Liang's killing.",
+   "excerpt": "The Dec. 23 announcement in Flushing, Queens, saw both the mayor and congresswoman announce the “Get Home Safe” plan",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/",
+   "source_name": "amNY",
+   "lean": null,
+   "raw_sha256": "b5eb50170a9e45e0ac8fb6b528729f34d610db36f9011ed3d2025d88a4aea116",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-24",
+   "status": "rejected",
+   "review": {
+    "by": "Claude (AI)",
+    "record": null,
+    "note": "The agenda is Meng's; her release thanks the mayor for supporting it. Also in her release: https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
+    "override": "The pipeline's model check could not run (invalid API key); the excerpt was matched to the saved page, and a second AI agent reviewed it",
+    "reason": "Dropped before publication: under methodology 0.10 a press conference earns only what it announces, not showing up (owner decision, Dec 24)."
+   }
+  },
+  {
+   "id": "cand-06f8238fad",
+   "official": "meng",
+   "kind": "c",
+   "date": "2026-12-23",
+   "date_basis": "press release date",
+   "summary": "Announced a \"Get Home Safe\" federal agenda after Liang's killing, and committed to pursue it in the new Congress: youth violence prevention, hate crime funding, transit safety staff and equipment, and named bills.",
+   "excerpt": "an initiative she plans to pursue when the new Congress gets underway next month",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
+   "source_name": "Rep. Grace Meng",
+   "lean": null,
+   "raw_sha256": "928eb70b8e3444f5799525cffa1cec579e378135dd7076d84fa08842c5a19b03",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-24",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "meng-6",
+    "note": "Nothing filed yet; upgrade to a formal step when a bill is introduced. Also reported by amNY (https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/).",
+    "override": "The pipeline's model check could not run (invalid API key); the excerpt was matched to the saved page, and a second AI agent reviewed it"
+   }
+  },
+  {
+   "id": "cand-51cf4b0e6d",
+   "official": "meng",
+   "kind": "p",
+   "date": "2026-12-23",
+   "date_basis": "press release date",
+   "summary": "Held a public announcement in Flushing, with the mayor and community leaders, of her \"Get Home Safe\" agenda after Liang's killing.",
+   "excerpt": "Today, U.S. Rep. Grace Meng (D-Queens), joined by New York City Mayor Zohran Mamdani and local community leaders, announced a federal agenda",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
+   "source_name": "Rep. Grace Meng",
+   "lean": null,
+   "raw_sha256": "928eb70b8e3444f5799525cffa1cec579e378135dd7076d84fa08842c5a19b03",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-24",
+   "status": "rejected",
+   "review": {
+    "by": "Claude (AI)",
+    "record": null,
+    "note": "A press announcement she held, not a rally or a convened meeting, so it counts as showing up rather than organizing.",
+    "override": "The pipeline's model check could not run (invalid API key); the excerpt was matched to the saved page, and a second AI agent reviewed it",
+    "reason": "Dropped before publication: under methodology 0.10 a press conference earns only what it announces, not showing up (owner decision, Dec 24)."
+   }
+  },
+  {
+   "id": "cand-c4f73f5043",
+   "official": "richards",
+   "kind": "m",
+   "date": "2026-12-20",
+   "date_basis": "event date in the article (Sunday, Dec 20)",
+   "summary": "Co-hosted a remembrance for Liang at Queens Borough Hall.",
+   "excerpt": "Queens Borough President Donovan Richards Jr. and state Sen. John Liu (D-Queens) hosted the remembrance at Queens Borough Hall",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.nbcnewyork.com/news/local/jacky-liang-remembered-at-queens-vigil-nearly-a-month-after-deadly-subway-attack/6586954/",
+   "source_name": "NBC New York",
+   "lean": null,
+   "raw_sha256": "dd814b02363331269688b3a17585631e102e88a8a0b2aa1cab57994870cf850d",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-24",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "richards-1",
+    "note": "NBC says the story was converted from broadcast with AI tools and edited by a journalist; no second source found yet.",
+    "override": "The pipeline's model check could not run (invalid API key); the excerpt was matched to the saved page, and a second AI agent reviewed it"
+   }
+  }
+ ],
+ "officials": [
+  {
+   "id": "richards",
+   "name": "Donovan Richards Jr.",
+   "role": "Queens Borough President",
+   "occupation": "Borough President",
+   "place": {
+    "level": "city",
+    "state": "NY",
+    "city": "New York City",
+    "district": "Queens"
+   },
+   "party": "Democrat",
+   "expected": false,
+   "tier": "legislator",
+   "office": "borough_president"
+  }
+ ]
+}
