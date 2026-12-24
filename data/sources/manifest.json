@@ -2178,6 +2178,113 @@
      "by": "Claude (AI)"
     }
    ]
+  },
+  {
+   "url": "https://x.com/DrCatuzl/status/2135234608715465023",
+   "fetched_at": "2026-12-21",
+   "status": 200,
+   "final_url": "https://x.com/DrCatuzl/status/2135234608715465023",
+   "content_type": "application/json",
+   "sha256": "6bafb3a7b26d447eb601a16aa87dc3336fff0ef7e03a32c38ca218c62560e87f",
+   "stored": true,
+   "via": "read in a browser by Claude (AI)",
+   "screenshots": [
+    {
+     "sha256": "b6df570225207d7d36230ed8df2fe07bc701540e80c80d12dfd346a998a514e3",
+     "content_type": "image/png",
+     "taken_on": "2026-12-22",
+     "by": "Claude (AI)"
+    }
+   ]
+  },
+  {
+   "url": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
+   "fetched_at": "2026-12-24T01:19:28+00:00",
+   "status": 200,
+   "final_url": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
+   "content_type": "text/html",
+   "sha256": "928eb70b8e3444f5799525cffa1cec579e378135dd7076d84fa08842c5a19b03",
+   "stored": true,
+   "kind": "press-item",
+   "official": "meng",
+   "found_on": "https://meng.house.gov/media-center/press-releases",
+   "screenshots": [
+    {
+     "sha256": "e77da8a1a9bf349b4b1ddad5a26373c20e072b44acef957acb11a52b56cda75d",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-24",
+     "by": "Claude (AI)"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nbcnewyork.com/news/local/jacky-liang-remembered-at-queens-vigil-nearly-a-month-after-deadly-subway-attack/6586954/",
+   "fetched_at": "2026-12-24T01:20:38+00:00",
+   "status": 200,
+   "final_url": "https://www.nbcnewyork.com/news/local/jacky-liang-remembered-at-queens-vigil-nearly-a-month-after-deadly-subway-attack/6586954/",
+   "content_type": "text/html",
+   "sha256": "dd814b02363331269688b3a17585631e102e88a8a0b2aa1cab57994870cf850d",
+   "stored": true,
+   "kind": "article",
+   "outlet": "NBC New York",
+   "lean": "center",
+   "found_on": "https://www.nbcnewyork.com/news/local/feed/",
+   "feed_item": {
+    "title": "Jacky Liang remembered at Queens vigil nearly a month after deadly subway attack",
+    "link": "https://www.nbcnewyork.com/news/local/jacky-liang-remembered-at-queens-vigil-nearly-a-month-after-deadly-subway-attack/6586954/",
+    "summary": "<p class=\"wp-block-paragraph\">A crowd gathered in Queens Sunday afternoon to remember Jacky Liang, a 42-year-old Chinese immigrant chef who died days after he was beaten at the Fort Hamilton subway station in Brooklyn.</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img data-recalc-dims=\"1\" loading=\"lazy\" width=\"1920\" height=\"1080\" src=\"https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;fit=1920%2C1080&amp;resize=1920%2C1080\" alt=\"\" class=\"wp-image-11683169\" srcset=\"https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=1920&amp;strip=all 1920w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=218&amp;strip=all 218w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=300&amp;strip=all 300w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=768&amp;strip=all 768w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=1536&amp;strip=all 1536w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=1200&amp;strip=all 1200w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=850&amp;strip=all 850w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=600&amp;strip=all 600w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=500&amp;strip=all 500w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=400&amp;strip=all 400w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=320&amp;strip=all 320w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=200&amp;strip=all 200w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-1-1.jpg?quality=85&amp;strip=all&amp;w=100&amp;strip=all 100w\" sizes=\"auto, (max-width: 1000px) 100vw, 1000px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Queens Borough President Donovan Richards Jr. and state Sen. John Liu (D-Queens) hosted the remembrance at Queens Borough Hall, nearly a month after the attack the night before Thanksgiving.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Three teens are charged in Liang’s killing. Two boys, ages 17 and 13, remain in custody. <a href=\"https://www.nbcnewyork.com/brooklyn/jacky-liang-case-update-girl-release-subway-beating-death/6585843/\" data-type=\"link\" data-id=\"https://www.nbcnewyork.com/brooklyn/jacky-liang-case-update-girl-release-subway-beating-death/6585843/\">A 15-year-old girl was turned over to her mother’s custody while she awaits trial </a>because she is not accused of taking part in the beating itself.  The 13-year-old was 12 at the time of the attack.</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img data-recalc-dims=\"1\" loading=\"lazy\" width=\"1920\" height=\"1080\" src=\"https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;fit=1920%2C1080&amp;resize=1920%2C1080\" alt=\"\" class=\"wp-image-11683170\" srcset=\"https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=1920&amp;strip=all 1920w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=218&amp;strip=all 218w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=300&amp;strip=all 300w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=768&amp;strip=all 768w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=1536&amp;strip=all 1536w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=1200&amp;strip=all 1200w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=850&amp;strip=all 850w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=600&amp;strip=all 600w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=500&amp;strip=all 500w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=400&amp;strip=all 400w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=320&amp;strip=all 320w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=200&amp;strip=all 200w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-2-1.jpg?quality=85&amp;strip=all&amp;w=100&amp;strip=all 100w\" sizes=\"auto, (max-width: 1000px) 100vw, 1000px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">At the vigil in Kew Gardens, attendee Carolyn Dixon shared why she wanted to support Liang’s family.</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8220;I&#8217;m here as a mother who have lost a child. I know the pain, I know the suffering, and my heart breaks to see and know what this family is about to face,&#8221; she told NBC New York.  &#8220;So I&#8217;m here to show my love and support.&#8221;</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img data-recalc-dims=\"1\" loading=\"lazy\" width=\"1920\" height=\"1080\" src=\"https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;fit=1920%2C1080&amp;resize=1920%2C1080\" alt=\"\" class=\"wp-image-11683172\" srcset=\"https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=1920&amp;strip=all 1920w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=218&amp;strip=all 218w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=300&amp;strip=all 300w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=768&amp;strip=all 768w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=1536&amp;strip=all 1536w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=1200&amp;strip=all 1200w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=850&amp;strip=all 850w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=600&amp;strip=all 600w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=500&amp;strip=all 500w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=400&amp;strip=all 400w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=320&amp;strip=all 320w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=200&amp;strip=all 200w, https://media.nbcnewyork.com/2026/12/Liang-QNS-vigil-3.jpg?quality=85&amp;strip=all&amp;w=100&amp;strip=all 100w\" sizes=\"auto, (max-width: 1000px) 100vw, 1000px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Sunday&#8217;s vigil <a href=\"https://www.nbcnewyork.com/brooklyn/mamdani-hochul-speak-brooklyn-funeral-subway-attack-victim-jacky-liang/6586242/\" data-type=\"link\" data-id=\"https://www.nbcnewyork.com/brooklyn/mamdani-hochul-speak-brooklyn-funeral-subway-attack-victim-jacky-liang/6586242/\">followed Liang’s funeral Friday in Brooklyn, which drew thousands.</a> The funeral took place in Dyker Heights.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>This story was originally reported for broadcast by NBC New York. AI tools helped convert the story to a digital article, and an NBC New York journalist edited the article for publication.</em></p>",
+    "published": "Sun, Dec 20 2026 08:11:53 PM"
+   },
+   "screenshots": [
+    {
+     "sha256": "1989e288f60557faa5ddf428dbbeef0e4688d7eb0c8714c3c08edb5c24f4cb24",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-24",
+     "by": "Claude (AI)"
+    },
+    {
+     "sha256": "abd810bb9a5c913c93389a7f88dc5a7625caedf1bc64610f24e1a6a64205c9d7",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-24",
+     "by": "Claude (AI)"
+    }
+   ]
+  },
+  {
+   "url": "https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/",
+   "fetched_at": "2026-12-24T01:20:48+00:00",
+   "status": 200,
+   "final_url": "https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/",
+   "content_type": "text/html",
+   "sha256": "b5eb50170a9e45e0ac8fb6b528729f34d610db36f9011ed3d2025d88a4aea116",
+   "stored": true,
+   "kind": "article",
+   "outlet": "amNY",
+   "lean": "center",
+   "found_on": "https://www.amny.com/feed/",
+   "feed_item": {
+    "title": "‘Get Home Safe’: Mamdani and Meng seek new federal funding plan to boost subway safety in wake of Jacky Liang murder",
+    "link": "https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/",
+    "summary": "They want everyone to &#8220;Get Home Safe.&#8221; U.S. Rep. Grace Meng and Mayor Zohran Mamdani announced Wednesday a new federal safety agenda in the wake of Jacky Liang’s murder. The Dec. 23 announcement in Flushing, Queens, saw both the mayor and congresswoman announce the &#8220;Get Home Safe&#8221; plan before a crowd of supporters and community...<br> <a class=\"read-more\" href=\"https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/\">Read More</a>",
+    "published": "Wed, 23 Dec 2026 21:00:35 +0000"
+   },
+   "screenshots": [
+    {
+     "sha256": "f2a766c276e73668744b018d8e5526b4be177408a83c18fbd466556ef81e499b",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-24",
+     "by": "Claude (AI)"
+    }
+   ]
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/23/news/usa/news-nyc-officials-pledge-safe-passage-liang-frimpong/",
+   "fetched_at": "2026-12-24T01:46:10+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/23/news/usa/news-nyc-officials-pledge-safe-passage-liang-frimpong/",
+   "content_type": "text/html",
+   "sha256": "26d1abaec1250497fa9ffd463efe9ba7e3bb9037683c85c2d3aef19f23373c38",
+   "stored": true
   }
  ]
 }

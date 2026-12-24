@@ -1,13 +1,13 @@
 {
- "methodology_version": "0.9",
+ "methodology_version": "0.10",
  "incident": "jacky-liang",
- "as_of": "2026-12-22",
- "day": 22,
+ "as_of": "2026-12-24",
+ "day": 24,
  "range": [
   -60,
   100
  ],
- "inputs_sha256": "9841ed5a8d420973851a8b99b9e5b2f0e32404b41915bd711345b893c87668f6",
+ "inputs_sha256": "2bfa12b4c4c99f7bdfe5cffc8f9251243a44ea81e52fe8fed7ebef83e74f2ac7",
  "officials": {
   "mamdani": {
    "total": 19,
@@ -339,7 +339,7 @@
    ]
   },
   "meng": {
-   "total": 23,
+   "total": 24,
    "band": null,
    "silence": 0,
    "silence_pending": 0,
@@ -347,7 +347,7 @@
    "powers_used": [],
    "powers_total": 0,
    "legislative_window": null,
-   "act": 0,
+   "act": 1,
    "pres": 15,
    "words": 8,
    "harm": 0,
@@ -355,7 +355,7 @@
    "no_reply": 0,
    "no_reply_date": null,
    "first_bonus": 0,
-   "acts": 0,
+   "acts": 1,
    "first": 4,
    "office": 1,
    "any": true,
@@ -387,6 +387,13 @@
      23,
      {
       "pres": 2
+     }
+    ],
+    [
+     "2026-12-23",
+     24,
+     {
+      "act": 1
      }
     ]
    ]
@@ -1765,7 +1772,7 @@
    ]
   },
   "liu": {
-   "total": 15,
+   "total": 22,
    "band": null,
    "silence": 0,
    "silence_pending": 0,
@@ -1776,15 +1783,15 @@
     "opens": "2027-01-06",
     "ends": "2027-01-20"
    },
-   "act": 0,
-   "pres": 10,
+   "act": 4,
+   "pres": 13,
    "words": 5,
    "harm": 0,
    "blame": 0,
    "no_reply": 0,
    "no_reply_date": null,
    "first_bonus": 0,
-   "acts": 0,
+   "acts": 1,
    "first": 5,
    "office": 1,
    "any": true,
@@ -1809,6 +1816,14 @@
      15,
      {
       "pres": 2
+     }
+    ],
+    [
+     "2026-12-20",
+     22,
+     {
+      "act": 4,
+      "pres": 3
      }
     ]
    ]
@@ -5370,6 +5385,39 @@
      }
     ]
    ]
+  },
+  "richards": {
+   "total": 7,
+   "band": null,
+   "silence": 0,
+   "silence_pending": 0,
+   "silence_status": "not_expected",
+   "powers_used": [],
+   "powers_total": 3,
+   "legislative_window": null,
+   "act": 4,
+   "pres": 3,
+   "words": 0,
+   "harm": 0,
+   "blame": 0,
+   "no_reply": 0,
+   "no_reply_date": null,
+   "first_bonus": 0,
+   "acts": 1,
+   "first": 20,
+   "office": 1,
+   "any": true,
+   "other": false,
+   "history": [
+    [
+     "2026-12-20",
+     7,
+     {
+      "act": 4,
+      "pres": 3
+     }
+    ]
+   ]
   }
  },
  "records": {
@@ -5610,6 +5658,13 @@
    "speed": 0.25,
    "presence": 2.5,
    "office": 1
+  },
+  "meng-6": {
+   "day": 23,
+   "speed": 0.25,
+   "action_base": 5,
+   "office": 1,
+   "action": 1.25
   },
   "james-1": {
    "day": 2,
@@ -5978,6 +6033,14 @@
    "speed": 0.25,
    "presence": 2.5,
    "office": 1
+  },
+  "liu-4": {
+   "day": 20,
+   "speed": 0.25,
+   "action_base": 15,
+   "office": 1,
+   "action": 3.75,
+   "presence": 2.5
   },
   "grace-lee-1": {
    "day": 11,
@@ -6802,6 +6865,14 @@
    "speed": 0.5,
    "words": 5,
    "office": 1
+  },
+  "richards-1": {
+   "day": 20,
+   "speed": 0.25,
+   "action_base": 15,
+   "office": 1,
+   "action": 3.75,
+   "presence": 2.5
   }
  }
 }

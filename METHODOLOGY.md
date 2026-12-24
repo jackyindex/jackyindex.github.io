@@ -1,6 +1,6 @@
 # The Jacky Index - definition and methodology
 
-Version 0.9, December 19, 2026.
+Version 0.10, December 24, 2026.
 
 ## Definition
 
@@ -87,6 +87,7 @@ An action uses a lever the official holds - the power of their office, a formal 
 
 Posting a statement is not an action.
 Attending an event someone else organized is not an action; it counts as showing up.
+A press conference is not showing up, for its host or for officials who join it: it earns only what it announces, such as a commitment or a formal step.
 A joint letter is a formal step for its lead author; co-signing someone else's letter counts as words.
 An honorary or commemorative resolution counts as a formal step for its sponsor, at the same weight as any other, although it changes no policy.
 
@@ -321,6 +322,8 @@ Questions about the methodology, corrections, and offers to help: jackylianginde
 
 ## Version history
 
+- 0.10, December 24, 2026:
+  - A press conference does not count as showing up, for its host or for officials who join it; it earns only what it announces. No published score changes.
 - 0.9, December 19, 2026:
   - The Adequate and Minimal labels are gone, and the 27-point bar with them: no amount is called enough. No score changes.
 - 0.8, December 19, 2026:

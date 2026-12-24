@@ -33,7 +33,7 @@ GOLDEN = {
     "zhuang": 59,
     "mamdani": 19,
     "gonzalez": 24,
-    "meng": 23,
+    "meng": 24,
     "malliotakis": 24,
     "james": 3,  # presence 3.75 (Dec 5) + 2.5 (Dec 12) + 1.25 (Dec 18) = 8, words 5, no action -10
     "menin": 26,
@@ -113,7 +113,7 @@ GOLDEN = {
     "hoylman-sigal": 5,
     "kristen-gonzalez": 5,
     "bottcher": 5,
-    "liu": 15,
+    "liu": 22,
     "grace-lee": 5,
     "simone": 5,
     "al-green": 5,
@@ -178,6 +178,7 @@ GOLDEN = {
     "blakeman": 6,
     "blumencranz": 8,
     "juleigh-chin": 10,
+    "richards": 7,
     "lamont": 2,
     "lawler": 8,
     "lieu": 8,
@@ -1317,3 +1318,40 @@ def test_deductions_need_a_second_check(data):
     rec.pop("review", None)
     store.save(store.CASE, case)
     assert any(rec["id"] in e and "second check" in e for e in validate.check())
+
+
+ZH_TITLES_JS = r"""
+const fs = require("fs");
+const h = fs.readFileSync(process.argv[1], "utf8");
+const line = n => {
+  const i = h.indexOf("const " + n + "=");
+  return h.slice(i, h.indexOf("\n", i)).replace(/const /g, "var ");
+};
+for (const n of ["ROLES", "STATE_ZH", "CITY_ZH", "OCC_ZH"]) eval(line(n));
+const i = h.indexOf("const roleZh=");
+eval(h.slice(i, h.indexOf("\nconst ", i + 5)).replace("const ", "var "));
+const d = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
+for (const p of d.officials) {
+  const r = ROLES.find(([re]) => re.test(p.role));
+  const zh = r ? p.role.replace(r[0], r[1]) : roleZh(p);
+  if (!/[\u4e00-\u9fff]/.test(zh) || /[A-Za-z]{4,}/.test(zh)) console.log(p.id + ": " + zh);
+}
+"""
+
+
+def test_every_official_has_a_chinese_title():
+    """The Chinese page must not fall back to an English title or an English place name."""
+    import subprocess
+    from pathlib import Path
+
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("node is not installed")
+    root = Path(__file__).resolve().parent.parent
+    out = subprocess.run(
+        [node, "-e", ZH_TITLES_JS, str(root / "index.html"), str(root / "data" / "jacky-liang.json")],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+    assert out == ""

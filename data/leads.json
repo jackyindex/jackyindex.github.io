@@ -465,6 +465,26 @@
    "found_via": "justoy.github.io/jacky-liang-tracker",
    "status": "closed",
    "read_on": "2026-12-19"
+  },
+  {
+   "name": "Zohran Mamdani",
+   "role": "Mayor of New York City",
+   "date": "2026-12-23",
+   "url": "https://nypost.com/2026/12/23/us-news/mamdanis-dsa-comrades-push-future-with-no-cops-as-member-calls-for-sympathy-for-alleged-subway-stompers/",
+   "why_not_drafted": "a related-link headline on this NY Post page reads \"Mamdani launches 'Anti-Hate' campaign in wake of Jacky Liang killing\"; the article itself was not found, and a web search found only his September antisemitism strategy",
+   "found_via": "Dec 24 collection run",
+   "status": "open",
+   "read_on": "2026-12-24"
+  },
+  {
+   "name": "Grace Meng",
+   "role": "U.S. Representative, NY-6",
+   "date": "2026-12-23",
+   "url": "https://www.nytimes.com/2026/12/23/nyregion/subway-safety-jacky-liang-meng.html",
+   "why_not_drafted": "NYT refused the automated fetch (403); it may name other officials at the Dec 23 Flushing announcement",
+   "found_via": "Dec 24 collection run",
+   "status": "open",
+   "read_on": "2026-12-24"
   }
  ]
 }
