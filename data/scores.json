@@ -1,13 +1,13 @@
 {
  "methodology_version": "0.10",
  "incident": "jacky-liang",
- "as_of": "2026-12-24",
- "day": 24,
+ "as_of": "2026-12-31",
+ "day": 31,
  "range": [
   -60,
   100
  ],
- "inputs_sha256": "2bfa12b4c4c99f7bdfe5cffc8f9251243a44ea81e52fe8fed7ebef83e74f2ac7",
+ "inputs_sha256": "686db7bbf778a7d29c1dfaf5e7120b1a11adb18b40a04d64a6ebd1e800518829",
  "officials": {
   "mamdani": {
    "total": 19,
@@ -877,7 +877,7 @@
    ]
   },
   "menin": {
-   "total": 26,
+   "total": 29,
    "band": null,
    "silence": 0,
    "silence_pending": 0,
@@ -885,7 +885,7 @@
    "powers_used": [],
    "powers_total": 0,
    "legislative_window": null,
-   "act": 3,
+   "act": 6,
    "pres": 15,
    "words": 8,
    "harm": 0,
@@ -893,7 +893,7 @@
    "no_reply": 0,
    "no_reply_date": null,
    "first_bonus": 0,
-   "acts": 1,
+   "acts": 2,
    "first": 4,
    "office": 1,
    "any": true,
@@ -926,6 +926,13 @@
      26,
      {
       "pres": 2
+     }
+    ],
+    [
+     "2026-12-21",
+     29,
+     {
+      "act": 3
      }
     ]
    ]
@@ -995,7 +1002,7 @@
    ]
   },
   "abreu": {
-   "total": 5,
+   "total": 9,
    "band": null,
    "silence": 0,
    "silence_pending": 0,
@@ -1003,7 +1010,7 @@
    "powers_used": [],
    "powers_total": 0,
    "legislative_window": null,
-   "act": 0,
+   "act": 4,
    "pres": 0,
    "words": 5,
    "harm": 0,
@@ -1011,7 +1018,7 @@
    "no_reply": 0,
    "no_reply_date": null,
    "first_bonus": 0,
-   "acts": 0,
+   "acts": 1,
    "first": 11,
    "office": 1,
    "any": true,
@@ -1022,6 +1029,13 @@
      5,
      {
       "words": 5
+     }
+    ],
+    [
+     "2026-12-21",
+     9,
+     {
+      "act": 4
      }
     ]
    ]
@@ -1123,7 +1137,7 @@
    ]
   },
   "wong": {
-   "total": 18,
+   "total": 22,
    "band": null,
    "silence": 0,
    "silence_pending": 0,
@@ -1131,7 +1145,7 @@
    "powers_used": [],
    "powers_total": 0,
    "legislative_window": null,
-   "act": 0,
+   "act": 4,
    "pres": 13,
    "words": 5,
    "harm": 0,
@@ -1139,7 +1153,7 @@
    "no_reply": 0,
    "no_reply_date": null,
    "first_bonus": 0,
-   "acts": 0,
+   "acts": 1,
    "first": 5,
    "office": 1,
    "any": true,
@@ -1164,6 +1178,13 @@
      18,
      {
       "pres": 5
+     }
+    ],
+    [
+     "2026-12-22",
+     22,
+     {
+      "act": 4
      }
     ]
    ]
@@ -2107,7 +2128,7 @@
    ]
   },
   "chang": {
-   "total": 16,
+   "total": 19,
    "band": null,
    "silence": 0,
    "silence_pending": 0,
@@ -2118,7 +2139,7 @@
     "opens": "2027-01-06",
     "ends": "2027-01-20"
    },
-   "act": 8,
+   "act": 11,
    "pres": 8,
    "words": 0,
    "harm": 0,
@@ -2126,7 +2147,7 @@
    "no_reply": 0,
    "no_reply_date": null,
    "first_bonus": 0,
-   "acts": 1,
+   "acts": 2,
    "first": 12,
    "office": 1,
    "any": true,
@@ -2141,8 +2162,15 @@
      }
     ],
     [
-     "2026-12-18",
+     "2026-12-17",
      16,
+     {
+      "act": 3
+     }
+    ],
+    [
+     "2026-12-18",
+     19,
      {
       "pres": 3
      }
@@ -2545,7 +2573,7 @@
    ]
   },
   "feliz": {
-   "total": 5,
+   "total": 9,
    "band": null,
    "silence": 0,
    "silence_pending": 0,
@@ -2553,7 +2581,7 @@
    "powers_used": [],
    "powers_total": 0,
    "legislative_window": null,
-   "act": 0,
+   "act": 4,
    "pres": 0,
    "words": 5,
    "harm": 0,
@@ -2561,7 +2589,7 @@
    "no_reply": 0,
    "no_reply_date": null,
    "first_bonus": 0,
-   "acts": 0,
+   "acts": 1,
    "first": 10,
    "office": 1,
    "any": true,
@@ -2572,6 +2600,13 @@
      5,
      {
       "words": 5
+     }
+    ],
+    [
+     "2026-12-21",
+     9,
+     {
+      "act": 4
      }
     ]
    ]
@@ -5817,6 +5852,13 @@
    "presence": 2.5,
    "office": 1
   },
+  "menin-7": {
+   "day": 21,
+   "speed": 0.25,
+   "action_base": 15,
+   "office": 1,
+   "action": 3.75
+  },
   "wilson-1": {
    "day": 11,
    "speed": 0.5,
@@ -5835,6 +5877,13 @@
    "speed": 0.5,
    "words": 5,
    "office": 1
+  },
+  "abreu-2": {
+   "day": 21,
+   "speed": 0.25,
+   "action_base": 15,
+   "office": 1,
+   "action": 3.75
   },
   "nantasha-williams-1": {
    "day": 11,
@@ -5889,6 +5938,13 @@
    "speed": 0.75,
    "presence": 7.5,
    "office": 1
+  },
+  "wong-4": {
+   "day": 22,
+   "speed": 0.25,
+   "action_base": 15,
+   "office": 1,
+   "action": 3.75
   },
   "won-1": {
    "day": 11,
@@ -6108,6 +6164,13 @@
    "presence": 2.5,
    "office": 1
   },
+  "chang-3": {
+   "day": 17,
+   "speed": 0.25,
+   "action_base": 15,
+   "office": 1,
+   "action": 3.75
+  },
   "al-green-1": {
    "day": 12,
    "speed": 0.5,
@@ -6199,6 +6262,13 @@
    "speed": 0.5,
    "words": 5,
    "office": 1
+  },
+  "feliz-2": {
+   "day": 21,
+   "speed": 0.25,
+   "action_base": 15,
+   "office": 1,
+   "action": 3.75
   },
   "fine-1": {
    "day": 7,
