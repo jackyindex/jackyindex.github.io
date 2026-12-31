@@ -469,12 +469,12 @@
   {
    "name": "Zohran Mamdani",
    "role": "Mayor of New York City",
-   "date": "2026-12-23",
-   "url": "https://nypost.com/2026/12/23/us-news/mamdanis-dsa-comrades-push-future-with-no-cops-as-member-calls-for-sympathy-for-alleged-subway-stompers/",
-   "why_not_drafted": "a related-link headline on this NY Post page reads \"Mamdani launches 'Anti-Hate' campaign in wake of Jacky Liang killing\"; the article itself was not found, and a web search found only his September antisemitism strategy",
+   "date": "2026-12-22",
+   "url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
+   "why_not_drafted": "The NY Post (Dec 22) ties a $2 million anti-hate ad campaign to Liang's killing and a rise in antisemitic incidents. The solicitations, in the City Record of Dec 16 (https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2026/cityrecord-12-16-26.pdf, PINs 12827Y0020 and 12827Y0021), do not refer to the case, and no statement from the mayor making the link was found. First noticed as a related link on a Dec 23 NY Post page.",
    "found_via": "Dec 24 collection run",
-   "status": "open",
-   "read_on": "2026-12-24"
+   "status": "closed",
+   "read_on": "2026-12-31"
   },
   {
    "name": "Grace Meng",
@@ -485,6 +485,36 @@
    "found_via": "Dec 24 collection run",
    "status": "open",
    "read_on": "2026-12-24"
+  },
+  {
+   "name": "Officials not yet known",
+   "role": "New York Times analysis",
+   "date": "2026-12-29",
+   "url": "https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html",
+   "why_not_drafted": "NYT refused the automated fetch (403); a Dec 29 analysis of the response to the killing that may name officials",
+   "found_via": "Dec 31 collection run",
+   "status": "open",
+   "read_on": "2026-12-31"
+  },
+  {
+   "name": "Susan Zhuang, Larry He, Joyce Xie",
+   "role": "NYC Council member; State Senator-elect; Assembly member-elect",
+   "date": "2026-11-30",
+   "url": "https://www.singtaousa.com/2026/12/01/news/usa/nyc-lawmaker-appeals-hate-crime/",
+   "why_not_drafted": "Joint letter to the mayor, the police commissioner and the immigrant affairs commissioner with six requests about the attack; also in World Journal (https://www.worldjournal.com/wj/story/121382/9912310). Only a lead author earns a formal step, and neither article names one, so the project owner must decide who gets credit.",
+   "found_via": "Dec 31 review by a second AI agent",
+   "status": "open",
+   "read_on": "2026-12-31"
+  },
+  {
+   "name": "Darializa Avila Chevalier",
+   "role": "U.S. Representative-elect, NY-13",
+   "date": "2026-12-23",
+   "url": "https://political.org/2026/12/26/rep-elect-darializa-avila-chevaliers-remarks-on-police-and-jacky-liangs-death-draw-criticism/",
+   "why_not_drafted": "Reported to have discussed the case on an Errol Louis podcast. Seen only in search results from outlets that are not accepted sources; the recording has not been heard, so what was said is unconfirmed.",
+   "found_via": "Dec 31 review by a second AI agent",
+   "status": "open",
+   "read_on": "2026-12-31"
   }
  ]
 }

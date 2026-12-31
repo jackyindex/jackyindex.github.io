@@ -1760,76 +1760,6 @@
    "stored": true
   },
   {
-   "url": "https://www.nysenate.gov/legislation/bills/2025/S9938/amendment/A",
-   "fetched_at": "2026-12-22T02:27:12+00:00",
-   "status": 200,
-   "final_url": "https://www.nysenate.gov/legislation/bills/2025/S9938/amendment/A",
-   "content_type": "text/html",
-   "sha256": "32e727da2f6bad1ae108b5f7fc10e6d791e343f13835998b28e769daee593326",
-   "stored": true,
-   "screenshots": [
-    {
-     "sha256": "401e519f106b5ed68bf59706565be23ee278bb74ea2880f225d348900bda0fe7",
-     "content_type": "image/jpeg",
-     "taken_on": "2026-12-21",
-     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
-    },
-    {
-     "sha256": "1c229c32b782f6db4d9c33d5533db30dd3feb190f2912c88bfe3ff17fbc4c121",
-     "content_type": "image/jpeg",
-     "taken_on": "2026-12-21",
-     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
-    },
-    {
-     "sha256": "34e9a4c9fa141b51719c1b9366d7226e2a3d31c8dd4ada5c8a548779bc8b13b0",
-     "content_type": "image/jpeg",
-     "taken_on": "2026-12-21",
-     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
-    },
-    {
-     "sha256": "cb818c7968c78b5b4d3f7cb623aa1384889db729850332ab7c098bb153f6beb0",
-     "content_type": "image/jpeg",
-     "taken_on": "2026-12-21",
-     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
-    },
-    {
-     "sha256": "aee8bc9f2ea7693c695e97714dc8d875e3ad39370da169525b122ddd8e59ae8f",
-     "content_type": "image/jpeg",
-     "taken_on": "2026-12-21",
-     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
-    },
-    {
-     "sha256": "549225cf4a7b5a9d85d7301c8220559e5c6a31df7a96b2a93aaf9822e3a6c17f",
-     "content_type": "image/jpeg",
-     "taken_on": "2026-12-21",
-     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
-    },
-    {
-     "sha256": "f70c2166f7fd7b01cd9ba38ecd8fcb12526848edc6d99ac3a507894ae7ade166",
-     "content_type": "image/jpeg",
-     "taken_on": "2026-12-21",
-     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
-    }
-   ]
-  },
-  {
-   "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11222&term=2025&Summary=Y&Actions=Y&Memo=Y",
-   "fetched_at": "2026-12-22T02:27:14+00:00",
-   "status": 200,
-   "final_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11222&term=2025&Summary=Y&Actions=Y&Memo=Y",
-   "content_type": "text/html",
-   "sha256": "f05d251f03725523a846e0a08b974104ee055ad9d9caf5ec680f2c8045bc4859",
-   "stored": true,
-   "screenshots": [
-    {
-     "sha256": "160e063ed2bf7e96303a49c00b87503f56983dd0d178402c430fb952722d8bf5",
-     "content_type": "image/png",
-     "taken_on": "2026-12-21",
-     "by": "Claude, headless Chrome, full page"
-    }
-   ]
-  },
-  {
    "url": "https://x.com/bradlander/status/2128972618980274393",
    "fetched_at": "2026-12-21",
    "status": 200,
@@ -2285,6 +2215,302 @@
    "content_type": "text/html",
    "sha256": "26d1abaec1250497fa9ffd463efe9ba7e3bb9037683c85c2d3aef19f23373c38",
    "stored": true
+  },
+  {
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S9938/amendment/A",
+   "fetched_at": "2026-12-31T02:23:22+00:00",
+   "status": 200,
+   "final_url": "https://www.nysenate.gov/legislation/bills/2025/S9938/amendment/A",
+   "content_type": "text/html",
+   "sha256": "dd370033b3d71b78d6a80f3f186e866faad00e2238d53555f0189ecee6a2b3d1",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "401e519f106b5ed68bf59706565be23ee278bb74ea2880f225d348900bda0fe7",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "1c229c32b782f6db4d9c33d5533db30dd3feb190f2912c88bfe3ff17fbc4c121",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "34e9a4c9fa141b51719c1b9366d7226e2a3d31c8dd4ada5c8a548779bc8b13b0",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "cb818c7968c78b5b4d3f7cb623aa1384889db729850332ab7c098bb153f6beb0",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "aee8bc9f2ea7693c695e97714dc8d875e3ad39370da169525b122ddd8e59ae8f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "549225cf4a7b5a9d85d7301c8220559e5c6a31df7a96b2a93aaf9822e3a6c17f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "f70c2166f7fd7b01cd9ba38ecd8fcb12526848edc6d99ac3a507894ae7ade166",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-21",
+     "by": "Claude, in Chrome (bill page with actions and co-sponsors expanded)"
+    },
+    {
+     "sha256": "a1e894c62c0f7a507e40a60723bb24aa8b3c31a15931dbf8a09c4ca06482351c",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://council.nyc.gov/press/2026/12/21/3460/",
+   "fetched_at": "2026-12-31T02:24:16+00:00",
+   "status": 200,
+   "final_url": "https://council.nyc.gov/press/2026/12/21/3460/",
+   "content_type": "text/html",
+   "sha256": "87a507e6dc4cd28c4a75139f3b01b9501bd83e78f5a765ceea7bfba001d9be22",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "f6eefd0eb5a58a126361c4429c598f014d7a6da636708fa6a4788b2f1b075030",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
+   "fetched_at": "2026-12-31T02:25:17+00:00",
+   "status": 200,
+   "final_url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
+   "content_type": "text/html",
+   "sha256": "e7210f80b0b994dc8f141dc4cb91199ba0e40f8142425c2ff74204ba1c1fdb14",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "60cefbfca22fdff86b67c1224dc89d94ab317583d7f7007f44d876de5774cb58",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2026/cityrecord-12-16-26.pdf",
+   "fetched_at": "2026-12-31T02:38:03+00:00",
+   "status": 200,
+   "final_url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2026/cityrecord-12-16-26.pdf",
+   "content_type": "application/pdf",
+   "sha256": "70683610b2e018946a4d84dcc6cfc8fd6da5d7e94b522330a8181665175274c1",
+   "stored": true
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/22/news/usa/zheng-yong-jia-appeals-trump/",
+   "fetched_at": "2026-12-31T02:38:01+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/22/news/usa/zheng-yong-jia-appeals-trump/",
+   "content_type": "text/html",
+   "sha256": "37f2b133225a019d43fa8c8daa0f5bc3b04ebcfae988ff285127fe12767ad6b3",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "a8c7199676f24fc6898e6f23eb71d74651729111cb1d461e07f94b2674bf455f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://gothamist.com/news/nyc-lawmaker-calls-for-school-discipline-review-after-liang-killing",
+   "fetched_at": "2026-12-31T02:21:30+00:00",
+   "status": 200,
+   "final_url": "https://gothamist.com/news/nyc-lawmaker-calls-for-school-discipline-review-after-liang-killing",
+   "content_type": "text/html",
+   "sha256": "7c41869f20c25c046613a261a6bf392cc3ae7d83afd5f7ba5bde2d38c674a867",
+   "stored": true,
+   "kind": "article",
+   "outlet": "Gothamist",
+   "lean": "center-left",
+   "found_on": "https://gothamist.com/feed",
+   "feed_item": {
+    "title": "NYC lawmaker calls for school discipline review after Liang killing",
+    "link": "https://gothamist.com/news/nyc-lawmaker-calls-for-school-discipline-review-after-liang-killing",
+    "summary": "<img src=\"https://images-prod.gothamist.com/original_images/GettyImages-2308899520.jpg\" alt=\"Flowers are left at the Brooklyn subway station in memory of Liang Jiecai.\" />\n  \n\n<p>“There were warning signs for years, and we need to know what was done about them, if anything,&quot; City Councilmember Phil Wong said. [ <a href=\"https://gothamist.com/news/nyc-lawmaker-calls-for-school-discipline-review-after-liang-killing\">more ›</a> ]</p>",
+    "published": "Mon, 28 Dec 2026 22:41:09 +0000"
+   },
+   "screenshots": [
+    {
+     "sha256": "8fc363d70278fb1570a3fd4facd5ffb3dc11f16d89da07749469cb5eee42ed5b",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    },
+    {
+     "sha256": "11ab9f47b662212be01caf25ec5aa502dc7f1d1ad9aa30faf925c5e4d7a5476f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://www.newsweek.com/new-york-official-orders-chinese-takeout-to-honor-jacky-liang-12823405",
+   "fetched_at": "2026-12-31T02:24:17+00:00",
+   "status": 200,
+   "final_url": "https://www.newsweek.com/new-york-official-orders-chinese-takeout-to-honor-jacky-liang-12823405",
+   "content_type": "text/html",
+   "sha256": "ea723f4deba1d5a150f7269b70740a40b1a5ac15132fdc3b71cc6fab3e96c6fb",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "c79c3bb3cd0371e2ae5098cf0c6df26bf1e9735ebe196343012fcdab9136d985",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://abc7ny.com/post/jacky-liang-killing-chef-sparks-new-york-city-subway-safety-debate/20139911/",
+   "fetched_at": "2026-12-31T02:24:18+00:00",
+   "status": 200,
+   "final_url": "https://abc7ny.com/post/jacky-liang-killing-chef-sparks-new-york-city-subway-safety-debate/20139911/",
+   "content_type": "text/html",
+   "sha256": "3373068958793b833307a67f3e79194f67405bcf551fdfc6b25c406173c60ff2",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "9ab3d0d776fcb1e568bc91eb0f5ead8c55621f5281622f8535860536337af13f",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://www.singtaousa.com/2026/12/01/news/usa/nyc-lawmaker-appeals-hate-crime/",
+   "fetched_at": "2026-12-31T02:38:01+00:00",
+   "status": 200,
+   "final_url": "https://www.singtaousa.com/2026/12/01/news/usa/nyc-lawmaker-appeals-hate-crime/",
+   "content_type": "text/html",
+   "sha256": "4c638a8a8fc55c0a163c05ae9e8ee9254a157d0356317adce4c316ee4646312a",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "14115bdf7e9e0bcb7efc29da731a7f0d4b231ab57c1948be77d1feaf706ebf1e",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://www.worldjournal.com/wj/story/121382/9912310",
+   "fetched_at": "2026-12-31T02:38:02+00:00",
+   "status": 200,
+   "final_url": "https://www.worldjournal.com/wj/story/121382/9912310",
+   "content_type": "text/html",
+   "sha256": "c64e821e91431b3d97e0daf7c5b4fa0db418dad85656d1233bf8040f7383eff9",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "317b831f675494cd3e6bef8131f208e4317b3f81325b974d0512a72dcf29977d",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://nypost.com/2026/12/26/us-news/nyc-councilman-demands-doe-discipline-overhaul-after-jacky-liang-subway-stomping-murder/",
+   "fetched_at": "2026-12-31T02:38:33+00:00",
+   "status": 200,
+   "final_url": "https://nypost.com/2026/12/26/us-news/nyc-councilman-demands-doe-discipline-overhaul-after-jacky-liang-subway-stomping-murder/",
+   "content_type": "text/html",
+   "sha256": "57c4a5f2b4e0b8396f490eacd9fcb76b4d2ebda509cd116374162e485b926e7b",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "5b5ef9acf2eae55ba17499f97d9456aae972b3160503000d60aea4f288f2cb06",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11222&term=2025&Summary=Y&Actions=Y&Memo=Y",
+   "fetched_at": "2026-12-31T02:23:22+00:00",
+   "status": 200,
+   "final_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11222&term=2025&Summary=Y&Actions=Y&Memo=Y",
+   "content_type": "text/html",
+   "sha256": "07449845d85e4d9ab8487a5b1daae3a0e884b9de4ab6d15c00322379e978467e",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "160e063ed2bf7e96303a49c00b87503f56983dd0d178402c430fb952722d8bf5",
+     "content_type": "image/png",
+     "taken_on": "2026-12-21",
+     "by": "Claude, headless Chrome, full page"
+    },
+    {
+     "sha256": "1de8499cc6d414257a1ec9afc22c3ff94a52958c5b4ace55389e0a0a502ca71c",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://www.amny.com/news/nyc-schools-chancellor-aapi-leaders-meeting/",
+   "fetched_at": "2026-12-31T02:24:19+00:00",
+   "status": 200,
+   "final_url": "https://www.amny.com/news/nyc-schools-chancellor-aapi-leaders-meeting/",
+   "content_type": "text/html",
+   "sha256": "5acdcde51bc8f5948225f9c3d6233eb76d7921e3820b0070f50e97a0bd44e47d",
+   "stored": true,
+   "screenshots": [
+    {
+     "sha256": "8bb8d9950177fc68364ae7976ea1cbd6bee8859c1599f31d0f7dd8c2203f7d7a",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
+  },
+  {
+   "url": "https://www.governor.ny.gov/news",
+   "fetched_at": "2026-12-24T01:19:12+00:00",
+   "status": 200,
+   "final_url": "https://www.governor.ny.gov/news",
+   "content_type": "text/html",
+   "sha256": "58cd49938d57140bfbc142f09fc9484f05c42e3986fb4693bf0150be91a8c443",
+   "stored": true,
+   "kind": "press-index",
+   "official": "hochul",
+   "screenshots": [
+    {
+     "sha256": "b85f2bced153815d41af07d9e5b3a97139de57afb191847f30105afc3300242e",
+     "content_type": "image/jpeg",
+     "taken_on": "2026-12-30",
+     "by": "Claude (AI), Claude in Chrome"
+    }
+   ]
   }
  ]
 }

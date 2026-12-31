@@ -1124,7 +1124,8 @@
    },
    "x": "senstevechan",
    "office": "state_senator",
-   "expected_why": "Fox News (Dec 15, 2026) reports that he \"represents the victim's district\". It does not say whether that means Liang's home or the attack site, and under methodology 0.6 the stricter reading applies."
+   "expected_why": "Fox News (Dec 15, 2026) reports that he \"represents the victim's district\". It does not say whether that means Liang's home or the attack site, and under methodology 0.6 the stricter reading applies.",
+   "note": "The Senate's record for Dec 23 shows S9938A recommitted with its enacting clause stricken. That usually means the main sponsor withdrew the bill; we found no stated reason. It cannot pass this session, which ends Dec 31. The Dec 16 amendment still counts as a formal step."
   },
   {
    "id": "goldman",
@@ -7286,6 +7287,105 @@
     "model_check": false,
     "second": "second AI agent"
    }
+  },
+  {
+   "id": "menin-7",
+   "official": "menin",
+   "kind": "f",
+   "date": "2026-12-21",
+   "summary": "Called a joint Council oversight hearing on subway safety for Jan 12, citing Liang's death.",
+   "excerpt": "Today, New York City Council Speaker Julie Menin; Majority Leader Shaun Abreu, chair of the Committee on Transportation and Infrastructure; and Council Member Oswald Feliz, chair of the Committee on Public Safety, announced plans to hold a joint oversight hearing on January 12",
+   "source": "https://council.nyc.gov/press/2026/12/21/3460/",
+   "source_name": "NYC Council press release",
+   "status": "verified",
+   "retrieved": "2026-12-31",
+   "review_note": "From pipeline candidate cand-6c22f2cd51, reviewed by Claude (AI). Checks overridden: The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand. Calling a hearing is a formal step under the methodology, whether or not it has been held yet. The Speaker and both committee chairs announced it together in the Council's own release. No second source found yet.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   },
+   "context": "The release says the announcement follows the tragic death of Jacky Liang."
+  },
+  {
+   "id": "abreu-2",
+   "official": "abreu",
+   "kind": "f",
+   "date": "2026-12-21",
+   "summary": "As Transportation Committee chair, called a joint Council oversight hearing on subway safety for Jan 12, citing Liang's death.",
+   "excerpt": "Today, New York City Council Speaker Julie Menin; Majority Leader Shaun Abreu, chair of the Committee on Transportation and Infrastructure; and Council Member Oswald Feliz, chair of the Committee on Public Safety, announced plans to hold a joint oversight hearing on January 12",
+   "source": "https://council.nyc.gov/press/2026/12/21/3460/",
+   "source_name": "NYC Council press release",
+   "status": "verified",
+   "retrieved": "2026-12-31",
+   "review_note": "From pipeline candidate cand-a1dbaa245c, reviewed by Claude (AI). Checks overridden: The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand. Calling a hearing is a formal step under the methodology, whether or not it has been held yet. The Speaker and both committee chairs announced it together in the Council's own release. No second source found yet.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   },
+   "context": "The release says the announcement follows the tragic death of Jacky Liang."
+  },
+  {
+   "id": "feliz-2",
+   "official": "feliz",
+   "kind": "f",
+   "date": "2026-12-21",
+   "summary": "As Public Safety Committee chair, called a joint Council oversight hearing on subway safety for Jan 12, citing Liang's death.",
+   "excerpt": "Today, New York City Council Speaker Julie Menin; Majority Leader Shaun Abreu, chair of the Committee on Transportation and Infrastructure; and Council Member Oswald Feliz, chair of the Committee on Public Safety, announced plans to hold a joint oversight hearing on January 12",
+   "source": "https://council.nyc.gov/press/2026/12/21/3460/",
+   "source_name": "NYC Council press release",
+   "status": "verified",
+   "retrieved": "2026-12-31",
+   "review_note": "From pipeline candidate cand-a3852ecb02, reviewed by Claude (AI). Checks overridden: The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand. Calling a hearing is a formal step under the methodology, whether or not it has been held yet. The Speaker and both committee chairs announced it together in the Council's own release. No second source found yet.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   },
+   "context": "The release says the announcement follows the tragic death of Jacky Liang."
+  },
+  {
+   "id": "wong-4",
+   "official": "wong",
+   "kind": "f",
+   "date": "2026-12-22",
+   "summary": "Wrote to Schools Chancellor Kamar Samuels and asked the schools' Special Commissioner of Investigation to investigate how schools handled earlier violent incidents involving two of the teens charged in Liang's killing.",
+   "excerpt": "Wong is calling on the Special Commissioner of Investigation, the watchdog agency for the school system, to conduct an investigation.",
+   "source": "https://gothamist.com/news/nyc-lawmaker-calls-for-school-discipline-review-after-liang-killing",
+   "source_name": "Gothamist",
+   "status": "verified",
+   "retrieved": "2026-12-31",
+   "review_note": "From pipeline candidate cand-dabb842661, reviewed by Claude (AI). Checks overridden: The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand. A request to the school system's investigations watchdog is an official request, like a letter asking prosecutors to investigate. Date: Gothamist (Dec 28) says last week and the New York Post (Dec 26) says this week; Dec 22 comes from a search summary of an Epoch Times article that was not opened. Any day that week scores the same. He also criticized the 2019 school discipline changes; the finger-pointing rule does not apply because he took a formal step.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "independent_source": "https://nypost.com/2026/12/26/us-news/nyc-councilman-demands-doe-discipline-overhaul-after-jacky-liang-subway-stomping-murder/",
+    "second": "second AI agent"
+   },
+   "also": [
+    "https://nypost.com/2026/12/26/us-news/nyc-councilman-demands-doe-discipline-overhaul-after-jacky-liang-subway-stomping-murder/"
+   ],
+   "context": "Phil Wong's letter concerns two of the teens charged in Liang's killing."
+  },
+  {
+   "id": "chang-3",
+   "official": "chang",
+   "kind": "f",
+   "date": "2026-12-17",
+   "summary": "Wrote to President Trump, Gov. Hochul and Mayor Mamdani citing Liang's killing, asking for a year-long state militia and National Guard transit mission, federal aid, and passage of his bill A11222.",
+   "excerpt": "紐約州第49選區州眾議員鄭永佳於12月17日（週四）分別致信美國總統特朗普、紐約州長胡楚和紐約市長馬姆達尼，呼籲聯邦、州及市政府進一步加強紐約地鐵安全，並支持其提出的州眾議會第A11222號法案",
+   "source": "https://www.singtaousa.com/2026/12/22/news/usa/zheng-yong-jia-appeals-trump/",
+   "source_name": "Sing Tao USA",
+   "status": "verified",
+   "retrieved": "2026-12-31",
+   "review_note": "From pipeline candidate cand-0160899780, reviewed by Claude (AI). Checks overridden: The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand. An official request, sent under his own name, so a formal step like other request letters. Found by a second AI agent and confirmed in the saved article. No second accepted source found yet.",
+   "review": {
+    "by": "Claude (AI)",
+    "model_check": false,
+    "second": "second AI agent"
+   },
+   "context": "Lester Chang is named here as 鄭永佳. The article says the letters cite Liang's killing."
   }
  ],
  "searches": [

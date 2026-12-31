@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-31",
+ "candidates": [
+  {
+   "id": "cand-a1dbaa245c",
+   "official": "abreu",
+   "kind": "f",
+   "date": "2026-12-21",
+   "date_basis": "date of the Council press release",
+   "summary": "As Transportation Committee chair, called a joint Council oversight hearing on subway safety for Jan 12, citing Liang's death.",
+   "excerpt": "announced plans to hold a joint oversight hearing on January 12 to examine safety within New York City’s subway system",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://council.nyc.gov/press/2026/12/21/3460/",
+   "source_name": "NYC Council press release",
+   "lean": null,
+   "raw_sha256": "87a507e6dc4cd28c4a75139f3b01b9501bd83e78f5a765ceea7bfba001d9be22",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-31",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "abreu-2",
+    "note": "Calling a hearing is a formal step under the methodology, whether or not it has been held yet. The Speaker and both committee chairs announced it together in the Council's own release. No second source found yet.",
+    "override": "The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand"
+   }
+  },
+  {
+   "id": "cand-0160899780",
+   "official": "chang",
+   "kind": "f",
+   "date": "2026-12-17",
+   "date_basis": "letter date given in the article",
+   "summary": "Wrote to President Trump, Gov. Hochul and Mayor Mamdani citing Liang's killing, asking for a year-long state militia and National Guard transit mission, federal aid, and passage of his bill A11222.",
+   "excerpt": "紐約州第49選區州眾議員鄭永佳於12月17日（週四）分別致信美國總統特朗普、紐約州長胡楚和紐約市長馬姆達尼，呼籲聯邦、州及市政府進一步加強紐約地鐵安全，並支持其提出的州眾議會第A11222號法案",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://www.singtaousa.com/2026/12/22/news/usa/zheng-yong-jia-appeals-trump/",
+   "source_name": "Sing Tao USA",
+   "lean": null,
+   "raw_sha256": "37f2b133225a019d43fa8c8daa0f5bc3b04ebcfae988ff285127fe12767ad6b3",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [
+    "the name Chang does not appear in the source"
+   ],
+   "found": "2026-12-31",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "chang-3",
+    "note": "An official request, sent under his own name, so a formal step like other request letters. Found by a second AI agent and confirmed in the saved article. No second accepted source found yet.",
+    "override": "The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand"
+   }
+  },
+  {
+   "id": "cand-a3852ecb02",
+   "official": "feliz",
+   "kind": "f",
+   "date": "2026-12-21",
+   "date_basis": "date of the Council press release",
+   "summary": "As Public Safety Committee chair, called a joint Council oversight hearing on subway safety for Jan 12, citing Liang's death.",
+   "excerpt": "announced plans to hold a joint oversight hearing on January 12 to examine safety within New York City’s subway system",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://council.nyc.gov/press/2026/12/21/3460/",
+   "source_name": "NYC Council press release",
+   "lean": null,
+   "raw_sha256": "87a507e6dc4cd28c4a75139f3b01b9501bd83e78f5a765ceea7bfba001d9be22",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-31",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "feliz-2",
+    "note": "Calling a hearing is a formal step under the methodology, whether or not it has been held yet. The Speaker and both committee chairs announced it together in the Council's own release. No second source found yet.",
+    "override": "The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand"
+   }
+  },
+  {
+   "id": "cand-6c22f2cd51",
+   "official": "menin",
+   "kind": "f",
+   "date": "2026-12-21",
+   "date_basis": "date of the Council press release",
+   "summary": "Called a joint Council oversight hearing on subway safety for Jan 12, citing Liang's death.",
+   "excerpt": "announced plans to hold a joint oversight hearing on January 12 to examine safety within New York City’s subway system",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://council.nyc.gov/press/2026/12/21/3460/",
+   "source_name": "NYC Council press release",
+   "lean": null,
+   "raw_sha256": "87a507e6dc4cd28c4a75139f3b01b9501bd83e78f5a765ceea7bfba001d9be22",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-31",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "menin-7",
+    "note": "Calling a hearing is a formal step under the methodology, whether or not it has been held yet. The Speaker and both committee chairs announced it together in the Council's own release. No second source found yet.",
+    "override": "The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand"
+   }
+  },
+  {
+   "id": "cand-dabb842661",
+   "official": "wong",
+   "kind": "f",
+   "date": "2026-12-22",
+   "date_basis": "Gothamist (Dec 28) says the letter was sent last week; The Epoch Times, not an accepted source, dates it Dec 22. Any day that week has the same x0.25 speed factor.",
+   "summary": "Wrote to Schools Chancellor Kamar Samuels and asked the schools' Special Commissioner of Investigation to investigate how schools handled earlier violent incidents involving two of the teens charged in Liang's killing.",
+   "excerpt": "Wong is calling on the Special Commissioner of Investigation, the watchdog agency for the school system, to conduct an investigation.",
+   "excerpt_verified": true,
+   "claimed_credit": false,
+   "source": "https://gothamist.com/news/nyc-lawmaker-calls-for-school-discipline-review-after-liang-killing",
+   "source_name": "Gothamist",
+   "lean": null,
+   "raw_sha256": "7c41869f20c25c046613a261a6bf392cc3ae7d83afd5f7ba5bde2d38c674a867",
+   "llm": null,
+   "drafted_by": "Claude, in a chat session",
+   "auto": [],
+   "found": "2026-12-31",
+   "status": "accepted",
+   "review": {
+    "by": "Claude (AI)",
+    "record": "wong-4",
+    "note": "A request to the school system's investigations watchdog is an official request, like a letter asking prosecutors to investigate. The letter also blames the 2019 school discipline changes, but he acted, so the finger-pointing rule does not apply. No second accepted source found yet; 1010 WINS and The Epoch Times also reported it.",
+    "override": "The pipeline's model check could not run (no valid API key); Claude read the saved source and checked the quote by hand"
+   }
+  }
+ ],
+ "officials": []
+}
